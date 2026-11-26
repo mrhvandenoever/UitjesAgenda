@@ -128,7 +128,71 @@ def build_events(year: int) -> list[dict]:
     #     'url':      'https://...',
     # })
 
+
+    # ── WINTERGOUD GRONINGEN (jaarlijks, data handmatig bijwerken) ─────────────
+
+    # WinterStad — kerstmarkt + schaatsbaan Grote Markt Groningen
+    events.append({
+        'title':    'WinterStad Groningen',
+        'date':     date(year, 11, 27).isoformat(),
+        'city':     'Groningen',
+        'province': 'Groningen',
+        'genre':    'festival',
+        'source':   'visitgroningen',
+        'url':      'https://www.visitgroningen.nl',
+        'note':     'Wintergoud: schaatsbaan, reuzenrad en kerstmarkt op de Grote Markt. Data jaarlijks bijwerken.',
+    })
+
+    # Winterwereldmarkt Onnen — lokale kerstmarkt met makers en livemuziek
+    events.append({
+        'title':    'Winterwereldmarkt Onnen',
+        'date':     date(year, 11, 28).isoformat(),
+        'city':     'Onnen',
+        'province': 'Groningen',
+        'genre':    'festival',
+        'source':   'visitgroningen',
+        'url':      'https://www.visitgroningen.nl',
+        'note':     'Camping De Kleine Wereld, 28-29 nov. Data jaarlijks bijwerken.',
+    })
+
+    # Zweedse kerstmarkt Groningen — Scandinavische producten, Oude Suikerfabriek
+    events.append({
+        'title':    'Zweedse Kerstmarkt Groningen',
+        'date':     date(year, 12, 12).isoformat(),
+        'city':     'Groningen',
+        'province': 'Groningen',
+        'genre':    'festival',
+        'source':   'visitgroningen',
+        'url':      'https://www.visitgroningen.nl',
+        'note':     'Oude Suikerfabriek, 12-13 dec. Data jaarlijks bijwerken.',
+    })
+
+    # Christmas City Walk — muziek/dans/theater op 4 locaties (A-Kerk, Tumult, Forum, Martinikerkhof)
+    events.append({
+        'title':    'Christmas City Walk Groningen',
+        'date':     date(year, 12, 12).isoformat(),
+        'city':     'Groningen',
+        'province': 'Groningen',
+        'genre':    'theater',
+        'source':   'visitgroningen',
+        'url':      'https://www.visitgroningen.nl',
+        'note':     'Kerstverhaal via muziek/dans/theater op 4 locaties, 12-13 dec. Data jaarlijks bijwerken.',
+    })
+
+    # Schaatshuisplein Haren — schaatsbaan + curling + apres-ski
+    events.append({
+        'title':    'Schaatshuisplein Haren',
+        'date':     date(year, 12, 14).isoformat(),
+        'city':     'Haren',
+        'province': 'Groningen',
+        'genre':    'festival',
+        'source':   'visitgroningen',
+        'url':      'https://www.visitgroningen.nl',
+        'note':     'Raadhuisplein Haren, 14-27 dec. Data jaarlijks bijwerken.',
+    })
+
     return events
+
 
 
 def scrape(dry_run: bool = False) -> tuple[int, int]:
