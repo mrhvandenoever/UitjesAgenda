@@ -251,6 +251,13 @@ def main():
 
     if not args.no_generate:
         env = {**os.environ, 'PYTHONIOENCODING': 'utf-8'}
+        # plaatsnaam -> gemeente/provincie (PDOK) bijwerken voor nieuwe plaatsen; nooit fataal
+        try:
+            import build_plaatsen
+            total, new, missing = build_plaatsen.update()
+            print(f"\n=== plaatsen.json: {total} plaatsen ({new} nieuw, {missing} niet gevonden) ===")
+        except Exception as e:
+            print(f"\n(plaatsen.json bijwerken mislukt, run gaat door: {e})")
         print(f"\n=== events_db.py export ===")
         subprocess.run([PYTHON, 'events_db.py', 'export'], cwd=SCRIPT_DIR, env=env)
         print(f"\n=== gen_uitjes.py ===")

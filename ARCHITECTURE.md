@@ -1099,3 +1099,7 @@ stond.
 ## Open items
 
 Verplaatst naar `plan.md` (levend to-do-document, met datering per gevonden issue).
+
+## Plaatsentabel (plaatsnaam -> gemeente/provincie), sinds 2026-11-28
+`build_plaatsen.py` vult `plaatsen.json` via de PDOK Locatieserver (alle `city`-waarden uit `events.db`; per naam alle kandidaten omdat plaatsnamen niet uniek zijn). `resolve()` kiest alleen als het eenduidig is (één kandidaat, of de provincie-aanwijzing laat er één over). `gen_uitjes.event_province()` gebruikt dit om 'Onbekend' te vermijden; elke nacht bijgewerkt door `run_weekly_refresh.py` (niet fataal). Basis voor een eventueel gemeentefilter (overleg.md punt 30).
+

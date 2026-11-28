@@ -3,6 +3,17 @@
 Levend document. Vink af / verplaats naar "Later" zodra iets besproken of gedaan is.
 
 
+## MOET NOG OPGELOST WORDEN (Michiel, 2026-11-28) — 4 bekende gaten in de data
+- [ ] **TOTO staat 2x** (28 nov-controle): visitgroningen 'Amerikaanse rockband TOTO komt naar Stadspark Groningen' + Summerstage 'TOTO' (3 jul 2027). De ontdubbeling in `events_db.find_cross_source_duplicates` eist >= 10 tekens (`CROSS_DUPE_MIN_CORE_LEN`), 'TOTO' is 4. *Suggestie:* korte kernen toelaten als dezelfde datum + dezelfde stad/venue-woord ('Stadspark') + de korte naam als heel woord in de aggregatortitel; of een kleine handmatige uitzonderingenlijst.
+- [ ] **OntdekPoort**: 135 komende events, eenmalig geladen op 5 juli en sindsdien NIET ververst; de site geeft een 403-bot-challenge (niet omzeilen, principe uit decisions.md). *Suggestie:* een aggregator-route zoeken zoals bij Posthuis (theater.nl-venuepagina van Het Bolwerk/OntdekPoort Sneek, podiuminfo of friesland.nl), of de oude rijen laten verlopen en dat bewust vastleggen.
+- [ ] **Posthuis Theater (Heerenveen)**: eigen site achter JS-challenge; terugval via theater.nl mist de komende ~10 dagen deels (eerste meting: 4 datums tegenover 21 events). *Suggestie:* friesland.nl vult al een deel aan; een tweede aggregator toevoegen of de oude eigen-site-rijen laten staan tot ze verlopen.
+- [ ] **De Lawei (Drachten)**: eigen site achter JS-challenge; theater.nl mist veel events in de komende weken (bv. 2 en 4 dec); 119 oude rijen (van 5 juli) blijven daarom staan maar worden niet ververst. *Suggestie:* zelfde als Posthuis; daarnaast na ~4 weken controleren welke oude rijen zijn vervallen/gewijzigd.
+
+## Provincie/gemeente (Michiel, 2026-11-28)
+- [x] Provincie: bestond al; 30 events op 'Onbekend' gerepareerd (nu 0), plaatsentabel `plaatsen.json` + `build_plaatsen.py` gebouwd.
+- [ ] **Gemeentefilter** — voorstel in overleg.md punt 30 (dekking ~98,5%), wacht op 'ja'.
+- [ ] Opschonen van rommelige `city`-waarden ('.Groningen', '7811 Ed Emmen', 'Drenthe', 'Friesland', ...; 60 plaatsnamen) in de aggregator-scrapers.
+
 ## Todo-overzicht (bijgewerkt 2026-11-28, laat) — dit is de actuele lijst; oudere `[ ]`-items hieronder zijn deels achterhaald
 **Wacht op Michiel**
 - [ ] Mail-test alarm: komt er een mail van testissue #1? (zo niet: GitHub -> Settings -> Notifications -> Email -> 'Include your own updates' aan) — overleg 28

@@ -1,0 +1,3002 @@
+{
+ "Aalden": [
+  {
+   "gemeente": "Coevorden",
+   "lat": 52.79151,
+   "lon": 6.70342,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Aduard": [
+  {
+   "gemeente": "Westerkwartier",
+   "lat": 53.25457,
+   "lon": 6.4709,
+   "provincie": "Groningen"
+  }
+ ],
+ "Akkrum": [
+  {
+   "gemeente": "Heerenveen",
+   "lat": 53.05316,
+   "lon": 5.82718,
+   "provincie": "Friesland"
+  }
+ ],
+ "Aldeboarn": [
+  {
+   "gemeente": "Heerenveen",
+   "lat": 53.05059,
+   "lon": 5.90208,
+   "provincie": "Friesland"
+  }
+ ],
+ "Allingawier": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 53.041,
+   "lon": 5.45178,
+   "provincie": "Friesland"
+  }
+ ],
+ "Amen": [
+  {
+   "gemeente": "Aa en Hunze",
+   "lat": 52.93181,
+   "lon": 6.60222,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Anderen": [
+  {
+   "gemeente": "Aa en Hunze",
+   "lat": 53.00176,
+   "lon": 6.68815,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Anloo": [
+  {
+   "gemeente": "Aa en Hunze",
+   "lat": 53.04257,
+   "lon": 6.70007,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Annen": [
+  {
+   "gemeente": "Aa en Hunze",
+   "lat": 53.05936,
+   "lon": 6.73897,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Ansen": [
+  {
+   "gemeente": "Westerveld",
+   "lat": 52.79253,
+   "lon": 6.36089,
+   "provincie": "Drenthe"
+  },
+  {
+   "gemeente": "De Wolden",
+   "lat": 52.78419,
+   "lon": 6.32328,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Apeldoorn": [
+  {
+   "gemeente": "Apeldoorn",
+   "lat": 52.21084,
+   "lon": 5.97373,
+   "provincie": "Gelderland"
+  }
+ ],
+ "Appelscha": [
+  {
+   "gemeente": "Ooststellingwerf",
+   "lat": 52.94268,
+   "lon": 6.34088,
+   "provincie": "Friesland"
+  }
+ ],
+ "Appingedam": [
+  {
+   "gemeente": "Eemsdelta",
+   "lat": 53.31714,
+   "lon": 6.84955,
+   "provincie": "Groningen"
+  }
+ ],
+ "Arum": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 53.12845,
+   "lon": 5.48751,
+   "provincie": "Friesland"
+  }
+ ],
+ "Assen": [
+  {
+   "gemeente": "Assen",
+   "lat": 52.98786,
+   "lon": 6.54936,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Baflo": [
+  {
+   "gemeente": "Het Hogeland",
+   "lat": 53.35739,
+   "lon": 6.50848,
+   "provincie": "Groningen"
+  }
+ ],
+ "Bakhuizen": [
+  {
+   "gemeente": "De Fryske Marren",
+   "lat": 52.86827,
+   "lon": 5.45044,
+   "provincie": "Friesland"
+  }
+ ],
+ "Bakkeveen": [
+  {
+   "gemeente": "Opsterland",
+   "lat": 53.07768,
+   "lon": 6.27232,
+   "provincie": "Friesland"
+  }
+ ],
+ "Balk": [
+  {
+   "gemeente": "De Fryske Marren",
+   "lat": 52.90186,
+   "lon": 5.59049,
+   "provincie": "Friesland"
+  }
+ ],
+ "Balkbrug": [
+  {
+   "gemeente": "Hardenberg",
+   "lat": 52.61334,
+   "lon": 6.36512,
+   "provincie": "Overijssel"
+  }
+ ],
+ "Balloo": [
+  {
+   "gemeente": "Aa en Hunze",
+   "lat": 53.0014,
+   "lon": 6.62796,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Bantega": [
+  {
+   "gemeente": "De Fryske Marren",
+   "lat": 52.83522,
+   "lon": 5.79502,
+   "provincie": "Friesland"
+  }
+ ],
+ "Bears": [
+  {
+   "gemeente": "Leeuwarden",
+   "lat": 53.1566,
+   "lon": 5.74103,
+   "provincie": "Friesland"
+  }
+ ],
+ "Bedum": [
+  {
+   "gemeente": "Het Hogeland",
+   "lat": 53.299,
+   "lon": 6.60516,
+   "provincie": "Groningen"
+  }
+ ],
+ "Beerta": [
+  {
+   "gemeente": "Oldambt",
+   "lat": 53.1658,
+   "lon": 7.10975,
+   "provincie": "Groningen"
+  }
+ ],
+ "Beetsterzwaag": [
+  {
+   "gemeente": "Opsterland",
+   "lat": 53.055,
+   "lon": 6.07085,
+   "provincie": "Friesland"
+  }
+ ],
+ "Beilen": [
+  {
+   "gemeente": "Midden-Drenthe",
+   "lat": 52.86154,
+   "lon": 6.49796,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Bellingwolde": [
+  {
+   "gemeente": "Westerwolde",
+   "lat": 53.11174,
+   "lon": 7.16055,
+   "provincie": "Groningen"
+  }
+ ],
+ "Bierum": [
+  {
+   "gemeente": "Eemsdelta",
+   "lat": 53.38933,
+   "lon": 6.8709,
+   "provincie": "Groningen"
+  }
+ ],
+ "Blauwhuis": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 53.0223,
+   "lon": 5.53826,
+   "provincie": "Friesland"
+  }
+ ],
+ "Blije": [
+  {
+   "gemeente": "Noardeast-Fryslân",
+   "lat": 53.35895,
+   "lon": 5.85779,
+   "provincie": "Friesland"
+  }
+ ],
+ "Boksum": [
+  {
+   "gemeente": "Waadhoeke",
+   "lat": 53.17797,
+   "lon": 5.72964,
+   "provincie": "Friesland"
+  }
+ ],
+ "Bolsward": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 53.06409,
+   "lon": 5.52457,
+   "provincie": "Friesland"
+  }
+ ],
+ "Boornzwaag": [
+  {
+   "gemeente": "De Fryske Marren",
+   "lat": 52.9757,
+   "lon": 5.73246,
+   "provincie": "Friesland"
+  }
+ ],
+ "Borger": [
+  {
+   "gemeente": "Borger-Odoorn",
+   "lat": 52.92609,
+   "lon": 6.77018,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Bourtange": [
+  {
+   "gemeente": "Westerwolde",
+   "lat": 53.00888,
+   "lon": 7.18533,
+   "provincie": "Groningen"
+  }
+ ],
+ "Bovensmilde": [
+  {
+   "gemeente": "Midden-Drenthe",
+   "lat": 52.98352,
+   "lon": 6.46311,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Britsum": [
+  {
+   "gemeente": "Leeuwarden",
+   "lat": 53.25071,
+   "lon": 5.79794,
+   "provincie": "Friesland"
+  }
+ ],
+ "Buinen": [
+  {
+   "gemeente": "Borger-Odoorn",
+   "lat": 52.92279,
+   "lon": 6.83963,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Buitenpost": [
+  {
+   "gemeente": "Achtkarspelen",
+   "lat": 53.25004,
+   "lon": 6.15746,
+   "provincie": "Friesland"
+  }
+ ],
+ "Burgum": [
+  {
+   "gemeente": "Tytsjerksteradiel",
+   "lat": 53.19989,
+   "lon": 5.99618,
+   "provincie": "Friesland"
+  }
+ ],
+ "Burum": [
+  {
+   "gemeente": "Noardeast-Fryslân",
+   "lat": 53.27521,
+   "lon": 6.22904,
+   "provincie": "Friesland"
+  }
+ ],
+ "Coevorden": [
+  {
+   "gemeente": "Coevorden",
+   "lat": 52.66024,
+   "lon": 6.7426,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Dalen": [
+  {
+   "gemeente": "Coevorden",
+   "lat": 52.6961,
+   "lon": 6.74352,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Damwâld": [
+  {
+   "gemeente": "Dantumadiel",
+   "lat": 53.29387,
+   "lon": 5.99242,
+   "provincie": "Friesland"
+  }
+ ],
+ "Darp": [
+  {
+   "gemeente": "Westerveld",
+   "lat": 52.77669,
+   "lon": 6.20574,
+   "provincie": "Drenthe"
+  }
+ ],
+ "De Groeve": [
+  {
+   "gemeente": "Tynaarlo",
+   "lat": 53.1132,
+   "lon": 6.72045,
+   "provincie": "Drenthe"
+  }
+ ],
+ "De Schiphorst": [
+  {
+   "gemeente": "Meppel",
+   "lat": 52.67908,
+   "lon": 6.25359,
+   "provincie": "Drenthe"
+  }
+ ],
+ "De Wijk": [
+  {
+   "gemeente": "De Wolden",
+   "lat": 52.67044,
+   "lon": 6.31508,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Delfstrahuizen": [
+  {
+   "gemeente": "De Fryske Marren",
+   "lat": 52.88534,
+   "lon": 5.83716,
+   "provincie": "Friesland"
+  }
+ ],
+ "Delfzijl": [
+  {
+   "gemeente": "Eemsdelta",
+   "lat": 53.36025,
+   "lon": 6.95237,
+   "provincie": "Groningen"
+  }
+ ],
+ "Diever": [
+  {
+   "gemeente": "Westerveld",
+   "lat": 52.86276,
+   "lon": 6.31732,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Dokkum": [
+  {
+   "gemeente": "Noardeast-Fryslân",
+   "lat": 53.32258,
+   "lon": 5.9972,
+   "provincie": "Friesland"
+  }
+ ],
+ "Doldersum": [
+  {
+   "gemeente": "Westerveld",
+   "lat": 52.89306,
+   "lon": 6.25016,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Donderen": [
+  {
+   "gemeente": "Tynaarlo",
+   "lat": 53.09182,
+   "lon": 6.53976,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Dongjum": [
+  {
+   "gemeente": "Waadhoeke",
+   "lat": 53.20912,
+   "lon": 5.54211,
+   "provincie": "Friesland"
+  }
+ ],
+ "Drachten": [
+  {
+   "gemeente": "Smallingerland",
+   "lat": 53.10655,
+   "lon": 6.09336,
+   "provincie": "Friesland"
+  }
+ ],
+ "Drogeham": [
+  {
+   "gemeente": "Achtkarspelen",
+   "lat": 53.20436,
+   "lon": 6.11595,
+   "provincie": "Friesland"
+  }
+ ],
+ "Drouwen": [
+  {
+   "gemeente": "Borger-Odoorn",
+   "lat": 52.9515,
+   "lon": 6.77572,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Drouwenermond": [
+  {
+   "gemeente": "Borger-Odoorn",
+   "lat": 52.97659,
+   "lon": 6.89923,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Drouwenerveen": [
+  {
+   "gemeente": "Borger-Odoorn",
+   "lat": 52.96637,
+   "lon": 6.85958,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Dwingeloo": [
+  {
+   "gemeente": "Westerveld",
+   "lat": 52.83458,
+   "lon": 6.38795,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Earnewâld": [
+  {
+   "gemeente": "Tytsjerksteradiel",
+   "lat": 53.13778,
+   "lon": 5.94289,
+   "provincie": "Friesland"
+  }
+ ],
+ "Easterein": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 53.09866,
+   "lon": 5.61992,
+   "provincie": "Friesland"
+  }
+ ],
+ "Eastermar": [
+  {
+   "gemeente": "Tytsjerksteradiel",
+   "lat": 53.17693,
+   "lon": 6.07108,
+   "provincie": "Friesland"
+  }
+ ],
+ "Echten": [
+  {
+   "gemeente": "De Wolden",
+   "lat": 52.71695,
+   "lon": 6.38868,
+   "provincie": "Drenthe"
+  },
+  {
+   "gemeente": "De Fryske Marren",
+   "lat": 52.87001,
+   "lon": 5.8001,
+   "provincie": "Friesland"
+  }
+ ],
+ "Eelde": [
+  {
+   "gemeente": "Tynaarlo",
+   "lat": 53.1306,
+   "lon": 6.57416,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Eelderwolde": [
+  {
+   "gemeente": "Tynaarlo",
+   "lat": 53.17887,
+   "lon": 6.53558,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Eenrum": [
+  {
+   "gemeente": "Het Hogeland",
+   "lat": 53.37027,
+   "lon": 6.45408,
+   "provincie": "Groningen"
+  }
+ ],
+ "Ees": [
+  {
+   "gemeente": "Borger-Odoorn",
+   "lat": 52.89892,
+   "lon": 6.81128,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Eext": [
+  {
+   "gemeente": "Aa en Hunze",
+   "lat": 53.01595,
+   "lon": 6.73121,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Elim": [
+  {
+   "gemeente": "Hoogeveen",
+   "lat": 52.68137,
+   "lon": 6.57298,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Elsloo": [
+  {
+   "gemeente": "Ooststellingwerf",
+   "lat": 52.94139,
+   "lon": 6.24311,
+   "provincie": "Friesland"
+  },
+  {
+   "gemeente": "Stein",
+   "lat": 50.94915,
+   "lon": 5.75866,
+   "provincie": "Limburg"
+  }
+ ],
+ "Emmen": [
+  {
+   "gemeente": "Emmen",
+   "lat": 52.77834,
+   "lon": 6.90113,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Emmer-Compascuum": [
+  {
+   "gemeente": "Emmen",
+   "lat": 52.80263,
+   "lon": 7.0215,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Erica": [
+  {
+   "gemeente": "Emmen",
+   "lat": 52.70825,
+   "lon": 6.92673,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Exloo": [
+  {
+   "gemeente": "Borger-Odoorn",
+   "lat": 52.88438,
+   "lon": 6.86555,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Ezinge": [
+  {
+   "gemeente": "Westerkwartier",
+   "lat": 53.30219,
+   "lon": 6.44319,
+   "provincie": "Groningen"
+  }
+ ],
+ "Farmsum": [
+  {
+   "gemeente": "Eemsdelta",
+   "lat": 53.30093,
+   "lon": 6.96579,
+   "provincie": "Groningen"
+  }
+ ],
+ "Feanwâlden": [
+  {
+   "gemeente": "Dantumadiel",
+   "lat": 53.24626,
+   "lon": 5.97551,
+   "provincie": "Friesland"
+  }
+ ],
+ "Feerwerd": [
+  {
+   "gemeente": "Westerkwartier",
+   "lat": 53.29579,
+   "lon": 6.47,
+   "provincie": "Groningen"
+  }
+ ],
+ "Feinsum": [
+  {
+   "gemeente": "Leeuwarden",
+   "lat": 53.28108,
+   "lon": 5.76062,
+   "provincie": "Friesland"
+  }
+ ],
+ "Ferwert": [
+  {
+   "gemeente": "Noardeast-Fryslân",
+   "lat": 53.36003,
+   "lon": 5.78913,
+   "provincie": "Friesland"
+  }
+ ],
+ "Finsterwolde": [
+  {
+   "gemeente": "Oldambt",
+   "lat": 53.23508,
+   "lon": 7.11208,
+   "provincie": "Groningen"
+  }
+ ],
+ "Franeker": [
+  {
+   "gemeente": "Waadhoeke",
+   "lat": 53.18341,
+   "lon": 5.54661,
+   "provincie": "Friesland"
+  }
+ ],
+ "Frederiksoord": [
+  {
+   "gemeente": "Westerveld",
+   "lat": 52.84647,
+   "lon": 6.18458,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Frieschepalen": [
+  {
+   "gemeente": "Opsterland",
+   "lat": 53.10713,
+   "lon": 6.20537,
+   "provincie": "Friesland"
+  }
+ ],
+ "Froombosch": [
+  {
+   "gemeente": "Midden-Groningen",
+   "lat": 53.19641,
+   "lon": 6.77228,
+   "provincie": "Groningen"
+  }
+ ],
+ "Gaast": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 53.02161,
+   "lon": 5.42817,
+   "provincie": "Friesland"
+  }
+ ],
+ "Garmerwolde": [
+  {
+   "gemeente": "Groningen",
+   "lat": 53.25101,
+   "lon": 6.66002,
+   "provincie": "Groningen"
+  }
+ ],
+ "Garnwerd": [
+  {
+   "gemeente": "Westerkwartier",
+   "lat": 53.29331,
+   "lon": 6.48993,
+   "provincie": "Groningen"
+  }
+ ],
+ "Garrelsweer": [
+  {
+   "gemeente": "Eemsdelta",
+   "lat": 53.30526,
+   "lon": 6.77077,
+   "provincie": "Groningen"
+  }
+ ],
+ "Gasselte": [
+  {
+   "gemeente": "Aa en Hunze",
+   "lat": 52.9737,
+   "lon": 6.77072,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Gasselternijveen": [
+  {
+   "gemeente": "Aa en Hunze",
+   "lat": 52.99161,
+   "lon": 6.84302,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Gees": [
+  {
+   "gemeente": "Coevorden",
+   "lat": 52.74563,
+   "lon": 6.68062,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Geesbrug": [
+  {
+   "gemeente": "Coevorden",
+   "lat": 52.73685,
+   "lon": 6.62018,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Gersloot": [
+  {
+   "gemeente": "Heerenveen",
+   "lat": 53.02076,
+   "lon": 5.95854,
+   "provincie": "Friesland"
+  }
+ ],
+ "Gieten": [
+  {
+   "gemeente": "Aa en Hunze",
+   "lat": 53.00385,
+   "lon": 6.77517,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Gieterveen": [
+  {
+   "gemeente": "Aa en Hunze",
+   "lat": 53.02402,
+   "lon": 6.84254,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Glimmen": [
+  {
+   "gemeente": "Groningen",
+   "lat": 53.13588,
+   "lon": 6.62847,
+   "provincie": "Groningen"
+  }
+ ],
+ "Godlinze": [
+  {
+   "gemeente": "Eemsdelta",
+   "lat": 53.37921,
+   "lon": 6.80818,
+   "provincie": "Groningen"
+  }
+ ],
+ "Gorredijk": [
+  {
+   "gemeente": "Opsterland",
+   "lat": 52.99492,
+   "lon": 6.06471,
+   "provincie": "Friesland"
+  }
+ ],
+ "Grijpskerk": [
+  {
+   "gemeente": "Westerkwartier",
+   "lat": 53.26633,
+   "lon": 6.3026,
+   "provincie": "Groningen"
+  }
+ ],
+ "Grolloo": [
+  {
+   "gemeente": "Aa en Hunze",
+   "lat": 52.93051,
+   "lon": 6.66993,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Groningen": [
+  {
+   "gemeente": "Groningen",
+   "lat": 53.22223,
+   "lon": 6.56334,
+   "provincie": "Groningen"
+  }
+ ],
+ "Grootegast": [
+  {
+   "gemeente": "Westerkwartier",
+   "lat": 53.20599,
+   "lon": 6.28014,
+   "provincie": "Groningen"
+  }
+ ],
+ "Grou": [
+  {
+   "gemeente": "Leeuwarden",
+   "lat": 53.10017,
+   "lon": 5.84923,
+   "provincie": "Friesland"
+  }
+ ],
+ "Gytsjerk": [
+  {
+   "gemeente": "Tytsjerksteradiel",
+   "lat": 53.24011,
+   "lon": 5.88382,
+   "provincie": "Friesland"
+  }
+ ],
+ "Hallum": [
+  {
+   "gemeente": "Noardeast-Fryslân",
+   "lat": 53.30525,
+   "lon": 5.77952,
+   "provincie": "Friesland"
+  }
+ ],
+ "Haren": [
+  {
+   "gemeente": "Oss",
+   "lat": 51.80164,
+   "lon": 5.58156,
+   "provincie": "Noord-Brabant"
+  },
+  {
+   "gemeente": "Groningen",
+   "lat": 53.17044,
+   "lon": 6.60099,
+   "provincie": "Groningen"
+  }
+ ],
+ "Harich": [
+  {
+   "gemeente": "De Fryske Marren",
+   "lat": 52.89721,
+   "lon": 5.55053,
+   "provincie": "Friesland"
+  }
+ ],
+ "Harkema": [
+  {
+   "gemeente": "Achtkarspelen",
+   "lat": 53.18565,
+   "lon": 6.13005,
+   "provincie": "Friesland"
+  }
+ ],
+ "Harkstede": [
+  {
+   "gemeente": "Groningen",
+   "lat": 53.2193,
+   "lon": 6.68118,
+   "provincie": "Groningen"
+  },
+  {
+   "gemeente": "Midden-Groningen",
+   "lat": 53.21581,
+   "lon": 6.70405,
+   "provincie": "Groningen"
+  }
+ ],
+ "Harlingen": [
+  {
+   "gemeente": "Harlingen",
+   "lat": 53.14207,
+   "lon": 5.26367,
+   "provincie": "Friesland"
+  }
+ ],
+ "Haskerdijken": [
+  {
+   "gemeente": "Heerenveen",
+   "lat": 53.01507,
+   "lon": 5.86875,
+   "provincie": "Friesland"
+  }
+ ],
+ "Havelte": [
+  {
+   "gemeente": "Westerveld",
+   "lat": 52.76498,
+   "lon": 6.23526,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Havelterberg": [
+  {
+   "gemeente": "Westerveld",
+   "lat": 52.77045,
+   "lon": 6.18174,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Heeg": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 52.97213,
+   "lon": 5.59219,
+   "provincie": "Friesland"
+  }
+ ],
+ "Heerenveen": [
+  {
+   "gemeente": "Heerenveen",
+   "lat": 52.96236,
+   "lon": 5.92601,
+   "provincie": "Friesland"
+  }
+ ],
+ "Hegebeintum": [
+  {
+   "gemeente": "Noardeast-Fryslân",
+   "lat": 53.32986,
+   "lon": 5.85733,
+   "provincie": "Friesland"
+  }
+ ],
+ "Hellum": [
+  {
+   "gemeente": "Midden-Groningen",
+   "lat": 53.24941,
+   "lon": 6.83192,
+   "provincie": "Groningen"
+  }
+ ],
+ "Hemelum": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 52.88374,
+   "lon": 5.46102,
+   "provincie": "Friesland"
+  }
+ ],
+ "Hieslum": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 53.00405,
+   "lon": 5.49052,
+   "provincie": "Friesland"
+  }
+ ],
+ "Hijken": [
+  {
+   "gemeente": "Midden-Drenthe",
+   "lat": 52.90154,
+   "lon": 6.48311,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Hilaard": [
+  {
+   "gemeente": "Leeuwarden",
+   "lat": 53.16896,
+   "lon": 5.69945,
+   "provincie": "Friesland"
+  }
+ ],
+ "Hindeloopen": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 52.9349,
+   "lon": 5.33788,
+   "provincie": "Friesland"
+  }
+ ],
+ "Hitzum": [
+  {
+   "gemeente": "Waadhoeke",
+   "lat": 53.16404,
+   "lon": 5.51817,
+   "provincie": "Friesland"
+  }
+ ],
+ "Holwert": [
+  {
+   "gemeente": "Noardeast-Fryslân",
+   "lat": 53.37894,
+   "lon": 5.88835,
+   "provincie": "Friesland"
+  }
+ ],
+ "Hoogeveen": [
+  {
+   "gemeente": "Hoogeveen",
+   "lat": 52.71824,
+   "lon": 6.47409,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Hoogezand": [
+  {
+   "gemeente": "Midden-Groningen",
+   "lat": 53.14368,
+   "lon": 6.76665,
+   "provincie": "Groningen"
+  }
+ ],
+ "Hooghalen": [
+  {
+   "gemeente": "Midden-Drenthe",
+   "lat": 52.9211,
+   "lon": 6.5377,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Hornhuizen": [
+  {
+   "gemeente": "Het Hogeland",
+   "lat": 53.39693,
+   "lon": 6.34144,
+   "provincie": "Groningen"
+  }
+ ],
+ "Húns": [
+  {
+   "gemeente": "Leeuwarden",
+   "lat": 53.16394,
+   "lon": 5.66938,
+   "provincie": "Friesland"
+  }
+ ],
+ "Ijlst": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 53.00875,
+   "lon": 5.62746,
+   "provincie": "Friesland"
+  }
+ ],
+ "It Heidenskip": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 52.94871,
+   "lon": 5.49835,
+   "provincie": "Friesland"
+  }
+ ],
+ "Jellum": [
+  {
+   "gemeente": "Leeuwarden",
+   "lat": 53.16615,
+   "lon": 5.74418,
+   "provincie": "Friesland"
+  }
+ ],
+ "Jelsum": [
+  {
+   "gemeente": "Leeuwarden",
+   "lat": 53.23305,
+   "lon": 5.79626,
+   "provincie": "Friesland"
+  }
+ ],
+ "Jirnsum": [
+  {
+   "gemeente": "Leeuwarden",
+   "lat": 53.07088,
+   "lon": 5.78384,
+   "provincie": "Friesland"
+  }
+ ],
+ "Joure": [
+  {
+   "gemeente": "De Fryske Marren",
+   "lat": 52.97551,
+   "lon": 5.80353,
+   "provincie": "Friesland"
+  }
+ ],
+ "Jubbega": [
+  {
+   "gemeente": "Heerenveen",
+   "lat": 52.97928,
+   "lon": 6.1194,
+   "provincie": "Friesland"
+  }
+ ],
+ "Kantens": [
+  {
+   "gemeente": "Het Hogeland",
+   "lat": 53.36658,
+   "lon": 6.63691,
+   "provincie": "Groningen"
+  }
+ ],
+ "Katlijk": [
+  {
+   "gemeente": "Heerenveen",
+   "lat": 52.93913,
+   "lon": 6.02626,
+   "provincie": "Friesland"
+  }
+ ],
+ "Kerkenveld": [
+  {
+   "gemeente": "De Wolden",
+   "lat": 52.66129,
+   "lon": 6.49671,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Kiel-Windeweer": [
+  {
+   "gemeente": "Midden-Groningen",
+   "lat": 53.11203,
+   "lon": 6.77425,
+   "provincie": "Groningen"
+  }
+ ],
+ "Kimswerd": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 53.14097,
+   "lon": 5.43139,
+   "provincie": "Friesland"
+  }
+ ],
+ "Klazienaveen": [
+  {
+   "gemeente": "Emmen",
+   "lat": 52.71245,
+   "lon": 6.99448,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Klijndijk": [
+  {
+   "gemeente": "Borger-Odoorn",
+   "lat": 52.83047,
+   "lon": 6.85495,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Kloosterburen": [
+  {
+   "gemeente": "Het Hogeland",
+   "lat": 53.40175,
+   "lon": 6.39806,
+   "provincie": "Groningen"
+  }
+ ],
+ "Koarnjum": [
+  {
+   "gemeente": "Leeuwarden",
+   "lat": 53.24338,
+   "lon": 5.78179,
+   "provincie": "Friesland"
+  }
+ ],
+ "Koekange": [
+  {
+   "gemeente": "De Wolden",
+   "lat": 52.70169,
+   "lon": 6.32841,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Kolham": [
+  {
+   "gemeente": "Midden-Groningen",
+   "lat": 53.18444,
+   "lon": 6.74424,
+   "provincie": "Groningen"
+  }
+ ],
+ "Kollumersweach": [
+  {
+   "gemeente": "Noardeast-Fryslân",
+   "lat": 53.26595,
+   "lon": 6.0706,
+   "provincie": "Friesland"
+  }
+ ],
+ "Kornwerderzand": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 53.06808,
+   "lon": 5.32854,
+   "provincie": "Friesland"
+  }
+ ],
+ "Koudum": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 52.91829,
+   "lon": 5.45599,
+   "provincie": "Friesland"
+  }
+ ],
+ "Langweer": [
+  {
+   "gemeente": "De Fryske Marren",
+   "lat": 52.96535,
+   "lon": 5.71426,
+   "provincie": "Friesland"
+  }
+ ],
+ "Lauwersoog": [
+  {
+   "gemeente": "Het Hogeland",
+   "lat": 53.38926,
+   "lon": 6.2359,
+   "provincie": "Groningen"
+  }
+ ],
+ "Leek": [
+  {
+   "gemeente": "Westerkwartier",
+   "lat": 53.16357,
+   "lon": 6.37777,
+   "provincie": "Groningen"
+  }
+ ],
+ "Leens": [
+  {
+   "gemeente": "Het Hogeland",
+   "lat": 53.36385,
+   "lon": 6.38626,
+   "provincie": "Groningen"
+  }
+ ],
+ "Leeuwarden": [
+  {
+   "gemeente": "Leeuwarden",
+   "lat": 53.20066,
+   "lon": 5.80309,
+   "provincie": "Friesland"
+  }
+ ],
+ "Lemmer": [
+  {
+   "gemeente": "De Fryske Marren",
+   "lat": 52.8389,
+   "lon": 5.64769,
+   "provincie": "Friesland"
+  }
+ ],
+ "Linde": [
+  {
+   "gemeente": "De Wolden",
+   "lat": 52.63459,
+   "lon": 6.46931,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Lippenhuizen": [
+  {
+   "gemeente": "Opsterland",
+   "lat": 53.02089,
+   "lon": 6.09943,
+   "provincie": "Friesland"
+  }
+ ],
+ "Loppersum": [
+  {
+   "gemeente": "Eemsdelta",
+   "lat": 53.33012,
+   "lon": 6.73908,
+   "provincie": "Groningen"
+  }
+ ],
+ "Lutjegast": [
+  {
+   "gemeente": "Westerkwartier",
+   "lat": 53.23837,
+   "lon": 6.25733,
+   "provincie": "Groningen"
+  }
+ ],
+ "Makkum": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 53.00532,
+   "lon": 5.29398,
+   "provincie": "Friesland"
+  }
+ ],
+ "Marrum": [
+  {
+   "gemeente": "Noardeast-Fryslân",
+   "lat": 53.34131,
+   "lon": 5.76098,
+   "provincie": "Friesland"
+  }
+ ],
+ "Marsum": [
+  {
+   "gemeente": "Waadhoeke",
+   "lat": 53.20856,
+   "lon": 5.71528,
+   "provincie": "Friesland"
+  }
+ ],
+ "Marum": [
+  {
+   "gemeente": "Westerkwartier",
+   "lat": 53.13827,
+   "lon": 6.24069,
+   "provincie": "Groningen"
+  }
+ ],
+ "Meeden": [
+  {
+   "gemeente": "Midden-Groningen",
+   "lat": 53.14421,
+   "lon": 6.92692,
+   "provincie": "Groningen"
+  }
+ ],
+ "Meppel": [
+  {
+   "gemeente": "Meppel",
+   "lat": 52.70471,
+   "lon": 6.20167,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Meppen": [
+  {
+   "gemeente": "Coevorden",
+   "lat": 52.77688,
+   "lon": 6.66672,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Middelstum": [
+  {
+   "gemeente": "Eemsdelta",
+   "lat": 53.3386,
+   "lon": 6.63827,
+   "provincie": "Groningen"
+  }
+ ],
+ "Midwolda": [
+  {
+   "gemeente": "Oldambt",
+   "lat": 53.1993,
+   "lon": 7.0002,
+   "provincie": "Groningen"
+  }
+ ],
+ "Midwolde": [
+  {
+   "gemeente": "Westerkwartier",
+   "lat": 53.19403,
+   "lon": 6.38732,
+   "provincie": "Groningen"
+  }
+ ],
+ "Mildam": [
+  {
+   "gemeente": "Heerenveen",
+   "lat": 52.93848,
+   "lon": 5.99558,
+   "provincie": "Friesland"
+  }
+ ],
+ "Mitselwier": [
+  {
+   "gemeente": "Noardeast-Fryslân",
+   "lat": 53.36114,
+   "lon": 6.06913,
+   "provincie": "Friesland"
+  }
+ ],
+ "Moddergat": [
+  {
+   "gemeente": "Noardeast-Fryslân",
+   "lat": 53.41246,
+   "lon": 6.07974,
+   "provincie": "Friesland"
+  }
+ ],
+ "Muntendam": [
+  {
+   "gemeente": "Midden-Groningen",
+   "lat": 53.14148,
+   "lon": 6.8693,
+   "provincie": "Groningen"
+  }
+ ],
+ "Musselkanaal": [
+  {
+   "gemeente": "Stadskanaal",
+   "lat": 52.95033,
+   "lon": 7.00409,
+   "provincie": "Groningen"
+  }
+ ],
+ "Nes": [
+  {
+   "gemeente": "Ameland",
+   "lat": 53.42863,
+   "lon": 5.75905,
+   "provincie": "Friesland"
+  },
+  {
+   "gemeente": "Heerenveen",
+   "lat": 53.0674,
+   "lon": 5.85534,
+   "provincie": "Friesland"
+  },
+  {
+   "gemeente": "Noardeast-Fryslân",
+   "lat": 53.44243,
+   "lon": 6.03985,
+   "provincie": "Friesland"
+  }
+ ],
+ "Niehove": [
+  {
+   "gemeente": "Westerkwartier",
+   "lat": 53.28606,
+   "lon": 6.3541,
+   "provincie": "Groningen"
+  }
+ ],
+ "Nieuw Beerta": [
+  {
+   "gemeente": "Oldambt",
+   "lat": 53.18716,
+   "lon": 7.1648,
+   "provincie": "Groningen"
+  }
+ ],
+ "Nieuw-Amsterdam": [
+  {
+   "gemeente": "Emmen",
+   "lat": 52.71583,
+   "lon": 6.87369,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Nieuw-Buinen": [
+  {
+   "gemeente": "Borger-Odoorn",
+   "lat": 52.95322,
+   "lon": 6.92547,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Nieuw-Dordrecht": [
+  {
+   "gemeente": "Emmen",
+   "lat": 52.74334,
+   "lon": 6.96212,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Nieuw-Schoonebeek": [
+  {
+   "gemeente": "Emmen",
+   "lat": 52.64809,
+   "lon": 6.99232,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Nieuwe Pekela": [
+  {
+   "gemeente": "Pekela",
+   "lat": 53.05464,
+   "lon": 6.95567,
+   "provincie": "Groningen"
+  }
+ ],
+ "Nieuwehorne": [
+  {
+   "gemeente": "Heerenveen",
+   "lat": 52.94296,
+   "lon": 6.06135,
+   "provincie": "Friesland"
+  }
+ ],
+ "Nieuwlande": [
+  {
+   "gemeente": "Hoogeveen",
+   "lat": 52.69223,
+   "lon": 6.6177,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Niezijl": [
+  {
+   "gemeente": "Westerkwartier",
+   "lat": 53.2655,
+   "lon": 6.33745,
+   "provincie": "Groningen"
+  }
+ ],
+ "Nij Beets": [
+  {
+   "gemeente": "Opsterland",
+   "lat": 53.0664,
+   "lon": 5.98841,
+   "provincie": "Friesland"
+  }
+ ],
+ "Nijeberkoop": [
+  {
+   "gemeente": "Ooststellingwerf",
+   "lat": 52.95883,
+   "lon": 6.18112,
+   "provincie": "Friesland"
+  }
+ ],
+ "Nijeveen": [
+  {
+   "gemeente": "Meppel",
+   "lat": 52.73654,
+   "lon": 6.16153,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Nijhuizum": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 52.98604,
+   "lon": 5.49051,
+   "provincie": "Friesland"
+  }
+ ],
+ "Nijland": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 53.05349,
+   "lon": 5.58505,
+   "provincie": "Friesland"
+  }
+ ],
+ "Nooitgedacht": [
+  {
+   "gemeente": "Aa en Hunze",
+   "lat": 52.97008,
+   "lon": 6.68239,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Noord-Sleen": [
+  {
+   "gemeente": "Coevorden",
+   "lat": 52.79691,
+   "lon": 6.80152,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Noordbroek": [
+  {
+   "gemeente": "Midden-Groningen",
+   "lat": 53.20151,
+   "lon": 6.87696,
+   "provincie": "Groningen"
+  }
+ ],
+ "Noordscheschut": [
+  {
+   "gemeente": "Hoogeveen",
+   "lat": 52.72472,
+   "lon": 6.53343,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Noordwolde": [
+  {
+   "gemeente": "Weststellingwerf",
+   "lat": 52.88992,
+   "lon": 6.13886,
+   "provincie": "Friesland"
+  },
+  {
+   "gemeente": "Het Hogeland",
+   "lat": 53.27836,
+   "lon": 6.5785,
+   "provincie": "Groningen"
+  }
+ ],
+ "Norg": [
+  {
+   "gemeente": "Noordenveld",
+   "lat": 53.07388,
+   "lon": 6.46144,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Odoorn": [
+  {
+   "gemeente": "Borger-Odoorn",
+   "lat": 52.8614,
+   "lon": 6.83095,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Oentsjerk": [
+  {
+   "gemeente": "Tytsjerksteradiel",
+   "lat": 53.25258,
+   "lon": 5.88959,
+   "provincie": "Friesland"
+  }
+ ],
+ "Offingawier": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 53.03606,
+   "lon": 5.72228,
+   "provincie": "Friesland"
+  }
+ ],
+ "Oldeholtpade": [
+  {
+   "gemeente": "Weststellingwerf",
+   "lat": 52.88803,
+   "lon": 6.05012,
+   "provincie": "Friesland"
+  }
+ ],
+ "Oldeholtwolde": [
+  {
+   "gemeente": "Weststellingwerf",
+   "lat": 52.91607,
+   "lon": 5.98713,
+   "provincie": "Friesland"
+  }
+ ],
+ "Oldenzijl": [
+  {
+   "gemeente": "Het Hogeland",
+   "lat": 53.39136,
+   "lon": 6.72056,
+   "provincie": "Groningen"
+  }
+ ],
+ "Olterterp": [
+  {
+   "gemeente": "Opsterland",
+   "lat": 53.06799,
+   "lon": 6.11329,
+   "provincie": "Friesland"
+  }
+ ],
+ "Onnen": [
+  {
+   "gemeente": "Groningen",
+   "lat": 53.15726,
+   "lon": 6.65531,
+   "provincie": "Groningen"
+  }
+ ],
+ "Onstwedde": [
+  {
+   "gemeente": "Stadskanaal",
+   "lat": 53.02205,
+   "lon": 7.04296,
+   "provincie": "Groningen"
+  }
+ ],
+ "Oosterhesselen": [
+  {
+   "gemeente": "Coevorden",
+   "lat": 52.75322,
+   "lon": 6.73002,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Oostwold": [
+  {
+   "gemeente": "Oldambt",
+   "lat": 53.21163,
+   "lon": 7.04137,
+   "provincie": "Groningen"
+  },
+  {
+   "gemeente": "Westerkwartier",
+   "lat": 53.20341,
+   "lon": 6.44065,
+   "provincie": "Groningen"
+  }
+ ],
+ "Oranjewoud": [
+  {
+   "gemeente": "Heerenveen",
+   "lat": 52.94886,
+   "lon": 5.97162,
+   "provincie": "Friesland"
+  }
+ ],
+ "Orvelte": [
+  {
+   "gemeente": "Midden-Drenthe",
+   "lat": 52.85135,
+   "lon": 6.68192,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Oude Willem": [
+  {
+   "gemeente": "Westerveld",
+   "lat": 52.89432,
+   "lon": 6.327,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Oudebildtzijl": [
+  {
+   "gemeente": "Waadhoeke",
+   "lat": 53.30952,
+   "lon": 5.70841,
+   "provincie": "Friesland"
+  }
+ ],
+ "Oudega": [
+  {
+   "gemeente": "Smallingerland",
+   "lat": 53.11701,
+   "lon": 5.96735,
+   "provincie": "Friesland"
+  },
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 52.99244,
+   "lon": 5.55328,
+   "provincie": "Friesland"
+  },
+  {
+   "gemeente": "De Fryske Marren",
+   "lat": 52.9095,
+   "lon": 5.5156,
+   "provincie": "Friesland"
+  }
+ ],
+ "Oudemirdum": [
+  {
+   "gemeente": "De Fryske Marren",
+   "lat": 52.82685,
+   "lon": 5.52905,
+   "provincie": "Friesland"
+  }
+ ],
+ "Oudeschans": [
+  {
+   "gemeente": "Westerwolde",
+   "lat": 53.14579,
+   "lon": 7.13908,
+   "provincie": "Groningen"
+  }
+ ],
+ "Ouwsterhaule": [
+  {
+   "gemeente": "De Fryske Marren",
+   "lat": 52.93961,
+   "lon": 5.81259,
+   "provincie": "Friesland"
+  }
+ ],
+ "Paterswolde": [
+  {
+   "gemeente": "Tynaarlo",
+   "lat": 53.15312,
+   "lon": 6.5591,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Peins": [
+  {
+   "gemeente": "Waadhoeke",
+   "lat": 53.20671,
+   "lon": 5.59883,
+   "provincie": "Friesland"
+  }
+ ],
+ "Peize": [
+  {
+   "gemeente": "Noordenveld",
+   "lat": 53.15173,
+   "lon": 6.50101,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Peperga": [
+  {
+   "gemeente": "Weststellingwerf",
+   "lat": 52.85405,
+   "lon": 6.04564,
+   "provincie": "Friesland"
+  }
+ ],
+ "Pesse": [
+  {
+   "gemeente": "Hoogeveen",
+   "lat": 52.77207,
+   "lon": 6.45953,
+   "provincie": "Drenthe"
+  },
+  {
+   "gemeente": "Westerveld",
+   "lat": 52.79296,
+   "lon": 6.42642,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Piaam": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 53.03292,
+   "lon": 5.41497,
+   "provincie": "Friesland"
+  }
+ ],
+ "Poppenwier": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 53.07775,
+   "lon": 5.75508,
+   "provincie": "Friesland"
+  }
+ ],
+ "Reahûs": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 53.07789,
+   "lon": 5.63678,
+   "provincie": "Friesland"
+  }
+ ],
+ "Rijs": [
+  {
+   "gemeente": "De Fryske Marren",
+   "lat": 52.82048,
+   "lon": 5.4767,
+   "provincie": "Friesland"
+  }
+ ],
+ "Roden": [
+  {
+   "gemeente": "Noordenveld",
+   "lat": 53.13486,
+   "lon": 6.42877,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Roderwolde": [
+  {
+   "gemeente": "Noordenveld",
+   "lat": 53.17492,
+   "lon": 6.47105,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Rolde": [
+  {
+   "gemeente": "Aa en Hunze",
+   "lat": 52.9868,
+   "lon": 6.64568,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Roodeschool": [
+  {
+   "gemeente": "Het Hogeland",
+   "lat": 53.41531,
+   "lon": 6.78167,
+   "provincie": "Groningen"
+  }
+ ],
+ "Rotsterhaule": [
+  {
+   "gemeente": "De Fryske Marren",
+   "lat": 52.91898,
+   "lon": 5.85536,
+   "provincie": "Friesland"
+  }
+ ],
+ "Rottevalle": [
+  {
+   "gemeente": "Smallingerland",
+   "lat": 53.14485,
+   "lon": 6.09628,
+   "provincie": "Friesland"
+  }
+ ],
+ "Ruinen": [
+  {
+   "gemeente": "Westerveld",
+   "lat": 52.78744,
+   "lon": 6.38133,
+   "provincie": "Drenthe"
+  },
+  {
+   "gemeente": "De Wolden",
+   "lat": 52.75688,
+   "lon": 6.36492,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Ruinerwold": [
+  {
+   "gemeente": "De Wolden",
+   "lat": 52.73238,
+   "lon": 6.27063,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Ryptsjerk": [
+  {
+   "gemeente": "Tytsjerksteradiel",
+   "lat": 53.22904,
+   "lon": 5.91511,
+   "provincie": "Friesland"
+  }
+ ],
+ "Sappemeer": [
+  {
+   "gemeente": "Midden-Groningen",
+   "lat": 53.1641,
+   "lon": 6.79657,
+   "provincie": "Groningen"
+  }
+ ],
+ "Scheemda": [
+  {
+   "gemeente": "Oldambt",
+   "lat": 53.17641,
+   "lon": 6.95688,
+   "provincie": "Groningen"
+  }
+ ],
+ "Schipborg": [
+  {
+   "gemeente": "Aa en Hunze",
+   "lat": 53.06618,
+   "lon": 6.67599,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Schoonebeek": [
+  {
+   "gemeente": "Emmen",
+   "lat": 52.66884,
+   "lon": 6.90119,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Schoonloo": [
+  {
+   "gemeente": "Aa en Hunze",
+   "lat": 52.89476,
+   "lon": 6.70722,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Schoonoord": [
+  {
+   "gemeente": "Coevorden",
+   "lat": 52.83345,
+   "lon": 6.77682,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Sellingen": [
+  {
+   "gemeente": "Westerwolde",
+   "lat": 52.94773,
+   "lon": 7.12837,
+   "provincie": "Groningen"
+  }
+ ],
+ "Sibrandabuorren": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 53.05907,
+   "lon": 5.7352,
+   "provincie": "Friesland"
+  }
+ ],
+ "Sibrandahûs": [
+  {
+   "gemeente": "Dantumadiel",
+   "lat": 53.31435,
+   "lon": 5.95403,
+   "provincie": "Friesland"
+  }
+ ],
+ "Siddeburen": [
+  {
+   "gemeente": "Midden-Groningen",
+   "lat": 53.24523,
+   "lon": 6.87749,
+   "provincie": "Groningen"
+  }
+ ],
+ "Sint Nicolaasga": [
+  {
+   "gemeente": "De Fryske Marren",
+   "lat": 52.92323,
+   "lon": 5.75425,
+   "provincie": "Friesland"
+  }
+ ],
+ "Slappeterp": [
+  {
+   "gemeente": "Waadhoeke",
+   "lat": 53.2188,
+   "lon": 5.62212,
+   "provincie": "Friesland"
+  }
+ ],
+ "Sleen": [
+  {
+   "gemeente": "Coevorden",
+   "lat": 52.76967,
+   "lon": 6.78928,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Slochteren": [
+  {
+   "gemeente": "Midden-Groningen",
+   "lat": 53.21363,
+   "lon": 6.79158,
+   "provincie": "Groningen"
+  }
+ ],
+ "Sloten": [
+  {
+   "gemeente": "De Fryske Marren",
+   "lat": 52.90421,
+   "lon": 5.64223,
+   "provincie": "Friesland"
+  }
+ ],
+ "Smilde": [
+  {
+   "gemeente": "Midden-Drenthe",
+   "lat": 52.94356,
+   "lon": 6.44307,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Snakkerburen": [
+  {
+   "gemeente": "Leeuwarden",
+   "lat": 53.2219,
+   "lon": 5.811,
+   "provincie": "Friesland"
+  }
+ ],
+ "Sneek": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 53.02922,
+   "lon": 5.6651,
+   "provincie": "Friesland"
+  }
+ ],
+ "Spanga": [
+  {
+   "gemeente": "Weststellingwerf",
+   "lat": 52.81479,
+   "lon": 5.87209,
+   "provincie": "Friesland"
+  }
+ ],
+ "Spijk": [
+  {
+   "gemeente": "Eemsdelta",
+   "lat": 53.40114,
+   "lon": 6.83532,
+   "provincie": "Groningen"
+  },
+  {
+   "gemeente": "Zevenaar",
+   "lat": 51.85429,
+   "lon": 6.14275,
+   "provincie": "Gelderland"
+  },
+  {
+   "gemeente": "West Betuwe",
+   "lat": 51.85244,
+   "lon": 5.0164,
+   "provincie": "Gelderland"
+  }
+ ],
+ "Spijkerboor": [
+  {
+   "gemeente": "Wormerland",
+   "lat": 52.52543,
+   "lon": 4.83965,
+   "provincie": "Noord-Holland"
+  },
+  {
+   "gemeente": "Aa en Hunze",
+   "lat": 53.07864,
+   "lon": 6.76915,
+   "provincie": "Drenthe"
+  }
+ ],
+ "St.-Annaparochie": [
+  {
+   "gemeente": "Waadhoeke",
+   "lat": 53.3034,
+   "lon": 5.65402,
+   "provincie": "Friesland"
+  }
+ ],
+ "St.-Jacobiparochie": [
+  {
+   "gemeente": "Waadhoeke",
+   "lat": 53.27962,
+   "lon": 5.60884,
+   "provincie": "Friesland"
+  }
+ ],
+ "Stadskanaal": [
+  {
+   "gemeente": "Stadskanaal",
+   "lat": 53.00533,
+   "lon": 6.94012,
+   "provincie": "Groningen"
+  }
+ ],
+ "Stavoren": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 52.89144,
+   "lon": 5.29992,
+   "provincie": "Friesland"
+  }
+ ],
+ "Steendam": [
+  {
+   "gemeente": "Midden-Groningen",
+   "lat": 53.27762,
+   "lon": 6.84645,
+   "provincie": "Groningen"
+  }
+ ],
+ "Stiens": [
+  {
+   "gemeente": "Leeuwarden",
+   "lat": 53.26495,
+   "lon": 5.77725,
+   "provincie": "Friesland"
+  }
+ ],
+ "Surhuisterveen": [
+  {
+   "gemeente": "Achtkarspelen",
+   "lat": 53.1745,
+   "lon": 6.16079,
+   "provincie": "Friesland"
+  }
+ ],
+ "Swichum": [
+  {
+   "gemeente": "Leeuwarden",
+   "lat": 53.15233,
+   "lon": 5.82118,
+   "provincie": "Friesland"
+  }
+ ],
+ "Ten Boer": [
+  {
+   "gemeente": "Groningen",
+   "lat": 53.27301,
+   "lon": 6.69494,
+   "provincie": "Groningen"
+  }
+ ],
+ "Ten Post": [
+  {
+   "gemeente": "Groningen",
+   "lat": 53.29054,
+   "lon": 6.74058,
+   "provincie": "Groningen"
+  }
+ ],
+ "Ter Apel": [
+  {
+   "gemeente": "Westerwolde",
+   "lat": 52.88289,
+   "lon": 7.07847,
+   "provincie": "Groningen"
+  }
+ ],
+ "Ter Idzard": [
+  {
+   "gemeente": "Weststellingwerf",
+   "lat": 52.91127,
+   "lon": 6.03089,
+   "provincie": "Friesland"
+  }
+ ],
+ "Terband": [
+  {
+   "gemeente": "Heerenveen",
+   "lat": 52.99753,
+   "lon": 5.90314,
+   "provincie": "Friesland"
+  }
+ ],
+ "Terherne": [
+  {
+   "gemeente": "De Fryske Marren",
+   "lat": 53.03846,
+   "lon": 5.78785,
+   "provincie": "Friesland"
+  }
+ ],
+ "Ternaard": [
+  {
+   "gemeente": "Noardeast-Fryslân",
+   "lat": 53.39297,
+   "lon": 5.95286,
+   "provincie": "Friesland"
+  }
+ ],
+ "Teroele": [
+  {
+   "gemeente": "De Fryske Marren",
+   "lat": 52.93785,
+   "lon": 5.70282,
+   "provincie": "Friesland"
+  }
+ ],
+ "Tersoal": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 53.06799,
+   "lon": 5.74172,
+   "provincie": "Friesland"
+  }
+ ],
+ "Tinallinge": [
+  {
+   "gemeente": "Het Hogeland",
+   "lat": 53.35173,
+   "lon": 6.5484,
+   "provincie": "Groningen"
+  }
+ ],
+ "Tirns": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 53.06159,
+   "lon": 5.62638,
+   "provincie": "Friesland"
+  }
+ ],
+ "Tjalleberd": [
+  {
+   "gemeente": "Heerenveen",
+   "lat": 53.00696,
+   "lon": 5.9419,
+   "provincie": "Friesland"
+  }
+ ],
+ "Tolbert": [
+  {
+   "gemeente": "Westerkwartier",
+   "lat": 53.18032,
+   "lon": 6.35481,
+   "provincie": "Groningen"
+  }
+ ],
+ "Tytsjerk": [
+  {
+   "gemeente": "Tytsjerksteradiel",
+   "lat": 53.1994,
+   "lon": 5.89426,
+   "provincie": "Friesland"
+  }
+ ],
+ "Tzum": [
+  {
+   "gemeente": "Waadhoeke",
+   "lat": 53.14997,
+   "lon": 5.56446,
+   "provincie": "Friesland"
+  }
+ ],
+ "Uffelte": [
+  {
+   "gemeente": "Westerveld",
+   "lat": 52.79549,
+   "lon": 6.27431,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Uithuizen": [
+  {
+   "gemeente": "Het Hogeland",
+   "lat": 53.43923,
+   "lon": 6.68195,
+   "provincie": "Groningen"
+  }
+ ],
+ "Uithuizermeeden": [
+  {
+   "gemeente": "Het Hogeland",
+   "lat": 53.439,
+   "lon": 6.7465,
+   "provincie": "Groningen"
+  }
+ ],
+ "Uitwellingerga": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 53.00119,
+   "lon": 5.71583,
+   "provincie": "Friesland"
+  }
+ ],
+ "Usquert": [
+  {
+   "gemeente": "Het Hogeland",
+   "lat": 53.42412,
+   "lon": 6.60662,
+   "provincie": "Groningen"
+  }
+ ],
+ "Valthe": [
+  {
+   "gemeente": "Borger-Odoorn",
+   "lat": 52.84266,
+   "lon": 6.88685,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Valthermond": [
+  {
+   "gemeente": "Borger-Odoorn",
+   "lat": 52.88,
+   "lon": 6.96236,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Veendam": [
+  {
+   "gemeente": "Veendam",
+   "lat": 53.09769,
+   "lon": 6.90267,
+   "provincie": "Groningen"
+  }
+ ],
+ "Veenhuizen": [
+  {
+   "gemeente": "Noordenveld",
+   "lat": 53.02562,
+   "lon": 6.40815,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Veeningen": [
+  {
+   "gemeente": "De Wolden",
+   "lat": 52.66634,
+   "lon": 6.37221,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Veenoord": [
+  {
+   "gemeente": "Emmen",
+   "lat": 52.71754,
+   "lon": 6.84204,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Vlagtwedde": [
+  {
+   "gemeente": "Westerwolde",
+   "lat": 53.01627,
+   "lon": 7.12329,
+   "provincie": "Groningen"
+  }
+ ],
+ "Vledder": [
+  {
+   "gemeente": "Westerveld",
+   "lat": 52.8609,
+   "lon": 6.20743,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Vledderveen": [
+  {
+   "gemeente": "Stadskanaal",
+   "lat": 52.98251,
+   "lon": 7.01384,
+   "provincie": "Groningen"
+  },
+  {
+   "gemeente": "Westerveld",
+   "lat": 52.87662,
+   "lon": 6.18691,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Vlieland": [
+  {
+   "gemeente": "Vlieland",
+   "lat": 53.21969,
+   "lon": 5.03465,
+   "provincie": "Friesland"
+  }
+ ],
+ "Vollenhove": [
+  {
+   "gemeente": "Steenwijkerland",
+   "lat": 52.67552,
+   "lon": 5.97009,
+   "provincie": "Overijssel"
+  }
+ ],
+ "Vries": [
+  {
+   "gemeente": "Tynaarlo",
+   "lat": 53.07673,
+   "lon": 6.57608,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Wagenborgen": [
+  {
+   "gemeente": "Eemsdelta",
+   "lat": 53.2595,
+   "lon": 6.94097,
+   "provincie": "Groningen"
+  }
+ ],
+ "Wapserveen": [
+  {
+   "gemeente": "Westerveld",
+   "lat": 52.8216,
+   "lon": 6.22191,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Warffum": [
+  {
+   "gemeente": "Het Hogeland",
+   "lat": 53.49376,
+   "lon": 6.54288,
+   "provincie": "Groningen"
+  }
+ ],
+ "Warns": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 52.8467,
+   "lon": 5.35165,
+   "provincie": "Friesland"
+  }
+ ],
+ "Warten": [
+  {
+   "gemeente": "Leeuwarden",
+   "lat": 53.13834,
+   "lon": 5.90373,
+   "provincie": "Friesland"
+  }
+ ],
+ "Wedde": [
+  {
+   "gemeente": "Westerwolde",
+   "lat": 53.07823,
+   "lon": 7.06254,
+   "provincie": "Groningen"
+  }
+ ],
+ "Wehe-den Hoorn": [
+  {
+   "gemeente": "Het Hogeland",
+   "lat": 53.35617,
+   "lon": 6.41888,
+   "provincie": "Groningen"
+  }
+ ],
+ "Weidum": [
+  {
+   "gemeente": "Leeuwarden",
+   "lat": 53.14418,
+   "lon": 5.74545,
+   "provincie": "Friesland"
+  }
+ ],
+ "Weiteveen": [
+  {
+   "gemeente": "Emmen",
+   "lat": 52.66795,
+   "lon": 7.00516,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Wergea": [
+  {
+   "gemeente": "Leeuwarden",
+   "lat": 53.146,
+   "lon": 5.84837,
+   "provincie": "Friesland"
+  }
+ ],
+ "Westerbork": [
+  {
+   "gemeente": "Midden-Drenthe",
+   "lat": 52.85338,
+   "lon": 6.60513,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Westeremden": [
+  {
+   "gemeente": "Eemsdelta",
+   "lat": 53.34743,
+   "lon": 6.70539,
+   "provincie": "Groningen"
+  }
+ ],
+ "Westhoek": [
+  {
+   "gemeente": "Waadhoeke",
+   "lat": 53.27658,
+   "lon": 5.57447,
+   "provincie": "Friesland"
+  }
+ ],
+ "Wetsens": [
+  {
+   "gemeente": "Noardeast-Fryslân",
+   "lat": 53.34752,
+   "lon": 6.03597,
+   "provincie": "Friesland"
+  }
+ ],
+ "Wezup": [
+  {
+   "gemeente": "Coevorden",
+   "lat": 52.81894,
+   "lon": 6.71613,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Wier": [
+  {
+   "gemeente": "Waadhoeke",
+   "lat": 53.24787,
+   "lon": 5.62718,
+   "provincie": "Friesland"
+  }
+ ],
+ "Wierum": [
+  {
+   "gemeente": "Noardeast-Fryslân",
+   "lat": 53.41836,
+   "lon": 5.99484,
+   "provincie": "Friesland"
+  }
+ ],
+ "Wijckel": [
+  {
+   "gemeente": "De Fryske Marren",
+   "lat": 52.89129,
+   "lon": 5.62171,
+   "provincie": "Friesland"
+  }
+ ],
+ "Wijnaldum": [
+  {
+   "gemeente": "Harlingen",
+   "lat": 53.1964,
+   "lon": 5.46042,
+   "provincie": "Friesland"
+  }
+ ],
+ "Wijnjewoude": [
+  {
+   "gemeente": "Opsterland",
+   "lat": 53.05211,
+   "lon": 6.19431,
+   "provincie": "Friesland"
+  }
+ ],
+ "Wildervank": [
+  {
+   "gemeente": "Veendam",
+   "lat": 53.0668,
+   "lon": 6.86069,
+   "provincie": "Groningen"
+  }
+ ],
+ "Wilhelminaoord": [
+  {
+   "gemeente": "Westerveld",
+   "lat": 52.86272,
+   "lon": 6.16048,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Winschoten": [
+  {
+   "gemeente": "Oldambt",
+   "lat": 53.14064,
+   "lon": 7.03499,
+   "provincie": "Groningen"
+  }
+ ],
+ "Winsum": [
+  {
+   "gemeente": "Waadhoeke",
+   "lat": 53.14892,
+   "lon": 5.63453,
+   "provincie": "Friesland"
+  },
+  {
+   "gemeente": "Het Hogeland",
+   "lat": 53.33001,
+   "lon": 6.51324,
+   "provincie": "Groningen"
+  }
+ ],
+ "Witmarsum": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 53.09982,
+   "lon": 5.47741,
+   "provincie": "Friesland"
+  }
+ ],
+ "Wolsum": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 53.04043,
+   "lon": 5.55047,
+   "provincie": "Friesland"
+  }
+ ],
+ "Wolvega": [
+  {
+   "gemeente": "Weststellingwerf",
+   "lat": 52.87226,
+   "lon": 6.00689,
+   "provincie": "Friesland"
+  }
+ ],
+ "Wommels": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 53.10172,
+   "lon": 5.58276,
+   "provincie": "Friesland"
+  }
+ ],
+ "Wons": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 53.08282,
+   "lon": 5.42244,
+   "provincie": "Friesland"
+  }
+ ],
+ "Workum": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 52.97476,
+   "lon": 5.40091,
+   "provincie": "Friesland"
+  }
+ ],
+ "Woudbloem": [
+  {
+   "gemeente": "Midden-Groningen",
+   "lat": 53.22207,
+   "lon": 6.74136,
+   "provincie": "Groningen"
+  }
+ ],
+ "Woudsend": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 52.93902,
+   "lon": 5.637,
+   "provincie": "Friesland"
+  }
+ ],
+ "Wyns": [
+  {
+   "gemeente": "Tytsjerksteradiel",
+   "lat": 53.2605,
+   "lon": 5.84818,
+   "provincie": "Friesland"
+  }
+ ],
+ "Wâlterswâld": [
+  {
+   "gemeente": "Dantumadiel",
+   "lat": 53.29759,
+   "lon": 6.03023,
+   "provincie": "Friesland"
+  }
+ ],
+ "Ysbrechtum": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 53.045,
+   "lon": 5.63251,
+   "provincie": "Friesland"
+  }
+ ],
+ "Zandberg": [
+  {
+   "gemeente": "Borger-Odoorn",
+   "lat": 52.91447,
+   "lon": 7.03513,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Zandeweer": [
+  {
+   "gemeente": "Het Hogeland",
+   "lat": 53.38686,
+   "lon": 6.67638,
+   "provincie": "Groningen"
+  }
+ ],
+ "Zeerijp": [
+  {
+   "gemeente": "Eemsdelta",
+   "lat": 53.35327,
+   "lon": 6.75428,
+   "provincie": "Groningen"
+  }
+ ],
+ "Zeijen": [
+  {
+   "gemeente": "Tynaarlo",
+   "lat": 53.05921,
+   "lon": 6.53535,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Zorgvlied": [
+  {
+   "gemeente": "Westerveld",
+   "lat": 52.91957,
+   "lon": 6.25192,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Zoutkamp": [
+  {
+   "gemeente": "Het Hogeland",
+   "lat": 53.34356,
+   "lon": 6.29616,
+   "provincie": "Groningen"
+  }
+ ],
+ "Zuidbroek": [
+  {
+   "gemeente": "Midden-Groningen",
+   "lat": 53.17027,
+   "lon": 6.86237,
+   "provincie": "Groningen"
+  }
+ ],
+ "Zuidhorn": [
+  {
+   "gemeente": "Westerkwartier",
+   "lat": 53.24359,
+   "lon": 6.40546,
+   "provincie": "Groningen"
+  }
+ ],
+ "Zuidlaarderveen": [
+  {
+   "gemeente": "Tynaarlo",
+   "lat": 53.09984,
+   "lon": 6.74778,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Zuidlaren": [
+  {
+   "gemeente": "Tynaarlo",
+   "lat": 53.08761,
+   "lon": 6.69808,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Zuidvelde": [
+  {
+   "gemeente": "Noordenveld",
+   "lat": 53.03792,
+   "lon": 6.46267,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Zuidwolde": [
+  {
+   "gemeente": "De Wolden",
+   "lat": 52.66254,
+   "lon": 6.41926,
+   "provincie": "Drenthe"
+  },
+  {
+   "gemeente": "Het Hogeland",
+   "lat": 53.26227,
+   "lon": 6.60082,
+   "provincie": "Groningen"
+  }
+ ],
+ "Zurich": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 53.10612,
+   "lon": 5.38954,
+   "provincie": "Friesland"
+  }
+ ],
+ "Zuurdijk": [
+  {
+   "gemeente": "Het Hogeland",
+   "lat": 53.33299,
+   "lon": 6.37625,
+   "provincie": "Groningen"
+  }
+ ],
+ "Zwartemeer": [
+  {
+   "gemeente": "Emmen",
+   "lat": 52.70117,
+   "lon": 7.03988,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Zweeloo": [
+  {
+   "gemeente": "Coevorden",
+   "lat": 52.80908,
+   "lon": 6.74703,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Zwiggelte": [
+  {
+   "gemeente": "Midden-Drenthe",
+   "lat": 52.88988,
+   "lon": 6.58902,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Zwinderen": [
+  {
+   "gemeente": "Coevorden",
+   "lat": 52.71817,
+   "lon": 6.67272,
+   "provincie": "Drenthe"
+  }
+ ],
+ "Zwolle": [
+  {
+   "gemeente": "Zwolle",
+   "lat": 52.51869,
+   "lon": 6.11836,
+   "provincie": "Overijssel"
+  }
+ ],
+ "_niet_gevonden": {
+  ".Groningen": true,
+  "7811 Ed Emmen": true,
+  "Akerk": true,
+  "Anjum": true,
+  "Borger-Odoorn": true,
+  "Bornwird": true,
+  "Cornjum": true,
+  "Damwald": true,
+  "De Fryske Marren": true,
+  "Drenthe": true,
+  "Earnewald": true,
+  "Ee": true,
+  "Emmer Compascuum": true,
+  "Engelbert": true,
+  "Engwierum": true,
+  "Friesland": true,
+  "Fryslân": true,
+  "Gemeente Súdwest-Fryslân": true,
+  "Gemeente Waadhoeke": true,
+  "Goenga": true,
+  "Goningen": true,
+  "Grolloo, Aa En Hunze, Drenthe": true,
+  "Groninen": true,
+  "Grootte Wielen, Butlan 1": true,
+  "Heel Friesland": true,
+  "Hogebeintum": true,
+  "Holwerd": true,
+  "Hongerige Wolf": true,
+  "Leegkerk": true,
+  "Leeuwarden (Nl)": true,
+  "Leeuwardend": true,
+  "Meerdere Locaties": true,
+  "Middelstum, Oldenzijl, Uithuizermeeden, Warffum": true,
+  "Morra": true,
+  "Nes (Nef)": true,
+  "Nieuw Amsterdam": true,
+  "Nieuw Balinge": true,
+  "Nieuw Buinen": true,
+  "Nieuw Dordrecht": true,
+  "Nieuw Schoonebeek": true,
+  "Nieuwe Kerk": true,
+  "Noardeast-Fryslân": true,
+  "Noord Friesland": true,
+  "Noordwolde Gn": true,
+  "Orvelte, Midden-Drenthe, Drenthe": true,
+  "Oudega (Small.)": true,
+  "Reahus": true,
+  "Sint Annaparochie": true,
+  "Sint-Jacobiparochie": true,
+  "Smallingerland": true,
+  "Steenwijksmoer": true,
+  "T Zandt Gn": true,
+  "Tietjerk": true,
+  "Veenoord/Nieuw Amsterdam": true,
+  "Waaxens (Bij Dokkum)": true,
+  "Wetsens (Fryslân)": true,
+  "Winsum (Gr)": true,
+  "Winsum-Obergum": true,
+  "Zuidwest Friesland": true,
+  "Zuidwest-Drenthe": true
+ }
+}

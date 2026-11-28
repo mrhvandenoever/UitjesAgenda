@@ -171,6 +171,32 @@ SRC = {
     'martiniplaza_sport':   ('Martiniplaza', '🏟️', '#558b2f'),
 }
 
+# Provincie-terugval voor aggregators waar het DB-veld `province` leeg is (31 exposities
+# stonden op 'Onbekend', 2026-11-28): de bron zegt zelf al welke provincie.
+AGGREGATOR_PROVINCE = {'drenthe.nl': 'Drenthe', 'friesland.nl': 'Friesland',
+                       'visitgroningen': 'Groningen', 'kunstpuntgroningen': 'Groningen',
+                       'groningen_jaarplanning': 'Groningen'}
+
+# plaatsnaam -> gemeente/provincie (PDOK, build_plaatsen.py). Dubbele plaatsnamen worden
+# alleen opgelost als de provincie het eenduidig maakt; anders blijft het 'Onbekend'.
+from build_plaatsen import load_cache as _load_plaatsen, resolve as _resolve_plaats
+PLAATSEN = _load_plaatsen()
+
+
+def event_province(e, src):
+    """Provincie van een event: eigen veld (tenzij 'Onbekend'), anders via de plaatsnaam
+    (PDOK-tabel, met de bronprovincie als aanwijzing), anders de bronprovincie, anders
+    'Onbekend'. Scrapers van Uitzinnig/Kunstpunt schreven 'Onbekend' letterlijk weg."""
+    p = e.get('province')
+    if p and p != 'Onbekend':
+        return p
+    hint = AGGREGATOR_PROVINCE.get(src)
+    hit = _resolve_plaats(PLAATSEN, e.get('city'), hint)
+    if hit:
+        return hit['provincie']
+    return hint or 'Onbekend'
+
+
 VENUE_LOC = {
     'spotgroningen.nl':     (53.2148, 6.5679, 'Groningen'),
     'vera':                 (53.2183, 6.5574, 'Groningen'),
@@ -550,7 +576,7 @@ def event_html(e):
     title_html = (f'<a href="{esc(e.get("url",""))}" target="_blank" rel="noopener">{esc(e.get("title",""))}</a>'
                   if e.get('url') else esc(e.get('title','')))
     loc = VENUE_LOC.get(src)
-    prov = loc[2] if loc else e.get('province', 'Onbekend')
+    prov = (loc[2] if loc and loc[2] != 'Onbekend' else None) or event_province(e, src)
     # Prioriteit: exact event-eigen lat/lon (bv. van een aggregator die per
     # venue een precieze kaart-marker aanlevert, zie scrape_kunstpuntgroningen.py
     # / decisions.md 2026-08-17 — was tot dan toe ongebruikte infrastructuur:
@@ -627,7 +653,7 @@ def expo_card_html(e):
     title_html = (f'<a href="{esc(e.get("url",""))}" target="_blank" rel="noopener">{esc(e.get("title",""))}</a>'
                   if e.get('url') else esc(e.get('title','')))
     loc = VENUE_LOC.get(src)
-    prov = loc[2] if loc else e.get('province', 'Onbekend')
+    prov = (loc[2] if loc and loc[2] != 'Onbekend' else None) or event_province(e, src)
     # Prioriteit: exact event-eigen lat/lon (bv. van een aggregator die per
     # venue een precieze kaart-marker aanlevert, zie scrape_kunstpuntgroningen.py
     # / decisions.md 2026-08-17 — was tot dan toe ongebruikte infrastructuur:

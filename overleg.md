@@ -15,6 +15,13 @@ archief, niet hernummerd of verwijderd.
 ### 25. Tijden en beschrijving op de kaart — GEBOUWD 2026-11-28 (akkoord Michiel)
 - Starttijd vóór de plaats ('20:15 · Plaats', 1857 kaarten), beschrijving/openingstijden als tooltip (594 kaarten) en in de zoektekst. Alleen de gegenereerde HTML is gecontroleerd; **kijk even in de browser (desktop + mobiel)** of het er goed uitziet — de Chrome-extensie was niet gekoppeld en de ingebouwde browser kan geen lokale bestanden openen.
 
+### 30. Events bekijken per provincie / gemeente (Michiel, 2026-11-28) — provincie KLAAR, gemeente: voorstel wacht op 'ja'
+- **Provincie bestaat al** (popover 'Provincie & afstand', meerdere provincies tegelijk, ook in de URL-staat). Daarbij gerepareerd: 30 events stonden op 'Onbekend' (Uitzinnig/Kunstpunt schreven dat letterlijk weg); nu 0, via de nieuwe plaatsentabel. Per provincie nu: Friesland 1676, Groningen 1524, Drenthe 1521, Noord-Holland 981, Utrecht 764, Zuid-Holland 283, Noord-Brabant 254, Gelderland 245, Overijssel 189.
+- **Gemeente-niveau is haalbaar**, geschatte dekking **98,5%**: 35,6% van de events via de plaatsnaam (PDOK-tabel `plaatsen.json`, dubbele plaatsnamen alleen met provincie-aanwijzing), 62,9% via de vaste locatie van de bron (~73 coördinaten -> gemeente via PDOK reverse-geocoding, eenmalig), 1,1% dubbelzinnige plaatsnaam en 0,4% zonder plaats blijven 'onbekend'. Nu 42 gemeenten in de data.
+- **Voorstel**: een 'Gemeente'-keuzelijst (zoekbaar, meerdere tegelijk) in dezelfde popover als de provincie; de gemeenten dan gegroepeerd per provincie, met aantallen. Gemeente kiezen filtert; provincie kiezen blijft werken. Kosten: ~1 uur bouwen + een eenmalige PDOK-run. Geen backend.
+- **Vraag**: (a) ja, bouwen zoals voorgesteld; (b) liever alleen provincie + de bestaande afstandsfilter (straal rond een plaats) en geen gemeente; (c) gemeente als losse zoekterm i.p.v. keuzelijst. Mijn advies: (a).
+- Open datakwaliteit: 60 plaatsnamen in `city` zijn rommel ('.Groningen', '7811 Ed Emmen', 'Drenthe', 'Friesland', 'Gemeente Waadhoeke', ...), grotendeels van drenthe.nl/friesland.nl; die krijgen nooit een gemeente. Opschonen in de scrapers is een aparte klus.
+
 ### 29. EM2: feed-datum 'TOP2000 Band' klopt waarschijnlijk niet (nieuw 2026-11-28)
 - De EM2-agenda geeft 'TOP2000 Band' op 2026-11-30T00:00, terwijl de tekst op de site zegt 'Op 30 december beginnen wij vast met aftellen met de TOP2000 Band'. `scrape_em2groningen.py` slaat events met starttijd 00:00 daarom over (onzekere datum). Suggestie: EM2 een berichtje sturen, of laten staan; na een correctie door EM2 komt het event vanzelf mee.
 
