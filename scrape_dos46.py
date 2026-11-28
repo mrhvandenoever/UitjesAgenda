@@ -30,9 +30,10 @@ november" -- GEEN jaartal), match_time, home_team/away_team (volledige naam),
 status. Het jaar wordt afgeleid uit de weekdag in de datumtekst (28 november
 valt in 2026 op een zaterdag).
 
-Thuislocatie: Sporthal De Eendracht, Nijeveen (volgens Wikipedia; door de club
-zelf niet bevestigd -- zie overleg.md punt 22). De League-API levert geen
-locatie per wedstrijd.
+Thuislocatie: Sporthal "De Eendracht", Nieuweweg 5, 7948 AA Nijeveen -- de zaal
+van DOS'46 volgens de clubtekst die Michiel plakte (2026-11-28; het veld,
+Tussenboerslanden, is voor de zaalcompetitie niet relevant). De League-API
+levert geen locatie per wedstrijd.
 """
 
 import argparse
@@ -50,7 +51,7 @@ SOURCE   = 'dos46'
 PAGE_URL = 'https://league.korfbal.nl/programma/'
 API_URL  = 'https://api-saas-site-prod-236.dotlab.net/general/api/stream/poule-program'
 CLUB     = "DOS '46"            # begin van de volledige teamnaam ("DOS '46/VDK Groep 1")
-VENUE    = 'Sporthal De Eendracht, Nijeveen'
+VENUE    = 'Sporthal De Eendracht, Nieuweweg 5, Nijeveen'
 TODAY    = date.today()
 
 UA = 'uitjesagenda/1.0 (hobbyproject regionale uitjes-agenda)'

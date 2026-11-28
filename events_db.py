@@ -12,6 +12,7 @@ Gebruik:
 
 import sqlite3
 import re
+import html
 import json
 import os
 import sys
@@ -215,7 +216,12 @@ def insert_event(event: dict) -> bool:
        bronnen) -- genegeerd zoals voorheen, bestaande rij is al even goed of
        beter.
     """
-    title = (event.get('title') or '').strip()
+    # HTML-entities ('&#8211;', '&amp;') uit de titel halen VOOR het normaliseren
+    # (2026-11-28): meerdere scrapers (omnisport, neushoorn, effenaar, rotown,
+    # martiniplaza_sport, ...) leverden ruwe entities mee. Die stonden letterlijk
+    # op de site ('Records, DJs &amp; Drinks') en gaven dubbele rijen, omdat
+    # 'X &#8211; Y' en 'X - Y' een andere title_norm hebben.
+    title = html.unescape((event.get('title') or '')).strip()
     date  = (event.get('date')  or '').strip()
     if not title or not date:
         return False

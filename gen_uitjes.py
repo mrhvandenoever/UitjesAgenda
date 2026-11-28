@@ -160,6 +160,7 @@ SRC = {
     # Kleine expositievenues (overleg.md punt 13, 2026-08-21)
     'debuitenplaats':      ('De Buitenplaats', '🖼️', '#6d4c41'),
     'rtvnoord_kerstmarkten': ('Kerstmarkten (RTV Noord)', '🎄', '#c62828'),
+    'grandtheatregroningen': ('Grand Theatre', '🎭', '#6a1b9a'),   # ontbrak (bron had events maar geen label), 2026-11-28
     'princessehof':        ('Princessehof',    '🏺', '#8d6e63'),
     'universiteitsmuseum': ('Universiteitsmuseum', '🔬', '#455a64'),
     # Sporthallen voor nationale-team-oefeninterlands (overleg.md punt 5, 2026-08-22)
@@ -242,7 +243,7 @@ VENUE_LOC = {
     'hurryup':             (52.7800, 6.8900, 'Drenthe'),
     'eoemmen':             (52.7850, 6.8950, 'Drenthe'),
     'ldodk':               (52.9983, 6.0767, 'Friesland'),
-    'dos46':               (52.7483, 6.2667, 'Drenthe'),
+    'dos46':               (52.7313, 6.1638, 'Drenthe'),   # Sporthal De Eendracht, Nieuweweg 5, Nijeveen (OSM, 2026-11-28; was 52.7483, 6.2667)
 }
 
 MUSIC_VENUES  = {'vera','simplon','em2groningen','spotgroningen.nl','grandcafe_zuidlaren',

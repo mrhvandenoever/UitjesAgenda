@@ -2,8 +2,9 @@
 check_alarms.py — meld bronnen die stilletjes zijn gaan falen
 
 Gebruik:
-    python check_alarms.py            # toon alarmen, schrijf alarm.txt
-    python check_alarms.py --quiet    # alleen schrijven (aanroep vanuit run_weekly_refresh.py)
+    python check_alarms.py                   # toon alarmen, schrijf alarm.txt, meld nieuwe op GitHub
+    python check_alarms.py --quiet           # idem, maar alleen uitvoer als er alarmen zijn
+    python check_alarms.py --test-delivery   # maak een test-issue op GitHub
 
 Aanleiding (overleg.md punt 27, 2026-11-28): op één dag bleken zeven scrapers
 stil kapot -- script draait zonder fout, vindt 0 events, de site toont er wel.
@@ -11,25 +12,32 @@ De run-samenvatting meldde '0 resultaten', maar niemand las dat. Dit script
 maakt van "gisteren >0, nu 0" een expliciet alarm.
 
 Drie regels, alles uit `scrape_log` (elke scraper logt zijn aantal per run):
-  1. NUL        de laatste run van een bron vond 0 events, terwijl een eerdere
-                run in de afgelopen 90 dagen er wel vond.
+  1. NUL         de laatste run van een bron vond 0 events, terwijl een eerdere
+                 run in de afgelopen 90 dagen er wel vond.
   2. QUARANTAINE een script staat als fix_<naam>.py (harde fout, zie
-                run_weekly_refresh.py) en draait dus niet meer.
-  3. STIL       een bron heeft al > 3 dagen geen run gelogd, terwijl het script
-                bestaat (draait niet, of crasht voor het loggen).
+                 run_weekly_refresh.py) en draait dus niet meer.
+  3. STIL        een bron heeft al > 3 dagen geen run gelogd, terwijl het script
+                 bestaat (draait niet, of crasht voor het loggen).
 
 Bekende/legitieme gevallen (geblokkeerd, seizoensgebonden, voorbij) staan in
 `alarm_ignore.txt` (`bron | reden`), zodat een alarm altijd iets NIEUWS is.
 
-Afleveren: dit script schrijft `alarm.txt` (genegeerd door git) en print
-'ALARM:'-regels, die via weekly_refresh.ps1 in refresh_log.txt komen. Hoe het
-alarm Michiel bereikt (mail, GitHub-issue, melding) is nog een open keuze --
-zie overleg.md punt 28; `deliver()` is daarvoor het enige aanpassingspunt.
+Afleveren (keuze Michiel 2026-11-28, overleg.md punt 28): `alarm.txt` (genegeerd
+door git), 'ALARM:'-regels in de uitvoer (-> refresh_log.txt) EN een GitHub-issue
+via `gh`, waarna GitHub mailt. Het issue wordt alleen aangemaakt/aangevuld bij een
+NIEUW alarm (sleutel = soort + bron, dus niet elke nacht opnieuw bij een alarm
+dat blijft staan) en gesloten zodra alle alarmen weg zijn. Mislukt `gh` (niet
+ingelogd, geen netwerk), dan staat dat in de uitvoer en wordt het de volgende
+run opnieuw geprobeerd; de run zelf gaat nooit stuk.
 """
 
 import argparse
 import glob
+import json
 import os
+import re
+import shutil
+import subprocess
 import sys
 from datetime import datetime, timedelta
 
@@ -38,6 +46,8 @@ from events_db import get_conn
 SCRIPT_DIR  = os.path.dirname(os.path.abspath(__file__))
 ALARM_FILE  = os.path.join(SCRIPT_DIR, 'alarm.txt')
 IGNORE_FILE = os.path.join(SCRIPT_DIR, 'alarm_ignore.txt')
+STATE_FILE  = os.path.join(SCRIPT_DIR, '.alarm_state.json')   # gitignored; welke alarmen al gemeld zijn
+ISSUE_TITLE = 'Alarm: bronnen die stilvallen (uitjesagenda)'
 
 ZERO_LOOKBACK_DAYS = 90
 SILENT_AFTER_DAYS  = 3
@@ -49,8 +59,8 @@ def load_ignored() -> dict[str, str]:
     try:
         with open(IGNORE_FILE, encoding='utf-8') as f:
             for line in f:
-                line = line.split('#', 1)[0].strip() if line.lstrip().startswith('#') else line.strip()
-                if not line:
+                line = line.strip()
+                if not line or line.startswith('#'):
                     continue
                 name, _, reason = line.partition('|')
                 ignored[name.strip()] = reason.strip()
@@ -72,9 +82,19 @@ def find_alarms(now: datetime | None = None) -> list[str]:
         last = conn.execute(
             'SELECT scraped_at, events_found FROM scrape_log WHERE source=? ORDER BY id DESC LIMIT 1',
             (source,)).fetchone()
+        # Meerdere scripts delen één bronnaam (drenthe.nl: scrape_drenthe + handmatig +
+        # naarzuidlaren). Dan is de allerlaatste rij niet per se de hoofdscraper: neem
+        # het maximum over de laatste run-batch, anders geeft 3 < 1098 een vals 'dip'.
+        # Bewust KORT venster (15 min = één run): met 6 uur verborg dit het flapperen
+        # van Doornroosje (181, 0, 181, 0 binnen een paar uur) -- 2026-11-28.
+        batch_start = (datetime.strptime(last['scraped_at'], '%Y-%m-%d %H:%M:%S')
+                       - timedelta(minutes=15)).strftime('%Y-%m-%d %H:%M:%S')
+        batch_max = conn.execute(
+            'SELECT MAX(events_found) FROM scrape_log WHERE source=? AND scraped_at>=?',
+            (source, batch_start)).fetchone()[0]
 
         # 1. NUL
-        if last['events_found'] == 0:
+        if batch_max == 0:
             since = (now - timedelta(days=ZERO_LOOKBACK_DAYS)).strftime('%Y-%m-%d %H:%M:%S')
             ok = conn.execute(
                 'SELECT scraped_at, events_found FROM scrape_log '
@@ -109,15 +129,84 @@ def _script_exists(source: str) -> bool:
     return os.path.exists(os.path.join(SCRIPT_DIR, f'scrape_{base}.py'))
 
 
+# ---------------------------------------------------------------- aflevering
+
+def alarm_key(alarm: str) -> str:
+    """'NUL: doornroosje vond 0 events (laatste run ...)' -> 'NUL: doornroosje'.
+    Stabiel over runs heen; de rest van de regel bevat tijdstippen."""
+    m = re.match(r'(\w+):\s+(\S+)', alarm)
+    return m.group(0) if m else alarm
+
+
+def _gh(args: list[str]) -> str:
+    gh = shutil.which('gh') or r'C:\Program Files\GitHub CLI\gh.exe'
+    r = subprocess.run([gh] + args, cwd=SCRIPT_DIR, capture_output=True, text=True,
+                       encoding='utf-8', errors='replace', timeout=90)
+    if r.returncode != 0:
+        raise RuntimeError((r.stderr or r.stdout).strip()[:300] or f'gh exitcode {r.returncode}')
+    return r.stdout.strip()
+
+
+def _load_state() -> dict:
+    try:
+        with open(STATE_FILE, encoding='utf-8') as f:
+            return json.load(f)
+    except (FileNotFoundError, ValueError):
+        return {}
+
+
+def notify_github(alarms: list[str]) -> None:
+    """Maak/vul/sluit één doorlopend issue; GitHub mailt bij een nieuw issue of comment."""
+    state = _load_state()
+    issue = state.get('issue')
+    notified = set(state.get('notified', []))
+    keys = {alarm_key(a) for a in alarms}
+    new = [a for a in alarms if alarm_key(a) not in notified]
+    stamp = datetime.now().strftime('%Y-%m-%d %H:%M')
+
+    if issue:   # nog open? (Michiel kan het handmatig gesloten hebben)
+        if _gh(['issue', 'view', str(issue), '--json', 'state', '--jq', '.state']) != 'OPEN':
+            issue = None
+
+    if new:
+        lines = '\n'.join(f'- {a}' for a in new)
+        if issue:
+            _gh(['issue', 'comment', str(issue), '--body', f'Nieuwe alarmen ({stamp}):\n\n{lines}'])
+        else:
+            full = '\n'.join(f'- {a}' for a in alarms)
+            body = (f'Automatisch aangemaakt door `check_alarms.py` ({stamp}) na de nachtelijke refresh.\n\n'
+                    f'{full}\n\nBekende/legitieme gevallen horen in `alarm_ignore.txt`. '
+                    f'Dit issue sluit zichzelf zodra alle alarmen weg zijn.')
+            url = _gh(['issue', 'create', '--title', ISSUE_TITLE, '--body', body])
+            issue = int(url.rstrip('/').split('/')[-1])
+    elif not keys and issue:
+        _gh(['issue', 'close', str(issue), '--comment', f'Alle alarmen zijn opgelost ({stamp}).'])
+        issue = None
+
+    with open(STATE_FILE, 'w', encoding='utf-8') as f:
+        json.dump({'issue': issue, 'notified': sorted(keys)}, f)
+
+
 def deliver(alarms: list[str]) -> None:
-    """Enige aanpassingspunt voor de aflevering (overleg.md punt 28).
-    Nu: alarm.txt + 'ALARM:'-regels in de uitvoer (-> refresh_log.txt)."""
+    """alarm.txt + GitHub-issue (zie docstring)."""
     if alarms:
         stamp = datetime.now().strftime('%Y-%m-%d %H:%M')
         with open(ALARM_FILE, 'w', encoding='utf-8') as f:
             f.write(f"Alarmen {stamp}\n" + '\n'.join(f"- {a}" for a in alarms) + '\n')
     elif os.path.exists(ALARM_FILE):
         os.remove(ALARM_FILE)
+    try:
+        notify_github(alarms)
+    except Exception as e:
+        print(f"ALARM-MELDING via GitHub mislukt (volgende run opnieuw): {e}")
+
+
+def test_delivery() -> None:
+    """Maakt een los test-issue (raakt de alarm-state niet aan)."""
+    url = _gh(['issue', 'create', '--title', 'Alarm-test (mag gesloten worden)', '--body',
+               'Test van de alarm-aflevering van `check_alarms.py`. Krijg je hier een mail van, '
+               'dan werkt het kanaal. Je mag dit issue sluiten.'])
+    print(f"Test-issue aangemaakt: {url}")
 
 
 def main(quiet: bool = False) -> list[str]:
@@ -137,4 +226,9 @@ if __name__ == '__main__':
         pass
     parser = argparse.ArgumentParser()
     parser.add_argument('--quiet', action='store_true')
-    main(quiet=parser.parse_args().quiet)
+    parser.add_argument('--test-delivery', action='store_true', help='maak een test-issue op GitHub')
+    args = parser.parse_args()
+    if args.test_delivery:
+        test_delivery()
+    else:
+        main(quiet=args.quiet)

@@ -32,7 +32,11 @@ NL_MONTHS = {
     'jul': 7, 'aug': 8, 'sep': 9, 'okt': 10, 'nov': 11, 'dec': 12,
 }
 ITEM_PATTERN = re.compile(
-    r'href="(https://www\.doornroosje\.nl/event/[^"]+)" class="c-program__item[^"]*">'
+    # Beide domeinen (2026-11-28, overleg punt 27): de programma-pagina linkt sinds
+    # eind nov naar merleyn.nl/event/... (Doornroosje lijkt hernoemd naar Merleyn);
+    # het oude patroon met alleen doornroosje.nl vond daardoor 0 events. De echte
+    # oorzaak van het 'schommelen' -- NIET de belasting (zie decisions.md).
+    r'href="(https://(?:www\.doornroosje|merleyn)\.nl/event/[^"]+)" class="c-program__item[^"]*">'
     r'<div class="c-program__date">(.*?)</div>'
     r'<div class="c-program__content"><h3 class="c-program__title[^"]*"><span class="c-program__title--main">([^<]+)</span>'
     r'(?:<span class="c-program__title--small">([^<]*)</span>)?',
