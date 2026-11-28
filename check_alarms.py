@@ -85,10 +85,10 @@ def find_alarms(now: datetime | None = None) -> list[str]:
         # Meerdere scripts delen één bronnaam (drenthe.nl: scrape_drenthe + handmatig +
         # naarzuidlaren). Dan is de allerlaatste rij niet per se de hoofdscraper: neem
         # het maximum over de laatste run-batch, anders geeft 3 < 1098 een vals 'dip'.
-        # Bewust KORT venster (15 min = één run): met 6 uur verborg dit het flapperen
-        # van Doornroosje (181, 0, 181, 0 binnen een paar uur) -- 2026-11-28.
+        # Bewust KORT venster (3 min; een run duurt ~90 s): met 6 uur, en later 15 min bij
+        # twee runs 13 min na elkaar, verborg dit het flapperen van Doornroosje -- 2026-11-28.
         batch_start = (datetime.strptime(last['scraped_at'], '%Y-%m-%d %H:%M:%S')
-                       - timedelta(minutes=15)).strftime('%Y-%m-%d %H:%M:%S')
+                       - timedelta(minutes=3)).strftime('%Y-%m-%d %H:%M:%S')
         batch_max = conn.execute(
             'SELECT MAX(events_found) FROM scrape_log WHERE source=? AND scraped_at>=?',
             (source, batch_start)).fetchone()[0]

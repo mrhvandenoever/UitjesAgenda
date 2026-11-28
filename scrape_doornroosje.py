@@ -38,7 +38,9 @@ NL_MONTHS = {
 # 181 events staat een expliciet 'Merleyn'-label (c-program__info), dat gebruiken
 # we voor de zaal. (Eerst dacht ik aan een hernoeming; dat klopte niet.)
 ITEM_SPLIT = re.compile(
-    r'<a href="(https://(?:www\.doornroosje|merleyn)\.nl/event/[^"]+)" class="c-program__item[^"]*">(.*?)</a>',
+    # Elk domein: de site wisselt tussen www.doornroosje.nl, doornroosje.nl en merleyn.nl (alle drie gezien op
+    # 2026-11-28, elk goed voor '0 events' bij het vorige patroon) -- niet op een lijst domeinen vertrouwen.
+    r'<a href="(https?://[^/"]+/event/[^"]+)" class="c-program__item[^"]*">(.*?)</a>',
     re.S,
 )
 BODY_PATTERN = re.compile(

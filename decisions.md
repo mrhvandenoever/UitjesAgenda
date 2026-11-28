@@ -3026,3 +3026,8 @@ logbestand een keer leeg te maken zodat het weer schoon opbouwt.
 - `gen_uitjes.event_province(e, src)`: eigen veld (tenzij 'Onbekend') -> plaatsnaam via de tabel (met `AGGREGATOR_PROVINCE` als aanwijzing) -> bronprovincie -> 'Onbekend'. Een bron-vermelding in `VENUE_LOC` met provincie 'Onbekend' gaat niet langer voor. Resultaat: 'Onbekend' 30 -> 0.
 - Vervolg (gemeentefilter) staat als voorstel in overleg.md punt 30.
 - Les: 'is de provincie onbekend?' bleek een scraper-bug (letterlijke string), geen ontbrekende data — eerst naar de ruwe waarde in de DB kijken, ik had al drie verkeerde theorieën (aggregator zonder veld, ontbrekende VENUE_LOC, niet-gematcht in de export) voordat ik dat deed.
+
+## 2026-11-28 (nacht, vervolg) — Doornroosje: derde domeinvariant; alarm-venster 3 minuten
+- Doornroosje gaf in het nachtpad-regressie-run opnieuw 0. Oorzaak: de programmalinks komen in DRIE vormen voor: `www.doornroosje.nl`, `merleyn.nl` én `doornroosje.nl` (zonder www). Mijn patroon kende er twee. Patroon accepteert nu elk domein (`https?://[^/"]+/event/...` op een `c-program__item`-kaart): een domeinlijst bijhouden is een verloren race. (Het 'flapperen' vanochtend was dus de site die tussen deze varianten wisselde, niet belasting en niet een hernoeming.)
+- Alarm-venster voor de 'laatste batch' van 15 naar **3 minuten**: twee runs 13 minuten na elkaar (handmatige tests) hielden de 0 verborgen achter de 181 van de run ervoor. Een run duurt ~90 s, dus 3 minuten is genoeg om scripts met een gedeelde bronnaam (drenthe.nl) bij elkaar te houden.
+- Lessen: (1) 'opgelost' pas melden na een volledig nachtpad, niet na één geslaagde dry-run; (2) bij een patroon op een URL: het host-deel niet hardcoderen.
