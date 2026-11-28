@@ -12,6 +12,16 @@ archief, niet hernummerd of verwijderd.
 
 ## Open vragen / te bespreken
 
+### 25. Tijden en beschrijving tonen in de kaart? (nieuw 2026-11-28, bij de kerstmarkten)
+- De kerstmarkt-scraper slaat starttijd (`time`), openingstijden + beschrijving (`subtitle`) en lat/lon op. De kaart-layout toont die velden voor **geen enkele bron** (alleen titel, genre-badge, datum(bereik), plaats) — een eerdere ontwerpkeuze (Claude Design-review 2026-08-18). Voor kerstmarkten is juist de tijd de belangrijkste info.
+- **Vraag**: tijd en/of korte info tonen op de kaart, voor alle bronnen of alleen waar beschikbaar? Raakt de hele lijst-weergave, dus niet zelf aangenomen.
+
+### 24. Quarantaine-lijst + stille commit-fout in de nachtelijke taak (nieuw 2026-11-28, ACTIE/BESLISSING MICHIEL)
+- **18 scrapers staan in quarantaine** (`fix_<naam>.py`, harde fout → automatisch hernoemd, dan nooit meer gedraaid): usva (1 okt), gekehoogstins (9 okt), simplon (12 okt), machinefabriek (21 okt), fcemmen + geertteis (22 okt), **flyers + grizzlys + ogcapitals** (23 okt; de net gebouwde ijshockey-scrapers, vermoedelijk dezelfde hockeydata.net-wijziging), koornbeurs (12 nov), friso + lycurgus + sudosa (13 nov), omnisport (26 nov); ouder dan het log: **friesland**, **naarzuidlaren**, **heerenveen**, **ldodk**. Oorzaken zijn NIET onderzocht — sommige kunnen een eenmalige netwerkfout zijn (omnisport faalde pas 26 nov), andere echte sitewijzigingen. Dit verklaart deels waarom het totaal van 7684 (18 okt) naar ~6200 is gezakt (de rest: verlopen events). Let op: 'friesland' is een hoofdbron.
+- **Ontwerpzwak punt**: één harde fout = permanente quarantaine, ook bij een tijdelijke storing. Voorstel: eerst 1x opnieuw proberen vóór hernoemen, en/of wekelijks automatisch een `fix_*.py` terugzetten als hij nu wel slaagt. Keuze aan jou.
+- **Stille commit-fout**: `weekly_refresh.ps1` controleert `$LASTEXITCODE` van `git commit` niet. Een stale `.git/HEAD.lock` (27 nov) blokkeerde daardoor 2 nachten lang de commit terwijl het log 'Gepusht' meldde (zie decisions.md 2026-11-28). Voorstel: na `git commit` de exitcode controleren en bij falen 'FOUT' loggen + `exit 1` (en BOM behouden). Zeg 'ja' dan doe ik dat.
+- Eerst pakken wat? Voorstel: (1) de 4 hockeydata/korfbal-scrapers (flyers/grizzlys/ogcapitals/ldodk) + friesland + naarzuidlaren + heerenveen onderzoeken, de rest daarna.
+
 ### 23. Live site stond stil op 9 september — OPGELOST 2026-10-18 (Cloudflare↔GitHub-koppeling hersteld)
 - **Opgelost**: Michiel herstelde de Git-koppeling in Cloudflare; een lege commit (`11365cf`) triggerde een deploy (check-run success) en de live site toont weer "Bijgewerkt: 18 Oktober 2026". Hieronder de diagnose voor de geschiedenis. Als dit ooit terugkomt: eerst de Deployments-tab van het Pages-project bekijken (banner "disconnected from your Git account") — het Pages-project staat in het Cloudflare-account van chielemans@hotmail.com, NIET in het account van leadfinder-hoekstra.
 - **Gevonden 2026-10-18** (Michiel: "laatst bijgewerkt op 9 september, staat er", incl. screenshot). Geen cache-probleem: een `no-store`/cache-busted fetch van https://uitjesagenda.pages.dev geeft ook gewoon "Bijgewerkt: 9 September 2026, 04:02" terug.

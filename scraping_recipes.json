@@ -768,5 +768,14 @@
     "notes": "PERIODIEK CHECKEN. Herchecked 2026-08-10: https://www.landstedebasketball.nl/ geeft DNS-fout (host bestaat niet meer of domein is gewijzigd). Nog niet opnieuw uitgezocht wat de juiste URL is. Basketball Eredivisie Zwolle.",
     "sample_event_url": "",
     "last_verified": "2026-08-10"
+  },
+  "rtvnoord_kerstmarkten": {
+    "display_name": "Kerstmarkten (RTV Noord)",
+    "agenda_url": "https://kaarten.rtvnoord.nl/kerstmarkten",
+    "render_type": "server_rendered_nextjs_payload",
+    "scrape_code": "scrape_rtvnoord_kerstmarkten.py",
+    "notes": "Plain urllib. Regex op self.__next_f.push([1,\"...\"]) -> json.loads van de samengevoegde string -> '\"markten\":[' -> JSONDecoder.raw_decode. Velden: naam, plaats, adres, positie{lat,lng}, dagen[{datum,van,tot}], beschrijving, website. Faalt hard als de payload-structuur verandert (quarantaine i.p.v. stil 0 events).",
+    "sample_event_url": "https://kaarten.rtvnoord.nl/kerstmarkten",
+    "last_verified": "2026-11-28"
   }
 }

@@ -583,3 +583,11 @@ hier alleen de samenvatting van wat er gebeurd is.
 - [x] Via de GitHub check-runs-API de exacte breuklijn gevonden: laatste commit met "Cloudflare Pages — success" is `b515d0e` (9 sept 04:01); alle commits daarna (ook handmatige) hebben geen Cloudflare-check. Cloudflare wordt dus niet meer getriggerd — de GitHub↔Cloudflare-koppeling is rond 9/10 sept gebroken.
 - [x] Opgelost: dashboard bekeken (project staat in account chielemans@hotmail.com; banner 'disconnected from your Git account'), Michiel herstelde de koppeling, lege commit `11365cf` triggerde een geslaagde deploy; live site toont 'Bijgewerkt: 18 Oktober 2026'. Zie overleg.md punt 23 + decisions.md 2026-10-18.
 - [x] Bijvangst: 15 okt heeft geen nachtelijke run (PC vermoedelijk uit); `StartWhenAvailable` staat al aan — geen actie.
+
+## Sessie 2026-11-28 — Kerstmarkten + stille commit-fout
+- [x] `scrape_rtvnoord_kerstmarkten.py` gebouwd (kaarten.rtvnoord.nl/kerstmarkten, Next.js-payload, geen AI): 53 events uit 51 markten, 48 nieuw, 5 al bekend. `gen_uitjes.py`: `cat_map['kerstmarkt']` + SRC-regel. Zie decisions.md 2026-11-28.
+- [x] Stale `.git/HEAD.lock` (27 nov) verwijderd — blokkeerde de nachtelijke commit van 27 + 28 nov; staged data alsnog gecommit en gepusht (`7811d5e`).
+- [ ] **Overleg punt 24**: 18 gequarantaineerde scrapers (o.a. friesland, flyers/grizzlys/ogcapitals/ldodk) + `$LASTEXITCODE`-check na `git commit` in `weekly_refresh.ps1`.
+- [ ] **Overleg punt 25**: tijd/beschrijving tonen in de event-kaart (kerstmarkten hebben ze, de layout toont ze niet).
+- [ ] Winterkerstfair Veendam / Winterkerstfair & Dickens Festival (19/20 dec) staan 2x — vermoedelijk dezelfde markt, niet geraden.
+

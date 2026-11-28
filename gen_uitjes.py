@@ -159,6 +159,7 @@ SRC = {
     'akerk':                ('Akerk',            '⛪', '#5d4037'),
     # Kleine expositievenues (overleg.md punt 13, 2026-08-21)
     'debuitenplaats':      ('De Buitenplaats', '🖼️', '#6d4c41'),
+    'rtvnoord_kerstmarkten': ('Kerstmarkten (RTV Noord)', '🎄', '#c62828'),
     'princessehof':        ('Princessehof',    '🏺', '#8d6e63'),
     'universiteitsmuseum': ('Universiteitsmuseum', '🔬', '#455a64'),
     # Sporthallen voor nationale-team-oefeninterlands (overleg.md punt 5, 2026-08-22)
@@ -304,7 +305,13 @@ def classify(title, cats, source=''):
                # (team-thuiswedstrijden), terwijl deze bronnen sport-EN-
                # andere content mixen (bv. Omnisport: wielerclinics naast
                # een botenbeurs en een Qmusic-feest).
-               'sport':'sport'}
+               'sport':'sport',
+               # 'kerstmarkt' (scrape_rtvnoord_kerstmarkten.py, 2026-11-28): kerst-/
+               # winterfair-titels bevatten geen enkel festival-keyword hieronder en
+               # vielen anders op 'overig'. Bewust een eigen signaalwoord i.p.v.
+               # 'festival', zodat bestaande bronnen met 'festival' in cats
+               # (akerk, grandtheatregroningen) niet van genre verschuiven.
+               'kerstmarkt':'festival'}
     for c in cats:
         # cats=='expositie' is een genre-SIGNAAL van de bron zelf en dus
         # betrouwbaarder dan titel-keywords (zie de les bij SPOT/data-subgenres
