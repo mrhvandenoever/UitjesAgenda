@@ -588,7 +588,9 @@ hier alleen de samenvatting van wat er gebeurd is.
 - [x] `scrape_rtvnoord_kerstmarkten.py` gebouwd (kaarten.rtvnoord.nl/kerstmarkten, Next.js-payload, geen AI): 53 events uit 51 markten, 48 nieuw, 5 al bekend. `gen_uitjes.py`: `cat_map['kerstmarkt']` + SRC-regel. Zie decisions.md 2026-11-28.
 - [x] Stale `.git/HEAD.lock` (27 nov) verwijderd — blokkeerde de nachtelijke commit van 27 + 28 nov; staged data alsnog gecommit en gepusht (`7811d5e`).
 - [x] **Overleg punt 24 opgelost**: 17 van 18 gequarantaineerde scrapers teruggezet (3 herbouwd: usva, simplon, gekehoogstins), herkansing vóór quarantaine, commit-controle in `weekly_refresh.ps1`.
-- [ ] **Overleg punt 26**: Omnisport — UA-filter op 'bot'; keuze Michiel (voorstel: eerlijke UA zonder 'bot').
+- [x] **Overleg punt 26 opgelost**: Omnisport hersteld (eerlijke UA + herbouwd).
+- [x] **Overleg punt 27 nagekeken**: cambuur, martiniplaza, paradiso + 3 ESPN-clubs gerepareerd. [ ] Open: posthuistheater/dedoelen/paard geblokkeerd (bot-challenge) — beslissing Michiel.
+- [ ] Idee: alarm als een bron die gisteren >0 events gaf nu 0 geeft (stille HTML-wijzigingen).
 - [ ] **Overleg punt 25**: tijd/beschrijving tonen in de event-kaart (kerstmarkten hebben ze, de layout toont ze niet).
 - [ ] Winterkerstfair Veendam / Winterkerstfair & Dickens Festival (19/20 dec) staan 2x — vermoedelijk dezelfde markt, niet geraden.
 

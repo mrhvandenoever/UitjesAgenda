@@ -38,7 +38,9 @@ NL_MONTHS = {
     'jul': 7, 'aug': 8, 'sep': 9, 'okt': 10, 'nov': 11, 'dec': 12,
 }
 ITEM_PATTERN = re.compile(
-    r'href="(/nl/programma/[^"]+)"><div[^>]*><div[^>]*><p[^>]*>\w+ (\d{1,2}) (\w+)</p>'
+    # `(?:nl/)?`: de links zijn sinds nov 2026 `/programma/...` i.p.v. `/nl/programma/...`
+    # (overleg punt 27) -- het oude patroon vond daardoor 0 events zonder foutmelding.
+    r'href="(/(?:nl/)?programma/[^"]+)"><div[^>]*><div[^>]*><p[^>]*>\w+ (\d{1,2}) (\w+)</p>'
     r'<div[^>]*><div[^>]*><h3[^>]*>([^<]+)</h3>.*?'
     r'</div></div></div><p[^>]*>([^<]*)</p>',
     re.S,

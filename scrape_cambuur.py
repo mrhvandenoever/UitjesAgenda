@@ -20,11 +20,15 @@ CLUB   = 'SC Cambuur Leeuwarden'
 VENUE  = 'Cambuurstadion, Leeuwarden'
 URL    = 'https://www.espn.nl/voetbal/team/speelkalender/_/id/3736/ned.cambuur_leeuwarden'
 
+# {0,300} -> {0,800} (2026-11-28, overleg punt 27): ESPN zette extra velden
+# (logoDk, location, links) tussen displayName en isHome; bij de lange naam
+# 'SC Cambuur Leeuwarden' kwam dat stuk boven de oude 300 tekens, waardoor
+# het patroon 0 wedstrijden vond -- midden in het seizoen, zonder foutmelding.
 PATTERN = re.compile(
-    r'"id":"(\d+)","competitors":\[\{"id":"\d+",[^}]*"displayName":"([^"]+)"[^}]{0,300}"isHome":true\}'
-    r'.{0,600}'
-    r'"displayName":"([^"]+)"[^}]{0,300}"isHome":false\}'
-    r'.{0,200}"date":"(202[67]-\d{2}-\d{2})',
+    r'"id":"(\d+)","competitors":\[\{"id":"\d+",[^}]*"displayName":"([^"]+)"[^}]{0,800}"isHome":true\}'
+    r'.{0,800}'
+    r'"displayName":"([^"]+)"[^}]{0,800}"isHome":false\}'
+    r'.{0,400}"date":"(202[67]-\d{2}-\d{2})',
     re.S
 )
 

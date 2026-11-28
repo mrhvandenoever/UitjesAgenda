@@ -21,11 +21,14 @@ CLUB   = 'Go Ahead Eagles'
 VENUE  = 'De Adelaarshorst, Deventer'
 URL    = 'https://www.espn.nl/voetbal/team/speelkalender/_/id/3706/ned.go_ahead_eagles'
 
+# Grenzen verruimd 2026-11-28 (overleg punt 27): ESPN zette extra velden tussen
+# displayName en isHome; met de oude {0,300} viel 1 thuiswedstrijd stilletjes weg
+# (bij Cambuur alle). Zie scrape_cambuur.py / decisions.md 2026-11-28.
 PATTERN = re.compile(
-    r'"id":"(\d+)","competitors":\[\{"id":"\d+",[^}]*"displayName":"([^"]+)"[^}]{0,300}"isHome":true\}'
-    r'.{0,600}'
-    r'"displayName":"([^"]+)"[^}]{0,300}"isHome":false\}'
-    r'.{0,200}"date":"(202[67]-\d{2}-\d{2})',
+    r'"id":"(\d+)","competitors":\[\{"id":"\d+",[^}]*"displayName":"([^"]+)"[^}]{0,800}"isHome":true\}'
+    r'.{0,800}'
+    r'"displayName":"([^"]+)"[^}]{0,800}"isHome":false\}'
+    r'.{0,400}"date":"(202[67]-\d{2}-\d{2})',
     re.S
 )
 

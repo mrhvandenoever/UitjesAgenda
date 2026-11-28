@@ -22,7 +22,7 @@ Laatst samengesteld: 2026-08-13, bijgewerkt 2026-08-15.
 
 ## ✅ Geautomatiseerd (74 bronnen)
 
-> **Stand 2026-11-28:** alle scripts draaien weer, behalve `scrape_omnisport.py` (staat als `fix_omnisport.py` in quarantaine: de site sluit de verbinding voor onze 'bot'-User-Agent — keuze Michiel, zie overleg.md punt 26). 17 scripts waren eerder in quarantaine gezet door (bijna steeds eenmalige) fouten; zie decisions.md 2026-11-28.
+> **Stand 2026-11-28:** alle 73 scripts draaien. 17 scripts waren eerder in quarantaine gezet (bijna steeds door eenmalige fouten) en zijn teruggezet; 3 daarvan plus Omnisport, Cambuur (en 3 andere ESPN-clubs), Martiniplaza en Paradiso zijn herbouwd/gerepareerd na stille sitewijzigingen (decisions.md 2026-11-28). **Bot-challenge, bewust niet omzeild:** `scrape_dedoelen.py`, `scrape_posthuistheater.py`, `scrape_paard.py` geven 0 events (overleg.md punt 27).
 
 | Bron | Script |
 |---|---|

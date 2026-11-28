@@ -7,7 +7,7 @@ Gebruik:
 
 Martiniplaza heeft geen bruikbare eigen agenda-scrape; theater.nl vermeldt
 hun programma wel, met nette JSON-LD Event-schema's (geen regex-geknoei
-nodig). Paginering via ?start=N in stappen van 6 — stopt zodra een pagina
+nodig). Paginering via ?pagina=N (was ?start=N in stappen van 6, tot nov 2026) — stopt zodra een pagina
 dezelfde events als de vorige teruggeeft (of leeg is).
 
 Let op: theater.nl blokkeert een simpele User-Agent (403) — een volledige
@@ -32,8 +32,11 @@ UA       = ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
             '(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36')
 
 
-def fetch(start: int) -> str:
-    req = urllib.request.Request(f'{BASE_URL}/?start={start}', headers={'User-Agent': UA})
+def fetch(page: int) -> str:
+    # Paginering is `?pagina=N` (2026-11-28, overleg punt 27); de oude `?start=N`
+    # (stappen van 6) wordt genegeerd en gaf steeds dezelfde eerste pagina.
+    url = BASE_URL if page == 1 else f'{BASE_URL}?pagina={page}'
+    req = urllib.request.Request(url, headers={'User-Agent': UA})
     with urllib.request.urlopen(req, timeout=20) as r:
         return r.read().decode('utf-8')
 
@@ -44,14 +47,17 @@ def scrape(dry_run: bool = False) -> tuple[int, int]:
     prev_batch = None
     all_events = []  # (title, date, time, url), gededupliceerd over alle pagina's
 
-    for start in range(0, 60, 6):  # ruime marge, stopt vanzelf eerder
+    for page in range(1, 41):  # ruime marge, stopt vanzelf eerder
         try:
-            html = fetch(start)
+            html = fetch(page)
         except Exception as e:
-            print(f"  start={start} fout: {e}")
+            print(f"  pagina={page} fout: {e}")
             break
 
-        blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)
+        # [^>]* na het type-attribuut (2026-11-28, overleg punt 27): theater.nl
+        # zet er nu `data-hid="json-ld-theater-..."` bij; het oude patroon met de
+        # exacte tag vond daardoor 0 blokken -> 0 events, zonder foutmelding.
+        blocks = re.findall(r'<script type="application/ld\+json"[^>]*>(.*?)</script>', html, re.S)
         batch = []
         for b in blocks:
             try:
