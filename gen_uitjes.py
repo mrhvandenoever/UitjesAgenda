@@ -160,7 +160,9 @@ SRC = {
     # Kleine expositievenues (overleg.md punt 13, 2026-08-21)
     'debuitenplaats':      ('De Buitenplaats', '🖼️', '#6d4c41'),
     'rtvnoord_kerstmarkten': ('Kerstmarkten (RTV Noord)', '🎄', '#c62828'),
-    'grandtheatregroningen': ('Grand Theatre', '🎭', '#6a1b9a'),   # ontbrak (bron had events maar geen label), 2026-11-28
+    'grandtheatregroningen': ('Grand Theatre', '🎭', '#6a1b9a'),
+    'groningen_jaarplanning': ('Grote evenementen Groningen (gemeente)', '🏙️', '#455a64'),
+    'summerstage':         ('Summerstage (SPOT)', '🎪', '#ef6c00'),   # ontbrak (bron had events maar geen label), 2026-11-28
     'princessehof':        ('Princessehof',    '🏺', '#8d6e63'),
     'universiteitsmuseum': ('Universiteitsmuseum', '🔬', '#455a64'),
     # Sporthallen voor nationale-team-oefeninterlands (overleg.md punt 5, 2026-08-22)
@@ -312,7 +314,10 @@ def classify(title, cats, source=''):
                # vielen anders op 'overig'. Bewust een eigen signaalwoord i.p.v.
                # 'festival', zodat bestaande bronnen met 'festival' in cats
                # (akerk, grandtheatregroningen) niet van genre verschuiven.
-               'kerstmarkt':'festival'}
+               'kerstmarkt':'festival',
+               # 'evenement' (scrape_groningen_jaarplanning.py, 2026-11-28): grote stadsevenementen
+               # (kermis, marathon, festival, markt) -> Festival / Evenement.
+               'evenement':'festival'}
     for c in cats:
         # cats=='expositie' is een genre-SIGNAAL van de bron zelf en dus
         # betrouwbaarder dan titel-keywords (zie de les bij SPOT/data-subgenres

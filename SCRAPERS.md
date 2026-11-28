@@ -20,9 +20,9 @@ Laatst samengesteld: 2026-08-13, bijgewerkt 2026-08-15.
 | ❌ Geblokkeerd | Bekend probleem (404, DNS-fout, site geeft geen data) — zie notitie in `scraping_recipes.json` |
 | ❓ Onbekend | Nog nooit geprobeerd |
 
-## ✅ Geautomatiseerd (75 bronnen)
+## ✅ Geautomatiseerd (80 bronnen)
 
-> **Stand 2026-11-28:** alle 75 scripts draaien (74 + `scrape_dos46.py`). 17 scripts waren eerder in quarantaine gezet (bijna steeds door eenmalige fouten) en zijn teruggezet; USVA, Simplon, Geke Hoogstins, Omnisport, Cambuur (+3 andere ESPN-clubs), Martiniplaza, Paradiso en Posthuis zijn herbouwd/gerepareerd (decisions.md 2026-11-28). **Bot-challenge, bewust niet omzeild:** `scrape_dedoelen.py`, `scrape_paard.py` geven 0 events (Michiel: laten staan, oplossing later); alarmen via `check_alarms.py`.
+> **Stand 2026-11-28 (avond):** alle 80 scripts draaien (75 + jaarplanning, Summerstage, Van Beresteyn, EM2, De Lawei). 17 scripts waren eerder in quarantaine gezet (bijna steeds door eenmalige fouten) en zijn teruggezet; USVA, Simplon, Geke Hoogstins, Omnisport, Cambuur (+3 andere ESPN-clubs), Martiniplaza, Paradiso en Posthuis zijn herbouwd/gerepareerd (decisions.md 2026-11-28). **Bot-challenge, bewust niet omzeild:** `scrape_dedoelen.py`, `scrape_paard.py` geven 0 events (Michiel: laten staan, oplossing later); alarmen via `check_alarms.py`.
 
 | Bron | Script |
 |---|---|
@@ -72,7 +72,7 @@ Laatst samengesteld: 2026-08-13, bijgewerkt 2026-08-15.
 | Winsinghhof (Roden) | `scrape_theaterroden.py` (geen Playwright nodig — domein verhuisd naar theaterroden.nl, oude `winsinghhof.nl` bestaat niet meer; gewoon server-rendered HTML, 68 events. podiuminfo.nl gaf hier maar 12/71 — dekt alleen concerten, niet dit vooral-theater-programma) |
 | Koornbeurs (Franeker) | `scrape_koornbeurs.py` (Playwright, vijfde scraper — geen verborgen API zoals bij Atlas Emmen ondanks vergelijkbare bestandsstructuur, wel client-side gerenderd zonder API, 117 events) |
 | Grand Theatre (Groningen) | `scrape_grandtheatregroningen.py` (Playwright, zesde scraper — geen data-attributen maar wel een consistente DOM-structuur per event, meerdaagse shows worden meerdere events, 61 events) |
-| Doornroosje (Nijmegen) | `scrape_doornroosje.py` (Playwright, zevende scraper — meerdere shows per dag delen één datum-blok, "samedate"-items hergebruiken de laatst geziene datum, 223 events) ; **2026-11-28:** site linkt afwisselend naar doornroosje.nl en merleyn.nl (rebrand) — patroon accepteert beide |
+| Doornroosje (Nijmegen) | `scrape_doornroosje.py` (Playwright, zevende scraper — meerdere shows per dag delen één datum-blok, "samedate"-items hergebruiken de laatst geziene datum, 223 events) ; **2026-11-28:** het programma mengt twee zalen van Stichting Doornroosje (Doornroosje en het kleinere Merleyn, aan de Hertogstraat); de links wijzen afwisselend naar doornroosje.nl en merleyn.nl, patroon accepteert beide en zet de zaal per event (166 Doornroosje / 42 Merleyn) |
 | De Doelen (Rotterdam) | `scrape_dedoelen.py` (Playwright, achtste scraper — verkeerde URL in eerdere sessie (`/programma` i.p.v. `/nl/agenda`), zelfde patroon als Effenaar/Winsinghhof, 49 events) |
 | Ziggo Dome (Amsterdam) | `scrape_ziggodome.py` — **vervangen** van podiuminfo.nl naar de Ticketmaster Discovery API (tip Michiel): 83 events tot mei 2027, was 25 tot okt 2026. Zie `ticketmaster.py`. |
 | Rotterdam Ahoy | `scrape_ahoy.py` (Ticketmaster Discovery API, 41 events — was "AI/Chrome nodig", geen API-sporen gevonden in eigen site) |
@@ -100,6 +100,11 @@ Laatst samengesteld: 2026-08-13, bijgewerkt 2026-08-15.
 | OG Capitals Leeuwarden (ijshockey) | `scrape_ogcapitals.py` (2026-09-02 — zelfde hockeydata.net-bron als scrape_grizzlys.py, zie die docstring. Stond geparkeerd als "redirect-loop op capitalsleeuwarden.com" — irrelevant geworden, die site hoeft niet meer bezocht te worden. 12 events/run) |
 | LDODK (korfbal, Korfbal League) | `scrape_ldodk.py` (OMGEBOUWD 2026-11-28: League-stream-API van league.korfbal.nl i.p.v. de Nuxt-payload van ldodk.nl, die maar 1 van 7 thuiswedstrijden toonde; zie `scrape_dos46.py`) |
 | DOS'46 (korfbal, Korfbal League) | `scrape_dos46.py` (2026-11-28 — was geblokkeerd (mijn.korfbal.nl SSO). Het volledige League-programma komt uit één GET naar `api-saas-site-prod-236.dotlab.net/general/api/stream/poule-program?context={tenant,pool_ids,...}`; het poule-nummer staat per seizoen op de programma-pagina (`page-wrapper` `data-layout_context`) en wordt elke run uitgelezen. Datum zonder jaar -> jaar uit de weekdag. 8 thuiswedstrijden; thuishal Sporthal De Eendracht, Nijeveen (Wikipedia, niet door de club bevestigd)) |
+| Groningen jaarplanning grote evenementen (gemeente) | `scrape_groningen_jaarplanning.py` (2026-11-28, tip Michiel — SRU-zoekdienst van lokaleregelgeving.overheid.nl (`x-connection=cvdr`, titel 'jaarplanning grote evenementen', maker 'Groningen') levert de besluiten; per besluit de maandtabellen lezen. Aggregator-bron; slaat events over die al via een andere bron bekend zijn (+-45 dagen). 21 events: ESNS, Meikermis, Noorderzon, Hullabaloo, 4daagse, Winterstad, ...) |
+| Summerstage (SPOT, Stadspark Groningen) | `scrape_summerstage.py` (2026-11-28, tip Michiel — `Event`-JSON-LD op de detailpagina's `/events/summerstage/programma/<act>/`; 4 acts 2027) |
+| Theater vanBeresteyn (Veendam) | `scrape_vanberesteyn.py` (2026-11-28 — was eenmalig geladen, nooit ververst; JSON via `admin-ajax.php?action=bs_get_events&page=N`, 91 events) |
+| EM2 Groningen | `scrape_em2groningen.py` (2026-11-28 — was eenmalig geladen met kapotte tekens; JSON-LD `ItemList` van /agenda/, events met starttijd 00:00 overgeslagen (onzekere datum), 13 events) |
+| De Lawei (Drachten) | `scrape_lawei.py` (2026-11-28 — eigen site achter JS-challenge, niet omzeild; theater.nl-venuepagina, artiest uit `performer` voor de titel. **Beperking:** theater.nl mist veel events in de komende weken; 119 oude rijen blijven staan) |
 
 Plus `scrape_naarzuidlaren.py` (lokale Zuidlaren-evenementen, geen eigen SRC-badge)
 en `scrape_handmatig.py` (zie ✋ hieronder).
@@ -131,7 +136,7 @@ OntdekPoort en Hunebedcentrum zijn hier bewust anders dan de andere 3:
 | EM2 Groningen | ~21 events | WordPress met custom `event`-post-type, WEL via `/wp-json/wp/v2/event` opvraagbaar — maar de evenementdatum staat los in vrije tekst zonder vast patroon ("De Gipsy Jazz Sessie op 12 juli is...", datum niet aan het begin zoals bij Zuidhaege) en sommige entries lijken terugkerende events zonder duidelijke enkele datum. Deels opgelost (API gevonden) maar datum-extractie te onbetrouwbaar bevonden om nu te bouwen. |
 | Drents Museum | onbekend | zelfde Craft CMS als Groninger Museum (nu opgelost, zie hierboven) — waarschijnlijk een vergelijkbare `/api/exhibitions`-achtige JSON-endpoint, nog niet herchecked sinds die vondst. |
 | Zummerbühne | ~25 events | Ticketwidget in iframe, geen data in ruwe HTML. Met Playwright de iframe geïdentificeerd: een widget van platform "Slinger" — bleek bij nader onderzoek een **ride-share/carpool-widget** te zijn (rides/routebeschrijving), niet de ticketverkoop zelf. Doodlopend spoor, geen Ticketmaster-match ook. |
-| OntdekPoort | ~216 events | Bot-bescherming — zelfs de homepage geeft 403, niet op te lossen met alleen headers (2026-08-13, herbevestigd 2026-08-15) |
+| OntdekPoort | ~216 events (135 komende, eenmalig geladen 5 juli, sindsdien NIET ververst) | Bot-bescherming — zelfs de homepage geeft 403, niet op te lossen met alleen headers (2026-08-13, herbevestigd 2026-08-15) |
 | Hunebedcentrum | onbekend | Bot-bescherming, 403 (2026-08-13, herbevestigd 2026-08-15) |
 
 ## 🔧 Kan zonder AI — structureel lastig te automatiseren (0 bronnen)

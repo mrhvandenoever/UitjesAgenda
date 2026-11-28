@@ -1,6 +1,5 @@
 # Bekende/legitieme gevallen voor check_alarms.py -- een alarm hoort iets NIEUWS te zijn.
 # Formaat: bron | reden   (bron = naam in scrape_log, zie `SELECT DISTINCT source FROM scrape_log`)
-groningermuseum    | site herbouwd, scraper nog niet herbouwd (overleg.md punt 21)
 debuitenplaats     | enige datum is 'tot en met' zonder start -> bewust overgeslagen; legitiem leeg
 podiumnienoordleek | zomerprogramma, buiten het seizoen geen agenda
 intonature         | festival voorbij; legitiem leeg

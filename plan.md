@@ -3,26 +3,26 @@
 Levend document. Vink af / verplaats naar "Later" zodra iets besproken of gedaan is.
 
 
-## Todo-overzicht (bijgewerkt 2026-11-28, avond) — dit is de actuele lijst; oudere `[ ]`-items hieronder zijn deels achterhaald
+## Todo-overzicht (bijgewerkt 2026-11-28, laat) — dit is de actuele lijst; oudere `[ ]`-items hieronder zijn deels achterhaald
 **Wacht op Michiel**
-- [ ] Mail-test alarm: komt er een mail van testissue #1? (zo niet: 'Include your own updates' aanzetten) — overleg 28
-- [ ] Tijd vóór plaats + beschrijving als tooltip op de kaart? ja/nee — overleg 25
-- [ ] Heet Doornroosje voortaan 'Merleyn' in de UI? — overleg 27
-- [ ] Posthuis: vult friesland.nl/theater.nl genoeg aan, of wil je de komende ~10 dagen completer? — overleg 27
+- [ ] Mail-test alarm: komt er een mail van testissue #1? (zo niet: GitHub -> Settings -> Notifications -> Email -> 'Include your own updates' aan) — overleg 28
+- [ ] Kijk even in de browser (desktop + mobiel) of tijd-vóór-plaats en tooltips er goed uitzien — overleg 25
+- [ ] Posthuis en De Lawei: theater.nl mist de komende ~10 dagen deels; vul je aan via friesland.nl, of wil je een completere route? — overleg 27
 **Ik kan oppakken**
-- [ ] De Lawei / Van Beresteyn / EM2 (mist script, data sinds 5 juli niet ververst) en OntdekPoort (403, bot-bescherming, niet omzeilen)
-- [ ] Groninger Museum scraper herbouwen op `/programma` (overleg 21)
-- [ ] Martiniplaza: artiest uit JSON-LD `performer` voor de titel (zoals bij Posthuis)
+- [ ] OntdekPoort (135 komende events, eenmalig geladen 5 juli, 403-challenge, niet omzeild): aggregator-route zoeken (theater.nl/podiuminfo/uitagenda)
+- [ ] TOTO staat 2x (visitgroningen 'Amerikaanse rockband TOTO komt naar Stadspark Groningen' + Summerstage): titel te kort voor de ontdubbeling (min. 10 tekens)
+- [ ] EM2: feed-datum van 'TOP2000 Band' (30 nov 00:00 vs tekst '30 december') klopt waarschijnlijk niet; EM2 vragen/controleren (overleg 29)
 - [ ] Winterkerstfair Veendam / Winterkerstfair & Dickens Festival (19/20 dec) vermoedelijk dubbel — niet geraden
+- [ ] Hullabaloo 2027: line-up nog niet gepubliceerd; eigen bron zoeken zodra bekend
 - [ ] Controle na de nacht van 29 nov: 'ALARM-MELDING mislukt' in `refresh_log.txt`? issue-aanmaak onder Taakplanner?
 **Wachten op de tijd**
 - [ ] Lycurgus/Sudosa/Friso: tweede seizoenshelft volleybal nog niet gepubliceerd (herscrapen loopt vanzelf mee)
-- [ ] Stadspark Groningen (Summer Stage, Hullaballoo): zomer 2027
 - [ ] De Doelen + Paard: bot-challenge, bewust niet omzeild (Michiel: oplossing later)
 **Ideeën / groter**
 - [ ] Admin-scherm (read-only status) — overleg 11
 - [ ] Landelijke uitbreiding — overleg 6; Exposities-scope — overleg 13
 - [ ] Gedeelde browser-instance voor Playwright (opstarttijd) — laag
+**Afgerond 2026-11-28 (deze sessie)**: Lawei/Van Beresteyn/EM2 (scripts), Groninger Museum, Martini (artiest), jaarplanning grote evenementen, Summerstage, tijd+tooltip op de kaart, Doornroosje/Merleyn per zaal, Stadspark (via Summerstage + jaarplanning), alarm via GitHub-issue.
 
 ## Sessie 2026-08-10/11 — afgerond
 - [x] GitHub-toegang gecheckt
