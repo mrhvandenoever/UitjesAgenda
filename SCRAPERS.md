@@ -20,9 +20,9 @@ Laatst samengesteld: 2026-08-13, bijgewerkt 2026-08-15.
 | ❌ Geblokkeerd | Bekend probleem (404, DNS-fout, site geeft geen data) — zie notitie in `scraping_recipes.json` |
 | ❓ Onbekend | Nog nooit geprobeerd |
 
-## ✅ Geautomatiseerd (74 bronnen)
+## ✅ Geautomatiseerd (75 bronnen)
 
-> **Stand 2026-11-28:** alle 73 scripts draaien. 17 scripts waren eerder in quarantaine gezet (bijna steeds door eenmalige fouten) en zijn teruggezet; 3 daarvan plus Omnisport, Cambuur (en 3 andere ESPN-clubs), Martiniplaza en Paradiso zijn herbouwd/gerepareerd na stille sitewijzigingen (decisions.md 2026-11-28). **Bot-challenge, bewust niet omzeild:** `scrape_dedoelen.py`, `scrape_posthuistheater.py`, `scrape_paard.py` geven 0 events (overleg.md punt 27).
+> **Stand 2026-11-28:** alle 75 scripts draaien (74 + `scrape_dos46.py`). 17 scripts waren eerder in quarantaine gezet (bijna steeds door eenmalige fouten) en zijn teruggezet; USVA, Simplon, Geke Hoogstins, Omnisport, Cambuur (+3 andere ESPN-clubs), Martiniplaza, Paradiso en Posthuis zijn herbouwd/gerepareerd (decisions.md 2026-11-28). **Bot-challenge, bewust niet omzeild:** `scrape_dedoelen.py`, `scrape_paard.py` geven 0 events (Michiel: laten staan, oplossing later); alarmen via `check_alarms.py`.
 
 | Bron | Script |
 |---|---|
@@ -44,7 +44,7 @@ Laatst samengesteld: 2026-08-13, bijgewerkt 2026-08-15.
 | USVA | `scrape_usva.py` (HERBOUWD 2026-11-28: nieuwe agenda met dd/mm/jjjj + categorie + tijd per kaart; 'Actualiteit' en 'Open Call' overgeslagen; ~8 events) |
 | Martiniplaza | `scrape_martiniplaza.py` (via theater.nl, JSON-LD, 60 events) |
 | De Tamboer | `scrape_detamboer.py` |
-| Posthuis | `scrape_posthuistheater.py` |
+| Posthuis | `scrape_posthuistheater.py` (eigen site achter JS-challenge sinds nov 2026 -> terugval op theater.nl-venuepagina met JSON-LD, artiest uit `performer` voor de titel; theater.nl mist de komende ~10 dagen deels, friesland.nl vult aan — zie docstring) |
 | Bostheater | `scrape_bostheater.py` |
 | GC Zuidlaren | `scrape_gczuidlaren.py` |
 | Nieuwe Kolk (denieuwekolk.nl) | `scrape_denieuwekolk.py` (37 events, alleen /theater/ + /bios/, /bieb/-activiteiten bewust overgeslagen) |
@@ -98,7 +98,8 @@ Laatst samengesteld: 2026-08-13, bijgewerkt 2026-08-15.
 | GIJS Marne Groningen (ijshockey) | `scrape_grizzlys.py` (2026-09-02 — stond geparkeerd, seizoen 2026-2027 bleek inmiddels gepubliceerd. gijsgroningen.nl zelf client-rendered, maar via Chrome MCP-netwerkverkeer een PUBLIEKE JSONP-API van derde partij "hockeydata.net" gevonden — 1 Eredivisie-schema-call dekt alle 13 clubs incl. GIJS, Flyers én OG Capitals (zie die 2 hieronder, bewust 3 losse kopieën i.p.v. een gedeelde helper). apiKey staat gewoon in de publieke frontend-JS. 12 events/run) |
 | Jumbo Flyers Heerenveen (ijshockey) | `scrape_flyers.py` (2026-09-02 — zelfde hockeydata.net-bron als scrape_grizzlys.py, zie die docstring. Stond geparkeerd als "schema nog niet gepubliceerd" — unisflyers.nl zelf hoefde niet eens bezocht te worden. 12 events/run) |
 | OG Capitals Leeuwarden (ijshockey) | `scrape_ogcapitals.py` (2026-09-02 — zelfde hockeydata.net-bron als scrape_grizzlys.py, zie die docstring. Stond geparkeerd als "redirect-loop op capitalsleeuwarden.com" — irrelevant geworden, die site hoeft niet meer bezocht te worden. 12 events/run) |
-| LDODK (korfbal, Korfbal League) | `scrape_ldodk.py` (2026-09-02 — stond geparkeerd ("seizoen start pas 6-8 nov 2026"), programma bleek inmiddels gepubliceerd op ldodk.nl (Nuxt.js/Storyblok). Geen aparte API-call — data zit al ingebakken in de server-rendered `__NUXT_DATA__`-payload, een "devalue"-geserialiseerde platte array (elk element is een letterlijke waarde óf een index-verwijzing naar een ander element) — een kleine recursieve resolver (`_resolve_devalue()`) lost dit op, geen Playwright nodig. Slechts ~6 wedstrijden per keer zichtbaar (geen breder venster gevonden), geen probleem gezien de dagelijkse refresh. 3 events/run) |
+| LDODK (korfbal, Korfbal League) | `scrape_ldodk.py` (OMGEBOUWD 2026-11-28: League-stream-API van league.korfbal.nl i.p.v. de Nuxt-payload van ldodk.nl, die maar 1 van 7 thuiswedstrijden toonde; zie `scrape_dos46.py`) |
+| DOS'46 (korfbal, Korfbal League) | `scrape_dos46.py` (2026-11-28 — was geblokkeerd (mijn.korfbal.nl SSO). Het volledige League-programma komt uit één GET naar `api-saas-site-prod-236.dotlab.net/general/api/stream/poule-program?context={tenant,pool_ids,...}`; het poule-nummer staat per seizoen op de programma-pagina (`page-wrapper` `data-layout_context`) en wordt elke run uitgelezen. Datum zonder jaar -> jaar uit de weekdag. 8 thuiswedstrijden; thuishal Sporthal De Eendracht, Nijeveen (Wikipedia, niet door de club bevestigd)) |
 
 Plus `scrape_naarzuidlaren.py` (lokale Zuidlaren-evenementen, geen eigen SRC-badge)
 en `scrape_handmatig.py` (zie ✋ hieronder).
@@ -139,30 +140,9 @@ Leeg sinds 2026-08-17 — Geke Hoogstins (de laatste in deze categorie) is
 opgelost zodra de Exposities-modus doorlopende exposities kon representeren,
 zie de ✅-sectie hierboven.
 
-## ❌ Geblokkeerd (1 bron)
+## ❌ Geblokkeerd (0 bronnen)
 
-| Bron | Probleem |
-|---|---|
-| DOS'46 (korfbal) | mijn.korfbal.nl vereist nu een SSO-login voor de club-programma-pagina (herchecked 2026-09-02 — was eerder "laadt leeg", nu een sterkere blokkade). **Betere kandidaat gevonden** (Michiels tip): `league.korfbal.nl/programma/` heeft géén blokkade, maar is nu leeg — de Korfbal League zelf zegt het seizoen 2026-2027-programma "wordt binnenkort bekend", start 6-8 nov 2026. Herchecken rond die datum. |
-
-### Donar — OPGELOST 2026-08-15
-Drie eerder onderzochte routes liepen allemaal dood (donar.nl zelf: Next.js
-zonder bruikbare API; basketball.nl/Foys: geen club-search-endpoint zonder
-handmatig doorklikken; NBB-database `api.basketballstats.nl`: gaf 0
-wedstrijden + "Onbekende competitie" voor 2026-2027 — BNXT League nog niet
-gevuld in dat systeem; livescore.com-tip van Michiel: netwerkmonitoring ving
-de fixture-call niet).
-
-De doorbraak kwam niet van een club-site maar van **de BNXT League's eigen
-officiële site** (bnxtleague.com) — die draait op een bespoke CMS "Sportpress"
-(bureau Webpont, specifiek voor deze competitie gebouwd) met een publieke
-JSON-API op `bnxt.sportpress.info`. Gevonden door Michiels vraag om te
-checken of BNXT-clubs/CMS-en een plugin met API gebruiken — het antwoord was
-niet een generieke WP/Joomla-plugin, maar wél een herbruikbare officiële
-league-brede API. Zie `scrape_donar.py`'s docstring voor de volledige
-API-mechaniek (seizoen/phase/team-id-discovery, paginering-quirk). Bonus:
-dezelfde API dekt ook **Landstede Hammers** — zie `scrape_landstede.py`.
-Beide: 15 thuiswedstrijden voor seizoen 2026-2027 (okt 2026 - mei 2027).
+DOS'46 (korfbal) is op 2026-11-28 opgelost via de Korfbal League-API, zie `scrape_dos46.py` hierboven.
 
 ## ❓ Landelijke podia — allemaal opgelost 2026-08-15 (geschiedenis)
 
@@ -204,5 +184,4 @@ gewoon Playwright.
 Be-Wonder (~1 event) + de vaste jaarevenementen in `scrape_handmatig.py`
 (Bommen Berend, Zuidlaarder Paardenmarkt, Muzieknacht Zuidlaren).
 
-DOS'46 (korfbal) staat inmiddels in de `## ❌ Geblokkeerd`-sectie hierboven
-(niet meegeteld in de 73 geautomatiseerde bronnen).
+DOS'46 (korfbal) is op 2026-11-28 opgelost (`scrape_dos46.py`, zie hierboven).

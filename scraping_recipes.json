@@ -754,11 +754,11 @@
   "dos46": {
     "display_name": "DOS '46",
     "agenda_url": "https://league.korfbal.nl/programma/",
-    "render_type": "unresolved",
-    "scrape_code": "",
-    "notes": "Herchecked 2026-09-02: STERKERE blokkade dan eerder. mijn.korfbal.nl/clubs/details/NCX09J8/programma geeft nu een sso-login=silent-callback&error=login_required-redirect (expliciete inlogmuur, was eerder 'laadt leeg zonder resultaten'). DOS'46's eigen website (dos46.nl) linkt zelf ook naar exact deze geblokkeerde URL -- geen alternatieve bron gevonden (in tegenstelling tot LDODK, dat een eigen Korfbal League-teampagina buiten mijn.korfbal.nl om heeft). Geen poging gedaan in te loggen -- buiten scope. -- 2026-09-02 (Michiels tip): league.korfbal.nl/programma/ is een BETERE kandidaat dan mijn.korfbal.nl/clubs/details/NCX09J8 -- geen SSO-blokkade (de sso-login=silent-callback-redirect gebeurt hier ook op de achtergrond, maar blokkeert de pagina-inhoud niet), maar nu nog leeg: pagina zegt zelf \"Het programma voor de Korfbal League 2026-2027 wordt binnenkort bekend. Het seizoen start in het weekend van 6, 7 en 8 november.\" WordPress-site (wp/wp-admin/admin-ajax.php POST-call voor de wedstrijdenlijst, nog niet inhoudelijk onderzocht). Herchecken kort voor/na 6-8 nov 2026.",
+    "render_type": "api_json",
+    "scrape_code": "scrape_dos46.py",
+    "notes": "OPGELOST 2026-11-28. Lijst wordt client-side geladen via GET https://api-saas-site-prod-236.dotlab.net/general/api/stream/poule-program?context={\"tenant\":\"league\",\"pool_ids\":[\"<id>\"],\"language\":\"nl\",\"show\":\"ALL\",\"tone\":\"informal\",\"data_channel\":\"poule-program\",\"data_sse\":true,\"data_namespace\":\"public\"}; pool_ids staat op de programma-pagina in <div class=page-wrapper data-layout_context>. Antwoord: data.weeks[].matches[] (date zonder jaartal, match_time, home_team, away_team, status, match_url). Zelfde bron voor LDODK.",
     "sample_event_url": "",
-    "last_verified": "2026-09-02"
+    "last_verified": "2026-11-28"
   },
   "landstede": {
     "display_name": "Landstede Hammers",

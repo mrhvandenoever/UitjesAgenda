@@ -49,7 +49,16 @@ def fetch_rendered_html() -> str:
             '(KHTML, like Gecko) Chrome/120.0 Safari/537.36'
         ))
         page.goto(URL, timeout=30000, wait_until='networkidle')
-        page.wait_for_timeout(2000)
+        # Wachten tot de programma-items er echt staan i.p.v. een vaste pauze
+        # (2026-11-28, overleg punt 27): in een volledige run draaien 3 Playwright-
+        # scrapers + ~20 andere scripts tegelijk, waardoor de pagina soms trager
+        # rendert dan 2 s -> 'content()' zonder items -> 0 events (181 om 11:29,
+        # 0 om 11:38, daarna weer 181 bij losse runs).
+        try:
+            page.wait_for_selector('a.c-program__item', timeout=25000)
+        except Exception:
+            pass   # geen items binnen 25 s: laat de parser '0' melden (alarm vangt dat op)
+        page.wait_for_timeout(500)
         html = page.content()
         browser.close()
         return html

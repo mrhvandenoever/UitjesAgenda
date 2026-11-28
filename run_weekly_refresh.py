@@ -256,6 +256,15 @@ def main():
         print(f"\n=== gen_uitjes.py ===")
         subprocess.run([PYTHON, 'gen_uitjes.py'], cwd=SCRIPT_DIR, env=env)
 
+    # Alarm voor stilletjes falende bronnen (check_alarms.py, overleg.md punt 27/28).
+    # Bewust NA de samenvatting en in try/except: een fout in de alarmcontrole
+    # mag de nachtelijke run nooit laten mislukken.
+    try:
+        import check_alarms
+        check_alarms.main(quiet=True)
+    except Exception as e:
+        print(f"\n(alarmcontrole mislukt, run gaat door: {e})")
+
 
 if __name__ == '__main__':
     # --dry-run wijzigt niets op schijf (geen rename/DB-writes), dus geen

@@ -969,6 +969,14 @@ en `git commit` (via `$LASTEXITCODE`, met `ErrorActionPreference='Continue'`
 rond de calls, zelfde patroon als bij `git push`): bij een mislukte commit
 (bv. een stale `.git/HEAD.lock`) logt het 'FOUT tijdens git add/commit' en
 stopt met exitcode 1, i.p.v. daarna toch 'Gepusht' te melden.
+**Alarm voor stille fouten** (`check_alarms.py`, sinds 2026-11-28): aan het eind van elke run
+(na export + generatie, in try/except zodat een fout hier de run nooit breekt) leest het uit
+`scrape_log` welke bronnen (1) 0 events vonden terwijl een eerdere run in de afgelopen 90 dagen er
+wel vond, (2) als `fix_*.py` in quarantaine staan, of (3) > 3 dagen niets hebben gelogd. Bekende/
+legitieme gevallen staan in `alarm_ignore.txt` (`bron | reden`), zodat een alarm altijd nieuw is.
+Uitvoer: `ALARM:`-regels in de run-uitvoer (-> `refresh_log.txt`) en een bestand `alarm.txt`
+(gitignored; verdwijnt als er geen alarmen zijn). Hoe het alarm Michiel bereikt is nog open
+(overleg.md punt 28); `deliver()` in `check_alarms.py` is het enige aanpassingspunt.
 Zie de docstring van `run_weekly_refresh.py` voor het volledige
 gedrag, en `python run_weekly_refresh.py --dry-run` om te zien welke scripts
 zouden draaien zonder iets uit te voeren.

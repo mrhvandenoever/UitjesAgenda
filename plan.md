@@ -593,4 +593,8 @@ hier alleen de samenvatting van wat er gebeurd is.
 - [ ] Idee: alarm als een bron die gisteren >0 events gaf nu 0 geeft (stille HTML-wijzigingen).
 - [ ] **Overleg punt 25**: tijd/beschrijving tonen in de event-kaart (kerstmarkten hebben ze, de layout toont ze niet).
 - [ ] Winterkerstfair Veendam / Winterkerstfair & Dickens Festival (19/20 dec) staan 2x — vermoedelijk dezelfde markt, niet geraden.
+- [x] Posthuis Theater: terugval op theater.nl (105 komende events). De Doelen + Paard blijven staan (Michiel).
+- [x] `check_alarms.py` gebouwd + aangehaakt. [ ] **Overleg punt 28**: kanaal kiezen (voorstel: GitHub-issue via `gh`).
+- [x] Doornroosje (wacht op selector), DOS'46 (`scrape_dos46.py`) en LDODK (League-API, 1 -> 7) opgelost. [ ] DOS'46-thuishal bevestigen (overleg 22).
+- [ ] **Overleg punt 25**: concreet voorstel (tijd vóór plaats; subtitle als tooltip) — wacht op 'ja'.
 
