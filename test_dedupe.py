@@ -1,0 +1,100 @@
+"""
+test_dedupe.py — regressietests voor events_db.find_cross_source_duplicates()
+
+Gebruik:  python test_dedupe.py          (geeft exitcode 1 bij een mislukte test)
+
+De gevallen komen uit echte data van 2026-11-28: elk 'moet weg'-geval is een echt
+duplicaat dat we wilden vangen, elk 'moet blijven'-geval een valse match die we bij het
+bouwen (Michiel: 'goed de dubbelcheck inbouwen') tegenkwamen. Draai dit na elke wijziging
+aan de ontdubbelregels of de bron-prioriteit (SOURCE_TIER_OVERRIDE, AGGREGATOR_ORDER).
+"""
+
+import sys
+
+from events_db import find_cross_source_duplicates
+
+_next_id = [0]
+
+
+def row(source, title, date='2027-01-01', time=None, venue=None, city=None, location=None):
+    _next_id[0] += 1
+    return {'id': _next_id[0], 'source': source, 'title': title, 'date': date,
+            'time': time, 'venue': venue, 'city': city, 'location': location}
+
+
+def removed(*rows):
+    gone = find_cross_source_duplicates(list(rows))
+    return {r['title'] for r in rows if r['id'] in gone}
+
+
+FAILED = []
+
+
+def check(name, got, expected):
+    ok = got == set(expected)
+    print(f"{'OK  ' if ok else 'FAIL'} {name}" + ('' if ok else f"\n       verwacht weg: {set(expected)}\n       kreeg weg:    {got}"))
+    if not ok:
+        FAILED.append(name)
+
+
+# ---- moet WEG --------------------------------------------------------------------------
+agg = row('visitgroningen', 'Amerikaanse rockband TOTO komt naar Stadspark Groningen', city='Groningen')
+direct = row('summerstage', 'TOTO', time='18:00', venue='Stadspark Groningen (Summerstage)', city='Groningen')
+check('TOTO: korte naam + gedeeld venuewoord (Stadspark)', removed(agg, direct), {agg['title']})
+
+agg = row('friesland.nl', 'KAMELEON - Sadettin K.', time='20:15', city='Heerenveen')
+direct = row('posthuistheater', 'Kameleon', time='20:15', venue='Posthuis Theater, Heerenveen', city='Heerenveen')
+check('Korte naam + zelfde starttijd (Kameleon)', removed(agg, direct), {agg['title']})
+
+agg = row('visitgroningen', 'Robbie Williams komt naar Stadspark Groningen', city='Groningen')
+direct = row('summerstage', 'Robbie Williams', time='18:00', venue='Stadspark Groningen (Summerstage)', city='Groningen')
+check('Lange kern (>= 10 tekens) als heel woord', removed(agg, direct), {agg['title']})
+
+v1 = row('visitgroningen', 'Heideroosjes + support', city='Groningen')
+v2 = row('visitgroningen', 'Heideroosjes (NL) + Tim Vantol (NL)', city='Groningen')
+d = row('vera', 'Heideroosjes', city='Groningen')
+check('Twee aggregator-rijen van dezelfde directe bron (zelfde kern)', removed(v1, v2, d), {v1['title'], v2['title']})
+
+hv = row('visitgroningen', 'Matthäus Passion', time='20:00')
+fr = row('friesland.nl', 'Matthäus Passion', time='20:00')
+check('Twee aggregators, exact gelijke titel: de lagere bron (friesland.nl) valt weg', removed(hv, fr), {fr['title']})
+
+jp = row('groningen_jaarplanning', 'Hullabaloo Festival', city='Groningen')
+hv = row('visitgroningen', 'Hullabaloo Festival 2027', city='Groningen')
+check('Planning verliest van aggregator', removed(jp, hv), {jp['title']})
+
+# ---- moet BLIJVEN -----------------------------------------------------------------------
+a = row('drenthe.nl', 'Kerstmarkt | Wezup', city='Wezup')
+d = row('rtvnoord_kerstmarkten', 'Kerstmarkt', city='Siddeburen', time='16:00')
+check('Zelfde woord, andere plaats -> geen duplicaat', removed(a, d), set())
+
+a = row('friesland.nl', 'De grote Sinterklaasshow', city='Sneek')
+d = row('ontdekpoort', 'Sinterklaas', city='Sneek', time='16:00')
+check("'sinterklaas' zit niet als heel woord in 'sinterklaasshow'", removed(a, d), set())
+
+a = row('visitgroningen', 'Rock the Block', city='Groningen', venue='Oosterpoort')
+d = row('vera', 'Rock', city='Groningen', venue='Vera')
+check('Korte naam zonder extra bewijs', removed(a, d), set())
+
+a = row('drenthe.nl', 'Nationaal Theaterweekend 2027 - Blind date Toneel')
+b = row('visitgroningen', 'Nationaal Theaterweekend 2027')
+check('Twee aggregators: titel bevat de andere -> NIET ontdubbelen', removed(a, b), set())
+
+a = row('friesland.nl', 'Kerstconcert', city='Leeuwarden')
+d1 = row('lawei', 'Kerstconcert', city='Leeuwarden')
+d2 = row('posthuistheater', 'Kerstconcert Noord', city='Leeuwarden')
+check('Dubbelzinnig (matcht twee verschillende winnaars) -> niets verwijderen', removed(a, d1, d2), set())
+
+d1 = row('vera', 'Zelfde Naam Hier', city='Groningen')
+d2 = row('simplon', 'Zelfde Naam Hier', city='Groningen')
+check('Direct tegen direct wordt nooit aangeraakt', removed(d1, d2), set())
+
+d1 = row('vera', 'Library Card', date='2026-12-04')
+a = row('visitgroningen', 'Library Card (NL) + support', date='2026-12-05')
+check('Andere datum -> geen duplicaat', removed(d1, a), set())
+
+print()
+if FAILED:
+    print(f'{len(FAILED)} test(s) mislukt: {FAILED}')
+    sys.exit(1)
+print('Alle ontdubbel-tests geslaagd.')

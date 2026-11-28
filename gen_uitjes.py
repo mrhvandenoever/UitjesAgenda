@@ -107,7 +107,7 @@ SRC = {
     'denoorderbron.nl':    ('Noorderbron',     '🌲', '#00796b'),
     'detamboer':           ('De Tamboer',      '🥁', '#795548'),
     'posthuistheater':     ('Posthuis',        '🎭', '#4a148c'),
-    'ontdekpoort':         ('OntdekPoort',     '🌉', '#1565c0'),
+    'ontdekpoort':         ('Poort Sneek (OntdekPoort)', '🌉', '#1565c0'),
     'bostheater':          ('Bostheater',      '🌲', '#2e7d32'),
     'neushoorn':           ('Neushoorn',       '🦏', '#1a237e'),
     'groningermuseum':     ('Groninger Museum','🖼️', '#b71c1c'),

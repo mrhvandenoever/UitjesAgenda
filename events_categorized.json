@@ -1387,7 +1387,21 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/bram-and-bass/"
+    "url": "https://www.doornroosje.nl/event/bram-and-bass/"
+  },
+  {
+    "title": "BruceTime",
+    "date": "2026-11-28",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/2917/brucetime/",
+    "cats": [
+      "pop"
+    ]
   },
   {
     "title": "BruceTime een Ode Aan Bruce Springsteen in Muziek en Verhalen",
@@ -1436,7 +1450,7 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45874945-stichting-millenniumconcert-met-dvoraks-stabat-mater"
+    "url": "https://www.concertgebouw.nl/concerten/45551823-chopins-pianoconcert-nr.-2-met-ivo-pogorelich-mozarts-symfonie-nr.-40"
   },
   {
     "title": "Christmas Party | De Winkel Koekange",
@@ -1462,7 +1476,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/classified-6/"
+    "url": "https://www.doornroosje.nl/event/classified-6/"
   },
   {
     "title": "Claudia de Breij",
@@ -1531,6 +1545,15 @@
     "city": "Echten",
     "province": "Drenthe",
     "url": "https://www.drenthe.nl/evenementen-activiteiten/1541391012/concert-jasper-schalks"
+  },
+  {
+    "title": "Concert New Wave Generation -  The Best of Depeche Mode, Blondie, Talking Heads, Joy Division",
+    "date": "2026-11-28",
+    "source": "friesland.nl",
+    "genre": "Muziek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/614208872/new-wave-generation-the-best-of-depeche-mode-blondie-talking-heads-joy-division"
   },
   {
     "title": "Concert The Ultimate 90's",
@@ -2018,26 +2041,6 @@
     "url": "https://www.vera-groningen.nl/?post_type=events&p=150999&lang=nl"
   },
   {
-    "title": "Kaat Van Stralen (BEL) + Camilo Donoso (BEL)",
-    "date": "2026-11-28",
-    "source": "visitgroningen",
-    "genre": "Muziek",
-    "city": "Groningen",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/3012817525/kaat-van-stralen-bel-support",
-    "category": "Concert"
-  },
-  {
-    "title": "Kaat Van Stralen (BEL) + support",
-    "date": "2026-11-28",
-    "source": "visitgroningen",
-    "genre": "Muziek",
-    "city": "Groningen",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/3012817525/kaat-van-stralen-bel-support",
-    "category": "Concert"
-  },
-  {
     "title": "Kerstmarkt Berghuizen",
     "date": "2026-11-28",
     "source": "drenthe.nl",
@@ -2045,6 +2048,20 @@
     "city": "Ruinerwold",
     "province": "Drenthe",
     "url": "https://www.drenthe.nl/evenementen-activiteiten/924043389/kerstmarkt-berghuizen"
+  },
+  {
+    "title": "Kiki Schippers",
+    "date": "2026-11-28",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:15",
+    "venue": "Noorderkerk - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/2919/kiki-schippers/",
+    "cats": [
+      "cabaret"
+    ]
   },
   {
     "title": "Kiki Schippers Praktische Bezwaren",
@@ -2082,7 +2099,7 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45868615-kleutersinfonietta-stuiterstokken-4-en-5-jaar"
+    "url": "https://www.concertgebouw.nl/concerten/45868614-kleutersinfonietta-stuiterstokken-4-en-5-jaar"
   },
   {
     "title": "LEGENDARY MEN OF ROCK | Dilana Smith",
@@ -2196,7 +2213,7 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45551823-chopins-pianoconcert-nr.-2-met-ivo-pogorelich-mozarts-symfonie-nr.-40"
+    "url": "https://www.concertgebouw.nl/concerten/45920912-misha-fomin-speelt-beethoven-schubert-en-brahms"
   },
   {
     "title": "Modeltreinbeurs Joure",
@@ -2267,6 +2284,19 @@
     "category": "klassiek",
     "cats": [
       "klassiek"
+    ]
+  },
+  {
+    "title": "New Wave Generation",
+    "date": "2026-11-28",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/2921/new-wave-generation/",
+    "cats": [
+      "pop"
     ]
   },
   {
@@ -2698,7 +2728,7 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45868614-kleutersinfonietta-stuiterstokken-4-en-5-jaar"
+    "url": "https://www.concertgebouw.nl/concerten/45874945-stichting-millenniumconcert-met-dvoraks-stabat-mater"
   },
   {
     "title": "Storyworld",
@@ -2893,6 +2923,15 @@
     "city": "Bolsward",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1574807548/trouwbeurs-friesland-broerekerk-bolsward"
+  },
+  {
+    "title": "Voorstelling Kiki Schippers - Praktische Bezwaren",
+    "date": "2026-11-28",
+    "source": "friesland.nl",
+    "genre": "Theater",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1248308370/kiki-schippers-praktische-bezwaren"
   },
   {
     "title": "Vroeg Pieken",
@@ -3091,6 +3130,15 @@
     "city": "Mildam",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3696787082/wintermarkt-annex-culturele-proeverij"
+  },
+  {
+    "title": "Wintersinterkerstmarkt",
+    "date": "2026-11-28",
+    "source": "drenthe.nl",
+    "genre": "overig",
+    "city": "Roden",
+    "province": "Drenthe",
+    "url": "https://www.drenthe.nl/evenementen-activiteiten/1350796697/wintersinterkerstmarkt-1"
   },
   {
     "title": "Winterstad Groningen",
@@ -3455,7 +3503,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/davina-michelle-3/"
+    "url": "https://www.doornroosje.nl/event/davina-michelle-3/"
   },
   {
     "title": "De Bus Whisky Theatershow  Dennis Hurkmans",
@@ -3729,15 +3777,6 @@
     ]
   },
   {
-    "title": "Het Sinterklaas Hotel - Met leuke activiteiten",
-    "date": "2026-11-29",
-    "source": "friesland.nl",
-    "genre": "overig",
-    "city": "Heerenveen",
-    "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1409271590/het-sinterklaas-hotel-met-leuke-activiteiten"
-  },
-  {
     "title": "Inventive Art",
     "date": "2026-11-29",
     "source": "kunstpuntgroningen",
@@ -3930,7 +3969,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/mental-cruelty/"
+    "url": "https://www.doornroosje.nl/event/mental-cruelty/"
   },
   {
     "title": "Molendag in Súdwest-Fryslân",
@@ -4074,15 +4113,17 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1878334374/sint-fundag"
   },
   {
-    "title": "Sinterklaas Inpakstress",
+    "title": "Sinterklaas",
     "date": "2026-11-29",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "16:00",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/2923/sinterklaas/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "kinderen"
     ]
   },
   {
@@ -4189,16 +4230,15 @@
     "url": "https://www.grandtheatregroningen.nl/nl/programma/archief/the-grand-pillow-society-november-2026"
   },
   {
-    "title": "The Kilkennys Tunes from The Temple Bar",
+    "title": "The Kilkennys",
     "date": "2026-11-29",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/2927/the-kilkennys/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "15:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/2927/the-kilkennys/"
   },
   {
     "title": "The Scene + support: Jan Douwe Kroeske",
@@ -4424,7 +4464,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/davina-michelle-4/"
+    "url": "https://www.doornroosje.nl/event/davina-michelle-4/"
   },
   {
     "title": "De machtscode",
@@ -4836,7 +4876,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/matt-nash/"
+    "url": "https://www.doornroosje.nl/event/matt-nash/"
   },
   {
     "title": "Matthew and the Atlas Temple 10th Anniversary Tour",
@@ -4979,6 +5019,17 @@
     "url": "https://www.usva.nl/schoentje-zetten-sinterklaas-at-usva/"
   },
   {
+    "title": "Silent Rebellion",
+    "date": "2026-12-01",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Theaterstudio - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/10530/silent-rebellion/"
+  },
+  {
     "title": "Storyworld",
     "date": "2026-12-01",
     "source": "forum.nl",
@@ -5001,7 +5052,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/the-blend-3/"
+    "url": "https://www.doornroosje.nl/event/the-blend-3/"
   },
   {
     "title": "The Chameleons",
@@ -5111,7 +5162,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/akchamel/"
+    "url": "https://www.doornroosje.nl/event/akchamel/"
   },
   {
     "title": "Beabadoobee",
@@ -5269,7 +5320,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/first-aid-kit/"
+    "url": "https://www.doornroosje.nl/event/first-aid-kit/"
   },
   {
     "title": "Ghostface Killah",
@@ -5718,16 +5769,15 @@
     "url": "https://denieuwekolk.nl/bios/agenda/the-hunger-games-sunrise-on-the-reaping"
   },
   {
-    "title": "The Illusionists met Hans Klok The Masters of Magic (try-out)",
+    "title": "The Illusionists met Hans Klok",
     "date": "2026-12-02",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/2929/the-illusionists-met-hans-klok/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/2929/the-illusionists-met-hans-klok/"
   },
   {
     "title": "Tis hier geen hotel 3 (reprise) - Hanneke Drenth en Dianne Liesker",
@@ -5831,7 +5881,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/beestfeest-36/"
+    "url": "https://www.doornroosje.nl/event/beestfeest-36/"
   },
   {
     "title": "Ben van Gelder",
@@ -6024,7 +6074,7 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/41414670-silje-nergaard"
+    "url": "https://www.concertgebouw.nl/concerten/45889152-ivan-fischer-leidt-stravinskys-vuurvogel-bij-het-concertgebouworkest"
   },
   {
     "title": "Jack AND THE Weatherman",
@@ -6081,7 +6131,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/kids-with-buns-4/"
+    "url": "https://www.doornroosje.nl/event/kids-with-buns-4/"
   },
   {
     "title": "Loïs Lane",
@@ -6450,16 +6500,15 @@
     "url": "https://forum.nl/nl/agenda/talks-events/poezieavond-lewenborg?date=03-12-2026"
   },
   {
-    "title": "The Illusionists met Hans Klok The Masters of Magic (try-out)",
+    "title": "The Illusionists met Hans Klok",
     "date": "2026-12-03",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/2929/the-illusionists-met-hans-klok/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/2929/the-illusionists-met-hans-klok/"
   },
   {
     "title": "Tis Hier Geen Hotel 3",
@@ -6874,15 +6923,17 @@
     "url": "https://www.vera-groningen.nl/?post_type=events&p=155360&lang=nl"
   },
   {
-    "title": "Focus Hocus Pocus",
+    "title": "Focus",
     "date": "2026-12-04",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/2934/focus/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "pop"
     ]
   },
   {
@@ -7128,26 +7179,6 @@
     "url": "https://www.vera-groningen.nl/?post_type=events&p=153341&lang=nl"
   },
   {
-    "title": "Library Card (NL) + Axender (GRN)",
-    "date": "2026-12-04",
-    "source": "visitgroningen",
-    "genre": "Muziek",
-    "city": "Groningen",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/2407170264/library-card-nl-support",
-    "category": "Concert"
-  },
-  {
-    "title": "Library Card (NL) + support",
-    "date": "2026-12-04",
-    "source": "visitgroningen",
-    "genre": "Muziek",
-    "city": "Groningen",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/2407170264/library-card-nl-support",
-    "category": "Concert"
-  },
-  {
     "title": "Life in the Fast Lane - The Dutch Eagles",
     "date": "2026-12-04",
     "source": "atlastheater",
@@ -7178,7 +7209,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/lezard/"
+    "url": "https://www.doornroosje.nl/event/lezard/"
   },
   {
     "title": "Maak Je Eigen Surprise",
@@ -7315,15 +7346,17 @@
     "url": "https://www.atlastheater.nl/voorstellingen/no-kidding-julika-marijn-04-dec/"
   },
   {
-    "title": "Noord Nederlands Orkest & Noordpool Orkest Radiohead, A Jazz Symphony",
+    "title": "Noord Nederlands Orkest & Noordpool Orkest",
     "date": "2026-12-04",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/2932/noord-nederlands-orkest-noordpool-orkest/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "pop"
     ]
   },
   {
@@ -8106,16 +8139,15 @@
     "url": "https://www.tivolivredenburg.nl/agenda/96018922/podcast-klassieke-klets-05-12-2026"
   },
   {
-    "title": "Remy van Kesteren THREADS",
+    "title": "Remy van Kesteren",
     "date": "2026-12-05",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/2936/remy-van-kesteren/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "20:15",
+    "venue": "Noorderkerk - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/2936/remy-van-kesteren/"
   },
   {
     "title": "Rianne",
@@ -8321,7 +8353,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/zeitgeist-2026/"
+    "url": "https://www.doornroosje.nl/event/zeitgeist-2026/"
   },
   {
     "title": "Zeitgeist 2026 - My New Band Believe + Dove Ellis + M(h)aol + more",
@@ -8463,15 +8495,17 @@
     "url": "https://www.tivolivredenburg.nl/agenda/18673035/eluveitie-06-12-2026"
   },
   {
-    "title": "Embrace Nederland TIEN",
+    "title": "Embrace Nederland",
     "date": "2026-12-06",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "14:30",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/2940/embrace-nederland/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "toneel"
     ]
   },
   {
@@ -8799,16 +8833,15 @@
     "url": "https://www.grandtheatregroningen.nl/nl/programma/archief/outside-the-block-dans-intensive-hybridkin"
   },
   {
-    "title": "Pianoduo Symbiosis Noorderkerkconcert: Quatre-mains",
+    "title": "Pianoduo Symbiosis",
     "date": "2026-12-06",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/2938/pianoduo-symbiosis/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "11:30",
+    "venue": "Noorderkerk - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/2938/pianoduo-symbiosis/"
   },
   {
     "title": "Pier21",
@@ -8954,15 +8987,17 @@
     "category": "Muziektheater"
   },
   {
-    "title": "Treasure + DJ Maria de Lima Bruno Mars Tribute – Bekend van The Tribute – Battle of the Bands",
+    "title": "Treasure + DJ Maria de Lima",
     "date": "2026-12-06",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "15:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/2942/treasure-dj-rene-cd/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "pop"
     ]
   },
   {
@@ -9351,15 +9386,17 @@
     "url": "https://denieuwekolk.nl/bios/agenda/all-of-a-sudden"
   },
   {
-    "title": "Alle Geschiedenis Ooit De Grote Namen Geschiedenis-show",
+    "title": "Alle Geschiedenis Ooit",
     "date": "2026-12-08",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/2944/alle-geschiedenis-ooit/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "theater"
     ]
   },
   {
@@ -9399,7 +9436,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/belle-sebastian/"
+    "url": "https://www.doornroosje.nl/event/belle-sebastian/"
   },
   {
     "title": "Benny Sings + Helena Casella",
@@ -9574,6 +9611,17 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3448485109/kijk-achter-de-schermen-bij-eendenkooi-buismanskoai-bij-piaam-2"
   },
   {
+    "title": "La Petite Dernière",
+    "date": "2026-12-08",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Theaterstudio - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/10811/la-petite-derniere/"
+  },
+  {
     "title": "L’Inconnue",
     "date": "2026-12-08",
     "source": "koornbeurs",
@@ -9719,7 +9767,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/the-skints-3/"
+    "url": "https://www.doornroosje.nl/event/the-skints-3/"
   },
   {
     "title": "The Tubs",
@@ -9727,7 +9775,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/the-tubs/"
+    "url": "https://www.doornroosje.nl/event/the-tubs/"
   },
   {
     "title": "Theater Oostpool The Drama",
@@ -9794,7 +9842,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/alex-henry-foster/"
+    "url": "https://www.doornroosje.nl/event/alex-henry-foster/"
   },
   {
     "title": "Charl zingt Shaffy - Een ode aan Ramses Shaffy",
@@ -10109,6 +10157,16 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/2028245928/merijn-scholten-lemming"
   },
   {
+    "title": "Milo Berlijn presenteert: De Zorg Theatershow",
+    "date": "2026-12-09",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/8633/milo-berlijn-presenteert-de-zorg-theatershow/"
+  },
+  {
     "title": "NAFT",
     "date": "2026-12-09",
     "source": "tivolivredenburg",
@@ -10200,7 +10258,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/rianne/"
+    "url": "https://www.doornroosje.nl/event/rianne/"
   },
   {
     "title": "SONS",
@@ -10386,26 +10444,6 @@
     "url": "https://www.vera-groningen.nl/?post_type=events&p=153882&lang=nl"
   },
   {
-    "title": "Boogiefest 2026: PowerSolo (DK) + Les Robots (NL) + Bacon Fat Louis (NL)",
-    "date": "2026-12-10",
-    "source": "visitgroningen",
-    "genre": "Muziek",
-    "city": "Groningen",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/319211519/boogiefest-2026-powersolo-dk-les-robots-nl-bacon-fat-louis-nl",
-    "category": "Concert"
-  },
-  {
-    "title": "Boogiefest 2026: PowerSolo (DK) + Les Robots (NL) + Bacon Fat Louis (NL) + The Phantom Four (NL)",
-    "date": "2026-12-10",
-    "source": "visitgroningen",
-    "genre": "Muziek",
-    "city": "Groningen",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/319211519/boogiefest-2026-powersolo-dk-les-robots-nl-bacon-fat-louis-nl",
-    "category": "Concert"
-  },
-  {
     "title": "Charl zingt Shaffy - Een ode aan Ramses Shaffy",
     "date": "2026-12-10",
     "source": "drenthe.nl",
@@ -10560,7 +10598,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/gotu-jim-4/"
+    "url": "https://www.doornroosje.nl/event/gotu-jim-4/"
   },
   {
     "title": "Het Zwanenmeer",
@@ -10747,7 +10785,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/kovacs-4/"
+    "url": "https://www.doornroosje.nl/event/kovacs-4/"
   },
   {
     "title": "L.A. Sagne x FEMME FUGAZI",
@@ -10755,7 +10793,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/l-a-sagne-x-femme-fugazi/"
+    "url": "https://www.doornroosje.nl/event/l-a-sagne-x-femme-fugazi/"
   },
   {
     "title": "Letz Zep / Aerochicks",
@@ -10876,15 +10914,17 @@
     "url": "https://neushoorn.nl/programma"
   },
   {
-    "title": "Pier21 Wat Spilet",
+    "title": "Pier21",
     "date": "2026-12-10",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/2946/pier21/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "toneel"
     ]
   },
   {
@@ -10964,7 +11004,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/state-power/"
+    "url": "https://www.doornroosje.nl/event/state-power/"
   },
   {
     "title": "State Power - + support",
@@ -11067,7 +11107,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/frytz-2/"
+    "url": "https://www.doornroosje.nl/event/frytz-2/"
   },
   {
     "title": "10 jaar Kerst met Stippenlift",
@@ -11087,7 +11127,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/abel-ghekiere/"
+    "url": "https://www.doornroosje.nl/event/abel-ghekiere/"
   },
   {
     "title": "Al het blauw van de hemel",
@@ -11503,7 +11543,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/j-bernardt-4/"
+    "url": "https://www.doornroosje.nl/event/j-bernardt-4/"
   },
   {
     "title": "Jack and the Weatherman",
@@ -11519,7 +11559,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/jack-and-the-weatherman-2/"
+    "url": "https://www.doornroosje.nl/event/jack-and-the-weatherman-2/"
   },
   {
     "title": "Jasper Hoibys 3elements",
@@ -11966,16 +12006,15 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/414177095/overdekte-kerstmarkt-de-balloohoeve"
   },
   {
-    "title": "Ozzy Lives On! Een Ode Door Bloody Sabbath & Ultimate Ozzy",
+    "title": "Ozzy Lives On!",
     "date": "2026-12-11",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/2999/ozzy-lives-on/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/2999/ozzy-lives-on/"
   },
   {
     "title": "Paceshifters play Nirvana",
@@ -12296,15 +12335,17 @@
     "url": "https://www.melkweg.nl/nl/agenda/vroegzat-11-12-2026/"
   },
   {
-    "title": "Vrouwejaars 2026 De blik op 2026 door de ogen van vrouwen!",
+    "title": "Vrouwejaars 2026",
     "date": "2026-12-11",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/2997/vrouwejaars-2026/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "cabaret"
     ]
   },
   {
@@ -12607,15 +12648,17 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/3491571816/boscross-trailrun-marathon-10-tot-42-km"
   },
   {
-    "title": "Charkiv City Ballet Het Zwanenmeer",
+    "title": "Charkiv City Ballet",
     "date": "2026-12-12",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3001/charkiv-city-ballet/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "dans"
     ]
   },
   {
@@ -12851,7 +12894,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/gallowstreet-4/"
+    "url": "https://www.doornroosje.nl/event/gallowstreet-4/"
   },
   {
     "title": "Gewoon Aans",
@@ -12981,7 +13024,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/iconic-3/"
+    "url": "https://www.doornroosje.nl/event/iconic-3/"
   },
   {
     "title": "Jack and the Weatherman",
@@ -13011,26 +13054,6 @@
     "genre": "overig",
     "venue": "Vera, Groningen",
     "url": "https://www.vera-groningen.nl/?post_type=events&p=153202&lang=nl"
-  },
-  {
-    "title": "John Coffey (NL) + Bot Mes (NL)",
-    "date": "2026-12-12",
-    "source": "visitgroningen",
-    "genre": "Muziek",
-    "city": "Groningen",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/766616413/john-coffey-nl-support",
-    "category": "Concert"
-  },
-  {
-    "title": "John Coffey (NL) + support",
-    "date": "2026-12-12",
-    "source": "visitgroningen",
-    "genre": "Muziek",
-    "city": "Groningen",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/766616413/john-coffey-nl-support",
-    "category": "Concert"
   },
   {
     "title": "Jumbo Flyers Heerenveen - Tilburg Trappers",
@@ -14009,15 +14032,17 @@
     "genre": "overig"
   },
   {
-    "title": "The Scene + VOS Reunietour 2026 met Syb van der Ploeg",
+    "title": "The Scene + VOS",
     "date": "2026-12-12",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3003/the-scene-vos/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "pop"
     ]
   },
   {
@@ -14317,7 +14342,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/freq/"
+    "url": "https://www.doornroosje.nl/event/freq/"
   },
   {
     "title": "reuzenkerstmarkt Ellert en Brammert",
@@ -14863,16 +14888,15 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/3258481351/jason-staal"
   },
   {
-    "title": "Julian Sas Miles & Memories Tour",
+    "title": "Julian Sas",
     "date": "2026-12-13",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/8502/julian-sas/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "15:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/8502/julian-sas/"
   },
   {
     "title": "Kerst in De Perenhoeve 12 en 13 december",
@@ -15381,7 +15405,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/rikas/"
+    "url": "https://www.doornroosje.nl/event/rikas/"
   },
   {
     "title": "Rita  Antonopoulou & Revans",
@@ -15766,6 +15790,20 @@
     "url": "https://www.concertgebouw.nl/concerten/43931228-jan-van-duikeren-marcel-veenendaal"
   },
   {
+    "title": "KMT",
+    "date": "2026-12-14",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "17:00",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/10806/kmt/",
+    "cats": [
+      "musical"
+    ]
+  },
+  {
     "title": "Kerst met Holland Baroque & Les Itinérantes",
     "date": "2026-12-14",
     "source": "tivolivredenburg",
@@ -15995,7 +16033,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/haevn-9/"
+    "url": "https://www.doornroosje.nl/event/haevn-9/"
   },
   {
     "title": "Ibeyi + Parsa Sabet",
@@ -16146,6 +16184,17 @@
     "url": "https://www.melkweg.nl/nl/agenda/techno-tuesday-esther-dune-15-12-2026/"
   },
   {
+    "title": "The President's Cake",
+    "date": "2026-12-15",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Theaterstudio - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/10813/the-presidents-cake/"
+  },
+  {
     "title": "The Space Choir - Benefietconcert - een muzikale reis door de Doelen met gastoptredens",
     "date": "2026-12-15",
     "source": "dedoelen",
@@ -16270,15 +16319,17 @@
     "url": "https://shop.tickets.cm.com/?productid=6a39f957-d7e6-e8bd-c169-321868ee9391"
   },
   {
-    "title": "Dr. Janneke Wittekoek De Vrouwenhart Show",
+    "title": "Dr. Janneke Wittekoek",
     "date": "2026-12-16",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3005/dr-janneke-wittekoek/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "theater"
     ]
   },
   {
@@ -16459,7 +16510,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/michael-prins-4/"
+    "url": "https://www.doornroosje.nl/event/michael-prins-4/"
   },
   {
     "title": "Miles (2026)",
@@ -16811,16 +16862,15 @@
     "url": "https://www.theatergeertteis.nl/voorstellingen/guido-weijers"
   },
   {
-    "title": "Hanneke Drenth & Dianne Liesker Tis hier geen hotel 3",
+    "title": "Hanneke Drenth & Dianne Liesker",
     "date": "2026-12-17",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3007/hanneke-drenth-dianne-liesker/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3007/hanneke-drenth-dianne-liesker/"
   },
   {
     "title": "Huub Stapel - Mannen komen van Mars, Vrouwen van Venus",
@@ -16837,7 +16887,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/isabel-usher-2/"
+    "url": "https://www.doornroosje.nl/event/isabel-usher-2/"
   },
   {
     "title": "K-Otic",
@@ -16924,7 +16974,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/library-card/"
+    "url": "https://www.doornroosje.nl/event/library-card/"
   },
   {
     "title": "Lycurgus - Orion Stars HS 1",
@@ -17186,7 +17236,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/trockener-kecks/"
+    "url": "https://www.doornroosje.nl/event/trockener-kecks/"
   },
   {
     "title": "ULTRAJAZZ x TivoliVredenburg",
@@ -17483,7 +17533,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/fiber-21/"
+    "url": "https://www.doornroosje.nl/event/fiber-21/"
   },
   {
     "title": "Fiesta Macumba",
@@ -17832,18 +17882,20 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/klezmagic/"
+    "url": "https://www.doornroosje.nl/event/klezmagic/"
   },
   {
-    "title": "Knock Out Comedy Crew Keihard Lachen in Het Bolwerk",
+    "title": "Knock Out Comedy Crew",
     "date": "2026-12-18",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3009/knock-out-comedy-crew/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "cabaret"
     ]
   },
   {
@@ -17860,7 +17912,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/la-pegatina/"
+    "url": "https://www.doornroosje.nl/event/la-pegatina/"
   },
   {
     "title": "Licht en Donker",
@@ -18031,6 +18083,17 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/3586311084/open-podium-met-midwinterhoorns-buiten"
   },
   {
+    "title": "Orkest Koninklijke Marechaussee",
+    "date": "2026-12-18",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/10203/orkest-koninklijke-marechaussee/"
+  },
+  {
     "title": "Oudjaarspubquiz",
     "date": "2026-12-18",
     "source": "friesland.nl",
@@ -18127,7 +18190,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/thijs-boontjes-5/"
+    "url": "https://www.doornroosje.nl/event/thijs-boontjes-5/"
   },
   {
     "title": "Thijs Kemperink & Erwin Nyhoff",
@@ -18372,16 +18435,15 @@
     "url": "https://theaterroden.nl/back-to-the-country-16"
   },
   {
-    "title": "Backfire! + The Young Ones + Support De Allerlaatste Show Ooit!",
+    "title": "Backfire! + The Young Ones + Support",
     "date": "2026-12-19",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3015/backfire-the-young-ones-support/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3015/backfire-the-young-ones-support/"
   },
   {
     "title": "Beach Boys' Best & Metropole Orkest",
@@ -18398,7 +18460,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/bertolf-4/"
+    "url": "https://www.doornroosje.nl/event/bertolf-4/"
   },
   {
     "title": "Boekenruilmiddag 11 - 15 uur",
@@ -18461,7 +18523,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/clean-petes-kerstshow-5/"
+    "url": "https://www.doornroosje.nl/event/clean-petes-kerstshow-5/"
   },
   {
     "title": "Club Motion 16+",
@@ -18478,7 +18540,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=156014&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=156014&lang=nl"
   },
   {
     "title": "Club Vera: TheRalfenatorX // DJ Antipanda",
@@ -18801,6 +18863,16 @@
     "url": "https://www.kielzog.nl/evenementen/kerstensembles-kielzog?instance=yesplan-4790317313-1780576145"
   },
   {
+    "title": "Kerstklassiekers door Tim Burton",
+    "date": "2026-12-19",
+    "source": "visitgroningen",
+    "genre": "Muziek",
+    "city": "Akerk",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/2026394752/kerstklassiekers-door-tim-burton",
+    "category": "Klassieke muziek"
+  },
+  {
     "title": "Kerstklassiekers door Tim Burton - Mystery Ensemble",
     "date": "2026-12-19",
     "source": "akerk",
@@ -18969,7 +19041,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/kiss-kiss-10/"
+    "url": "https://www.doornroosje.nl/event/kiss-kiss-10/"
   },
   {
     "title": "Krimewave",
@@ -19060,15 +19132,17 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/529212177/leer-programmeren-voor-kinderen"
   },
   {
-    "title": "Marjolijn van Kooten Aan mij zal het niet liggen",
+    "title": "Marjolijn van Kooten",
     "date": "2026-12-19",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Noorderkerk - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3011/marjolein-van-kooten/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "cabaret"
     ]
   },
   {
@@ -19278,7 +19352,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/smells-like-alternative-18/"
+    "url": "https://www.doornroosje.nl/event/smells-like-alternative-18/"
   },
   {
     "title": "Sputnik Techno",
@@ -19327,6 +19401,20 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/4241584824/talisker-two-fredgie-s"
   },
   {
+    "title": "The Blazing 80's",
+    "date": "2026-12-19",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/10258/the-blazing-80s/",
+    "cats": [
+      "pop"
+    ]
+  },
+  {
     "title": "The Dutch Eagles",
     "date": "2026-12-19",
     "source": "visitgroningen",
@@ -19349,16 +19437,15 @@
     ]
   },
   {
-    "title": "Top 2000 Live Listen to the Music",
+    "title": "Top 2000 Live",
     "date": "2026-12-19",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3013/top-2000-live/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3013/top-2000-live/"
   },
   {
     "title": "Tramhaus",
@@ -19698,7 +19785,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/clean-petes-kerstmatinee-2/"
+    "url": "https://www.doornroosje.nl/event/clean-petes-kerstmatinee-2/"
   },
   {
     "title": "Concert Merain Trio in Norger Brinkhof",
@@ -19769,7 +19856,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154857&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154857&lang=nl"
   },
   {
     "title": "Dirk Scheele - Winterpret",
@@ -20111,15 +20198,17 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1025687698/magisch-kerstconcert-van-roon-staal-in-feinsum"
   },
   {
-    "title": "Meneer Monster – De waanzinnige boomhut De waanzinnige boomhut van 78 verdiepingen (6+)",
+    "title": "Meneer Monster",
     "date": "2026-12-20",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "14:30",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3017/meneer-monster-de-waanzinnige-boomhut/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "kinderen"
     ]
   },
   {
@@ -20527,6 +20616,17 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2913699133/beleeftocht-door-het-rysterbosk-in-de-winter-6-1"
   },
   {
+    "title": "Calle Malaga",
+    "date": "2026-12-21",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "13:00",
+    "venue": "Theaterstudio - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/10902/calle-malaga-2/"
+  },
+  {
     "title": "Cheeky Monday: CHEEKY x JUNGLISM!",
     "date": "2026-12-21",
     "source": "melkweg",
@@ -20594,6 +20694,17 @@
     "location": "Amsterdam",
     "url": "https://www.afaslive.nl/agenda/freek-vonk-live-2",
     "image": "https://www.afaslive.nl/files/Agenda/2026/december/_1200x630_crop_center-center_none/freek-vonk-live.jpg"
+  },
+  {
+    "title": "I Swear",
+    "date": "2026-12-21",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "15:15",
+    "venue": "Theaterstudio - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/10904/i-swear/"
   },
   {
     "title": "Internationaal Indoor Concours Hippique Groningen 2027",
@@ -20791,6 +20902,17 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2257553162/concert-canto-ostinato-door-wiebe-kaspers-vleugel-en-wytske-holtrop-cello"
   },
   {
+    "title": "A Family",
+    "date": "2026-12-22",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "13:30",
+    "venue": "Theaterstudio - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/10815/a-family-2/"
+  },
+  {
     "title": "A Festival of Nine Lessons and Carols - Roden Girl Choristers",
     "date": "2026-12-22",
     "source": "akerk",
@@ -20893,6 +21015,17 @@
     "category": "Film"
   },
   {
+    "title": "En Fanfare",
+    "date": "2026-12-22",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "15:30",
+    "venue": "Theaterstudio - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/10817/en-fanfare/"
+  },
+  {
     "title": "Familieconcert: Let it Snow! (4+)",
     "date": "2026-12-22",
     "source": "concertgebouw",
@@ -20930,18 +21063,6 @@
     ]
   },
   {
-    "title": "Het Kleine Theater Robin Hood (4+)",
-    "date": "2026-12-22",
-    "source": "ontdekpoort",
-    "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3019/het-kleine-theater/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
-  },
-  {
     "title": "Hexed",
     "date": "2026-12-22",
     "source": "koornbeurs",
@@ -20973,7 +21094,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/jungle-by-night-6/"
+    "url": "https://www.doornroosje.nl/event/jungle-by-night-6/"
   },
   {
     "title": "Kerst met Clay Corners Bigband!",
@@ -21087,6 +21208,20 @@
     "url": "https://www.tivolivredenburg.nl/agenda/84511571/rabo-open-winter-stage-22-12-2026"
   },
   {
+    "title": "Robin Hood",
+    "date": "2026-12-22",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "14:30",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3019/het-kleine-theater/",
+    "cats": [
+      "kinderen"
+    ]
+  },
+  {
     "title": "Rudolph's Kerstfeest!",
     "date": "2026-12-22",
     "source": "atlastheater",
@@ -21188,15 +21323,17 @@
     "url": "https://www.theaterdekoornbeurs.nl/voorstelling/10051032/Titel/10391032"
   },
   {
-    "title": "Celtic Steps An Irish Christmas",
+    "title": "Celtic Steps",
     "date": "2026-12-23",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3021/celtic-steps/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "dans"
     ]
   },
   {
@@ -21259,7 +21396,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/de-jukebox-18/"
+    "url": "https://www.doornroosje.nl/event/de-jukebox-18/"
   },
   {
     "title": "De Kleine Prins",
@@ -21345,6 +21482,17 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1130865590/fay-claassen"
   },
   {
+    "title": "Flow",
+    "date": "2026-12-23",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "15:00",
+    "venue": "Theaterstudio - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/10821/flow/"
+  },
+  {
     "title": "Gingerbread koekjes versieren",
     "date": "2026-12-23",
     "source": "friesland.nl",
@@ -21422,6 +21570,17 @@
     "url": "https://www.theater.nl/de-nachtegaal-van-drachten?voorstelling=23-12-2026&editie=199867"
   },
   {
+    "title": "Knor",
+    "date": "2026-12-23",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "13:30",
+    "venue": "Theaterstudio - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/10819/knor/"
+  },
+  {
     "title": "Lichtjestocht",
     "date": "2026-12-23",
     "source": "drenthe.nl",
@@ -21497,7 +21656,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/stippenlift-4/"
+    "url": "https://www.doornroosje.nl/event/stippenlift-4/"
   },
   {
     "title": "Vaartocht door Nationaal Park De Alde Feanen",
@@ -21964,7 +22123,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/house-classix-9/"
+    "url": "https://www.doornroosje.nl/event/house-classix-9/"
   },
   {
     "title": "Indie Disco",
@@ -21972,7 +22131,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/indie-disco-53/"
+    "url": "https://www.doornroosje.nl/event/indie-disco-53/"
   },
   {
     "title": "Keramiek glazuren",
@@ -23041,7 +23200,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/black-bottle-riot-11/"
+    "url": "https://www.doornroosje.nl/event/black-bottle-riot-11/"
   },
   {
     "title": "Brahms & Beethoven - ultieme meesterwerken",
@@ -23196,7 +23355,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/mich-2/"
+    "url": "https://www.doornroosje.nl/event/mich-2/"
   },
   {
     "title": "Maria Iskariot, Kaat van Stralen en Grote Geelstaart",
@@ -23431,7 +23590,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/40up-15/"
+    "url": "https://www.doornroosje.nl/event/40up-15/"
   },
   {
     "title": "Ald en Nij Quiz",
@@ -23853,7 +24012,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/groeten-uit-zingelong-11/"
+    "url": "https://www.doornroosje.nl/event/groeten-uit-zingelong-11/"
   },
   {
     "title": "Hedon Nye 2026",
@@ -24000,7 +24159,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/parasol-nye-5/"
+    "url": "https://www.doornroosje.nl/event/parasol-nye-5/"
   },
   {
     "title": "Plan de Champagne",
@@ -24045,6 +24204,17 @@
     "genre": "overig",
     "venue": "AFAS Live, Amsterdam",
     "url": "https://www.afaslive.nl/agenda/teletech-new-years"
+  },
+  {
+    "title": "Top555",
+    "date": "2026-12-31",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:00",
+    "venue": "Foyer Theater, Sneek - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/10839/top555/"
   },
   {
     "title": "Vier samen Âld en Nij",
@@ -24340,15 +24510,17 @@
     "url": "https://www.concertgebouw.nl/concerten/37899489-een-weens-nieuwjaarsconcert"
   },
   {
-    "title": "Folle Lok & Rock Met o.a. De Hûnekop & Jitiizer",
+    "title": "Folle Lok & Rock",
     "date": "2027-01-03",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "15:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3027/folle-lok-rock/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "pop"
     ]
   },
   {
@@ -24684,7 +24856,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/clitteband-emirhanx/"
+    "url": "https://www.doornroosje.nl/event/clitteband-emirhanx/"
   },
   {
     "title": "De Broers van Arkel",
@@ -24840,15 +25012,17 @@
     "url": "https://www.theater.nl/stormram-dubbelprogramma-noordelijk-theatertalent?voorstelling=07-01-2027&editie=214754"
   },
   {
-    "title": "Sneek Skittert! Nieuwjaarsrevue",
+    "title": "Sneek Skittert!",
     "date": "2027-01-07",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3029/sneek-skittert/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "toneel"
     ]
   },
   {
@@ -24883,7 +25057,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155982&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155982&lang=nl"
   },
   {
     "title": "Yunchan Lim, Iván Fischer en Concertgebouworkest met Liszt",
@@ -24900,7 +25074,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/alice-olsthoorn/"
+    "url": "https://www.doornroosje.nl/event/alice-olsthoorn/"
   },
   {
     "title": "Back to the Country",
@@ -25137,6 +25311,20 @@
     "url": "https://www.013.nl/programma/131570/rhapsody-of-fire-serious-black"
   },
   {
+    "title": "Rutger van Barneveld & Justen de Wildt + Klazina + André Kooistra + DJ René CD",
+    "date": "2027-01-08",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/9253/rutger-van-barneveld-justen-de-wildt-support-dj-rene-cd/",
+    "cats": [
+      "pop"
+    ]
+  },
+  {
     "title": "SYB VAN DER PLOEG | Wereldzangers",
     "date": "2027-01-08",
     "source": "friesland.nl",
@@ -25173,15 +25361,17 @@
     ]
   },
   {
-    "title": "Sneek Skittert! Nieuwjaarsrevue",
+    "title": "Sneek Skittert!",
     "date": "2027-01-08",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3029/sneek-skittert/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "toneel"
     ]
   },
   {
@@ -25190,7 +25380,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=156015&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=156015&lang=nl"
   },
   {
     "title": "The 70's Unplugged",
@@ -25316,16 +25506,15 @@
     "category": "Toneel"
   },
   {
-    "title": "Bolwerk Bluesfestival Big Daddy Wilson, Voltage & Luca Holkenborg Band",
+    "title": "Bolwerk Bluesfestival",
     "date": "2027-01-09",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3035/bolwerk-bluesfestival/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3035/bolwerk-bluesfestival/"
   },
   {
     "title": "Carel Kraayenhof samen met Muziekvereniging Eensgezindheid",
@@ -25360,7 +25549,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/de-kift-10/"
+    "url": "https://www.doornroosje.nl/event/de-kift-10/"
   },
   {
     "title": "De Verleiders — Zoek dekking",
@@ -25433,7 +25622,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154372&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154372&lang=nl"
   },
   {
     "title": "Hackberry (GRN) + Perfect Storm (GRN) + A Liquid Landscape (GRN)",
@@ -25563,7 +25752,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/lotte-melief/"
+    "url": "https://www.doornroosje.nl/event/lotte-melief/"
   },
   {
     "title": "Loïs Lane",
@@ -25698,15 +25887,17 @@
     "url": "https://www.melkweg.nl/nl/agenda/samya-presents-filmhits-sing-along-09-01-2027/"
   },
   {
-    "title": "Sneek Skittert! Nieuwjaarsrevue",
+    "title": "Sneek Skittert!",
     "date": "2027-01-09",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3029/sneek-skittert/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "toneel"
     ]
   },
   {
@@ -25807,7 +25998,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/vroegzat-12/"
+    "url": "https://www.doornroosje.nl/event/vroegzat-12/"
   },
   {
     "title": "Zumme Zinge?!",
@@ -25836,16 +26027,15 @@
     "url": "https://www.tivolivredenburg.nl/agenda/65103488/anna-fedorova-speelt-chopin-10-01-2027"
   },
   {
-    "title": "Atrium Blazers Ensemble Noorderkerkconcert",
+    "title": "Atrium Blazers Ensemble",
     "date": "2027-01-10",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3037/atrium-blazers-ensemble/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "11:30",
+    "venue": "Noorderkerk - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3037/atrium-blazers-ensemble/"
   },
   {
     "title": "DOEK!  Saskia Broertjes en Bas de Bruijn",
@@ -26058,15 +26248,17 @@
     ]
   },
   {
-    "title": "Sneek Skittert! Nieuwjaarsrevue",
+    "title": "Sneek Skittert!",
     "date": "2027-01-10",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3029/sneek-skittert/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "toneel"
     ]
   },
   {
@@ -26084,7 +26276,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/the-gathering-try-out-show/"
+    "url": "https://www.doornroosje.nl/event/the-gathering-try-out-show/"
   },
   {
     "title": "The James Brown Experience",
@@ -26286,15 +26478,17 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/3604408963/legendary-albums-live-presenteert-laat-me-ramses-shaffy-liesbeth-list"
   },
   {
-    "title": "NNO Nieuwjaarsconcert Nieuwjaarsconcert (met sopraan Annemarie Kremer)",
+    "title": "NNO Nieuwjaarsconcert",
     "date": "2027-01-13",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3039/nno-nieuwjaarsconcert/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "klassiek"
     ]
   },
   {
@@ -26623,15 +26817,17 @@
     "url": "https://www.atlastheater.nl/voorstellingen/bert-visscher-en-martin-van-waardenburg-the-sunshine-boys-try-out-15-jan/"
   },
   {
-    "title": "Blauwe Vinkjes Poeha",
+    "title": "Blauwe Vinkjes",
     "date": "2027-01-15",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3041/blauwe-vinkjes/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "cabaret"
     ]
   },
   {
@@ -26688,15 +26884,17 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/1896260030/dick-van-altena"
   },
   {
-    "title": "Drukwerk + DJ René CD Schijn Een Lichtje Op Mij",
+    "title": "Drukwerk + DJ René CD",
     "date": "2027-01-15",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3043/drukwerk-dj-rene-cd/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "pop"
     ]
   },
   {
@@ -26954,7 +27152,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/the-notwist-2/"
+    "url": "https://www.doornroosje.nl/event/the-notwist-2/"
   },
   {
     "title": "The Songs And Stories of The Dubliners - The Dubliners Experience",
@@ -26980,7 +27178,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/tra-phaidin/"
+    "url": "https://www.doornroosje.nl/event/tra-phaidin/"
   },
   {
     "title": "Vitesse - Jong Ajax",
@@ -27168,15 +27366,17 @@
     "sport": "basketbal"
   },
   {
-    "title": "Drukwerk + DJ René CD Schijn Een Lichtje Op Mij",
+    "title": "Drukwerk + DJ René CD",
     "date": "2027-01-16",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3047/drukwerk-dj-rene-cd-2/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "pop"
     ]
   },
   {
@@ -27276,7 +27476,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/julian-sas-10/"
+    "url": "https://www.doornroosje.nl/event/julian-sas-10/"
   },
   {
     "title": "Karina Canellakis dirigeert Ravel, De Raaff en Janáček",
@@ -27297,16 +27497,15 @@
     "url": "https://www.theater.nl/vlieg-met-me-mee?voorstelling=16-01-2027&editie=211687"
   },
   {
-    "title": "Loïs Lane in concert: 40 jaar",
+    "title": "Loïs Lane",
     "date": "2027-01-16",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3045/lois-lane/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3045/lois-lane/"
   },
   {
     "title": "Luna Zegers en Vicente Santiago, een muzikale reis naar de ziel van Spanje",
@@ -27381,7 +27580,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/new-cool-collective-9/"
+    "url": "https://www.doornroosje.nl/event/new-cool-collective-9/"
   },
   {
     "title": "Nicolas Altstaedt en Maxim Emelyanychev in Beethoven, Britten, Schumann en Brahms",
@@ -28407,7 +28606,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/de-jukebox-19/"
+    "url": "https://www.doornroosje.nl/event/de-jukebox-19/"
   },
   {
     "title": "De Misdaadpodcast Live - Met Vugts, Laumans en Gerritsma",
@@ -28444,7 +28643,7 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45913702-zing-cirkel-concertgebouw"
+    "url": "https://www.concertgebouw.nl/concerten/46186375-gratis-lunchconcert-young-classical-artists-trust"
   },
   {
     "title": "Het Concertgebouworkest speelt Rachmaninoff",
@@ -28453,7 +28652,7 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45913701-zing-cirkel-concertgebouw"
+    "url": "https://www.concertgebouw.nl/concerten/45896894-het-concertgebouworkest-speelt-rachmaninoff"
   },
   {
     "title": "John Illsley (of Dire Straits)",
@@ -28523,7 +28722,7 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45896894-het-concertgebouworkest-speelt-rachmaninoff"
+    "url": "https://www.concertgebouw.nl/concerten/45947064-van-muffat-tot-beethoven-richard-egarr-en-alexandra-nepomnyashchaya"
   },
   {
     "title": "Voor Haar, de Frans Halsema Musical - met Soy Kroon als Frans Halsema",
@@ -28549,7 +28748,7 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46186375-gratis-lunchconcert-young-classical-artists-trust"
+    "url": "https://www.concertgebouw.nl/concerten/45913701-zing-cirkel-concertgebouw"
   },
   {
     "title": "Ayra Starr",
@@ -28606,7 +28805,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/comeback-kid/"
+    "url": "https://www.doornroosje.nl/event/comeback-kid/"
   },
   {
     "title": "Dave Hause",
@@ -28637,15 +28836,17 @@
     "genre": "overig"
   },
   {
-    "title": "Eddy van der Ley & Mark Tuitert sportcollege",
+    "title": "Eddy van der Ley & Mark Tuitert",
     "date": "2027-01-21",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3049/eddy-van-der-ley-mark-tuitert/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "theater"
     ]
   },
   {
@@ -28689,7 +28890,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=153040&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=153040&lang=nl"
   },
   {
     "title": "J. Bernardt (BEL) + support",
@@ -28982,16 +29183,15 @@
     "url": "https://www.rotown.nl/agenda/clitteband-emirhan-x/"
   },
   {
-    "title": "Cockney Rejects + Supports Oi, Oi, Oi",
+    "title": "Cockney Rejects + Bent Out Of Shape + Oi58",
     "date": "2027-01-22",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/7668/cockney-rejects-supports/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/7668/cockney-rejects-supports/"
   },
   {
     "title": "DOS '46/VDK Groep 1 - DVO/Transus 1",
@@ -29007,15 +29207,18 @@
     "sport": "korfbal"
   },
   {
-    "title": "De Kleine Prins (8+) Een betoverende familiemusical voor jong en oud",
+    "title": "De Kleine Prins (8+)",
     "date": "2027-01-22",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "19:30",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3051/de-kleine-prins-8/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "musical",
+      "kinderen"
     ]
   },
   {
@@ -29030,7 +29233,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/dewolff-6/"
+    "url": "https://www.doornroosje.nl/event/dewolff-6/"
   },
   {
     "title": "Eddy van der Ley - Interview met Kees Kwakman",
@@ -29376,7 +29579,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154613&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154613&lang=nl"
   },
   {
     "title": "THE Dirty Daddies",
@@ -29458,7 +29661,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/yong-yello/"
+    "url": "https://www.doornroosje.nl/event/yong-yello/"
   },
   {
     "title": "only tears",
@@ -29475,19 +29678,18 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/t-hollandse-roosje-2/"
+    "url": "https://www.doornroosje.nl/event/t-hollandse-roosje-2/"
   },
   {
-    "title": "A-Fever The Ultimate ABBA Tribute",
+    "title": "A-Fever",
     "date": "2027-01-23",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3055/a-fever/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3055/a-fever/"
   },
   {
     "title": "Amilia",
@@ -29653,7 +29855,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/de-swing-reunion-party/"
+    "url": "https://www.doornroosje.nl/event/de-swing-reunion-party/"
   },
   {
     "title": "De Vrienden van Amstel LIVE",
@@ -29807,16 +30009,15 @@
     "url": "https://www.tivolivredenburg.nl/agenda/69933242/linedance-with-little-one-23-01-2027"
   },
   {
-    "title": "Made In Purple Speelt Deep Purple’s Made In Japan",
+    "title": "Made In Purple",
     "date": "2027-01-23",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3057/made-in-purple/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3057/made-in-purple/"
   },
   {
     "title": "NITS",
@@ -29962,15 +30163,17 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/3910361362/rock-tribute-festival-hoogeveen-2027"
   },
   {
-    "title": "Ruud Smulders RÜDSICHTSLOS",
+    "title": "Ruud Smulders",
     "date": "2027-01-23",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Noorderkerk - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3053/ruud-smulders/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "cabaret"
     ]
   },
   {
@@ -30400,15 +30603,17 @@
     ]
   },
   {
-    "title": "Nazanin Taheri De Surpriseshow",
+    "title": "Nazanin Taheri",
     "date": "2027-01-24",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "14:30",
+    "venue": "Noorderkerk - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3059/nazanin-taheri/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "toneel"
     ]
   },
   {
@@ -30531,7 +30736,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154765&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154765&lang=nl"
   },
   {
     "title": "The Ocean (GER) + support",
@@ -30885,7 +31090,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/too-many-zooz/"
+    "url": "https://www.doornroosje.nl/event/too-many-zooz/"
   },
   {
     "title": "101 Dalmatiërs",
@@ -30922,7 +31127,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154380&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154380&lang=nl"
   },
   {
     "title": "Caravana 2027",
@@ -31035,7 +31240,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/julien-clerc-3/"
+    "url": "https://www.doornroosje.nl/event/julien-clerc-3/"
   },
   {
     "title": "KFPS",
@@ -31190,7 +31395,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/the-ocean-3/"
+    "url": "https://www.doornroosje.nl/event/the-ocean-3/"
   },
   {
     "title": "The Ocean - + special guest",
@@ -31359,15 +31564,17 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/3754580977/het-hooge-woord-2"
   },
   {
-    "title": "Judith Noyons & Waldemar Torenstra e.a. Nora (try-out)",
+    "title": "Judith Noyons & Waldemar Torenstra e.a.",
     "date": "2027-01-28",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3061/judith-noyons-waldemar-torenstra-e-a/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "toneel"
     ]
   },
   {
@@ -31385,7 +31592,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/kovacs-5/"
+    "url": "https://www.doornroosje.nl/event/kovacs-5/"
   },
   {
     "title": "Legendary Albums Live - BEACH BOY'S BEST",
@@ -31570,7 +31777,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/clan-of-xymox-2/"
+    "url": "https://www.doornroosje.nl/event/clan-of-xymox-2/"
   },
   {
     "title": "Concertgebouworkest Annual Gala met Klaus Mäkelä",
@@ -31652,7 +31859,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/fiesta-macumba-53/"
+    "url": "https://www.doornroosje.nl/event/fiesta-macumba-53/"
   },
   {
     "title": "Good Times",
@@ -31803,18 +32010,6 @@
     "url": "https://www.tivolivredenburg.nl/agenda/11592887/nacht-van-de-viool-29-01-2027"
   },
   {
-    "title": "Nationaal Theaterweekend",
-    "date": "2027-01-29",
-    "source": "ontdekpoort",
-    "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3063/nationaal-theaterweekend/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
-  },
-  {
     "title": "Nationaal Theaterweekend  Een weekend vol verrassingen",
     "date": "2027-01-29",
     "source": "drenthe.nl",
@@ -31852,6 +32047,20 @@
       "nationaal theaterweekend",
       "populaire muziek",
       "vb kids"
+    ]
+  },
+  {
+    "title": "Nationaal Theaterweekend: Joosen en De Jager",
+    "date": "2027-01-29",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3063/nationaal-theaterweekend/",
+    "cats": [
+      "cabaret"
     ]
   },
   {
@@ -31915,27 +32124,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=153203&lang=en"
-  },
-  {
-    "title": "State Power (NL) + Minus Youth (GER)",
-    "date": "2027-01-29",
-    "source": "visitgroningen",
-    "genre": "Muziek",
-    "city": "Groningen",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/3302098536/state-power-nl-support",
-    "category": "Concert"
-  },
-  {
-    "title": "State Power (NL) + support",
-    "date": "2027-01-29",
-    "source": "visitgroningen",
-    "genre": "Muziek",
-    "city": "Groningen",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/3302098536/state-power-nl-support",
-    "category": "Concert"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=153203&lang=nl"
   },
   {
     "title": "Syb van der Ploeg - Wereldzangers",
@@ -32193,7 +32382,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/dope-purple/"
+    "url": "https://www.doornroosje.nl/event/dope-purple/"
   },
   {
     "title": "Evergreen Top 1000 Live! - Golden Songs",
@@ -32256,7 +32445,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/het-nest-10-jaar/"
+    "url": "https://www.doornroosje.nl/event/het-nest-10-jaar/"
   },
   {
     "title": "Jan Beuving",
@@ -32325,18 +32514,6 @@
     "url": "https://www.effenaar.nl/agenda/mothers-cake"
   },
   {
-    "title": "Nationaal Theaterweekend",
-    "date": "2027-01-30",
-    "source": "ontdekpoort",
-    "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3067/nationaal-theaterweekend-3/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
-  },
-  {
     "title": "Nationaal Theaterweekend - De Lawei",
     "date": "2027-01-30",
     "source": "lawei",
@@ -32364,6 +32541,34 @@
     "city": "Zuidwolde",
     "province": "Drenthe",
     "url": "https://www.drenthe.nl/evenementen-activiteiten/174203943/nationaal-theaterweekend-2027-blind-date-toneel"
+  },
+  {
+    "title": "Nationaal Theaterweekend: De Gele Duikmachine",
+    "date": "2027-01-30",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "14:30",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3065/nationaal-theaterweekend-2/",
+    "cats": [
+      "kinderen"
+    ]
+  },
+  {
+    "title": "Nationaal Theaterweekend: Jasper van der Veen",
+    "date": "2027-01-30",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:15",
+    "venue": "Noorderkerk - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3067/nationaal-theaterweekend-3/",
+    "cats": [
+      "cabaret"
+    ]
   },
   {
     "title": "Noa Wildschut soleert in Beethovens Vioolconcert",
@@ -32441,16 +32646,15 @@
     "url": "https://www.tivolivredenburg.nl/agenda/73726227/pop-o-matic-30-01-2027"
   },
   {
-    "title": "Prof. Nomad’s David Bowie A Tribute To David Bowie",
+    "title": "Prof. Nomad's David Bowie",
     "date": "2027-01-30",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3069/prof-nomads-david-bowie/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3069/prof-nomads-david-bowie/"
   },
   {
     "title": "Pynarello: Macho's",
@@ -32958,18 +33162,6 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/735515384/matinee-in-t-cafe-met-blueslines"
   },
   {
-    "title": "Nationaal Theaterweekend",
-    "date": "2027-01-31",
-    "source": "ontdekpoort",
-    "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3071/nationaal-theaterweekend-4/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
-  },
-  {
     "title": "Nationaal Theaterweekend - De Lawei",
     "date": "2027-01-31",
     "source": "lawei",
@@ -32979,6 +33171,17 @@
     "city": "Drachten",
     "province": "Friesland",
     "url": "https://www.theater.nl/nationaal-theaterweekend-de-lawei?voorstelling=31-01-2027&editie=199831"
+  },
+  {
+    "title": "Nationaal Theaterweekend: Yorick van Norden",
+    "date": "2027-01-31",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "14:30",
+    "venue": "Noorderkerk - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3071/nationaal-theaterweekend-4/"
   },
   {
     "title": "Nieuwe Noordelijke Makers - STORMRAM:",
@@ -33129,7 +33332,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/the-mary-wallopers-2/"
+    "url": "https://www.doornroosje.nl/event/the-mary-wallopers-2/"
   },
   {
     "title": "The Mudbirds",
@@ -33374,7 +33577,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/robin-scherpen/"
+    "url": "https://www.doornroosje.nl/event/robin-scherpen/"
   },
   {
     "title": "Salsa on Tuesday",
@@ -33412,16 +33615,15 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/2568267948/the-sunshine-boys-2-3-februari-2027"
   },
   {
-    "title": "Wabi Sabi Theater CONTRA (12+)",
+    "title": "Wabi Sabi Theater",
     "date": "2027-02-02",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3073/wabi-sabi-theater/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "14:00",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3073/wabi-sabi-theater/"
   },
   {
     "title": "Ahilan Radnamohan - All Day I Dream About Soccer (ADIDAS)",
@@ -33635,7 +33837,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/pain-of-truth/"
+    "url": "https://www.doornroosje.nl/event/pain-of-truth/"
   },
   {
     "title": "Rising Stars: sopraan Camila Mandillo",
@@ -33828,7 +34030,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/ghinzu/"
+    "url": "https://www.doornroosje.nl/event/ghinzu/"
   },
   {
     "title": "Henge",
@@ -33991,15 +34193,17 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/3018699763/stadssafari-met-bioloog-luc-hoogenstein"
   },
   {
-    "title": "Stormram Kwambo & Hedzer Seffinga",
+    "title": "Stormram",
     "date": "2027-02-04",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Noorderkerk - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3075/stormram/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "toneel"
     ]
   },
   {
@@ -34277,7 +34481,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/henge-4/"
+    "url": "https://www.doornroosje.nl/event/henge-4/"
   },
   {
     "title": "Holland Baroque en Wu Wei (sheng)",
@@ -34440,7 +34644,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/spit-for-the-masses/"
+    "url": "https://www.doornroosje.nl/event/spit-for-the-masses/"
   },
   {
     "title": "Stadssafari - Met Bioloog Luc Hoogenstein",
@@ -34541,19 +34745,18 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/tramhaus-2/"
+    "url": "https://www.doornroosje.nl/event/tramhaus-2/"
   },
   {
-    "title": "VERS! Festival Live op z’n best",
+    "title": "VERS! - Festival",
     "date": "2027-02-05",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3077/vers-festival/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "19:00",
+    "venue": "Atriumplein - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3077/vers-festival/"
   },
   {
     "title": "Voorstelling - Wat speelt",
@@ -34700,7 +34903,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/de-mis-tompuss/"
+    "url": "https://www.doornroosje.nl/event/de-mis-tompuss/"
   },
   {
     "title": "De Verbouwing",
@@ -34719,6 +34922,17 @@
     "city": "Hoogeveen",
     "province": "Drenthe",
     "url": "https://www.drenthe.nl/evenementen-activiteiten/1575211743/de-verbouwing-naar-het-boek-van-saskia-noort"
+  },
+  {
+    "title": "Doe Maar Tribute Winnetoe",
+    "date": "2027-02-06",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/9620/doe-maar-tribute-winnetoe/"
   },
   {
     "title": "Donar Groningen - Zeeuw & Zeeuw Rotterdam City",
@@ -34779,7 +34993,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/emo-night-mainland-7/"
+    "url": "https://www.doornroosje.nl/event/emo-night-mainland-7/"
   },
   {
     "title": "Erwin Nyhoff & The Prodigal Sons",
@@ -34915,15 +35129,17 @@
     "url": "https://www.concertgebouw.nl/concerten/45744213-karina-canellakis-barbara-hannigan-met-barber-ives-stravinsky"
   },
   {
-    "title": "Lisa Ostermann De Baas",
+    "title": "Lisa Ostermann",
     "date": "2027-02-06",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3079/lisa-ostermann/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "cabaret"
     ]
   },
   {
@@ -35386,16 +35602,26 @@
     "category": "Muziektheater"
   },
   {
-    "title": "Erik van Muiswinkel & Cor Bakker De Gouden Jaren",
+    "title": "Erik van Muiswinkel & Cor Bakker",
     "date": "2027-02-07",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3083/erik-van-muiswinkel-cor-bakker/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "14:30",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3083/erik-van-muiswinkel-cor-bakker/"
+  },
+  {
+    "title": "Erwin Nyhoff & The Prodigal Sons",
+    "date": "2027-02-07",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "15:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/9160/erwin-nyhoff-the-prodigal-sons/"
   },
   {
     "title": "Five Finger Death Punch",
@@ -35587,7 +35813,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=152860&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=152860&lang=nl"
   },
   {
     "title": "NAFT (BEL) + support",
@@ -35670,16 +35896,15 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1020607810/redbad-de-legendarische-koning"
   },
   {
-    "title": "Robin Scherpen Memory & Traces – Noorderkerkconcert",
+    "title": "Robin Scherpen",
     "date": "2027-02-07",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3081/robin-scherpen/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "11:30",
+    "venue": "Noorderkerk - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3081/robin-scherpen/"
   },
   {
     "title": "Rock 'N Rommel",
@@ -35706,7 +35931,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/spanish-love-songs/"
+    "url": "https://www.doornroosje.nl/event/spanish-love-songs/"
   },
   {
     "title": "Sunday Jam",
@@ -36355,15 +36580,17 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/1866483230/herman-van-veen-vandaag-2"
   },
   {
-    "title": "Ivgi & Greben What We Leave Behind",
+    "title": "Ivgi & Greben",
     "date": "2027-02-11",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3087/ivgi-greben/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "dans"
     ]
   },
   {
@@ -36416,7 +36643,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155062&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155062&lang=nl"
   },
   {
     "title": "Mart Hillen - The big six",
@@ -36479,7 +36706,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/primitive-ring/"
+    "url": "https://www.doornroosje.nl/event/primitive-ring/"
   },
   {
     "title": "René van Meurs",
@@ -36645,16 +36872,15 @@
     ]
   },
   {
-    "title": "Bettina Holwerda Laat Maar",
+    "title": "Bettina Holwerda",
     "date": "2027-02-12",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3089/bettina-holwerda/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3089/bettina-holwerda/"
   },
   {
     "title": "Boban Braspenning - BRUTO",
@@ -36791,15 +37017,17 @@
     "url": "https://www.concertgebouw.nl/concerten/46302750-hearandnow-speelt-het-pianokwintet-van-schumann"
   },
   {
-    "title": "Knock Out Comedy Crew Keihard Lachen in Het Bolwerk",
+    "title": "Knock Out Comedy Crew",
     "date": "2027-02-12",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3091/knock-out-comedy-crew-2/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "cabaret"
     ]
   },
   {
@@ -36908,27 +37136,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=152264&lang=en"
-  },
-  {
-    "title": "Primitive Ring (USA) + Whippets (USA)",
-    "date": "2027-02-12",
-    "source": "visitgroningen",
-    "genre": "Muziek",
-    "city": "Groningen",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/3456647138/primitive-ring-usa-support",
-    "category": "Concert"
-  },
-  {
-    "title": "Primitive Ring (USA) + support",
-    "date": "2027-02-12",
-    "source": "visitgroningen",
-    "genre": "Muziek",
-    "city": "Groningen",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/3456647138/primitive-ring-usa-support",
-    "category": "Concert"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=152264&lang=nl"
   },
   {
     "title": "Rapalje - Easy & Free",
@@ -36988,7 +37196,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/the-intersphere/"
+    "url": "https://www.doornroosje.nl/event/the-intersphere/"
   },
   {
     "title": "The Wytches",
@@ -37137,15 +37345,17 @@
     ]
   },
   {
-    "title": "Buddy Vedder & Shelley Bos Al het blauw van de hemel",
+    "title": "Buddy Vedder & Shelley Bos",
     "date": "2027-02-13",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3093/buddy-vedder-shelley-bos/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "musical"
     ]
   },
   {
@@ -37279,16 +37489,14 @@
     "sport": "voetbal"
   },
   {
-    "title": "Good Times Loving The 80’s Edition",
+    "title": "Good Times",
     "date": "2027-02-13",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3095/good-times/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3095/good-times/"
   },
   {
     "title": "Govert de Roos - van Hazes tot Playboy",
@@ -37768,16 +37976,15 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/3537328955/annette-scholten-met-tweeluik-cello-cello-piccolo-en-lame-sonore-zingende-zaag"
   },
   {
-    "title": "Best of Ireland De grootste hits uit Ierland!",
+    "title": "Best of Ireland",
     "date": "2027-02-14",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3097/best-of-ireland/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "14:30",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3097/best-of-ireland/"
   },
   {
     "title": "Bluesclub Kielzog",
@@ -38224,7 +38431,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/josh-ritter-3/"
+    "url": "https://www.doornroosje.nl/event/josh-ritter-3/"
   },
   {
     "title": "KNOX",
@@ -38249,7 +38456,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154849&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154849&lang=nl"
   },
   {
     "title": "Quadeca",
@@ -38498,7 +38705,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/de-jukebox-20/"
+    "url": "https://www.doornroosje.nl/event/de-jukebox-20/"
   },
   {
     "title": "Debby Gerritsen, Eveline Stallaart en Ronald Giphart Over de liefde - de theatershow",
@@ -38655,15 +38862,17 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1256373873/patrick-laureij-1"
   },
   {
-    "title": "Richard de Leth ER IS MEER",
+    "title": "Richard de Leth",
     "date": "2027-02-17",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3099/richard-de-leth/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "theater"
     ]
   },
   {
@@ -38900,15 +39109,17 @@
     "url": "https://www.melkweg.nl/nl/agenda/perceval-18-02-2027/"
   },
   {
-    "title": "Remko Vrijdag Marko Maandag",
+    "title": "Remko Vrijdag",
     "date": "2027-02-18",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3101/remko-vrijdag/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "cabaret"
     ]
   },
   {
@@ -38982,7 +39193,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/tinlicker/"
+    "url": "https://www.doornroosje.nl/event/tinlicker/"
   },
   {
     "title": "10 YEARS STRONG | Mell VF",
@@ -39175,7 +39386,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/enslaved-solstafir/"
+    "url": "https://www.doornroosje.nl/event/enslaved-solstafir/"
   },
   {
     "title": "Erwin Nyhoff & The Prodigal Sons",
@@ -39287,6 +39498,17 @@
     "time": "19:30",
     "venue": "Hedon - Kleine Zaal, Zwolle",
     "url": "https://shop.tickets.cm.com/054480aa-b0e9-a722-1170-8468cc3c328a"
+  },
+  {
+    "title": "Lee Rocker",
+    "date": "2027-02-19",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/9148/lee-rocker/"
   },
   {
     "title": "Lunchconcert klassiek",
@@ -39838,27 +40060,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154379&lang=en"
-  },
-  {
-    "title": "Hudson Freeman (USA) + Runnner (USA)",
-    "date": "2027-02-20",
-    "source": "visitgroningen",
-    "genre": "Muziek",
-    "city": "Groningen",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/3156112684/hudson-freeman-usa",
-    "category": "Concert"
-  },
-  {
-    "title": "Hudson Freeman (USA) + support",
-    "date": "2027-02-20",
-    "source": "visitgroningen",
-    "genre": "Muziek",
-    "city": "Groningen",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/3156112684/hudson-freeman-usa",
-    "category": "Concert"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154379&lang=nl"
   },
   {
     "title": "Hurry-Up DS1 - Bouwbedrijf Gebr. Meijer/Wijhe'92 DS1",
@@ -40030,7 +40232,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/oh-voyage/"
+    "url": "https://www.doornroosje.nl/event/oh-voyage/"
   },
   {
     "title": "Only Joling - The Final Countdown",
@@ -40097,16 +40299,15 @@
     "url": "https://www.effenaar.nl/agenda/physical-graffiti-2027"
   },
   {
-    "title": "Piter Wilkens De Houtene Toer",
+    "title": "Piter Wilkens",
     "date": "2027-02-20",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3103/piter-wilkens/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "20:15",
+    "venue": "Noorderkerk - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3103/piter-wilkens/"
   },
   {
     "title": "RESET 2027",
@@ -40165,7 +40366,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/tribe-2/"
+    "url": "https://www.doornroosje.nl/event/tribe-2/"
   },
   {
     "title": "The Current Club Guy & Roni, Boris Acket en HIIIT",
@@ -40214,7 +40415,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/the-reytons/"
+    "url": "https://www.doornroosje.nl/event/the-reytons/"
   },
   {
     "title": "Themadagen Expressionisme",
@@ -40460,15 +40661,17 @@
     "url": "https://www.atlastheater.nl/voorstellingen/izhar-elias-fernando-cordas-dos-amigos-21-feb/"
   },
   {
-    "title": "JM Teaterwurk Hulde",
+    "title": "JM Teaterwurk",
     "date": "2027-02-21",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "14:30",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3110/jm-teaterwurk/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "toneel"
     ]
   },
   {
@@ -40540,7 +40743,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/master-peace/"
+    "url": "https://www.doornroosje.nl/event/master-peace/"
   },
   {
     "title": "Mick Flannery",
@@ -40616,27 +40819,31 @@
     "url": "https://www.tivolivredenburg.nl/agenda/58616889/pianotrios-van-rachmaninov-en-tsjaikovski-21-02-2027"
   },
   {
-    "title": "Prentenboekjesfestival: Anansi de Spin en de Gulzige Tijger (3+) Vanaf2 Producties",
+    "title": "Prentenboekjesfestival: Anansi de Spin en de Gulzige Tijger (3+)",
     "date": "2027-02-21",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "14:30",
+    "venue": "Noorderkerk - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3108/prentenboekjesfestival-anansi-de-spin-en-de-gulzige-tijger-3/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "kinderen"
     ]
   },
   {
-    "title": "Prentenboekjesfestival: Nijntje op de fiets (2+) Klein Amsterdam Producties",
+    "title": "Prentenboekjesfestival: Nijntje op de fiets (2+)",
     "date": "2027-02-21",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "15:30",
+    "venue": "Theaterstudio - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3105/prentenboekjesfestival-nijntje-op-de-fiets-2/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "kinderen"
     ]
   },
   {
@@ -41108,7 +41315,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/the-love-buzz/"
+    "url": "https://www.doornroosje.nl/event/the-love-buzz/"
   },
   {
     "title": "The Menzingers",
@@ -41132,7 +41339,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/the-rasmus/"
+    "url": "https://www.doornroosje.nl/event/the-rasmus/"
   },
   {
     "title": "Aladdin De Musical",
@@ -41385,15 +41592,17 @@
     "url": "https://www.melkweg.nl/nl/agenda/the-skints-24-02-2027/"
   },
   {
-    "title": "Tryater Plûns (4+)",
+    "title": "Tryater",
     "date": "2027-02-24",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "14:30",
+    "venue": "Noorderkerk - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3112/tryater/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "kinderen"
     ]
   },
   {
@@ -41712,7 +41921,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/the-skints-2/"
+    "url": "https://www.doornroosje.nl/event/the-skints-2/"
   },
   {
     "title": "The Wytches",
@@ -41720,7 +41929,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155074&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155074&lang=nl"
   },
   {
     "title": "YIN YIN",
@@ -41819,7 +42028,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154026&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154026&lang=nl"
   },
   {
     "title": "Dana Winner",
@@ -41881,7 +42090,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/eosine/"
+    "url": "https://www.doornroosje.nl/event/eosine/"
   },
   {
     "title": "Familieconcert: Sofie en het wonder van Fez (6+)",
@@ -41932,7 +42141,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/heideroosjes-2/"
+    "url": "https://www.doornroosje.nl/event/heideroosjes-2/"
   },
   {
     "title": "Hier! - BÖKKERS",
@@ -41984,7 +42193,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/kakkmaddafakka-3/"
+    "url": "https://www.doornroosje.nl/event/kakkmaddafakka-3/"
   },
   {
     "title": "Kans",
@@ -42166,15 +42375,17 @@
     "url": "https://neushoorn.nl/programma"
   },
   {
-    "title": "WEGSFEER + SWART De Ultieme New Wave Tribute Band",
+    "title": "WEGSFEER + SWART",
     "date": "2027-02-26",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3115/wegsfeer-swart/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "pop"
     ]
   },
   {
@@ -42219,7 +42430,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154502&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154502&lang=nl"
   },
   {
     "title": "Aukje Nauta",
@@ -42361,7 +42572,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/fatoumata-diawara-2/"
+    "url": "https://www.doornroosje.nl/event/fatoumata-diawara-2/"
   },
   {
     "title": "Fleddy Melculy",
@@ -42412,7 +42623,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/jake-vaadeland-2/"
+    "url": "https://www.doornroosje.nl/event/jake-vaadeland-2/"
   },
   {
     "title": "Jan Beuving - Dekpunt",
@@ -42531,6 +42742,20 @@
     "city": "Hoogeveen",
     "province": "Drenthe",
     "url": "https://www.drenthe.nl/evenementen-activiteiten/2723813273/party-cannon-internal-bleeding-guttural-slug"
+  },
+  {
+    "title": "Pippi en de piraten",
+    "date": "2027-02-27",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "14:30",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3117/theater-terra-pippi-en-de-piraten/",
+    "cats": [
+      "kinderen"
+    ]
   },
   {
     "title": "Pop-O-Matic",
@@ -42678,28 +42903,29 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/2354259960/the-sound-of-springsteen-the-songs-the-stories-the-legacy"
   },
   {
-    "title": "Theater Terra – Pippi en de piraten Pippi en de piraten (6+)",
+    "title": "The Undertones + Support",
     "date": "2027-02-27",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3117/theater-terra-pippi-en-de-piraten/",
-    "category": "theater",
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/9266/the-undertones-support/",
     "cats": [
-      "uitje"
+      "pop"
     ]
   },
   {
-    "title": "Tim Knol Wanderings",
+    "title": "Tim Knol",
     "date": "2027-02-27",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3119/tim-knol/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "20:15",
+    "venue": "Noorderkerk - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3119/tim-knol/"
   },
   {
     "title": "Vrij-gezellig",
@@ -42947,7 +43173,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/loreena-mckennitt/"
+    "url": "https://www.doornroosje.nl/event/loreena-mckennitt/"
   },
   {
     "title": "Lustrum: Kielzog & De Wereld",
@@ -42984,13 +43210,15 @@
     "url": "https://www.atlastheater.nl/voorstellingen/missie-maan-andre-kuipers-space-academy-8plus-28-feb/"
   },
   {
-    "title": "Nacht van de Nostalgie - Legendarische Nederlandse artiesten komen samen in Sneek",
+    "title": "Nacht van de Nostalgie",
     "date": "2027-02-28",
-    "source": "friesland.nl",
+    "source": "ontdekpoort",
     "genre": "overig",
+    "time": "14:30",
+    "venue": "Theater - Westersingel 28, Sneek",
     "city": "Sneek",
     "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/526925673/nacht-van-de-nostalgie-legendarische-nederlandse-artiesten-komen-samen-in-sneek"
+    "url": "https://ontdekpoort.nl/programma/2883/nacht-van-de-nostalgie/"
   },
   {
     "title": "No Name - The Music Remains",
@@ -43308,7 +43536,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/robert-finlay/"
+    "url": "https://www.doornroosje.nl/event/robert-finlay/"
   },
   {
     "title": "Selma Visscher Trekvogel",
@@ -43363,7 +43591,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154770&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154770&lang=nl"
   },
   {
     "title": "BODEGA (USA) + support",
@@ -43413,7 +43641,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/de-staat-16/"
+    "url": "https://www.doornroosje.nl/event/de-staat-16/"
   },
   {
     "title": "Edwin Winkels",
@@ -43505,7 +43733,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/rezn-2/"
+    "url": "https://www.doornroosje.nl/event/rezn-2/"
   },
   {
     "title": "Rising Stars: Amelio Trio",
@@ -43623,7 +43851,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/de-staat-13/"
+    "url": "https://www.doornroosje.nl/event/de-staat-13/"
   },
   {
     "title": "Dead Butterflies",
@@ -43703,7 +43931,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/longo-longo/"
+    "url": "https://www.doornroosje.nl/event/longo-longo/"
   },
   {
     "title": "Luuk Weggemans",
@@ -43773,16 +44001,15 @@
     "url": "https://denhaag.com/nl/agenda/paula-cole"
   },
   {
-    "title": "Pink Floyd Project 50 years of Animals & In The Flesh Tour (try-out)",
+    "title": "Pink Floyd Project",
     "date": "2027-03-04",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3121/pink-floyd-project/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3121/pink-floyd-project/"
   },
   {
     "title": "Robert Finley",
@@ -43800,6 +44027,20 @@
     "city": "Gorredijk",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/806100905/sem-konijn-in-de-skans-gorredijk"
+  },
+  {
+    "title": "Shantel & Bucovina Club Soundsystem",
+    "date": "2027-03-04",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/8789/shantel-bucovina-club-orkestar/",
+    "cats": [
+      "pop"
+    ]
   },
   {
     "title": "Slomosa",
@@ -43998,7 +44239,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/de-staat-14/"
+    "url": "https://www.doornroosje.nl/event/de-staat-14/"
   },
   {
     "title": "De wichter van Champ Clark | Theatergroep Waark",
@@ -44053,7 +44294,21 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/hallo-venray-4/"
+    "url": "https://www.doornroosje.nl/event/hallo-venray-4/"
+  },
+  {
+    "title": "Heroes of Rock - Bert Heerink & André Becker",
+    "date": "2027-03-05",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/8525/bert-heerink-andre-becker/",
+    "cats": [
+      "pop"
+    ]
   },
   {
     "title": "Holland Zingt Hazes",
@@ -44217,15 +44472,17 @@
     ]
   },
   {
-    "title": "Patrick Laureij Kintsugi.",
+    "title": "Patrick Laureij",
     "date": "2027-03-05",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3123/patrick-laureij/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "cabaret"
     ]
   },
   {
@@ -44283,7 +44540,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=153946&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=153946&lang=nl"
   },
   {
     "title": "Roosbeef (NL) + Sandy Good (BEL)",
@@ -44420,7 +44677,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/banji-2/"
+    "url": "https://www.doornroosje.nl/event/banji-2/"
   },
   {
     "title": "BarokOpera Amsterdam - INDIAN QUEENS from ABYA YALA",
@@ -44508,7 +44765,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/come-as-you-are-3/"
+    "url": "https://www.doornroosje.nl/event/come-as-you-are-3/"
   },
   {
     "title": "Céline Janssen",
@@ -44553,7 +44810,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/de-staat-15/"
+    "url": "https://www.doornroosje.nl/event/de-staat-15/"
   },
   {
     "title": "Dirk Scheele en Dikkie Dik - Zing, spring, miauw (2+)",
@@ -44583,6 +44840,17 @@
     "city": "Assen",
     "province": "Drenthe",
     "url": "https://www.drenthe.nl/evenementen-activiteiten/2973694953/donna-s-hot-stuff-a-tribute-to-the-queen-of-disco-2"
+  },
+  {
+    "title": "Downset + Payback + Boneripper + Left To Love",
+    "date": "2027-03-06",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "19:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3125/bolwerk-hardcore-fest/"
   },
   {
     "title": "Draaidag aan de pottenbakkersschijf",
@@ -44685,15 +44953,17 @@
     "sport": "voetbal"
   },
   {
-    "title": "Groninger Studenten Cabaret Festival Finalistentour 40e editie",
+    "title": "Groninger Studenten Cabaret Festival",
     "date": "2027-03-06",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Noorderkerk - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3129/groninger-studenten-cabaret-festival/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "cabaret"
     ]
   },
   {
@@ -45013,15 +45283,17 @@
     "url": "https://www.013.nl/programma/163553/true-spirt-fest"
   },
   {
-    "title": "Ukraine Chamber Opera La Traviata – Guiseppe Verdi",
+    "title": "Ukraine Chamber Opera",
     "date": "2027-03-06",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3127/ukraine-chamber-opera/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "klassiek"
     ]
   },
   {
@@ -45140,16 +45412,15 @@
     "url": "https://podiumzuidhaege.nl/a/concert-muziekkamer-senico-ensemble/"
   },
   {
-    "title": "Corinne Staal & Frederike Kleefstra Noorderkerkconcert – “Soe ik noch fleane kinne?”",
+    "title": "Corinne Staal & Frederike Kleefstra",
     "date": "2027-03-07",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3131/corinne-staal-frederike-kleefstra/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "11:30",
+    "venue": "Noorderkerk - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3131/corinne-staal-frederike-kleefstra/"
   },
   {
     "title": "Countertenor Tim Mead zingt de mooiste barokaria's van Monteverdi tot Purcell",
@@ -45181,15 +45452,17 @@
     "url": "https://www.melkweg.nl/nl/agenda/delta-goodrem-07-03-2027/"
   },
   {
-    "title": "Dirk Scheele Popconcert",
+    "title": "Dirk Scheele",
     "date": "2027-03-07",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "15:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3133/dirk-scheele/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "kinderen"
     ]
   },
   {
@@ -45486,7 +45759,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/smote/"
+    "url": "https://www.doornroosje.nl/event/smote/"
   },
   {
     "title": "The Doors Rising (UK)",
@@ -45673,7 +45946,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/pussy-riot-riot-days/"
+    "url": "https://www.doornroosje.nl/event/pussy-riot-riot-days/"
   },
   {
     "title": "Pussy Riot: Riot Days - + New Age Doom",
@@ -45801,6 +46074,17 @@
     "city": "Assen",
     "province": "Drenthe",
     "url": "https://www.drenthe.nl/evenementen-activiteiten/493620424/patrick-laureij-kintsugi"
+  },
+  {
+    "title": "Pretpakhuis",
+    "date": "2027-03-09",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3085/pretpakhuis/"
   },
   {
     "title": "Sherlock Holmes — ’s Werelds beroemdste detective in een nieuw moordmysterie",
@@ -45979,15 +46263,17 @@
     ]
   },
   {
-    "title": "Rundfunk – Wagyu Wagyu",
+    "title": "Rundfunk",
     "date": "2027-03-10",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3135/rundfunk-wagyu/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "cabaret"
     ]
   },
   {
@@ -46073,7 +46359,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/wende-12/"
+    "url": "https://www.doornroosje.nl/event/wende-12/"
   },
   {
     "title": "Anniek Pheifer, Ali-Ben Horsting - De Erfenis - Toneelgroep Maastricht",
@@ -46305,16 +46591,15 @@
     "url": "https://www.tivolivredenburg.nl/agenda/22412858/holland-baroque-giovanni-sollima-11-03-2027"
   },
   {
-    "title": "Huub van der Lubbe & Jan Robijns Neem Het Licht",
+    "title": "Huub van der Lubbe & Jan Robijns",
     "date": "2027-03-11",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3137/huub-van-der-lubbe-jan-robijns/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3137/huub-van-der-lubbe-jan-robijns/"
   },
   {
     "title": "La Tempête",
@@ -46393,7 +46678,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/omasta/"
+    "url": "https://www.doornroosje.nl/event/omasta/"
   },
   {
     "title": "Piet van Eeghen - De Lieve Vrede",
@@ -46458,7 +46743,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/wende-13/"
+    "url": "https://www.doornroosje.nl/event/wende-13/"
   },
   {
     "title": "35 JAOR OP PAD! - MOOI WARK – MONSTERS VAN DE ROCK ’N ROLL",
@@ -46528,16 +46813,15 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3933997572/bertolf"
   },
   {
-    "title": "Brothers in Band DIRE STRAITS – 50 YEARS",
+    "title": "Brothers in Band",
     "date": "2027-03-12",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3139/brothers-in-band/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3139/brothers-in-band/"
   },
   {
     "title": "Celtic Sparks",
@@ -46612,6 +46896,20 @@
     "category": "uitje",
     "cats": [
       "uitje"
+    ]
+  },
+  {
+    "title": "De Kift + Immen",
+    "date": "2027-03-12",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/8775/de-kift/",
+    "cats": [
+      "pop"
     ]
   },
   {
@@ -46743,7 +47041,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/meltheads-2/"
+    "url": "https://www.doornroosje.nl/event/meltheads-2/"
   },
   {
     "title": "Nachtwacht NITE, Club Guy & Roni, HIIIT, Het Muziek",
@@ -46842,7 +47140,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/roosbeef-7/"
+    "url": "https://www.doornroosje.nl/event/roosbeef-7/"
   },
   {
     "title": "Roosbeef - + Sandy Good",
@@ -46920,7 +47218,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/wende-14/"
+    "url": "https://www.doornroosje.nl/event/wende-14/"
   },
   {
     "title": "Al het blauw van de hemel",
@@ -46946,7 +47244,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/basht/"
+    "url": "https://www.doornroosje.nl/event/basht/"
   },
   {
     "title": "Beach Party",
@@ -47075,16 +47373,15 @@
     "url": "https://www.dorpshuisannen.nl/voorstellingen"
   },
   {
-    "title": "Ellen ten Damme Medusa (try-out)",
+    "title": "Ellen ten Damme",
     "date": "2027-03-13",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3141/ellen-ten-damme/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "20:15",
+    "venue": "Noorderkerk - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3141/ellen-ten-damme/"
   },
   {
     "title": "Final Chapter Albumrelease",
@@ -47166,36 +47463,6 @@
     "genre": "overig",
     "venue": "Vera, Groningen",
     "url": "https://www.vera-groningen.nl/?post_type=events&p=153081&lang=en"
-  },
-  {
-    "title": "Heideroosjes (NL) + Tim Vantol (NL)",
-    "date": "2027-03-13",
-    "source": "visitgroningen",
-    "genre": "Muziek",
-    "city": "Groningen",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/1128929959/heideroosjes-support",
-    "category": "Concert"
-  },
-  {
-    "title": "Heideroosjes (NL) + support",
-    "date": "2027-03-13",
-    "source": "visitgroningen",
-    "genre": "Muziek",
-    "city": "Groningen",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/1128929959/heideroosjes-support",
-    "category": "Concert"
-  },
-  {
-    "title": "Heideroosjes + support",
-    "date": "2027-03-13",
-    "source": "visitgroningen",
-    "genre": "Muziek",
-    "city": "Groningen",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/1128929959/heideroosjes-support",
-    "category": "Concert"
   },
   {
     "title": "Huisgenoten - De nieuwe romantische comedy",
@@ -47377,15 +47644,17 @@
     ]
   },
   {
-    "title": "Noord Nederlands Orkest Beethoven 5",
+    "title": "Noord Nederlands Orkest",
     "date": "2027-03-13",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3143/noord-nederlands-orkest-beethoven-5/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "klassiek"
     ]
   },
   {
@@ -47517,16 +47786,15 @@
     "url": "https://www.tivolivredenburg.nl/agenda/72591723/transition-festival-2027-13-03-2027"
   },
   {
-    "title": "Tribute To Toto Bekend van The Tribute: Battle Of The Bands",
+    "title": "Tribute To Toto",
     "date": "2027-03-13",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3145/tribute-to-toto/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3145/tribute-to-toto/"
   },
   {
     "title": "Van Dik Hout",
@@ -47696,15 +47964,17 @@
     "url": "https://theaterroden.nl/fred-delfgaauw-2027"
   },
   {
-    "title": "Frisse Oren Tuimelaar (6-18 maanden)",
+    "title": "Frisse Oren",
     "date": "2027-03-14",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "13:00",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3147/frisse-oren/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "kinderen"
     ]
   },
   {
@@ -47772,7 +48042,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/kendall-lujan/"
+    "url": "https://www.doornroosje.nl/event/kendall-lujan/"
   },
   {
     "title": "Krystl",
@@ -47875,16 +48145,15 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/1915666591/sam-julia-op-avontuur-3"
   },
   {
-    "title": "Scrum Irish Speedfolk op St. Patrick’s Zonda",
+    "title": "Scrum",
     "date": "2027-03-14",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3150/scrum/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "15:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3150/scrum/"
   },
   {
     "title": "Strijkkwartet Regina Forte",
@@ -48200,15 +48469,17 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/2599686151/evenhuis-reijnders-familiegeheimen"
   },
   {
-    "title": "Edwin Jonker, Isa Hoes e.a. De Verbouwing",
+    "title": "Edwin Jonker, Isa Hoes e.a.",
     "date": "2027-03-17",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3152/edwin-jonker-isa-hoes-e-a/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "toneel"
     ]
   },
   {
@@ -48395,7 +48666,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/the-haunted-youth-2/"
+    "url": "https://www.doornroosje.nl/event/the-haunted-youth-2/"
   },
   {
     "title": "Will Linley",
@@ -48512,7 +48783,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/dressed-like-boys-2/"
+    "url": "https://www.doornroosje.nl/event/dressed-like-boys-2/"
   },
   {
     "title": "Edwin Evers Band",
@@ -49023,16 +49294,15 @@
     "url": "https://www.atlastheater.nl/voorstellingen/nederlands-kamerorkest-bachs-matthaeus-passion-19-mrt/"
   },
   {
-    "title": "Nick Schilder The Singer Songwriter Show – 2e editie",
+    "title": "Nick Schilder",
     "date": "2027-03-19",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3154/nick-schilder/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3154/nick-schilder/"
   },
   {
     "title": "Personal Trainer",
@@ -49048,7 +49318,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/personal-trainer-8/"
+    "url": "https://www.doornroosje.nl/event/personal-trainer-8/"
   },
   {
     "title": "Pokey LaFarge",
@@ -49134,7 +49404,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/striptopia/"
+    "url": "https://www.doornroosje.nl/event/striptopia/"
   },
   {
     "title": "T & Sugah",
@@ -49229,15 +49499,17 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/3579651855/thulcandra-yoth-iria-vorgain"
   },
   {
-    "title": "Ultimate Eagles The World Greatest Eagles Show",
+    "title": "Ultimate Eagles",
     "date": "2027-03-19",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3156/ultimate-eagles/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "pop"
     ]
   },
   {
@@ -49328,15 +49600,17 @@
     "url": "https://www.theater.nl/de-bevers-zijn-er-bijna?voorstelling=20-03-2027&editie=207759"
   },
   {
-    "title": "De Verleiders Zoek dekking",
+    "title": "De Verleiders",
     "date": "2027-03-20",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3158/de-verleiders/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "toneel"
     ]
   },
   {
@@ -49487,6 +49761,20 @@
     "city": "Franeker",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1711344411/minimatthaus-johann-sebastian-bach-mattheus-ensemble"
+  },
+  {
+    "title": "Massada ft. Hans Dulfer",
+    "date": "2027-03-20",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/10774/massada-ft-hans-dulfer/",
+    "cats": [
+      "pop"
+    ]
   },
   {
     "title": "Mattheüs Ensemble - MINIMATTHÄUS - JOHANN SEBASTIAN BACH",
@@ -49755,7 +50043,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/x-factor-hardcore-classics-2/"
+    "url": "https://www.doornroosje.nl/event/x-factor-hardcore-classics-2/"
   },
   {
     "title": "'t Aol Volk",
@@ -49788,15 +50076,17 @@
     ]
   },
   {
-    "title": "Baas B. Theatercollege Vind Je Flow",
+    "title": "Baas B.",
     "date": "2027-03-21",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "15:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3160/baas-b/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "theater"
     ]
   },
   {
@@ -49884,7 +50174,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/davina-michelle-5/"
+    "url": "https://www.doornroosje.nl/event/davina-michelle-5/"
   },
   {
     "title": "De Kleine Zeemeermin (2+)",
@@ -50431,7 +50721,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/de-jukebox-21/"
+    "url": "https://www.doornroosje.nl/event/de-jukebox-21/"
   },
   {
     "title": "Kim Karssen",
@@ -50618,16 +50908,15 @@
     "url": "https://theaterroden.nl/comedytunes-2027"
   },
   {
-    "title": "De Toneelmakerij In Real Life (12+)",
+    "title": "De Toneelmakerij",
     "date": "2027-03-25",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3162/de-toneelmakerij/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "14:00",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3162/de-toneelmakerij/"
   },
   {
     "title": "Esther Scheldwacht, Vincent van Woerkom - Richard III - Het Nationale Theater | Noël Fischer",
@@ -50680,7 +50969,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/getdown-services/"
+    "url": "https://www.doornroosje.nl/event/getdown-services/"
   },
   {
     "title": "Het Hooge Woord",
@@ -50789,7 +51078,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/takeshis-cashew/"
+    "url": "https://www.doornroosje.nl/event/takeshis-cashew/"
   },
   {
     "title": "Teun van den Elzen - Ze moesten eens weten (try-out)",
@@ -50970,7 +51259,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/eddie-9v/"
+    "url": "https://www.doornroosje.nl/event/eddie-9v/"
   },
   {
     "title": "Guido Spek: ‘Voor Spek en Bonen’",
@@ -51056,6 +51345,17 @@
     "url": "https://www.afaslive.nl/agenda/lizzymcalpine"
   },
   {
+    "title": "Luicidal + Support",
+    "date": "2027-03-26",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/9685/luicidal-support/"
+  },
+  {
     "title": "Lunchconcert klassiek",
     "date": "2027-03-26",
     "source": "tivolivredenburg",
@@ -51099,15 +51399,17 @@
     ]
   },
   {
-    "title": "Nasrdin Dchar Wat als…",
+    "title": "Nasrdin Dchar",
     "date": "2027-03-26",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3164/nasrdin-dchar/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "toneel"
     ]
   },
   {
@@ -51252,7 +51554,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/chest/"
+    "url": "https://www.doornroosje.nl/event/chest/"
   },
   {
     "title": "Absynthe Minded",
@@ -51260,7 +51562,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/absynthe-minded-2/"
+    "url": "https://www.doornroosje.nl/event/absynthe-minded-2/"
   },
   {
     "title": "Anneke van Giersbergen The Irish Road Trip",
@@ -51358,18 +51660,20 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/dubioza-kolektiv-5/"
+    "url": "https://www.doornroosje.nl/event/dubioza-kolektiv-5/"
   },
   {
-    "title": "Eddy van der Ley + Gertjan Verbeek & Foppe de Haan Sportcollege",
+    "title": "Eddy van der Ley + Gertjan Verbeek & Foppe de Haan",
     "date": "2027-03-27",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3166/eddy-van-der-ley-gertjan-verbeek-foppe-de-haan/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "theater"
     ]
   },
   {
@@ -51443,7 +51747,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/knives-2/"
+    "url": "https://www.doornroosje.nl/event/knives-2/"
   },
   {
     "title": "Landelijke Sterrenkijkdagen",
@@ -52037,7 +52341,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/bad-nerves-3/"
+    "url": "https://www.doornroosje.nl/event/bad-nerves-3/"
   },
   {
     "title": "Carter Sampson & Malcolm MacWatt",
@@ -52209,15 +52513,17 @@
     "category": "Theater overig"
   },
   {
-    "title": "Holland Dance Festival Talent on the Move 2027",
+    "title": "Holland Dance Festival",
     "date": "2027-03-31",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3168/holland-dance-festival/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "dans"
     ]
   },
   {
@@ -52268,7 +52574,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/shaemless-3/"
+    "url": "https://www.doornroosje.nl/event/shaemless-3/"
   },
   {
     "title": "Someone Like Her",
@@ -52394,7 +52700,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/flaire-3/"
+    "url": "https://www.doornroosje.nl/event/flaire-3/"
   },
   {
     "title": "Francis van Broekhuizen",
@@ -53544,7 +53850,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/rip-magic/"
+    "url": "https://www.doornroosje.nl/event/rip-magic/"
   },
   {
     "title": "Rapalje",
@@ -53611,6 +53917,17 @@
     "cats": [
       "uitje"
     ]
+  },
+  {
+    "title": "Temple Of New Wave",
+    "date": "2027-04-03",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/8779/temple-of-new-wave/"
   },
   {
     "title": "The Singer Songwriter Show - Nick Schilder",
@@ -53709,7 +54026,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/boundaries/"
+    "url": "https://www.doornroosje.nl/event/boundaries/"
   },
   {
     "title": "Concert van Tom Mank, Sera Smolen & Friends",
@@ -54079,6 +54396,17 @@
     "url": "https://shop.tickets.cm.com/aa8523ca-e2ea-4251-bfcb-5271822dc8a2"
   },
   {
+    "title": "The Real McKenzies & Sir Reg",
+    "date": "2027-04-04",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "15:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/9537/the-real-mckenzies/"
+  },
+  {
     "title": "The Shannons - The Road Home",
     "date": "2027-04-04",
     "source": "friesland.nl",
@@ -54177,7 +54505,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/frans-kalf/"
+    "url": "https://www.doornroosje.nl/event/frans-kalf/"
   },
   {
     "title": "Gabriel Ríos, Augusto Bracho & Ruben Samama present: Sietepè",
@@ -54376,7 +54704,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/chefspecial-10/"
+    "url": "https://www.doornroosje.nl/event/chefspecial-10/"
   },
   {
     "title": "De Gele Duikmachine (4+)",
@@ -54556,7 +54884,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/ao-2/"
+    "url": "https://www.doornroosje.nl/event/ao-2/"
   },
   {
     "title": "Adams, Reich en Glass",
@@ -54665,7 +54993,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/jim-gardner/"
+    "url": "https://www.doornroosje.nl/event/jim-gardner/"
   },
   {
     "title": "Julián Fontalvo - The Imitator",
@@ -54878,6 +55206,17 @@
     "category": "Theater overig"
   },
   {
+    "title": "The Toy Dolls + Skroetbalg",
+    "date": "2027-04-08",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/9750/the-toy-dolls-support/"
+  },
+  {
     "title": "Vlieg met me mee — Simone Kleinsma, Brigitte Heitzer, Lisa Schol e.a.",
     "date": "2027-04-08",
     "source": "lawei",
@@ -55046,15 +55385,17 @@
     "url": "https://www.tivolivredenburg.nl/agenda/70922094/lunchconcert-klassiek-09-04-2027"
   },
   {
-    "title": "MUZT Musicalopleiding MUZT speelt … (première)",
+    "title": "MUZT Musicalopleiding",
     "date": "2027-04-09",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "19:30",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3170/muzt-musicalopleiding/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "musical"
     ]
   },
   {
@@ -55227,15 +55568,17 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2821961120/ragazze-quartet"
   },
   {
-    "title": "Rob & Emiel Thinking Like Sherlock",
+    "title": "Rob & Emiel",
     "date": "2027-04-09",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Noorderkerk - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3177/rob-emiel/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "cabaret"
     ]
   },
   {
@@ -55255,7 +55598,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/sinizter-x-zombiez/"
+    "url": "https://www.doornroosje.nl/event/sinizter-x-zombiez/"
   },
   {
     "title": "The Bodyguard - de Musical",
@@ -55495,6 +55838,17 @@
     "url": "https://www.tivolivredenburg.nl/agenda/15973602/ivo-pogorelich-10-04-2027"
   },
   {
+    "title": "JAVA|WEBSTER",
+    "date": "2027-04-10",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/9155/javawebster/"
+  },
+  {
     "title": "Jan Akkerman 80",
     "date": "2027-04-10",
     "source": "tivolivredenburg",
@@ -55549,15 +55903,17 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/1139685405/luuk-weggemans-lach-maar-om-mij-2"
   },
   {
-    "title": "MUZT Musicalopleiding MUZT speelt …….",
+    "title": "MUZT Musicalopleiding",
     "date": "2027-04-10",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "19:30",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3170/muzt-musicalopleiding/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "musical"
     ]
   },
   {
@@ -55852,6 +56208,20 @@
     "url": "https://simplon.nl/events/ao/"
   },
   {
+    "title": "Adri de Boer, Jaap Louwes & Jankobus Seunnenga",
+    "date": "2027-04-11",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "15:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/10302/adri-de-boer-jaap-louwes-jankobus-seunnenga/",
+    "cats": [
+      "pop"
+    ]
+  },
+  {
     "title": "Alexander Broussard; In het Nederlands: van Shaffy tot Van Roozendaal",
     "date": "2027-04-11",
     "source": "friesland.nl",
@@ -56050,15 +56420,17 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2485524655/los-abuelos-1"
   },
   {
-    "title": "MUZT Musicalopleiding MUZT speelt …….",
+    "title": "MUZT Musicalopleiding",
     "date": "2027-04-11",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "14:30",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3170/muzt-musicalopleiding/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "musical"
     ]
   },
   {
@@ -56204,7 +56576,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/uuhai/"
+    "url": "https://www.doornroosje.nl/event/uuhai/"
   },
   {
     "title": "Werktuig Het Hoorspel",
@@ -56572,26 +56944,6 @@
     "url": "https://www.vera-groningen.nl/?post_type=events&p=153826&lang=en"
   },
   {
-    "title": "Black Doldrums (UK) + CHLEN 16 (MK)",
-    "date": "2027-04-15",
-    "source": "visitgroningen",
-    "genre": "Muziek",
-    "city": "Groningen",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/3938983840/black-doldrums-uk-support",
-    "category": "Concert"
-  },
-  {
-    "title": "Black Doldrums (UK) + support",
-    "date": "2027-04-15",
-    "source": "visitgroningen",
-    "genre": "Muziek",
-    "city": "Groningen",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/3938983840/black-doldrums-uk-support",
-    "category": "Concert"
-  },
-  {
     "title": "Clean Pete Klassieke Revue met Thomas Beijer",
     "date": "2027-04-15",
     "source": "spotgroningen.nl",
@@ -56792,7 +57144,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/ruben-hillen/"
+    "url": "https://www.doornroosje.nl/event/ruben-hillen/"
   },
   {
     "title": "Rue Oberkampf",
@@ -57083,15 +57435,17 @@
     "url": "https://www.theater.nl/the-bodyguard-2027?voorstelling=16-04-2027&editie=194957"
   },
   {
-    "title": "Kemp & Stek Relatieverschillen om te gillen!",
+    "title": "Kemp & Stek",
     "date": "2027-04-16",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Noorderkerk - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3179/kemp-stek/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "theater"
     ]
   },
   {
@@ -57130,15 +57484,17 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/976388281/meester-mark-later-word-ik-7-1"
   },
   {
-    "title": "MUZT Musicalopleiding MUZT speelt …….",
+    "title": "MUZT Musicalopleiding",
     "date": "2027-04-16",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "19:30",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3170/muzt-musicalopleiding/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "musical"
     ]
   },
   {
@@ -57149,6 +57505,17 @@
     "time": "21:00",
     "venue": "Neushoorn, Leeuwarden",
     "url": "https://neushoorn.nl/programma"
+  },
+  {
+    "title": "Michael Jackson Project ft. Jared Grant",
+    "date": "2027-04-16",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/8823/michael-jackson-project-ft-jared-grant/"
   },
   {
     "title": "Nathalie Baartman",
@@ -57546,16 +57913,15 @@
     "url": "https://theaterroden.nl/govert-de-roos"
   },
   {
-    "title": "Gregory Page Page Center Stage",
+    "title": "Gregory Page",
     "date": "2027-04-17",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3181/gregory-page/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "20:15",
+    "venue": "Noorderkerk - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3181/gregory-page/"
   },
   {
     "title": "Hang Massive",
@@ -57580,7 +57946,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/islandman-2/"
+    "url": "https://www.doornroosje.nl/event/islandman-2/"
   },
   {
     "title": "Ivgi&Greben",
@@ -57624,15 +57990,31 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3303807181/koor-froulje-oer-de-flier"
   },
   {
-    "title": "MUZT Musicalopleiding MUZT speelt …….",
+    "title": "MUZT Musicalopleiding",
     "date": "2027-04-17",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "19:30",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3170/muzt-musicalopleiding/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "musical"
+    ]
+  },
+  {
+    "title": "Martha High & The Funky Divas + Toscans Brew",
+    "date": "2027-04-17",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/8557/martha-high-the-funky-divas/",
+    "cats": [
+      "pop"
     ]
   },
   {
@@ -58131,15 +58513,17 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1999388880/luuk-lenders-een-muzikale-duizendpoot"
   },
   {
-    "title": "MUZT Musicalopleiding MUZT speelt …….",
+    "title": "MUZT Musicalopleiding",
     "date": "2027-04-18",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "14:30",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3170/muzt-musicalopleiding/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "musical"
     ]
   },
   {
@@ -58516,7 +58900,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/de-jukebox-22/"
+    "url": "https://www.doornroosje.nl/event/de-jukebox-22/"
   },
   {
     "title": "De grillige zee van Britten en Debussy met het Concertgebouworkest",
@@ -58626,15 +59010,17 @@
     "url": "https://www.tivolivredenburg.nl/agenda/24717599/polyphonic-21-04-2027"
   },
   {
-    "title": "Rayen Panday Grip",
+    "title": "Rayen Panday",
     "date": "2027-04-21",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3183/rayen-panday/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "cabaret"
     ]
   },
   {
@@ -58690,15 +59076,17 @@
     "url": "https://www.tivolivredenburg.nl/agenda/71035013/tindersticks-21-04-2027"
   },
   {
-    "title": "Another Kind of Blue Silent Gestures",
+    "title": "Another Kind of Blue",
     "date": "2027-04-22",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3185/another-kind-of-blue/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "dans"
     ]
   },
   {
@@ -58715,7 +59103,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/blackout-problems/"
+    "url": "https://www.doornroosje.nl/event/blackout-problems/"
   },
   {
     "title": "DE MEIDEN van toen - Naar de getver",
@@ -58896,7 +59284,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/kingongolo-kiniata/"
+    "url": "https://www.doornroosje.nl/event/kingongolo-kiniata/"
   },
   {
     "title": "Martijn Kardol - Voor de vorm (try-out)",
@@ -59131,15 +59519,17 @@
     "url": "https://www.effenaar.nl/agenda/edwin-evers-band-classics-part2"
   },
   {
-    "title": "Esther Groenenberg en Nynke de Jong De Contributie",
+    "title": "Esther Groenenberg en Nynke de Jong",
     "date": "2027-04-23",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Noorderkerk - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3187/groenenberg-de-jong/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "cabaret"
     ]
   },
   {
@@ -59530,6 +59920,17 @@
     "category": "Theater overig"
   },
   {
+    "title": "Extince + DJ DNS",
+    "date": "2027-04-24",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/9604/extince-dj-dns/"
+  },
+  {
     "title": "FC Twente - N.E.C.",
     "date": "2027-04-24",
     "source": "fctwente",
@@ -59563,16 +59964,15 @@
     "sport": "voetbal"
   },
   {
-    "title": "Henk Temming Iconic Albums – België van Het Goede Doel",
+    "title": "Henk Temming",
     "date": "2027-04-24",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3189/henk-temming/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "20:15",
+    "venue": "Noorderkerk - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3189/henk-temming/"
   },
   {
     "title": "Het uur van de waarheid",
@@ -59790,7 +60190,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/politie-warnsveld-5/"
+    "url": "https://www.doornroosje.nl/event/politie-warnsveld-5/"
   },
   {
     "title": "Respighi & Moussa met Denève & Lamsma",
@@ -59841,6 +60241,17 @@
       "in het margaretha hardenberg cultuurcentrum",
       "populaire muziek"
     ]
+  },
+  {
+    "title": "Rockballads bij kaarslicht",
+    "date": "2027-04-24",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/11023/rockballads-bij-kaarslicht/"
   },
   {
     "title": "Sabaton",
@@ -59998,7 +60409,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/ghostkid-1/"
+    "url": "https://www.doornroosje.nl/event/ghostkid-1/"
   },
   {
     "title": "Isak Danielson",
@@ -60090,15 +60501,17 @@
     "url": "https://www.ticketmaster.nl/event/new-wave-all-stars-tickets/1480112419?language=en-us"
   },
   {
-    "title": "Pim & Pom Kunst op pootjes (2+)",
+    "title": "Pim & Pom",
     "date": "2027-04-25",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "14:30",
+    "venue": "Noorderkerk - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3191/pim-pom/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "kinderen"
     ]
   },
   {
@@ -60153,6 +60566,20 @@
     "genre": "overig",
     "venue": "TivoliVredenburg, Utrecht",
     "url": "https://www.tivolivredenburg.nl/agenda/93699406/tyreek-mcdole-25-04-2027"
+  },
+  {
+    "title": "Wishbone Ash",
+    "date": "2027-04-25",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "15:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/8727/wishbone-ash-2/",
+    "cats": [
+      "pop"
+    ]
   },
   {
     "title": "sc Heerenveen - ADO Den Haag",
@@ -60310,15 +60737,17 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/708003996/esther-van-der-voort-mama-is-boos"
   },
   {
-    "title": "Juf Roos gaat op vakantie (2+)",
+    "title": "Juf Roos",
     "date": "2027-04-28",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "16:00",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3193/juf-roos/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "kinderen"
     ]
   },
   {
@@ -60402,6 +60831,17 @@
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
     "url": "https://www.concertgebouw.nl/concerten/45929936-sven-figee---the-listening-room"
+  },
+  {
+    "title": "BeeGees by Maincourse",
+    "date": "2027-04-29",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/2875/beegees-by-maincourse/"
   },
   {
     "title": "Bouke with Symphonic Orchestra",
@@ -60488,7 +60928,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/josua-peter/"
+    "url": "https://www.doornroosje.nl/event/josua-peter/"
   },
   {
     "title": "Karsu",
@@ -60535,7 +60975,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/moss-2/"
+    "url": "https://www.doornroosje.nl/event/moss-2/"
   },
   {
     "title": "Nastaran Razawi Khorasani, Milou van Duijnhoven - The Scream - Theater Utrecht",
@@ -60750,15 +61190,17 @@
     "url": "https://simplon.nl/events/josua-peter-2027/"
   },
   {
-    "title": "Knock Out Comedy Crew Keihard Lachen in Het Bolwerk",
+    "title": "Knock Out Comedy Crew",
     "date": "2027-04-30",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3196/knock-out-comedy-crew-3/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "cabaret"
     ]
   },
   {
@@ -60892,7 +61334,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/tiny-habits/"
+    "url": "https://www.doornroosje.nl/event/tiny-habits/"
   },
   {
     "title": "Van Bach tot Händel met het Concertgebouworkest",
@@ -61049,6 +61491,20 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/3404112258/de-waanzinnige-boomhut-van-78-verdiepingen-meneer-monster-6"
   },
   {
+    "title": "De musical zonder billen",
+    "date": "2027-05-01",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "14:30",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3198/jaski-groenteman/",
+    "cats": [
+      "kinderen"
+    ]
+  },
+  {
     "title": "Emo Night Mainland",
     "date": "2027-05-01",
     "source": "tivolivredenburg",
@@ -61119,18 +61575,6 @@
     "genre": "overig",
     "venue": "Melkweg, Amsterdam",
     "url": "https://www.melkweg.nl/nl/agenda/hey-desi-01-05-2027/"
-  },
-  {
-    "title": "Jaski & Groenteman De musical zonder billen (4+)",
-    "date": "2027-05-01",
-    "source": "ontdekpoort",
-    "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3198/jaski-groenteman/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
   },
   {
     "title": "Karsu Theatertour 2027",
@@ -61251,6 +61695,20 @@
     "url": "https://www.concertgebouw.nl/concerten/45744276-the-tallis-scholars-zingen-palestrina-muhly"
   },
   {
+    "title": "Victor Wooten & The Wooten Brothers",
+    "date": "2027-05-01",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/10756/victor-wooten-the-wooten-brothers/",
+    "cats": [
+      "pop"
+    ]
+  },
+  {
     "title": "Yves Berendse",
     "date": "2027-05-01",
     "source": "013",
@@ -61272,15 +61730,17 @@
     ]
   },
   {
-    "title": "Club Wauw Stilte (1+)",
+    "title": "Club Wauw",
     "date": "2027-05-02",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "11:30",
+    "venue": "Noorderkerk - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3200/club-wauw/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "kinderen"
     ]
   },
   {
@@ -61308,6 +61768,20 @@
     "city": "Heerenveen",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/684291220/de-musical-zonder-billen-4-jaski-groenteman"
+  },
+  {
+    "title": "ELECTRIC LIGHT ORCHESTRA experience feat Phil Bates",
+    "date": "2027-05-02",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "14:30",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/9754/electric-light-orchestra-cutting-crew/",
+    "cats": [
+      "pop"
+    ]
   },
   {
     "title": "Heb je mijn zusje gezien?",
@@ -61370,7 +61844,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/luwten/"
+    "url": "https://www.doornroosje.nl/event/luwten/"
   },
   {
     "title": "Morgan Jay",
@@ -61479,7 +61953,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/zoe-livay-2/"
+    "url": "https://www.doornroosje.nl/event/zoe-livay-2/"
   },
   {
     "title": "sc Heerenveen - FC Utrecht",
@@ -61753,7 +62227,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/snayx-2/"
+    "url": "https://www.doornroosje.nl/event/snayx-2/"
   },
   {
     "title": "Spraakmakers",
@@ -61990,15 +62464,17 @@
     ]
   },
   {
-    "title": "Remy Evers Graag gedaan",
+    "title": "Remy Evers",
     "date": "2027-05-07",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Noorderkerk - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/7899/remy-evers-2/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "cabaret"
     ]
   },
   {
@@ -62034,16 +62510,15 @@
     ]
   },
   {
-    "title": "Slagerij van Kampen Rhythm of Freedom",
+    "title": "Slagerij van Kampen",
     "date": "2027-05-07",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3203/slagerij-van-kampen/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3203/slagerij-van-kampen/"
   },
   {
     "title": "Snayx",
@@ -62059,7 +62534,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/sonic-whip-2027-1/"
+    "url": "https://www.doornroosje.nl/event/sonic-whip-2027-1/"
   },
   {
     "title": "Starman: Heroes - 50 Years Tour",
@@ -62255,16 +62730,15 @@
     "url": "https://www.tivolivredenburg.nl/agenda/36447423/frank-boeijen-08-05-2027"
   },
   {
-    "title": "Fred van Leer Ik weet het eigenlijk niet – reprise",
+    "title": "Fred van Leer",
     "date": "2027-05-08",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3205/fred-van-leer-2/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3205/fred-van-leer-2/"
   },
   {
     "title": "Gracie Abrams: The Look at My Life Tour",
@@ -62417,15 +62891,17 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/3003780062/prentenboekjesfestival-voor-kinderen-van-2-tot-en-met-7-jaar"
   },
   {
-    "title": "Remy Evers Graag gedaan",
+    "title": "Remy Evers",
     "date": "2027-05-08",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Noorderkerk - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/7899/remy-evers-2/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "cabaret"
     ]
   },
   {
@@ -62444,7 +62920,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/sonic-whip-2027/"
+    "url": "https://www.doornroosje.nl/event/sonic-whip-2027/"
   },
   {
     "title": "Stereo MC's",
@@ -62717,15 +63193,17 @@
     "subtitle": "Laat horen wat je al kunt, jam gezellig mee!"
   },
   {
-    "title": "The Animals & Friends ft. John Steele The Last Farewell Tour",
+    "title": "The Animals & Friends ft. John Steele",
     "date": "2027-05-09",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "15:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3211/the-animals-friends-ft-john-steele/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "pop"
     ]
   },
   {
@@ -62737,16 +63215,15 @@
     "url": "https://www.effenaar.nl/agenda/thecoronas"
   },
   {
-    "title": "The Ramblers & Loes Luca Ramblin’ With Loes",
+    "title": "The Ramblers & Loes Luca",
     "date": "2027-05-09",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3209/the-ramblers-loes-luca/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "14:30",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3209/the-ramblers-loes-luca/"
   },
   {
     "title": "Andries Tunru Ravot (reprise)",
@@ -63182,15 +63659,17 @@
     "category": "Cabaret"
   },
   {
-    "title": "Frederik Blom, Ricky Koole e.a. Huisgenoten – De nieuwe romantische comedy",
+    "title": "Frederik Blom, Ricky Koole e.a.",
     "date": "2027-05-13",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3213/frederik-blom-ricky-koole-e-a/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "toneel"
     ]
   },
   {
@@ -63541,15 +64020,17 @@
     "url": "https://www.theaterdekoornbeurs.nl/voorstelling/10047662/stormram/10362851"
   },
   {
-    "title": "Noord Nederlands Orkest NNO x De Kast",
+    "title": "Noord Nederlands Orkest",
     "date": "2027-05-14",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3215/noord-nederlands-orkest/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "pop"
     ]
   },
   {
@@ -63596,6 +64077,17 @@
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
     "url": "https://www.concertgebouw.nl/concerten/45901320-riccardo-chailly-leidt-rachmaninoff-bij-het-concertgebouworkest"
+  },
+  {
+    "title": "Robert Jon & The Wreck",
+    "date": "2027-05-14",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/10993/robert-jon-the-wreck/"
   },
   {
     "title": "Roel C. Verburg  - Slechtste liedjes van de straat",
@@ -64324,7 +64816,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/dragged-into-sunlight/"
+    "url": "https://www.doornroosje.nl/event/dragged-into-sunlight/"
   },
   {
     "title": "Julian Prégardien zingt Beethoven en Schubert",
@@ -64404,7 +64896,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/de-jukebox-23/"
+    "url": "https://www.doornroosje.nl/event/de-jukebox-23/"
   },
   {
     "title": "Elias De Bruyne - One night with Elias",
@@ -64854,7 +65346,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/gang-of-four/"
+    "url": "https://www.doornroosje.nl/event/gang-of-four/"
   },
   {
     "title": "Gladiator In Concert",
@@ -64971,6 +65463,17 @@
     "url": "https://www.concertgebouw.nl/concerten/46370372-the-music-of-fleetwood-mac"
   },
   {
+    "title": "The NextStreet Boys",
+    "date": "2027-05-21",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/10395/the-next-streetboys/"
+  },
+  {
     "title": "The Story: Beethoven & Napoleon",
     "date": "2027-05-21",
     "source": "concertgebouw",
@@ -64994,7 +65497,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/bdrmm-2/"
+    "url": "https://www.doornroosje.nl/event/bdrmm-2/"
   },
   {
     "title": "ABBA The Music",
@@ -65173,16 +65676,15 @@
     "url": "https://www.rotown.nl/agenda/mood-bored-1/"
   },
   {
-    "title": "Nederpop All Stars Nacht van de Nederpop",
+    "title": "Nederpop All Stars",
     "date": "2027-05-22",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3217/nederpop-all-stars/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3217/nederpop-all-stars/"
   },
   {
     "title": "Nieuwe Blik Terug: Classical Spirituals",
@@ -65875,16 +66377,15 @@
     "category": "Muziek overig"
   },
   {
-    "title": "Ashton Brothers BROTHERS",
+    "title": "Ashton Brothers",
     "date": "2027-05-28",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
-    "url": "https://ontdekpoort.nl/programma/3219/ashton-brothers/",
-    "category": "theater",
-    "cats": [
-      "uitje"
-    ]
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/3219/ashton-brothers/"
   },
   {
     "title": "Causes",
@@ -66090,7 +66591,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/bassolino-2/"
+    "url": "https://www.doornroosje.nl/event/bassolino-2/"
   },
   {
     "title": "Brahms' Derde en Elgars Vioolconcert met Nikolaj Szeps-Znaider",
@@ -66142,15 +66643,17 @@
     "url": "https://www.theater.nl/back-to-the-country-part-16?voorstelling=29-05-2027&editie=199910"
   },
   {
-    "title": "Eddy van der Ley & Gert Jakobs Sportcollege",
+    "title": "Eddy van der Ley & Gert Jakobs",
     "date": "2027-05-29",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Noorderkerk - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3223/eddy-van-der-ley-gert-jakobs/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "theater"
     ]
   },
   {
@@ -66323,15 +66826,17 @@
     "category": "Cabaret"
   },
   {
-    "title": "WIRWAR producties WEG ERMEE (5 t/m 12 jaar)",
+    "title": "WIRWAR producties",
     "date": "2027-05-29",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "14:30",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3221/wirwar-producties/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "kinderen"
     ]
   },
   {
@@ -66657,15 +67162,17 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/4115466645/kapsalon-de-musical"
   },
   {
-    "title": "Maarten van Rossem Theaterlezing",
+    "title": "Maarten van Rossem",
     "date": "2027-06-03",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3225/maarten-van-rossem/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "theater"
     ]
   },
   {
@@ -66912,15 +67419,17 @@
     ]
   },
   {
-    "title": "Thijs Kemperink Tot het uiterste gedreven",
+    "title": "Thijs Kemperink",
     "date": "2027-06-05",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Noorderkerk - Oud Kerkhof 11, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3227/thijs-kemperink/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "cabaret"
     ]
   },
   {
@@ -67132,7 +67641,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/cake/"
+    "url": "https://www.doornroosje.nl/event/cake/"
   },
   {
     "title": "Fall Out Boy: Twilight of the Punks",
@@ -67427,7 +67936,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/the-grogans/"
+    "url": "https://www.doornroosje.nl/event/the-grogans/"
   },
   {
     "title": "VB NEXT filmavond",
@@ -67619,7 +68128,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/de-jukebox-24/"
+    "url": "https://www.doornroosje.nl/event/de-jukebox-24/"
   },
   {
     "title": "Man in the Mirror – A tribute to Michael Jackson",
@@ -67788,11 +68297,14 @@
     "date": "2027-06-19",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "19:30",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3229/atrium-dansvoorstellingen-2/",
     "category": "theater",
     "cats": [
-      "uitje"
+      "dans"
     ]
   },
   {
@@ -67882,11 +68394,14 @@
     "date": "2027-06-20",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "19:30",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3229/atrium-dansvoorstellingen-2/",
     "category": "theater",
     "cats": [
-      "uitje"
+      "dans"
     ]
   },
   {
@@ -68272,25 +68787,18 @@
     "url": "https://www.afaslive.nl/agenda/ricky-gervais"
   },
   {
-    "title": "Amerikaanse rockband TOTO komt naar Stadspark Groningen",
-    "date": "2027-07-03",
-    "source": "visitgroningen",
-    "genre": "Festival",
-    "city": "Groningen",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/261431379/amerikaanse-rockband-toto-komt-naar-stadspark-groningen",
-    "category": "Muziekfestival"
-  },
-  {
     "title": "Dance Explosion",
     "date": "2027-07-03",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3234/dance-explosion-2/",
     "category": "theater",
     "cats": [
-      "uitje"
+      "dans"
     ]
   },
   {
@@ -68461,7 +68969,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/de-jukebox-25/"
+    "url": "https://www.doornroosje.nl/event/de-jukebox-25/"
   },
   {
     "title": "Boerenmarkt Woudsend",
@@ -68755,7 +69263,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/neurosis-2/"
+    "url": "https://www.doornroosje.nl/event/neurosis-2/"
   },
   {
     "title": "IFKS Skûtsjesilen",
@@ -69320,7 +69828,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/dotan-7/"
+    "url": "https://www.doornroosje.nl/event/dotan-7/"
   },
   {
     "title": "Edwin Spieard",
@@ -69388,15 +69896,17 @@
     ]
   },
   {
-    "title": "Dolly Dots de Musical Zes meisjes. Één droom. Een hele generatie aan hits.",
+    "title": "Dolly Dots de Musical",
     "date": "2027-09-18",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "20:15",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/7769/dolly-dots-de-musical/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "musical"
     ]
   },
   {
@@ -69444,15 +69954,17 @@
     "url": "https://shop.tickets.cm.com/?productid=c8f7634c-f052-4bb8-5d0f-905befee2605"
   },
   {
-    "title": "Dolly Dots de Musical Zes meisjes. Één droom. Een hele generatie aan hits.",
+    "title": "Dolly Dots de Musical",
     "date": "2027-09-19",
     "source": "ontdekpoort",
     "genre": "overig",
-    "venue": "OntdekPoort (Sneek/Bolwerk)",
+    "time": "14:30",
+    "venue": "Theater - Westersingel 28, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/7769/dolly-dots-de-musical/",
-    "category": "theater",
     "cats": [
-      "uitje"
+      "musical"
     ]
   },
   {
@@ -69635,7 +70147,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/karnivool/"
+    "url": "https://www.doornroosje.nl/event/karnivool/"
   },
   {
     "title": "Kelderbar Open",
@@ -70226,6 +70738,17 @@
     "time": "20:45",
     "venue": "Neushoorn, Leeuwarden",
     "url": "https://neushoorn.nl/programma"
+  },
+  {
+    "title": "Ana Popovic",
+    "date": "2027-10-15",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/9514/ana-popovic/"
   },
   {
     "title": "Comedy Night",
@@ -70926,26 +71449,6 @@
     "url": "https://www.vera-groningen.nl/?post_type=events&p=151209&lang=en"
   },
   {
-    "title": "Bettie Serveert (NL) + The Monroes (NL)",
-    "date": "2027-11-06",
-    "source": "visitgroningen",
-    "genre": "Muziek",
-    "city": "Groningen",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/2896359908/bettie-serveert-nl-support",
-    "category": "Concert"
-  },
-  {
-    "title": "Bettie Serveert (NL) + support",
-    "date": "2027-11-06",
-    "source": "visitgroningen",
-    "genre": "Muziek",
-    "city": "Groningen",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/2896359908/bettie-serveert-nl-support",
-    "category": "Concert"
-  },
-  {
     "title": "NFF - Marjolein Robertson: Trows (WIP)",
     "date": "2027-11-06",
     "source": "neushoorn",
@@ -71127,7 +71630,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/10cc-2/"
+    "url": "https://www.doornroosje.nl/event/10cc-2/"
   },
   {
     "title": "Le Guess Who? 2027 | Passe-partout",
@@ -71204,7 +71707,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/bettie-serveert-4/"
+    "url": "https://www.doornroosje.nl/event/bettie-serveert-4/"
   },
   {
     "title": "Intocht Sinterklaas",
@@ -71769,6 +72272,17 @@
     "url": "https://neushoorn.nl/programma"
   },
   {
+    "title": "Pro-Pain",
+    "date": "2027-11-27",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/10865/pro-pain/"
+  },
+  {
     "title": "Queens & Quizzes: A Drag Pubquiz Extravaganza!",
     "date": "2027-11-27",
     "source": "neushoorn",
@@ -72078,6 +72592,17 @@
     "city": "Sneek",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3663422955/zing-mee-met-vocalup-sneek"
+  },
+  {
+    "title": "Gewoon André",
+    "date": "2027-12-18",
+    "source": "ontdekpoort",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Bolwerk - Kerkgracht 8, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://ontdekpoort.nl/programma/9797/gewoon-andre-2/"
   },
   {
     "title": "Verheffing van zielen",

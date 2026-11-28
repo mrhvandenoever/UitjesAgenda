@@ -315,50 +315,138 @@ def _cross_dupe_norm(title: str) -> str:
     return re.sub(r'\s+', ' ', t).strip()
 
 
+# Prioriteit per bron bij ontdubbelen (lager getal wint): 0 = directe venue-bron
+# (default), 1 = aggregator, 2 = planning/verwachting (groningen_jaarplanning).
+# Twee aggregators onderling: de bron die eerder in AGGREGATOR_ORDER staat wint.
+# Uitgebreid 2026-11-28 (Michiel: 'goed de dubbelcheck inbouwen' bij extra
+# aggregators voor Posthuis/De Lawei/OntdekPoort); voorheen alleen aggregator
+# vs direct.
+SOURCE_TIER_OVERRIDE = {'groningen_jaarplanning': 2}
+AGGREGATOR_ORDER = ['visitgroningen', 'friesland.nl', 'drenthe.nl', 'kunstpuntgroningen', 'uitzinnig']
+
+
+def _source_rank(src: str) -> tuple:
+    if src in SOURCE_TIER_OVERRIDE:
+        tier = SOURCE_TIER_OVERRIDE[src]
+    elif src in AGGREGATOR_SOURCES:
+        tier = 1
+    else:
+        tier = 0
+    sub = AGGREGATOR_ORDER.index(src) if src in AGGREGATOR_ORDER else 99
+    return (tier, sub)
+
+
+# Woorden die geen bewijs zijn dat twee events op dezelfde plek spelen.
+_DUPE_STOP = {'de', 'het', 'een', 'en', 'van', 'voor', 'met', 'live', 'tour', 'show', 'concert',
+              'theater', 'theatre', 'schouwburg', 'poppodium', 'zaal', 'groningen', 'friesland',
+              'fryslan', 'drenthe', 'nederland', 'komt', 'naar', 'bij', 'the', 'and'}
+
+
+def _dupe_tokens(*parts) -> set:
+    text = _cross_dupe_norm(' '.join(str(p) for p in parts if p))
+    return {t for t in text.split() if len(t) >= 4} - _DUPE_STOP
+
+
+def _short_core_evidence(a, b, short_title: str) -> bool:
+    """Extra bewijs dat twee events met een KORTE titelkern ('TOTO') hetzelfde zijn:
+    dezelfde starttijd, of een gedeeld plaats-/venuewoord ('stadspark') dat NIET de
+    titelkern zelf is en geen plaatsnaam."""
+    ta, tb = (a['time'] or '')[:5], (b['time'] or '')[:5]
+    if ta and tb and ta == tb:
+        return True
+    cities = _dupe_tokens(a['city'], b['city'])
+    shared = (_dupe_tokens(a['title'], a['venue'], a['location'])
+              & _dupe_tokens(b['title'], b['venue'], b['location']))
+    return bool(shared - cities - set(short_title.split()))
+
+
+def _word_in(short: str, long_: str) -> bool:
+    """`short` komt als HEEL WOORD (of woordreeks) voor in `long_` ('sinterklaas' zit dus
+    niet in 'sinterklaasshow')."""
+    return re.search(r'(?<![a-z0-9])' + re.escape(short) + r'(?![a-z0-9])', long_) is not None
+
+
+def _strip_years(norm_title: str) -> str:
+    return re.sub(r'\s+', ' ', re.sub(r'\b20\d{2}\b', '', norm_title)).strip()
+
+
+def _cross_titles_match(a, b, strict: bool = False):
+    """-> kernstring bij een match, anders None.
+
+    Altijd: hebben beide rijen een plaats en verschilt die, dan is het nooit hetzelfde
+    event ('Kerstmarkt | Wezup' is niet 'Kerstmarkt' in Siddeburen).
+    - kern >= CROSS_DUPE_MIN_CORE_LEN tekens: gelijk, of de korte titel staat als heel
+      woord/woordreeks in de lange.
+    - kortere kern (>= 4 tekens, bv. 'toto', 'kameleon'): idem, MAAR alleen met extra
+      bewijs (zelfde starttijd of een gedeeld venuewoord, zie _short_core_evidence).
+    - `strict` (twee aggregators onderling): alleen EXACT gelijke titels (jaartallen buiten
+      beschouwing), en bij twee bekende starttijden moeten die gelijk zijn. Twee
+      aggregators die elkaars titel 'bevatten' ('Nationaal Theaterweekend' en
+      'Nationaal Theaterweekend 2027 - Blind date Toneel') zijn vaak verschillende events.
+    """
+    ca, cb = (a['city'] or '').strip().lower(), (b['city'] or '').strip().lower()
+    if ca and cb and ca != cb:
+        return None
+    na, nb = _cross_dupe_norm(a['title']), _cross_dupe_norm(b['title'])
+    if not na or not nb:
+        return None
+    if strict:
+        ta, tb = (a['time'] or '')[:5], (b['time'] or '')[:5]
+        if ta and tb and ta != tb:
+            return None
+        sa, sb = _strip_years(na), _strip_years(nb)
+        return sa if sa and sa == sb and len(sa.replace(' ', '')) >= 4 else None
+    short, long_ = (na, nb) if len(na) <= len(nb) else (nb, na)
+    compact = short.replace(' ', '')
+    if len(compact) >= CROSS_DUPE_MIN_CORE_LEN:
+        return short if (na == nb or _word_in(short, long_)) else None
+    if len(compact) < 4:
+        return None
+    if _word_in(short, long_) and _short_core_evidence(a, b, short):
+        return short
+    return None
+
+
 def find_cross_source_duplicates(rows) -> set:
     """
-    Vind db-ids van aggregator-events (visitgroningen/drenthe.nl/friesland.nl)
-    die een event herlisten dat al rechtstreeks van de venue-site komt.
-    De directe venue-bron heeft voorrang (preciezere venue/url) — deze functie
-    geeft de te verwijderen aggregator-ids terug.
+    Vind db-ids van events die een ANDERE bron met hogere prioriteit al dekt
+    (directe venue-bron > aggregator > planning, zie _source_rank). Geeft de te
+    VERWIJDEREN ids terug; direct-vs-direct wordt nooit aangeraakt.
 
-    Veiligheid: als een titel te generiek is om betrouwbaar te matchen (bv.
-    'Theaterweekend', 'Kerstconcert' — matcht dan met meerdere, inhoudelijk
-    verschillende events), wordt die niet gededupliceerd maar overgeslagen.
+    Veiligheid (zoals voorheen): als een rij meerdere inhoudelijk verschillende
+    events van hogere prioriteit matcht, of een winnaar meerdere verschillende
+    kernen ('Kerstconcert' + 'Kerstconcert Noord'), wordt er NIETS verwijderd.
+    Uitgebreid 2026-11-28: prioriteitsniveaus ipv alleen aggregator/direct,
+    aggregator-vs-aggregator (strikt), en korte titelkernen met extra bewijs
+    (TOTO / Stadspark). Zie test_dedupe.py.
     """
     by_date = collections.defaultdict(list)
     for r in rows:
         by_date[r['date']].append(r)
 
-    pairs = []  # (direct_id, agg_id, agg_title)
+    pairs = []  # (winnaar_id, verliezer_id, kern)
     for date, evs in by_date.items():
         for a, b in itertools.combinations(evs, 2):
-            agg_a = a['source'] in AGGREGATOR_SOURCES
-            agg_b = b['source'] in AGGREGATOR_SOURCES
-            if agg_a == agg_b:
+            ra, rb = _source_rank(a['source']), _source_rank(b['source'])
+            if ra == rb:
                 continue
-            agg_ev, direct_ev = (a, b) if agg_a else (b, a)
-            na, nd = _cross_dupe_norm(agg_ev['title']), _cross_dupe_norm(direct_ev['title'])
-            core = min(na, nd, key=len)
-            if len(core.replace(' ', '')) < CROSS_DUPE_MIN_CORE_LEN:
-                continue
-            if na == nd or na in nd or nd in na:
-                pairs.append((direct_ev['id'], agg_ev['id'], na))
+            winner, loser = (a, b) if ra < rb else (b, a)
+            strict = (_source_rank(winner['source'])[0] == _source_rank(loser['source'])[0] and ra[0] >= 1)
+            core = _cross_titles_match(winner, loser, strict=strict)
+            if core:
+                pairs.append((winner['id'], loser['id'], core))
 
-    agg_to_dirs = collections.defaultdict(set)
-    for id_dir, id_agg, _ in pairs:
-        agg_to_dirs[id_agg].add(id_dir)
-    ambiguous_agg = {i for i, dirs in agg_to_dirs.items() if len(dirs) > 1}
+    loser_to_winners = collections.defaultdict(set)
+    for w, l, _ in pairs:
+        loser_to_winners[l].add(w)
+    ambiguous_loser = {l for l, ws in loser_to_winners.items() if len(ws) > 1}
 
-    dir_to_agg_cores = collections.defaultdict(set)
-    for id_dir, id_agg, na in pairs:
-        dir_to_agg_cores[id_dir].add(na)
-    ambiguous_dir = {i for i, cores in dir_to_agg_cores.items() if len(cores) > 1}
+    winner_to_cores = collections.defaultdict(set)
+    for w, l, core in pairs:
+        winner_to_cores[w].add(core)
+    ambiguous_winner = {w for w, cores in winner_to_cores.items() if len(cores) > 1}
 
-    return {
-        id_agg for id_dir, id_agg, _ in pairs
-        if id_agg not in ambiguous_agg and id_dir not in ambiguous_dir
-    }
+    return {l for w, l, _ in pairs if l not in ambiguous_loser and w not in ambiguous_winner}
 
 
 # ---------------------------------------------------------------------------
