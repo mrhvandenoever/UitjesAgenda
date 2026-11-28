@@ -517,6 +517,20 @@ def venue_display(e, src):
     if c: return c
     return SRC.get(src, ('',))[0]
 
+_TIME_RE = _re.compile(r'^\s*(\d{1,2})[:.](\d{2})')
+
+def event_time_html(e):
+    """Starttijd vóór de plaats ('20:15 · Posthuis Theater'), alleen als de bron een
+    echte tijd heeft. '20.00 uur' en '11.00 - 17.00 uur' -> eerste tijd; 'dagelijks'
+    en lege waarden -> niets (Michiel akkoord 2026-11-28, overleg punt 25)."""
+    m = _TIME_RE.match(str(e.get('time') or ''))
+    if not m:
+        return ''
+    hh, mm = int(m.group(1)), m.group(2)
+    if hh > 23 or int(mm) > 59:
+        return ''
+    return f'<span class="event-time">{hh:02d}:{mm}</span> \u00b7 '
+
 def event_html(e):
     src = e.get('source',''); sk = safe_key(src)
     is_sport = src in SPORT_SRCS
@@ -554,7 +568,7 @@ def event_html(e):
     # attribuut -- voorkomt dat het zoekveld bij elke toetsaanslag 8202x
     # child-elementen moet uitlezen en .toLowerCase() aanroepen. Zie
     # decisions.md 2026-08-17 (Claude Design-review).
-    search_txt = esc(fold_diacritics((e.get('title','') + ' ' + venue_display(e, src)).lower()))
+    search_txt = esc(fold_diacritics((e.get('title','') + ' ' + venue_display(e, src) + ' ' + (e.get('subtitle') or '')).lower()))
     # Kaart-layout herzien (Claude Design-review, 4e ronde, 2026-08-18:
     # "het grid duwt de badges ~2000px van de titel af, de datum herhaalt
     # zich nodeloos op elke rij"). Geen aparte datumkolom meer (die info zit
@@ -566,14 +580,16 @@ def event_html(e):
     # is al de bron-indicator, twee keer dezelfde info was overbodig.
     daterange_html = (f'<span class="event-daterange-inline">{fmt_date_range(d_start, d_end)}</span>'
                        if is_multiday else '')
+    subtitle = ' '.join(str(e.get('subtitle') or '').split())
+    tooltip_attr = f' title="{esc(subtitle[:300])}"' if subtitle else ''
     return (f'<div class="event {sk}" data-src="{src}" data-genre="{genre}" '
             f'data-prov="{prov}" data-latlon="{lat_lon}" data-gender="{gender}" '
             f'data-date="{esc(d_start)}" data-dateend="{esc(d_end or d_start)}" '
             f'data-search="{search_txt}">'
-            f'<div class="event-main">'
+            f'<div class="event-main"{tooltip_attr}>'
             f'<div class="event-title">{title_html} '
             f'<span class="badge badge-genre g-{genre}">{icon} {glabel}</span>{daterange_html}</div>'
-            f'<div class="event-venue">{esc(venue_display(e, src))} '
+            f'<div class="event-venue">{event_time_html(e)}{esc(venue_display(e, src))} '
             f'<span class="dist-badge"></span></div></div></div>')
 
 def day_groups_html(events):
@@ -1889,6 +1905,7 @@ main{{padding:0 16px 32px;max-width:1000px;margin:0 auto;}}
 .event-daterange-inline{{font-size:0.72rem;color:#1565c0;font-weight:600;white-space:nowrap;}}
 .event-title a:hover{{text-decoration:underline;color:#1565c0;}}
 .event-venue{{font-size:0.75rem;color:var(--muted);margin-top:2px;}}
+.event-time{{font-weight:600;color:var(--text);}}
 .event-daterange{{font-size:0.75rem;color:#1565c0;font-weight:600;margin-top:2px;}}
 .event.expo-item{{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:start;}}
 .btn[data-sort].active,.btn[data-when]:not([data-when="all"]).active,.btn[data-usort].active,#src-dist-toggle.active,.btn[data-rsort].active,.btn[data-routetype]:not([data-routetype="all"]).active,.btn[data-routelen]:not([data-routelen="all"]).active,.btn[data-routeprop].active{{background:#1565c0;color:#fff;border-color:#1565c0;}}

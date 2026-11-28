@@ -26,22 +26,28 @@ from page_cache import unchanged
 SOURCE = 'doornroosje'
 URL    = 'https://www.doornroosje.nl/programma'
 VENUE  = 'Doornroosje, Nijmegen'
+VENUE_MERLEYN = 'Merleyn, Nijmegen'
 
 NL_MONTHS = {
     'jan': 1, 'feb': 2, 'mrt': 3, 'apr': 4, 'mei': 5, 'jun': 6,
     'jul': 7, 'aug': 8, 'sep': 9, 'okt': 10, 'nov': 11, 'dec': 12,
 }
-ITEM_PATTERN = re.compile(
-    # Beide domeinen (2026-11-28, overleg punt 27): de programma-pagina linkt sinds
-    # eind nov naar merleyn.nl/event/... (Doornroosje lijkt hernoemd naar Merleyn);
-    # het oude patroon met alleen doornroosje.nl vond daardoor 0 events. De echte
-    # oorzaak van het 'schommelen' -- NIET de belasting (zie decisions.md).
-    r'href="(https://(?:www\.doornroosje|merleyn)\.nl/event/[^"]+)" class="c-program__item[^"]*">'
+# Het programma mengt events van twee zalen van Stichting Doornroosje: Doornroosje
+# zelf en Merleyn (aparte zaal, eigen domein). Geen rebrand, ondanks dat de links
+# sinds eind nov wisselend naar merleyn.nl of doornroosje.nl wijzen -- bij 43 van
+# 181 events staat een expliciet 'Merleyn'-label (c-program__info), dat gebruiken
+# we voor de zaal. (Eerst dacht ik aan een hernoeming; dat klopte niet.)
+ITEM_SPLIT = re.compile(
+    r'<a href="(https://(?:www\.doornroosje|merleyn)\.nl/event/[^"]+)" class="c-program__item[^"]*">(.*?)</a>',
+    re.S,
+)
+BODY_PATTERN = re.compile(
     r'<div class="c-program__date">(.*?)</div>'
     r'<div class="c-program__content"><h3 class="c-program__title[^"]*"><span class="c-program__title--main">([^<]+)</span>'
     r'(?:<span class="c-program__title--small">([^<]*)</span>)?',
     re.S,
 )
+INFO_PATTERN = re.compile(r'<div class="c-program__info[^"]*">\s*([^<]*?)\s*</div>')
 DATE_SPAN_PATTERN = re.compile(r'<span>([^<]+)</span>')
 
 
@@ -93,13 +99,22 @@ def scrape(dry_run: bool = False) -> tuple[int, int]:
         print(f"  FOUT: {e}")
         return 0, 0
 
-    matches = ITEM_PATTERN.findall(html_text)
+    # Per item eerst de hele <a>-kaart pakken, dan de velden eruit halen: nodig om
+    # de zaal per event te kennen (het programma mengt Doornroosje en Merleyn).
+    matches = []   # (url, date_html, main, small, is_merleyn)
+    for m in ITEM_SPLIT.finditer(html_text):
+        url, body = m.groups()
+        parts = BODY_PATTERN.search(body)
+        if not parts:
+            continue
+        infos = [t.strip() for t in INFO_PATTERN.findall(body)]
+        matches.append((url, parts.group(1), parts.group(2), parts.group(3), 'Merleyn' in infos))
     print(f"  {len(matches)} events op de gerenderde programma-pagina")
 
     found = added = 0
     all_events = []
     last_date = None
-    for url, date_html, main, small in matches:
+    for url, date_html, main, small, is_merleyn in matches:
         spans = DATE_SPAN_PATTERN.findall(date_html)
         if len(spans) >= 3:
             iso_date = parse_date(int(spans[1]), spans[2])
@@ -117,7 +132,7 @@ def scrape(dry_run: bool = False) -> tuple[int, int]:
         ev = {
             'title':  title,
             'date':   iso_date,
-            'venue':  VENUE,
+            'venue':  VENUE_MERLEYN if is_merleyn else VENUE,
             'url':    url,
             'source': SOURCE,
         }

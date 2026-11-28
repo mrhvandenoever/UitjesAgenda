@@ -41,6 +41,21 @@ def fetch(page: int) -> str:
         return r.read().decode('utf-8')
 
 
+def with_performers(item: dict) -> str:
+    """Titel met artiest voorop als die er nog niet in staat ('Alles is Comedy' ->
+    'Roué Verveer, Najib Amhali - Alles is Comedy'), zelfde stijl als Posthuis en
+    friesland.nl (2026-11-28, overleg punt 27): zonder artiest zegt de titel op de
+    kaart vaak niets ('THREADS', 'Wereldzangers')."""
+    title = item.get('name', '').strip()
+    perf = item.get('performer') or []
+    if isinstance(perf, dict):
+        perf = [perf]
+    names = ', '.join(p.get('name', '').strip() for p in perf[:2] if isinstance(p, dict) and p.get('name'))
+    if names and names.lower() not in title.lower():
+        return f'{names} - {title}'
+    return title
+
+
 def scrape(dry_run: bool = False) -> tuple[int, int]:
     init_db()
     seen_keys = set()
@@ -66,7 +81,7 @@ def scrape(dry_run: bool = False) -> tuple[int, int]:
                 continue
             for item in data.get('@graph', [data]):
                 if 'Event' in str(item.get('@type', '')):
-                    batch.append((item.get('name', '').strip(), item.get('startDate', ''), item.get('url') or item.get('@id')))
+                    batch.append((with_performers(item), item.get('startDate', ''), item.get('url') or item.get('@id')))
 
         if not batch or batch == prev_batch:
             break
