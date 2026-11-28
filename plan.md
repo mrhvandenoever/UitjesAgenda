@@ -3,15 +3,16 @@
 Levend document. Vink af / verplaats naar "Later" zodra iets besproken of gedaan is.
 
 
-## MOET NOG OPGELOST WORDEN (Michiel, 2026-11-28) — 4 bekende gaten in de data
-- [ ] **TOTO staat 2x** (28 nov-controle): visitgroningen 'Amerikaanse rockband TOTO komt naar Stadspark Groningen' + Summerstage 'TOTO' (3 jul 2027). De ontdubbeling in `events_db.find_cross_source_duplicates` eist >= 10 tekens (`CROSS_DUPE_MIN_CORE_LEN`), 'TOTO' is 4. *Suggestie:* korte kernen toelaten als dezelfde datum + dezelfde stad/venue-woord ('Stadspark') + de korte naam als heel woord in de aggregatortitel; of een kleine handmatige uitzonderingenlijst.
-- [ ] **OntdekPoort**: 135 komende events, eenmalig geladen op 5 juli en sindsdien NIET ververst; de site geeft een 403-bot-challenge (niet omzeilen, principe uit decisions.md). *Suggestie:* een aggregator-route zoeken zoals bij Posthuis (theater.nl-venuepagina van Het Bolwerk/OntdekPoort Sneek, podiuminfo of friesland.nl), of de oude rijen laten verlopen en dat bewust vastleggen.
-- [ ] **Posthuis Theater (Heerenveen)**: eigen site achter JS-challenge; terugval via theater.nl mist de komende ~10 dagen deels (eerste meting: 4 datums tegenover 21 events). *Suggestie:* friesland.nl vult al een deel aan; een tweede aggregator toevoegen of de oude eigen-site-rijen laten staan tot ze verlopen.
-- [ ] **De Lawei (Drachten)**: eigen site achter JS-challenge; theater.nl mist veel events in de komende weken (bv. 2 en 4 dec); 119 oude rijen (van 5 juli) blijven daarom staan maar worden niet ververst. *Suggestie:* zelfde als Posthuis; daarnaast na ~4 weken controleren welke oude rijen zijn vervallen/gewijzigd.
+## MOET NOG OPGELOST WORDEN (Michiel, 2026-11-28) — status na de middagronde (Michiel weg, 'doe zoveel mogelijk')
+- [x] **TOTO** — opgelost met de goedgekeurde regel (korte naam + extra bewijs: gedeeld venuewoord 'Stadspark' of zelfde starttijd), vastgelegd in `test_dedupe.py` (13 tests). Verifiëren op de live site na deze run.
+- [x] **OntdekPoort** — bleek GEEN aggregator nodig: `ontdekpoort.nl` is weer bereikbaar; `scrape_ontdekpoort.py` (192 events met alle speeldata + tijd). Oude notitie '403' in SCRAPERS.md was achterhaald.
+- [ ] **Posthuis Theater** — nog niet compleet. Tweede aggregator onderzocht, GEEN bruikbare gevonden (DagjeWeg 403, Ticketmaster 0 events, Songkick/Kidsproof niche). Wat er is: theater.nl + friesland.nl + oude rijen, met de nieuwe ontdubbeling. *Suggestie:* Michiel vragen of hij de komende 10 dagen echt mist; anders: de eigen site later opnieuw proberen (challenge kan verdwijnen, zoals bij OntdekPoort gebeurde) — een maandelijkse hertest-check toevoegen.
+- [ ] **De Lawei** — idem als Posthuis (eigen site achter challenge). 119 oude rijen blijven staan. *Suggestie:* zelfde maandelijkse hertest van lawei.nl.
+- [ ] **Maandelijkse hertest van geblokkeerde bronnen** (posthuistheater.nl, lawei.nl, dedoelen.nl, denhaag.com): OntdekPoort liet zien dat 403's weer kunnen verdwijnen. *Suggestie:* kleine check in `check_alarms.py` of apart script dat 1x per maand een 200 test en een issue maakt als een bron weer open is.
 
 ## Provincie/gemeente (Michiel, 2026-11-28)
 - [x] Provincie: bestond al; 30 events op 'Onbekend' gerepareerd (nu 0), plaatsentabel `plaatsen.json` + `build_plaatsen.py` gebouwd.
-- [ ] **Gemeentefilter** — voorstel in overleg.md punt 30 (dekking ~98,5%), wacht op 'ja'.
+- [x] Gemeentefilter: NIET bouwen (Michiel wil geen gemeente bij de info). Open: wat 'A' betekent en welke gemeenten als bron — overleg.md punt 31.
 - [ ] Opschonen van rommelige `city`-waarden ('.Groningen', '7811 Ed Emmen', 'Drenthe', 'Friesland', ...; 60 plaatsnamen) in de aggregator-scrapers.
 
 ## Todo-overzicht (bijgewerkt 2026-11-28, laat) — dit is de actuele lijst; oudere `[ ]`-items hieronder zijn deels achterhaald
@@ -20,8 +21,6 @@ Levend document. Vink af / verplaats naar "Later" zodra iets besproken of gedaan
 - [ ] Kijk even in de browser (desktop + mobiel) of tijd-vóór-plaats en tooltips er goed uitzien — overleg 25
 - [ ] Posthuis en De Lawei: theater.nl mist de komende ~10 dagen deels; vul je aan via friesland.nl, of wil je een completere route? — overleg 27
 **Ik kan oppakken**
-- [ ] OntdekPoort (135 komende events, eenmalig geladen 5 juli, 403-challenge, niet omzeild): aggregator-route zoeken (theater.nl/podiuminfo/uitagenda)
-- [ ] TOTO staat 2x (visitgroningen 'Amerikaanse rockband TOTO komt naar Stadspark Groningen' + Summerstage): titel te kort voor de ontdubbeling (min. 10 tekens)
 - [ ] EM2: feed-datum van 'TOP2000 Band' (30 nov 00:00 vs tekst '30 december') klopt waarschijnlijk niet; EM2 vragen/controleren (overleg 29)
 - [ ] Winterkerstfair Veendam / Winterkerstfair & Dickens Festival (19/20 dec) vermoedelijk dubbel — niet geraden
 - [ ] Hullabaloo 2027: line-up nog niet gepubliceerd; eigen bron zoeken zodra bekend

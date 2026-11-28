@@ -20,9 +20,9 @@ Laatst samengesteld: 2026-08-13, bijgewerkt 2026-08-15.
 | ❌ Geblokkeerd | Bekend probleem (404, DNS-fout, site geeft geen data) — zie notitie in `scraping_recipes.json` |
 | ❓ Onbekend | Nog nooit geprobeerd |
 
-## ✅ Geautomatiseerd (80 bronnen)
+## ✅ Geautomatiseerd (81 bronnen)
 
-> **Stand 2026-11-28 (avond):** alle 80 scripts draaien (75 + jaarplanning, Summerstage, Van Beresteyn, EM2, De Lawei). 17 scripts waren eerder in quarantaine gezet (bijna steeds door eenmalige fouten) en zijn teruggezet; USVA, Simplon, Geke Hoogstins, Omnisport, Cambuur (+3 andere ESPN-clubs), Martiniplaza, Paradiso en Posthuis zijn herbouwd/gerepareerd (decisions.md 2026-11-28). **Bot-challenge, bewust niet omzeild:** `scrape_dedoelen.py`, `scrape_paard.py` geven 0 events (Michiel: laten staan, oplossing later); alarmen via `check_alarms.py`.
+> **Stand 2026-11-28 (laat):** alle 81 scripts draaien (75 + jaarplanning, Summerstage, Van Beresteyn, EM2, De Lawei, OntdekPoort). 17 scripts waren eerder in quarantaine gezet (bijna steeds door eenmalige fouten) en zijn teruggezet; USVA, Simplon, Geke Hoogstins, Omnisport, Cambuur (+3 andere ESPN-clubs), Martiniplaza, Paradiso en Posthuis zijn herbouwd/gerepareerd (decisions.md 2026-11-28). **Bot-challenge, bewust niet omzeild:** `scrape_dedoelen.py`, `scrape_paard.py` geven 0 events (Michiel: laten staan, oplossing later); alarmen via `check_alarms.py`.
 
 | Bron | Script |
 |---|---|
@@ -105,6 +105,7 @@ Laatst samengesteld: 2026-08-13, bijgewerkt 2026-08-15.
 | Theater vanBeresteyn (Veendam) | `scrape_vanberesteyn.py` (2026-11-28 — was eenmalig geladen, nooit ververst; JSON via `admin-ajax.php?action=bs_get_events&page=N`, 91 events) |
 | EM2 Groningen | `scrape_em2groningen.py` (2026-11-28 — was eenmalig geladen met kapotte tekens; JSON-LD `ItemList` van /agenda/, events met starttijd 00:00 overgeslagen (onzekere datum), 13 events) |
 | De Lawei (Drachten) | `scrape_lawei.py` (2026-11-28 — eigen site achter JS-challenge, niet omzeild; theater.nl-venuepagina, artiest uit `performer` voor de titel. **Beperking:** theater.nl mist veel events in de komende weken; 119 oude rijen blijven staan) |
+| OntdekPoort / Poort (Sneek: Bolwerk, Theater, Noorderkerk, Atrium) | `scrape_ontdekpoort.py` (2026-11-28 — site weer bereikbaar (oude notitie '403' achterhaald); programma als JSON in `<script id="Navbar_Search_Events">` (1 datum per productie, geen jaartal) + detailpagina's (parallel) voor alle speeldata met aanvangstijd; 192 events, ~50 s) |
 
 Plus `scrape_naarzuidlaren.py` (lokale Zuidlaren-evenementen, geen eigen SRC-badge)
 en `scrape_handmatig.py` (zie ✋ hieronder).
@@ -136,7 +137,7 @@ OntdekPoort en Hunebedcentrum zijn hier bewust anders dan de andere 3:
 | EM2 Groningen | ~21 events | WordPress met custom `event`-post-type, WEL via `/wp-json/wp/v2/event` opvraagbaar — maar de evenementdatum staat los in vrije tekst zonder vast patroon ("De Gipsy Jazz Sessie op 12 juli is...", datum niet aan het begin zoals bij Zuidhaege) en sommige entries lijken terugkerende events zonder duidelijke enkele datum. Deels opgelost (API gevonden) maar datum-extractie te onbetrouwbaar bevonden om nu te bouwen. |
 | Drents Museum | onbekend | zelfde Craft CMS als Groninger Museum (nu opgelost, zie hierboven) — waarschijnlijk een vergelijkbare `/api/exhibitions`-achtige JSON-endpoint, nog niet herchecked sinds die vondst. |
 | Zummerbühne | ~25 events | Ticketwidget in iframe, geen data in ruwe HTML. Met Playwright de iframe geïdentificeerd: een widget van platform "Slinger" — bleek bij nader onderzoek een **ride-share/carpool-widget** te zijn (rides/routebeschrijving), niet de ticketverkoop zelf. Doodlopend spoor, geen Ticketmaster-match ook. |
-| OntdekPoort | ~216 events (135 komende, eenmalig geladen 5 juli, sindsdien NIET ververst) | Bot-bescherming — zelfs de homepage geeft 403, niet op te lossen met alleen headers (2026-08-13, herbevestigd 2026-08-15) |
+| ~~OntdekPoort~~ | — | OPGELOST 2026-11-28: site weer bereikbaar, zie `scrape_ontdekpoort.py` hierboven |
 | Hunebedcentrum | onbekend | Bot-bescherming, 403 (2026-08-13, herbevestigd 2026-08-15) |
 
 ## 🔧 Kan zonder AI — structureel lastig te automatiseren (0 bronnen)
