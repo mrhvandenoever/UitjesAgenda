@@ -1,5 +1,5 @@
 """
-scrape_simplon.py — Simplon (Groningen) via headless browser (Playwright)
+scrape_simplon.py — Simplon (Groningen), plain urllib
 
 Gebruik:
     python scrape_simplon.py              # scrape, sla op in DB
@@ -13,14 +13,23 @@ simpel, direct regex-baar DOM-patroon (`block--event`/`block__date`/
 `block__title`) zodra Playwright de pagina gerenderd heeft, zonder Vera's
 AJAX-paginering-probleem. Derde Playwright-scraper.
 
+HERBOUWD 2026-11-28 (overleg.md punt 24): de programma-pagina blijkt nu gewoon
+server-rendered (54 `block--event`-blokken in de statische HTML), dus de
+Playwright-stap is vervangen door urllib. Het script stond sinds 12 okt in
+quarantaine na een eenmalige `net::ERR_HTTP2_PROTOCOL_ERROR` van Playwright,
+en gaf daarna ook bij een gewone run 0 events ("0 events op de gerenderde
+pagina") — de oude Playwright-route was het zwakke punt, het DOM-patroon zelf
+klopt nog. De uitleg hierboven over "client-rendered" is dus achterhaald.
+
 Datumtekst zonder jaartal ("vr 16.10" = dag.maand) — jaartal afgeleid zoals
 bij scrape_dorpshuisannen.py.
 """
 
 import re
 import argparse
+import html as htmllib
+import urllib.request
 from datetime import date
-from playwright.sync_api import sync_playwright
 from events_db import insert_event, log_scrape, init_db
 from page_cache import unchanged
 
@@ -36,18 +45,13 @@ ITEM_PATTERN = re.compile(
 )
 
 
-def fetch_rendered_html() -> str:
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        page = browser.new_page(user_agent=(
-            'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
-            '(KHTML, like Gecko) Chrome/120.0 Safari/537.36'
-        ))
-        page.goto(URL, timeout=30000, wait_until='networkidle')
-        page.wait_for_timeout(2000)
-        html = page.content()
-        browser.close()
-        return html
+def fetch_html() -> str:
+    req = urllib.request.Request(URL, headers={
+        'User-Agent': 'Mozilla/5.0 (compatible; uitjesagenda-bot/1.0)',
+        'Accept-Language': 'nl-NL,nl;q=0.9',
+    })
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.read().decode('utf-8', errors='replace')
 
 
 def parse_date(day: int, month: int) -> str | None:
@@ -67,19 +71,19 @@ def parse_date(day: int, month: int) -> str | None:
 def scrape(dry_run: bool = False) -> tuple[int, int]:
     init_db()
     try:
-        html = fetch_rendered_html()
+        html = fetch_html()
     except Exception as e:
         print(f"  FOUT: {e}")
         return 0, 0
 
     matches = ITEM_PATTERN.findall(html)
-    print(f"  {len(matches)} events op de gerenderde programma-pagina")
+    print(f"  {len(matches)} events op de programma-pagina")
 
     found = added = 0
     all_events = []
     for url, day, month, title in matches:
         iso_date = parse_date(int(day), int(month))
-        title = title.strip()
+        title = htmllib.unescape(title).strip()
         if not iso_date or not title:
             continue
         found += 1
@@ -116,5 +120,5 @@ if __name__ == '__main__':
     parser.add_argument('--dry-run', action='store_true')
     args = parser.parse_args()
 
-    print(f"Scraping Simplon (Playwright, headless) [{'dry-run' if args.dry_run else 'live'}]...")
+    print(f"Scraping Simplon (urllib) [{'dry-run' if args.dry_run else 'live'}]...")
     scrape(dry_run=args.dry_run)

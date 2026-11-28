@@ -11,6 +11,17 @@ event-model". Sinds de Exposities-modus (2026-08-16, zie ARCHITECTURE.md
 §Exposities) is dat opgelost — `date_end` wordt nu echt gebruikt, dus een
 doorlopende expositie past prima.
 
+HERBOUWD 2026-11-28 (overleg.md punt 24): de "EXPOSITIES <jaar>"-heading en de
+`<p><strong>datum</strong> titel</p>`-opmaak bestaan niet meer — de site toont
+elke expositie nu als twee opeenvolgende `<h5>`-koppen (eerst
+`<strong>datumbereik</strong>`, dan de titel), zonder jaar-heading. De oude
+parser gaf daardoor 0 events, ook voor de lopende expositie. Het jaartal staat
+nu soms in de datum zelf ("13 november t/m 9 januari 2027", "1 juni 2027 t/m
+31 augustus 2027") en anders wordt het afgeleid (huidig jaar). Alleen volledige
+"start t/m einde"-bereiken worden meegenomen; kale "t/m 29 november" (geen
+startdatum) en "Geopend op 4 en 5 december" (losse openingsdagen) bewust
+niet — geen datum verzinnen (zelfde principe als overleg.md punt 15).
+
 De site zelf is verder gewoon vrije tekst/proza (geen gestructureerde
 event-listing), MAAR de "EXPOSITIES <jaar>"-sectie op de exposities-pagina
 is wél consistent HTML: een `<h2>`-heading met het jaartal, gevolgd door een
@@ -66,10 +77,12 @@ def parse_range(text: str, default_year: int) -> tuple[str, str] | None:
         return None
     start_part, end_part = [p.strip() for p in text.split('t/m', 1)]
 
-    m_start = re.match(r'(\d{1,2})\s+(\w+)', start_part)
+    m_start = re.match(r'(\d{1,2})\s+(\w+)(?:\s+(\d{4}))?', start_part)
     if not m_start:
         return None
     start_day, start_month_word = int(m_start.group(1)), m_start.group(2).lower()
+    explicit_start_year = int(m_start.group(3)) if m_start.group(3) else None
+    default_year = explicit_start_year or default_year
     start_month = MONTHS_NL.get(start_month_word)
     if not start_month:
         return None
@@ -100,32 +113,38 @@ def parse_range(text: str, default_year: int) -> tuple[str, str] | None:
     except ValueError:
         return None
 
+    # Eindjaar expliciet, beginjaar niet ("13 november t/m 9 januari 2027"):
+    # het begin ligt dan in het eindjaar, of een jaar eerder bij jaarwisseling.
+    if explicit_start_year is None and re.search(r'\d{4}', end_part):
+        start_year = end.year if start_month <= end.month else end.year - 1
+        try:
+            start = date(start_year, start_month, start_day)
+        except ValueError:
+            return None
+    if end < start:
+        return None
+
     return start.isoformat(), end.isoformat()
 
 
 def parse_exposities(html_text: str) -> list[dict]:
-    m_heading = re.search(r'EXPOSITIES\s+(\d{4})', html_text)
-    if not m_heading:
-        return []
-    year = int(m_heading.group(1))
-
-    # Alleen het blok tussen deze heading en de volgende h2/h3/section
-    # doorzoeken — de rest van de pagina is vrije-tekst-detail, geen losse
-    # events.
-    block_start = m_heading.end()
-    m_block_end = re.search(r'<h[23]|<section', html_text[block_start:])
-    block = html_text[block_start:block_start + m_block_end.start()] if m_block_end else html_text[block_start:]
-
+    today = date.today()
     events = []
-    for m in re.finditer(r'<p[^>]*><strong>([^<]+)</strong>\s*([^<]*)</p>', block):
+    # <h5 ..><span ..><strong>13 november t/m 9 januari 2027</strong></span></h5><h5 ..>Titel</h5>
+    pair = re.compile(
+        r'<h5[^>]*>\s*(?:<span[^>]*>)?\s*<strong>([^<]+)</strong>\s*(?:</span>)?\s*</h5>\s*'
+        r'<h5[^>]*>([^<]+)</h5>')
+    for m in pair.finditer(html_text):
         date_text, title_text = m.groups()
         title = ' '.join(html_lib.unescape(title_text).split())
         if not title:
             continue
-        rng = parse_range(date_text, year)
+        rng = parse_range(html_lib.unescape(date_text), today.year)
         if not rng:
             continue
         start_iso, end_iso = rng
+        if end_iso < today.isoformat():
+            continue
         ev = {
             'title':  title,
             'date':   start_iso,

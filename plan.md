@@ -587,7 +587,8 @@ hier alleen de samenvatting van wat er gebeurd is.
 ## Sessie 2026-11-28 — Kerstmarkten + stille commit-fout
 - [x] `scrape_rtvnoord_kerstmarkten.py` gebouwd (kaarten.rtvnoord.nl/kerstmarkten, Next.js-payload, geen AI): 53 events uit 51 markten, 48 nieuw, 5 al bekend. `gen_uitjes.py`: `cat_map['kerstmarkt']` + SRC-regel. Zie decisions.md 2026-11-28.
 - [x] Stale `.git/HEAD.lock` (27 nov) verwijderd — blokkeerde de nachtelijke commit van 27 + 28 nov; staged data alsnog gecommit en gepusht (`7811d5e`).
-- [ ] **Overleg punt 24**: 18 gequarantaineerde scrapers (o.a. friesland, flyers/grizzlys/ogcapitals/ldodk) + `$LASTEXITCODE`-check na `git commit` in `weekly_refresh.ps1`.
+- [x] **Overleg punt 24 opgelost**: 17 van 18 gequarantaineerde scrapers teruggezet (3 herbouwd: usva, simplon, gekehoogstins), herkansing vóór quarantaine, commit-controle in `weekly_refresh.ps1`.
+- [ ] **Overleg punt 26**: Omnisport — UA-filter op 'bot'; keuze Michiel (voorstel: eerlijke UA zonder 'bot').
 - [ ] **Overleg punt 25**: tijd/beschrijving tonen in de event-kaart (kerstmarkten hebben ze, de layout toont ze niet).
 - [ ] Winterkerstfair Veendam / Winterkerstfair & Dickens Festival (19/20 dec) staan 2x — vermoedelijk dezelfde markt, niet geraden.
 

@@ -130,8 +130,31 @@ def is_playwright_scraper(script: str) -> bool:
         return False
 
 
+RETRY_PAUSE_SECONDS = 20
+
+
 def run_one(script: str, dry_run: bool) -> tuple[bool, str]:
-    """Retourneert (ok, output). ok=False betekent harde fout."""
+    """Retourneert (ok, output). ok=False betekent harde fout.
+
+    Eén herkansing vóór een script als 'harde fout' geldt (overleg.md punt 24,
+    2026-11-28): quarantaine (hernoemen naar fix_*.py) is permanent, dus een
+    eenmalige netwerkstoring of time-out mocht een bron niet voorgoed uitzetten
+    (omnisport viel zo op 26 nov uit). Een script dat ook de 2e keer faalt is
+    écht stuk. In --dry-run (script wordt niet echt uitgevoerd) geen herkansing.
+    """
+    ok, output = _run_once(script, dry_run)
+    if ok or dry_run:
+        return ok, output
+    time.sleep(RETRY_PAUSE_SECONDS)
+    ok2, output2 = _run_once(script, dry_run)
+    verdict = 'OK' if ok2 else 'ook mislukt'
+    note = f"  [1e poging mislukt, herkansing na {RETRY_PAUSE_SECONDS}s: {verdict}]\n"
+    if ok2:
+        return True, note + output2
+    return False, note + "  --- uitvoer 1e poging ---\n" + output + "\n  --- uitvoer 2e poging ---\n" + output2
+
+
+def _run_once(script: str, dry_run: bool) -> tuple[bool, str]:
     args = [PYTHON, script] + (['--dry-run'] if dry_run else [])
     # PYTHONIOENCODING expliciet meegeven: capture_output=True maakt van
     # de subprocess' stdout een pipe i.p.v. een echte console, waardoor

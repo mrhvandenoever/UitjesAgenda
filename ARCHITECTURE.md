@@ -957,12 +957,19 @@ bestonden, ARCHITECTURE.md noemde er nog 7). Daarna `events_db.py export` +
 
 Zelf-herstellend: een scraper die een harde fout geeft (crash, of geen
 `✓ Klaar`/`Dry-run`-regel in de output — gebeurt alleen als de fetch/parse-
-stap zelf faalt) wordt automatisch hernoemd naar `fix_<naam>.py`. Zo'n
+stap zelf faalt) wordt — na **één herkansing** (20 s pauze, `run_one()` → `_run_once()`, sinds
+2026-11-28: bijna elke uitval in okt/nov bleek een eenmalige 503/time-out/SSL-
+handshake) — automatisch hernoemd naar `fix_<naam>.py`. Zo'n
 bestand matcht `scrape_*.py` niet meer en wordt de volgende run vanzelf
 overgeslagen, tot iemand het repareert en terugzet. Een scraper die succesvol
 draait maar 0 events vindt wordt **niet** hernoemd (kan legitiem zijn, bv.
 buiten seizoen) — komt wel in het eindrapport te staan om handmatig te
-checken. Zie de docstring van `run_weekly_refresh.py` voor het volledige
+checken. `weekly_refresh.ps1` controleert sinds 2026-11-28 ook de exitcode van `git add`
+en `git commit` (via `$LASTEXITCODE`, met `ErrorActionPreference='Continue'`
+rond de calls, zelfde patroon als bij `git push`): bij een mislukte commit
+(bv. een stale `.git/HEAD.lock`) logt het 'FOUT tijdens git add/commit' en
+stopt met exitcode 1, i.p.v. daarna toch 'Gepusht' te melden.
+Zie de docstring van `run_weekly_refresh.py` voor het volledige
 gedrag, en `python run_weekly_refresh.py --dry-run` om te zien welke scripts
 zouden draaien zonder iets uit te voeren.
 

@@ -22,7 +22,7 @@ Laatst samengesteld: 2026-08-13, bijgewerkt 2026-08-15.
 
 ## ✅ Geautomatiseerd (74 bronnen)
 
-> **Let op 2026-11-28:** 18 van deze scripts staan sinds okt/nov in quarantaine (`fix_<naam>.py`, na een harde fout hernoemd door `run_weekly_refresh.py`) en draaien dus NIET meer — zie overleg.md punt 24 voor de lijst. De tabel hieronder is de bedoelde situatie, niet de actuele.
+> **Stand 2026-11-28:** alle scripts draaien weer, behalve `scrape_omnisport.py` (staat als `fix_omnisport.py` in quarantaine: de site sluit de verbinding voor onze 'bot'-User-Agent — keuze Michiel, zie overleg.md punt 26). 17 scripts waren eerder in quarantaine gezet door (bijna steeds eenmalige) fouten; zie decisions.md 2026-11-28.
 
 | Bron | Script |
 |---|---|
@@ -41,7 +41,7 @@ Laatst samengesteld: 2026-08-13, bijgewerkt 2026-08-15.
 | Kielzog | `scrape_kielzog.py` |
 | Forum | `scrape_forum.py` (groepeert opeenvolgende dagen per slug tot één event met `date_end` sinds 2026-08-17 — forum.nl levert doorlopende dingen als "Marilyn Expositie" anders als een losse rij per dag, zie overleg.md punt 12) |
 | Geert Teis | `scrape_geertteis.py` |
-| USVA | `scrape_usva.py` (~6/10 events, rest heeft geen herkenbaar datumformaat) |
+| USVA | `scrape_usva.py` (HERBOUWD 2026-11-28: nieuwe agenda met dd/mm/jjjj + categorie + tijd per kaart; 'Actualiteit' en 'Open Call' overgeslagen; ~8 events) |
 | Martiniplaza | `scrape_martiniplaza.py` (via theater.nl, JSON-LD, 60 events) |
 | De Tamboer | `scrape_detamboer.py` |
 | Posthuis | `scrape_posthuistheater.py` |
@@ -67,7 +67,7 @@ Laatst samengesteld: 2026-08-13, bijgewerkt 2026-08-15.
 | TivoliVredenburg | `scrape_tivolivredenburg.py` (2026-08-17 herzien — bleek GEEN Cloudflare-blokkade meer te hebben, zie decisions.md. Directe agenda-paginering (`/agenda/page/N/`, tot een 404), datum staat gewoon in de event-URL. Volledige agenda i.p.v. alleen Songkick's live-muziek-subset — 853 events/run, was 9) |
 | Neushoorn (Leeuwarden) | `scrape_neushoorn.py` — **eerste Playwright-scraper** (headless Chromium rendert de Webflow-SPA, daarna regex op de DOM), 110 events. Zie ARCHITECTURE.md §Playwright-scrapers. |
 | GelreDome (Arnhem) | `scrape_gelredome.py` (Playwright, zelfde Webflow-platform als Neushoorn, mix van Vitesse-thuiswedstrijden + concerten/evenementen, volgt paginering, 21 events) |
-| Simplon (Groningen) | `scrape_simplon.py` (Playwright, derde scraper — Stager-platform net als Vera, maar eigen programma-pagina heeft wél een simpel regex-baar DOM-patroon zonder Vera's AJAX-paginering-probleem, 48 events) |
+| Simplon (Groningen) | `scrape_simplon.py` (HERBOUWD 2026-11-28: pagina is nu server-rendered, urllib i.p.v. Playwright, 54 events; eerder: Playwright, derde scraper — Stager-platform net als Vera, maar eigen programma-pagina heeft wél een simpel regex-baar DOM-patroon zonder Vera's AJAX-paginering-probleem, 48 events) |
 | Effenaar (Eindhoven) | `scrape_effenaar.py` (Playwright, vierde scraper — eerdere check gebruikte de verkeerde URL `/programma` i.p.v. `/agenda`, vandaar de vroegere "CMS-metadata"-conclusie; juiste URL geeft een schoon `agenda-card`-grid, 125 events) |
 | Winsinghhof (Roden) | `scrape_theaterroden.py` (geen Playwright nodig — domein verhuisd naar theaterroden.nl, oude `winsinghhof.nl` bestaat niet meer; gewoon server-rendered HTML, 68 events. podiuminfo.nl gaf hier maar 12/71 — dekt alleen concerten, niet dit vooral-theater-programma) |
 | Koornbeurs (Franeker) | `scrape_koornbeurs.py` (Playwright, vijfde scraper — geen verborgen API zoals bij Atlas Emmen ondanks vergelijkbare bestandsstructuur, wel client-side gerenderd zonder API, 117 events) |
@@ -81,7 +81,7 @@ Laatst samengesteld: 2026-08-13, bijgewerkt 2026-08-15.
 | Concertgebouw (Amsterdam) | `scrape_concertgebouw.py` (Playwright, tiende scraper — juiste URL `/concerten-en-tickets` (tip Michiel), ~40 pagina's paginering, 600 events — grootste scraper van het project) |
 | Rotown (Rotterdam) | `scrape_rotown.py` (geen Playwright nodig — de HOMEPAGE zelf bevat 139 losse JSON-LD Event-blokken, `/agenda/` als listing-URL bestond gewoon niet; gefilterd op `location.name=='Rotown'`, 97 events) |
 | Vera (Groningen) | `scrape_vera.py` (Playwright, elfde scraper — bleek géén Cloudflare-blokkade maar gewoon een infinite-scroll die curl niet kon triggeren; een echte browser-scroll laadt gewoon alles, 69 events) |
-| Geke Hoogstins (Eext) | `scrape_gekehoogstins.py` (2026-08-17 — was bewust niet gebouwd zolang doorlopende exposities niet in het datamodel pasten; sinds de Exposities-modus (`date_end`) wél mogelijk. Site is vrije tekst, maar de "EXPOSITIES `<jaar>`"-sectie is gestructureerde HTML (`<p><strong>datumbereik</strong> titel</p>`) — regex-baar zonder AI. 3 events/jaar) |
+| Geke Hoogstins (Eext) | `scrape_gekehoogstins.py` (HERBOUWD 2026-11-28: nieuwe `<h5>`-paren-opmaak i.p.v. 'EXPOSITIES <jaar>'-heading; eerder 2026-08-17 — was bewust niet gebouwd zolang doorlopende exposities niet in het datamodel pasten; sinds de Exposities-modus (`date_end`) wél mogelijk. Site is vrije tekst, maar de "EXPOSITIES `<jaar>`"-sectie is gestructureerde HTML (`<p><strong>datumbereik</strong> titel</p>`) — regex-baar zonder AI. 3 events/jaar) |
 | Kunstpunt Groningen (aggregator) | `scrape_kunstpuntgroningen.py` (2026-08-17, overleg.md punt 13 — dekt in één keer tientallen Groningse musea/galerieën, o.a. Museum Nienoord, Synagoge Groningen, K38, De Stadsgalerie. Server-rendered WordPress, alleen categorie "Exhibition" meegenomen, 2 pagina's. Detailpagina per expositie geeft ook precieze lat/lon + de specifiekste beschikbare link. In `AGGREGATOR_SOURCES` — venue wint bij een botsing, zelfde regel als Uitjes. `SKIP_VENUES` sluit Galerie DSG en Groninger Museum uit — die hebben inmiddels een eigen, preciezere directe scraper. 24 events/run) |
 | Groninger Museum | `scrape_groningermuseum.py` (2026-08-17 — was 2026-08-15 nog "geparkeerd als moeilijk": GraphQL-endpoints gaven 404, Playwright bleef leeg. Bleek achteraf helemaal geen GraphQL nodig te hebben: een plain, publieke JSON-API (`/api/exhibitions`, `/api/activities`, beide met `?type=now\|soon\|past`) — gevonden via een Playwright-netwerkcheck die de onderliggende `fetch()`-call zag. Dekt zowel exposities (met `date`/`date_end`) als losse eenmalige activiteiten (bv. Groninger Museumnacht) — generiek-terugkerende activiteiten ("Ieder weekend") bewust overgeslagen, passen niet in het single-date-model. 9 events/run) |
 | Uitzinnig.nl (aggregator, Drenthe/Groningen/Friesland) | `scrape_uitzinnig.py` (2026-08-17, overleg.md punt 13 — 3 "provincie"-pagina's die in de praktijk overlappen, dus gededupliceerd op URL. Echte start-/einddatum via ISO-meta-tags op de detailpagina (beter dan kunstinzicht.nl, dat bewust niet gebouwd is — zie hieronder). Geeft ook een eerste (deel-)win voor Hunebedcentrum zonder de bot-bescherming te omzeilen. In `AGGREGATOR_SOURCES`. 13 events/run) |

@@ -55,8 +55,28 @@ $changes = git status --porcelain
 if ([string]::IsNullOrWhiteSpace($changes)) {
     Log "Geen wijzigingen — niets te committen."
 } else {
-    git add -A
-    git commit -m "auto refresh $(Get-Date -Format 'yyyy-MM-dd')" | ForEach-Object { Log $_ }
+    # BUG (gevonden 2026-11-28, decisions.md): een stale .git/HEAD.lock (van een
+    # eerdere handmatige commit) liet `git commit` stilletjes falen. Omdat hier
+    # niets de exitcode controleerde, logde het script daarna toch "Gepusht"
+    # (push: "Everything up-to-date") en bleven 27 + 28 nov zonder commit.
+    # Zelfde patroon als bij de push hieronder: stderr als gewone regels
+    # doorlaten (EAP Continue) en de echte uitkomst aflezen via $LASTEXITCODE.
+    $prevEAP = $ErrorActionPreference
+    $ErrorActionPreference = 'Continue'
+    git add -A 2>&1 | ForEach-Object { Log $_ }
+    $addExitCode = $LASTEXITCODE
+    $commitExitCode = 0
+    if ($addExitCode -eq 0) {
+        git commit -m "auto refresh $(Get-Date -Format 'yyyy-MM-dd')" 2>&1 | ForEach-Object { Log $_ }
+        $commitExitCode = $LASTEXITCODE
+    }
+    $ErrorActionPreference = $prevEAP
+
+    if ($addExitCode -ne 0 -or $commitExitCode -ne 0) {
+        Log "FOUT tijdens git add/commit (add: $addExitCode, commit: $commitExitCode) -- niet gepusht"
+        Log "=== Einde (met fout) ==="
+        exit 1
+    }
 
     # BUG (gevonden 2026-09-13, decisions.md): git push/commit schrijven hun
     # normale voortgangsregels ("To https://...", branch-tracking-info) naar
