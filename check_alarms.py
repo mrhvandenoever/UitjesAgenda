@@ -11,13 +11,16 @@ stil kapot -- script draait zonder fout, vindt 0 events, de site toont er wel.
 De run-samenvatting meldde '0 resultaten', maar niemand las dat. Dit script
 maakt van "gisteren >0, nu 0" een expliciet alarm.
 
-Drie regels, alles uit `scrape_log` (elke scraper logt zijn aantal per run):
+Regels, alles uit `scrape_log` (en voor SPOOK uit `events`) (elke scraper logt zijn aantal per run):
   1. NUL         de laatste run van een bron vond 0 events, terwijl een eerdere
                  run in de afgelopen 90 dagen er wel vond.
   2. QUARANTAINE een script staat als fix_<naam>.py (harde fout, zie
                  run_weekly_refresh.py) en draait dus niet meer.
   3. STIL        een bron heeft al > 3 dagen geen run gelogd, terwijl het script
                  bestaat (draait niet, of crasht voor het loggen).
+
+  4. SPOOK       (2026-11-29) een bron maakte in 36 uur 5+ events aan die precies een jaar vooruit liggen (jaar-afleiding).
+  5. DIP         (2026-11-29) de laatste dag vond < 50% van de mediaan van de 30 dagen ervoor (gedeeltelijke lijst).
 
 Bekende/legitieme gevallen (geblokkeerd, seizoensgebonden, voorbij) staan in
 `alarm_ignore.txt` (`bron | reden`), zodat een alarm altijd iets NIEUWS is.
@@ -182,6 +185,52 @@ def find_supabase_down(ping=_supabase_ping, retry_wait: float = 5.0) -> list[str
             f"open het Supabase-dashboard en kies 'Resume project' (herstelbaar tot de datum die het dashboard noemt)"]
 
 
+def find_year_ghosts(now: datetime, min_rows: int = 5, conn=None) -> list[str]:
+    """SPOOK: een bron die in de laatste 36 uur minstens `min_rows` events aanmaakte met een datum die 355 tot 366 dagen
+    na de aanmaakdag ligt. Dat is het kenmerk van een jaar-afleiding die een net voorbije datum een jaar vooruit schuift
+    (2026-11-29: Neushoorn 80, Vera 61, Paradiso 22 spookrijen). Een bron die écht een jaar vooruit aankondigt, doet dat zelden
+    voor 5+ events in één nacht."""
+    since = (now - timedelta(hours=36)).strftime('%Y-%m-%d %H:%M:%S')
+    own = conn is None
+    conn = conn or get_conn()
+    rows = conn.execute(
+        "SELECT source, COUNT(*) AS n, MIN(date) AS first FROM events WHERE created_at>=? "
+        "AND julianday(date)-julianday(substr(created_at,1,10)) BETWEEN 355 AND 366 GROUP BY source HAVING n>=?",
+        (since, min_rows)).fetchall()
+    if own:
+        conn.close()
+    return [f"SPOOK: {r['source']} maakte {r['n']} events aan die precies een jaar vooruit liggen (vanaf {r['first']}); "
+            f"waarschijnlijk een jaar-afleiding die voorbije datums naar volgend jaar schuift (zie ARCHITECTURE.md, jaar bij dag+maand-bronnen)"
+            for r in rows]
+
+
+def find_dips(now: datetime, history_days: int = 30, min_median: int = 10, min_days: int = 7, ratio: float = 0.5, conn=None) -> list[str]:
+    """DIP: de laatste dag van een bron vond minder dan `ratio` van de mediaan van de dagen ervoor (een gedeeltelijke lijst:
+    Hardenberg gaf 17 van 68 zonder dat een alarm afging, want 17 is niet 0). Per dag het maximum van events_found, zodat
+    bronnen met meerdere scripts of meerdere runs per dag niet vals dippen. Bronnen in alarm_ignore.txt overgeslagen."""
+    ignored = load_ignored()
+    since = (now - timedelta(days=history_days)).strftime('%Y-%m-%d')
+    own = conn is None
+    conn = conn or get_conn()
+    per_day: dict[str, dict[str, int]] = {}
+    for r in conn.execute("SELECT source, substr(scraped_at,1,10) AS day, MAX(events_found) AS n FROM scrape_log "
+                          "WHERE scraped_at>=? GROUP BY source, day", (since,)):
+        per_day.setdefault(r['source'], {})[r['day']] = r['n']
+    if own:
+        conn.close()
+    alarms = []
+    for source, days in sorted(per_day.items()):
+        if source in ignored or len(days) < min_days + 1:
+            continue
+        ordered = sorted(days)
+        last_day, history = ordered[-1], sorted(days[d] for d in ordered[:-1])
+        median = history[len(history) // 2]
+        if median >= min_median and days[last_day] < median * ratio and days[last_day] > 0:
+            alarms.append(f"DIP: {source} vond op {last_day} maar {days[last_day]} events tegen een mediaan van {median} "
+                          f"de afgelopen {history_days} dagen; waarschijnlijk een gedeeltelijke lijst")
+    return alarms
+
+
 def find_alarms(now: datetime | None = None) -> list[str]:
     now = now or datetime.now()
     ignored = load_ignored()
@@ -236,6 +285,8 @@ def find_alarms(now: datetime | None = None) -> list[str]:
     alarms += find_unblocked(now)
     alarms += find_live_stale(now)
     alarms += find_supabase_down()
+    alarms += find_year_ghosts(now)
+    alarms += find_dips(now)
     return alarms
 
 

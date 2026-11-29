@@ -269,6 +269,13 @@ def main():
         subprocess.run([PYTHON, 'events_db.py', 'export'], cwd=SCRIPT_DIR, env=env)
         print(f"\n=== gen_uitjes.py ===")
         subprocess.run([PYTHON, 'gen_uitjes.py'], cwd=SCRIPT_DIR, env=env)
+        # maandelijkse volledigheidssteekproef (coverage_sample.py -> coverage_log.md); nooit fataal
+        try:
+            if coverage_due():
+                print(f"\n=== coverage_sample.py (maandelijks) ===")
+                subprocess.run([PYTHON, 'coverage_sample.py'], cwd=SCRIPT_DIR, env=env, timeout=300)
+        except Exception as e:
+            print(f"\n(steekproef mislukt, run gaat door: {e})")
 
     # Alarm voor stilletjes falende bronnen (check_alarms.py, overleg.md punt 27/28).
     # Bewust NA de samenvatting en in try/except: een fout in de alarmcontrole
@@ -278,6 +285,18 @@ def main():
         check_alarms.main(quiet=True)
     except Exception as e:
         print(f"\n(alarmcontrole mislukt, run gaat door: {e})")
+
+
+def coverage_due(max_age_days: int = 28) -> bool:
+    """Is de laatste regel '## JJJJ-MM-DD' in coverage_log.md ouder dan max_age_days (of ontbreekt het log)?"""
+    import re
+    from datetime import date
+    try:
+        text = open(os.path.join(SCRIPT_DIR, 'coverage_log.md'), encoding='utf-8').read()
+    except OSError:
+        return True
+    dates = re.findall(r'^## (\d{4}-\d{2}-\d{2})', text, re.M)
+    return not dates or (date.today() - date.fromisoformat(dates[-1])).days >= max_age_days
 
 
 if __name__ == '__main__':

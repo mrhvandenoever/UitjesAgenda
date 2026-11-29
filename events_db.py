@@ -616,6 +616,21 @@ def find_same_source_duplicates(rows) -> set:
 # Exporteren naar JSON
 # ---------------------------------------------------------------------------
 
+_CANCELLED_PAT = re.compile(r'^\s*(?:geannuleerd|afgelast|cancell?ed)\b\s*[:\-–|]\s*|\s*[\(\[]\s*(?:geannuleerd|afgelast|cancell?ed)\s*[\)\]]', re.I)
+_SOLDOUT_PAT = re.compile(r'^\s*(?:uitverkocht|sold[ -]?out)\b\s*[:\-–|]\s*|\s*[\(\[]\s*(?:uitverkocht|sold[ -]?out)\s*[\)\]]|\s*[-–|]?\s*\b(?:uitverkocht|sold[ -]?out)\s*$', re.I)
+
+
+def split_status(title: str) -> tuple[str, str | None]:
+    """Titel zonder status-markering + status ('geannuleerd' | 'uitverkocht' | None).
+    Bronnen zetten dit in de titel ('Geannuleerd: X', 'X (UITVERKOCHT)', 'uitverkocht | X', 'X   UITVERKOCHT'). Eén plek (de export)
+    haalt het eruit, zodat de weergave een badge kan tonen en een geannuleerd event niet in de agenda komt."""
+    if _CANCELLED_PAT.search(title):
+        return _CANCELLED_PAT.sub('', title).strip(' -–|:'), 'geannuleerd'
+    if _SOLDOUT_PAT.search(title):
+        return _SOLDOUT_PAT.sub('', title).strip(' -–|:'), 'uitverkocht'
+    return title, None
+
+
 def export_json(json_path: str = None, min_date: str = None) -> int:
     """
     Exporteer events naar events_categorized.json (compatibel met gen_uitjes.py).
@@ -652,9 +667,14 @@ def export_json(json_path: str = None, min_date: str = None) -> int:
     rows = [r for r in rows if r['id'] not in dupe_ids]
 
     out = []
+    n_cancelled = 0
     for r in rows:
+        title, status = split_status(r['title'])
+        if status == 'geannuleerd':
+            n_cancelled += 1
+            continue
         e = {
-            'title':  r['title'],
+            'title':  title,
             'date':   r['date'],
             'source': r['source'],
             'genre':  r['genre'] or 'overig',
@@ -666,6 +686,8 @@ def export_json(json_path: str = None, min_date: str = None) -> int:
             val = r[field]
             if val:
                 e[field] = val
+        if status:
+            e['status'] = status
         if r['lat'] and r['lon']:
             e['lat'] = r['lat']
             e['lon'] = r['lon']
@@ -684,6 +706,8 @@ def export_json(json_path: str = None, min_date: str = None) -> int:
     with open(json_path, 'w', encoding='utf-8') as f:
         json.dump(out, f, ensure_ascii=False, indent=2)
 
+    if n_cancelled:
+        print(f"  {n_cancelled} geannuleerde events niet geëxporteerd")
     print(f"✓ Geëxporteerd: {len(out)} events → {json_path}")
     return len(out)
 

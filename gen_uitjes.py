@@ -674,13 +674,14 @@ def event_html(e):
                        if is_multiday else '')
     subtitle = ' '.join(str(e.get('subtitle') or '').split())
     tooltip_attr = f' title="{esc(subtitle[:300])}"' if subtitle else ''
+    status_html = f' <span class="badge badge-status">{esc(str(e["status"]).capitalize())}</span>' if e.get('status') else ''
     return (f'<div class="event {sk}" data-src="{src}" data-genre="{genre}" '
             f'data-prov="{prov}" data-latlon="{lat_lon}" data-gender="{gender}" '
             f'data-date="{esc(d_start)}" data-dateend="{esc(d_end or d_start)}" '
             f'data-search="{search_txt}">'
             f'<div class="event-main"{tooltip_attr}>'
             f'<div class="event-title">{title_html} '
-            f'<span class="badge badge-genre g-{genre}">{icon} {glabel}</span>{daterange_html}</div>'
+            f'<span class="badge badge-genre g-{genre}">{icon} {glabel}</span>{status_html}{daterange_html}</div>'
             f'<div class="event-venue">{event_time_html(e)}{esc(venue_display(e, src))} '
             f'<span class="dist-badge"></span></div></div></div>')
 
@@ -2005,6 +2006,7 @@ main{{padding:0 16px 32px;max-width:1000px;margin:0 auto;}}
 .btn[data-sort].active,.btn[data-when]:not([data-when="all"]).active,.btn[data-usort].active,#src-dist-toggle.active,.btn[data-rsort].active,.btn[data-routetype]:not([data-routetype="all"]).active,.btn[data-routelen]:not([data-routelen="all"]).active,.btn[data-routeprop].active{{background:#1565c0;color:#fff;border-color:#1565c0;}}
 .btn[data-routetype="all"].active,.btn[data-routelen="all"].active{{background:#555;color:#fff;border-color:#555;}}
 .dist-badge{{font-size:0.72rem;color:var(--muted);margin-left:4px;}}
+.badge-status{{background:transparent;border:1px solid #b45309;color:#b45309;}}
 .event-badges{{display:flex;flex-direction:column;gap:3px;align-items:flex-end;}}
 a:focus-visible,button:focus-visible,input:focus-visible{{outline:2px solid #1565c0;outline-offset:2px;}}
 .badge{{font-size:0.68rem;padding:2px 6px;border-radius:10px;white-space:nowrap;}}

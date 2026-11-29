@@ -2,7 +2,7 @@
 import sys
 from datetime import datetime
 
-from check_alarms import find_live_stale, find_supabase_down, parse_live_stamp
+from check_alarms import find_dips, find_live_stale, find_supabase_down, find_year_ghosts, parse_live_stamp
 
 FAILED = []
 
@@ -54,6 +54,34 @@ def eerst_fout_dan_goed():
 
 check("Eén netwerkhapering geeft geen alarm (tweede poging slaagt)", find_supabase_down(ping=eerst_fout_dan_goed, retry_wait=0), [])
 check("HTTP 503 twee keer: alarm", len(find_supabase_down(ping=lambda: 503, retry_wait=0)), 1)
+
+import sqlite3
+from datetime import datetime as _dt, timedelta as _td
+
+mem = sqlite3.connect(':memory:')
+mem.row_factory = sqlite3.Row
+mem.execute('CREATE TABLE scrape_log (id INTEGER PRIMARY KEY, source TEXT, scraped_at TEXT, events_found INT)')
+mem.execute('CREATE TABLE events (id INTEGER PRIMARY KEY, source TEXT, date TEXT, created_at TEXT)')
+NOW = _dt(2026, 11, 29, 12, 0)
+for i in range(1, 15):                                   # 14 dagen geschiedenis: 60 events per dag
+    day = (NOW - _td(days=i)).strftime('%Y-%m-%d')
+    mem.execute("INSERT INTO scrape_log (source, scraped_at, events_found) VALUES ('goed', ?, 60)", (day + ' 03:00:00',))
+    mem.execute("INSERT INTO scrape_log (source, scraped_at, events_found) VALUES ('dip', ?, 60)", (day + ' 03:00:00',))
+mem.execute("INSERT INTO scrape_log (source, scraped_at, events_found) VALUES ('goed', '2026-11-29 03:00:00', 58)")
+mem.execute("INSERT INTO scrape_log (source, scraped_at, events_found) VALUES ('dip', '2026-11-29 03:00:00', 17)")
+dips = find_dips(NOW, conn=mem)
+check("DIP: 17 tegen mediaan 60 geeft alarm, 58 niet", [d.split(':')[1].split()[0] for d in dips], ['dip'])
+mem.execute("INSERT INTO scrape_log (source, scraped_at, events_found) VALUES ('nieuw', '2026-11-29 03:00:00', 3)")
+check("DIP: bron zonder geschiedenis geeft geen alarm", len(find_dips(NOW, conn=mem)), 1)
+
+for k in range(6):                                       # 6 spoken: gisteren aangemaakt, datum precies een jaar later
+    mem.execute("INSERT INTO events (source, date, created_at) VALUES ('spook', ?, '2026-11-29 02:00:00')", (f'2027-11-{20 + k}',))
+for k in range(3):                                       # 3 legitieme: onder de drempel van 5
+    mem.execute("INSERT INTO events (source, date, created_at) VALUES ('weinig', ?, '2026-11-29 02:00:00')", (f'2027-11-{20 + k}',))
+for k in range(8):                                       # 8 oude rijen: niet recent aangemaakt
+    mem.execute("INSERT INTO events (source, date, created_at) VALUES ('oud', ?, '2026-06-01 02:00:00')", (f'2027-05-{10 + k}',))
+ghosts = find_year_ghosts(NOW, conn=mem)
+check("SPOOK: alleen de bron met 6 recent aangemaakte jaar-vooruit-rijen", [g.split(':')[1].split()[0] for g in ghosts], ['spook'])
 
 print()
 if FAILED:

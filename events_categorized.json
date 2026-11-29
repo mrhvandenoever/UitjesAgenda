@@ -2827,13 +2827,14 @@
     "url": "https://www.theater.nl/bout?voorstelling=29-11-2026&editie=200756"
   },
   {
-    "title": "uitverkocht | Andreas Scholl & Accademia Bizantina - Invocazioni Mariane",
+    "title": "Andreas Scholl & Accademia Bizantina - Invocazioni Mariane",
     "date": "2026-11-29",
     "source": "dedoelen",
     "genre": "overig",
     "time": "14:15",
     "venue": "Jurriaanse Zaal, Rotterdam",
-    "url": "https://www.dedoelen.nl/nl/agenda/andreas-scholl-accademia-bizantina-qfw4"
+    "url": "https://www.dedoelen.nl/nl/agenda/andreas-scholl-accademia-bizantina-qfw4",
+    "status": "uitverkocht"
   },
   {
     "title": "Bree Runway",
@@ -5472,16 +5473,6 @@
     "time": "19:45",
     "venue": "TivoliVredenburg, Utrecht",
     "url": "https://www.tivolivredenburg.nl/agenda/80286627/froukje-04-12-2026"
-  },
-  {
-    "title": "Geannuleerd: O'DREAMS",
-    "date": "2026-12-04",
-    "source": "kielzog",
-    "genre": "overig",
-    "time": "20:15",
-    "venue": "Kielzog, Winschoten",
-    "url": "https://www.kielzog.nl/evenementen/odreams",
-    "subtitle": "Galway"
   },
   {
     "title": "Girls on Fire 3 - Hilke Bierman, Jeannine La Rose en Nicole Berendsen",
@@ -19769,13 +19760,14 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2075321873/xmas-sneek-kerstmarkt"
   },
   {
-    "title": "uitverkocht | Sela Kerstconcert",
+    "title": "Sela Kerstconcert",
     "date": "2026-12-19",
     "source": "dedoelen",
     "genre": "overig",
     "time": "20:00",
     "venue": "Grote Zaal, Rotterdam",
-    "url": "https://www.dedoelen.nl/nl/agenda/uitverkocht-sela-kerstconcert-1cfn"
+    "url": "https://www.dedoelen.nl/nl/agenda/uitverkocht-sela-kerstconcert-1cfn",
+    "status": "uitverkocht"
   },
   {
     "title": "30•40•50+ Dancing Party Groningen - Kerst Editie -",
@@ -20856,13 +20848,14 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/395064666/z-w-drenthe-decor-in-scrooge-live-op-tv-bij-omroep-max"
   },
   {
-    "title": "uitverkocht | White Christmas at de Doelen - Zondagochtendconcert",
+    "title": "White Christmas at de Doelen - Zondagochtendconcert",
     "date": "2026-12-20",
     "source": "dedoelen",
     "genre": "overig",
     "time": "11:00",
     "venue": "Grote Zaal, Rotterdam",
-    "url": "https://www.dedoelen.nl/nl/agenda/white-christmas-at-de-doelen-fn4k"
+    "url": "https://www.dedoelen.nl/nl/agenda/white-christmas-at-de-doelen-fn4k",
+    "status": "uitverkocht"
   },
   {
     "title": "ANÚNA - On a Cold Winter’s Night",
@@ -23920,13 +23913,14 @@
     "url": "https://www.kielzog.nl/evenementen/winterfestival-kielzog?instance=yesplan-5111703809-1793281887"
   },
   {
-    "title": "uitverkocht | Eindejaarsconcert - HJK 16 o.l.v. P. Wildeman en Groot Mannenkoor o.l.v. J. van Belzen, W. Groenendijk, Orkest",
+    "title": "Eindejaarsconcert - HJK 16 o.l.v. P. Wildeman en Groot Mannenkoor o.l.v. J. van Belzen, W. Groenendijk, Orkest",
     "date": "2026-12-28",
     "source": "dedoelen",
     "genre": "overig",
     "time": "19:30",
     "venue": "Grote Zaal, Rotterdam",
-    "url": "https://www.dedoelen.nl/nl/agenda/eindejaarsconcert-ly8r"
+    "url": "https://www.dedoelen.nl/nl/agenda/eindejaarsconcert-ly8r",
+    "status": "uitverkocht"
   },
   {
     "title": "40UP Big Bang",
@@ -29435,13 +29429,14 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/265659507/boudewijn-de-groot-project"
   },
   {
-    "title": "Boudewijn de Groot Project   UITVERKOCHT",
+    "title": "Boudewijn de Groot Project",
     "date": "2027-01-17",
     "source": "friesland.nl",
     "genre": "overig",
     "city": "Terband",
     "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/546487602/boudewijn-de-groot-project-uitverkocht"
+    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/546487602/boudewijn-de-groot-project-uitverkocht",
+    "status": "uitverkocht"
   },
   {
     "title": "Café Klassiek",
@@ -30950,16 +30945,6 @@
     "genre": "overig",
     "venue": "AFAS Live, Amsterdam",
     "url": "https://www.afaslive.nl/agenda/famke-louise"
-  },
-  {
-    "title": "Geannuleerd - SYA",
-    "date": "2027-01-22",
-    "source": "kielzog",
-    "genre": "overig",
-    "time": "20:15",
-    "venue": "Kielzog, Winschoten",
-    "url": "https://www.kielzog.nl/evenementen/sya",
-    "subtitle": "Her Legacy"
   },
   {
     "title": "Heideroosjes",
@@ -36096,15 +36081,6 @@
     "time": "20:00",
     "venue": "Martiniplaza, Groningen",
     "url": "https://www.theater.nl/sherlock-holmes?voorstelling=04-02-2027&editie=195896"
-  },
-  {
-    "title": "Geannuleerd: Nhung Dam",
-    "date": "2027-02-04",
-    "source": "kielzog",
-    "genre": "overig",
-    "venue": "Kielzog, Winschoten",
-    "url": "https://www.kielzog.nl/evenementen/nhung-dam",
-    "subtitle": "Legende van de witte slang"
   },
   {
     "title": "Ghinzu",
@@ -54313,14 +54289,15 @@
     "url": "https://simplon.nl/events/chest/"
   },
   {
-    "title": "Christel de Laat - Kende da!? (UITVERKOCHT)",
+    "title": "Christel de Laat - Kende da!?",
     "date": "2027-03-27",
     "source": "visitgroningen",
     "genre": "Theater",
     "city": "Groningen",
     "province": "Groningen",
     "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/3279723012/christel-de-laat-kende-da-2027",
-    "category": "Cabaret"
+    "category": "Cabaret",
+    "status": "uitverkocht"
   },
   {
     "title": "Current 93",

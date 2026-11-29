@@ -221,18 +221,26 @@ def fetch_all() -> list[dict]:
 
 
 def delete_stale(events: list[dict]) -> int:
-    """Verwijder toekomstige rijen van DEZE bron die de site nu niet meer meldt (een titelvariant die
-    de site inmiddels samenvoegde of corrigeerde; een scraper wist anders nooit iets). Veiligheid:
-    niets verwijderen bij een gedeeltelijke run (minder dan de helft van wat er stond)."""
+    """Verwijder toekomstige rijen van DEZE bron die de site nu niet meer meldt (een titelvariant die de site inmiddels
+    samenvoegde of corrigeerde, of een geannuleerd event; een scraper wist anders nooit iets). Een verdwenen kaart is dus
+    meestal juist een reden om hem weg te halen, maar nooit stil (visie.md §5): elke verwijderde rij staat in de uitvoer.
+    Veiligheid: niets verwijderen bij een gedeeltelijke run (minder dan de helft van wat er stond) of als er opeens veel
+    tegelijk verdwijnt (meer dan 10 en meer dan 20% van de rijen): dan is de bron waarschijnlijk kapot, geen annulering."""
     conn = get_conn()
     rows = conn.execute('SELECT id, title, date FROM events WHERE source=? AND date>=?',
                         (SOURCE, TODAY.isoformat())).fetchall()
     keep = {(e['title'].strip(), e['date']) for e in events}
-    stale = [r['id'] for r in rows if (r['title'].strip(), r['date']) not in keep]
+    stale = [r for r in rows if (r['title'].strip(), r['date']) not in keep]
     if not rows or len(events) < 0.5 * len(rows) or not stale:
         conn.close()
         return 0
-    conn.executemany('DELETE FROM events WHERE id=?', [(i,) for i in stale])
+    if len(stale) > 10 and len(stale) > 0.2 * len(rows):
+        print(f"  WAARSCHUWING: {len(stale)} van {len(rows)} rijen verdwenen tegelijk; niets verwijderd (bron kapot of gewijzigd?)")
+        conn.close()
+        return 0
+    for r in stale:
+        print(f"  verdwenen uit de bron, verwijderd: {r['date']} {r['title']}")
+    conn.executemany('DELETE FROM events WHERE id=?', [(r['id'],) for r in stale])
     conn.commit()
     conn.close()
     return len(stale)
