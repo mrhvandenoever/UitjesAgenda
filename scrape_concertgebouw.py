@@ -81,16 +81,21 @@ def parse_date(day: int, month_str: str) -> str | None:
     return d.isoformat()
 
 
-def extract_events(html_text: str) -> list[tuple[str, str, str]]:
-    """-> lijst van (rel_url, titel, datumtekst-zonder-jaartal)."""
+def extract_events(html_text: str) -> list[tuple[str, str, str, bool]]:
+    """-> lijst van (rel_url, titel, datumtekst-zonder-jaartal, heeft_werkenlijst).
+
+    `heeft_werkenlijst`: de kaart toont een lijst componisten/werken (`c-content-list-item`, 'met
+    onder andere Ponce ...'). Dat is het genre-signaal van de bron zelf (2026-11-29, overleg 32):
+    klassieke concerten hebben die lijst, popconcerten, jazz, hommages en babyconcerten niet."""
     results = []
     for block in html_text.split('class="c-event-overview-list-item-day"')[1:]:
         day_m = DAY_TITLE_PATTERN.search(block)
         if not day_m:
             continue
         date_text = day_m.group(1).strip()
-        for rel_url, title in ITEM_PATTERN.findall(block):
-            results.append((rel_url, title, date_text))
+        for article in re.findall(r'<article.*?</article>', block, re.S):
+            for rel_url, title in ITEM_PATTERN.findall(article):
+                results.append((rel_url, title, date_text, 'c-content-list-item' in article))
     return results
 
 
@@ -108,10 +113,15 @@ def scrape(dry_run: bool = False) -> tuple[int, int]:
         all_items.extend(extract_events(html_text))
 
     print(f"  {len(all_items)} events over {len(pages_html)} pagina's")
+    # Veiligheid: zijn er (bijna) geen kaarten met een werkenlijst, dan is de opmaak vermoedelijk gewijzigd;
+    # markeer dan niets als 'niet-klassiek' (classify valt terug op klassiek voor deze zaal).
+    works_detection_ok = bool(all_items) and sum(1 for it in all_items if it[3]) / len(all_items) >= 0.2
+    if not works_detection_ok:
+        print("  LET OP: bijna geen kaarten met een werkenlijst gevonden; genre-signaal uitgeschakeld")
 
     found = added = 0
     all_events = []
-    for rel_url, title, date_text in all_items:
+    for rel_url, title, date_text, has_works in all_items:
         m = re.match(r'\w+ (\d{1,2}) (\w+)', date_text)
         if not m:
             continue
@@ -127,6 +137,10 @@ def scrape(dry_run: bool = False) -> tuple[int, int]:
             'url':    f'{BASE_URL}{rel_url}',
             'source': SOURCE,
         }
+        if has_works:
+            ev['cats'] = ['klassiek']
+        elif works_detection_ok:
+            ev['cats'] = ['niet-klassiek']       # geen werkenlijst: classify() beslist (jazz/kinderen/pop)
         if dry_run:
             print(f"    [{ev['date']}] {ev['title']}")
         else:

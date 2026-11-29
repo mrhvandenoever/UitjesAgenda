@@ -207,15 +207,46 @@ def parse_page(html: str) -> list[dict]:
         }
         if end_iso and end_iso != start_iso:
             ev['date_end'] = end_iso
+        if 'film' in tag_lower:
+            ev['cats'] = ['film']                # eigen genre Film / Bioscoop (2026-11-29, overleg 34)
         events.append(ev)
 
     return events
+
+
+# Regiopagina's met een eigen uitagenda (2026-11-29, overleg 34: Michiel 'ja leuk'). De hoofdlijst `uitgaan`
+# bevat niet alles: films (bioscoop) en regio-extra's staan alleen op `/nl/plekken/<regio>/uitagenda-<regio>`
+# (`?page=N`). Dezelfde tegels, dus dezelfde parser en tag-filters; dubbelen op url worden weggelaten.
+REGIO_SLUGS = ['oldambt', 'westerkwartier', 'eemsdelta', 'midden-groningen', 'veenkolonien', 'westerwolde']
+REGIO_MAX_PAGES = 8
+
+
+def fetch_regio_events(known_urls: set) -> list[dict]:
+    out = []
+    for slug in REGIO_SLUGS:
+        seen_page_links = set()
+        for page in range(1, REGIO_MAX_PAGES + 1):
+            url = f"https://www.visitgroningen.nl/nl/plekken/{slug}/uitagenda-{slug}" + (f"?page={page}" if page > 1 else "")
+            try:
+                html = fetch(url)
+            except Exception:
+                break
+            links = set(re.findall(r'href="(/nl/doen/uitgaan/\d+/[^"]+)"', html))
+            if not links or links <= seen_page_links:
+                break                      # lege pagina of niets nieuws: einde
+            seen_page_links |= links
+            for e in parse_page(html):
+                if e.get('url') and e['url'] not in known_urls:
+                    known_urls.add(e['url'])
+                    out.append(e)
+    return out
 
 
 def scrape(max_pages: int = 0, dry_run: bool = False) -> tuple[int, int]:
     init_db()
     found = added = 0
     all_events = []
+    main_urls: set = set()
 
     # Pagina's in batches van 5 gelijktijdig ophalen i.p.v. één voor één
     # (Niveau B, overleg.md punt 2 / decisions.md 2026-08-16). Stop-signaal
@@ -248,6 +279,7 @@ def scrape(max_pages: int = 0, dry_run: bool = False) -> tuple[int, int]:
 
         for e in events:
             found += 1
+            main_urls.add(e.get('url'))
             if not dry_run:
                 all_events.append(e)
             else:
@@ -255,6 +287,15 @@ def scrape(max_pages: int = 0, dry_run: bool = False) -> tuple[int, int]:
 
         if f'page={page + 1}' not in html:
             break
+
+    regio_events = fetch_regio_events(main_urls)
+    print(f"  Regiopagina's: {len(regio_events)} extra events (niet in de hoofdlijst)")
+    for e in regio_events:
+        found += 1
+        if not dry_run:
+            all_events.append(e)
+        else:
+            print(f"    [{e['date']}] {e['genre']:10s} {e['title'][:50]} ({e.get('city','')})  [regio]")
 
     if not dry_run:
         if unchanged(SOURCE, all_events):

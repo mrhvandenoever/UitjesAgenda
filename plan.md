@@ -13,22 +13,31 @@ Oldambt uitgezocht, beleid scrapen/Chrome/Playwright/AI vastgelegd. Details: `de
 ## Open
 
 **Wacht op Michiel**
-- [ ] Mobiel controleren: tooltip en tijd-vóór-plaats (overleg 25)
 - [ ] Na 1 dec: is de geplande Posthuis-ververs gelukt? Klik in de app bij de taak (`posthuis-agenda-verversen`) één keer op 'Run now' om toestemmingen vooraf goed te keuren
-- [ ] Kiezen: Concertgebouw-artiesten (overleg 32), mail aan geblokkeerde zalen (overleg 33), Visit Groningen-regiopagina's voor films (overleg 34)
+- [ ] Kiezen welk museum in Drenthe/Friesland als eerste een scraper krijgt (overleg 13)
 
 **Ik kan oppakken**
-- [ ] Drents Museum: zelfde Craft CMS als het Groninger Museum (waarschijnlijk een `/api/exhibitions`-achtige JSON-endpoint), nog niet herchecked
+- [ ] **Bioscopen als bron** (Michiel 2026-11-29: 'mooie toevoeging, goede categorie bij de uitjes'; een bioscoop is iets anders dan een eenmalige film in een dorpshuis): de categorie `film` bestaat nu (Film / Bioscoop, filterknop 🎬). Zoeken welke bioscopen in Groningen/Drenthe/Friesland/Overijssel scrapebaar zijn (bv. Pathé, Euroscoop/Kinepolis, Slieker Film, Cinema Winschoten via Visit Groningen); ontwerpvraag: één rij per film per dag met meerdere tijden i.p.v. elke voorstelling apart
+- [ ] **Musea Drenthe/Friesland** (overleg 13): scrapers voor Museum Belvédère (Oranjewoud; datumbereiken staan in de tekst, bv. '9 October 2026 – 17 January 2027', paginas `/en/current/<zaal>/`), Drents Museum (pagina van 600 KB zonder JSON-LD of datum-patroon: waarschijnlijk Playwright/JSON-endpoint zoeken; zelfde Craft CMS als het Groninger Museum), Fries Museum, Museum Havezate Mensinge (Roden, 'Pronken met Porselein' t/m 2 mei 2027), Keramisch Museum Goedewaagen (Nieuw-Buinen), Museum Indruk (Meppel), Fries Scheepvaartmuseum (Sneek), Natuurmuseum Fryslân (Leeuwarden). `museum.nl` is geen bron (geen einddata)
 - [ ] Uit Drachten: John Corabi staat op 2 én 3 dec (de bron meldt beide; niet geraden); 'Evil Invaders' op 14, 20 en 27 feb en 5 mrt: tourdata van andere zalen onder Iduna? nagaan
 - [ ] Resterende events zonder tijd (komende week 16%): friesland.nl/drenthe.nl markten en hele-dag-events, vera 16, forum.nl 14, grand theatre 13: per bron nagaan of de detailpagina toch een tijd heeft
 - [ ] Gemeente-scrapers (10) hebben geen eigen unittests (testniveau 'ran'); bij een sitewijziging vangt de alarmcontrole dat
 - [ ] Design-suggesties nog niet geprioriteerd met Michiel: zoekveld, datumfilter, filterbalk -> toolbar+popover, kleurstrategie, mobiele touch-targets, filterstate in URL/localStorage, sorteren voor Uitjes, aria-pressed/role=group
 
 **Wachten op de tijd**
-- [ ] Maandelijkse hertest geblokkeerde bronnen draait zelf (`HERTEST:`-alarm): De Doelen, Paard, Lawei, Posthuis (eigen site), 10 gemeenten (Assen, Borne, Coevorden, Dalfsen, Emmen, Enschede, Losser, Raalte, Zwolle, Oldambt). De overige ~55 gemeenten hebben geen publieke kalender; opnieuw proberen bij een hertest
+- [ ] Maandelijkse hertest geblokkeerde bronnen draait zelf (`HERTEST:`-alarm): De Doelen, Paard, Lawei, Posthuis (eigen site), 10 gemeenten (Assen, Borne, Coevorden, Dalfsen, Emmen, Enschede, Losser, Raalte, Zwolle, Oldambt). De overige ~55 gemeenten hebben geen publieke kalender; opnieuw proberen bij een hertest. Laatste volledige hertest: 2026-11-29 (alle 14 nog 403)
 - [ ] Hullabaloo 2027 en Summer Stage (Stadspark Groningen): line-up nog niet gepubliceerd; blijf volgen (Michiel 2026-11-29), eigen bron zoeken zodra bekend, revisit zomer 2027
 - [ ] Lycurgus/Sudosa/Friso: tweede seizoenshelft volleybal nog niet gepubliceerd (herscrapen loopt vanzelf mee)
 
-**Ideeën / groter** (geen haast; keuzes in overleg.md)
-- [ ] Admin-scherm (overleg 11), landelijke uitbreiding (overleg 6), Exposities-scope (overleg 13), accountsysteem breder (overleg 20)
+**Gesloten venues — heropening volgen** (Michiel 2026-11-29: 'hou bij wat gesloten is en heropend wordt'; bijwerken bij elke controle, datum erbij)
+
+| Venue | Stand | Verwacht | Bron / gecontroleerd |
+|---|---|---|---|
+| Museum aan de A (Groningen, voorheen Noordelijk Scheepvaartmuseum) | dicht voor verbouwing | heropent medio 2027 | museumaandea.nl, 2026-08-17 |
+| Museum Belvédère (Oranjewoud) | open; uitbreiding 'De Voltooiing' gepland | bouw vanaf begin/midden 2027 (afhankelijk van financiering), openingstentoonstelling najaar 2027; zomer 2027 een Friese-kunstshow in Museum Heerenveen | museumbelvedere.nl, Volkskrant apr 2026; 2026-11-29 |
+| Drents Museum (Assen) | open; collecties Archeologie, Geschiedenis van Drenthe en Hedendaags Realisme tijdelijk niet te zien | nieuwe presentatie 'Geschiedenis van Drenthe' in voorbereiding, geen datum | drentsmuseum.nl, 2026-11-29 (let op: de zoekresultaten waren gedeeltelijk van agenda-sites; datum nog bevestigen bij het museum) |
+| GRID Grafisch Museum (Groningen) | (tijdelijk?) gesloten | onbekend | 2026-08-21 |
+
+**Ideeën / groter** (geen haast; keuzes in overleg.md; Michiel 2026-11-29: later)
+- [ ] Admin-scherm (overleg 11), landelijke uitbreiding (overleg 6), accountsysteem breder (overleg 20)
 - [ ] Gedeelde browser-instance voor Playwright (opstarttijd ~7 s per scraper) — laag

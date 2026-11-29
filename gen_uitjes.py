@@ -321,11 +321,11 @@ SPORT_LABELS = {
 }
 
 GENRE_ICONS = {'festival':'🎉','theater':'🎭','cabaret':'🎪','musical':'🎼','klassiek':'🎻','pop':'🎸',
-               'jazz':'🎷','dans':'💃','expo':'🖼️','actief':'🥾','sport':'🏆','kinderen':'🎈','overig':'•'}
+               'jazz':'🎷','dans':'💃','expo':'🖼️','actief':'🥾','sport':'🏆','kinderen':'🎈','film':'🎬','overig':'•'}
 GENRE_LABELS = {'festival':'Festival / Evenement','theater':'Theater / Toneel','cabaret':'Cabaret / Comedy','musical':'Musical',
                 'klassiek':'Klassiek / Opera','pop':'Pop / Rock','jazz':'Jazz / Blues',
                 'dans':'Dans / Ballet','expo':'Expo / Kunst','actief':'Actief / Natuur',
-                'sport':'Sport','kinderen':'Kinderen / Familie','overig':'Overig'}
+                'sport':'Sport','kinderen':'Kinderen / Familie','film':'Film / Bioscoop','overig':'Overig'}
 
 THEATER_VENUES= {'lawei','atlastheater','denieuwekolk.nl','vanberesteyn','theaterroden','geertteis',
                  'grandtheatregroningen','martiniplaza','dorpshuisannen','podiumnienoordleek',
@@ -347,6 +347,20 @@ _KLASSIEK_KOOR_PAT = _re.compile(
     r"\bbarok\b|liederen|cantate|cappella|\borgel|organist|\banúna\b|\banuna\b")
 # Zalen waar de terugval 'klassiek' is i.p.v. 'pop' (het Concertgebouw Amsterdam is een klassieke zaal)
 CLASSICAL_VENUES = {'concertgebouw'}
+# Klassiek-aanwijzingen voor Concertgebouw-kaarten ZONDER werkenlijst (het programma is dan vaak nog niet bekend:
+# 'Grote Pianisten: Grigory Sokolov'). Componisten, ensembles en reeksen; geen artiestnamen van popmuzikanten.
+_KLASSIEK_CUE_PAT = _re.compile(
+    r"lunchconcert|conservatorium|classics|classical|beethoven|bach|mozart|schubert|mahler|chopin|brahms|ravel|h[aä]ndel|"
+    r"vivaldi|schumann|debussy|haydn|dvo[řr]ák|rachmaninoff|tsjaikovski|liszt|bruckner|sibelius|wagner|strauss|mendelssohn|"
+    r"stravinsk|prokof|sjostako|poulenc|fauré|monteverdi|purcell|palestrina|pianist|sinfonietta|vespers|voces8|solisten|"
+    r"nieuwjaarsconcert|kerstgala|kerstavond|zing en ontdek|the story:|nieuwe blik terug|herdenkingsconcert|celebrate christmas",
+    _re.I)
+
+
+# Titels met 'film' die GEEN filmvoorstelling zijn: concerten met filmmuziek en tours ('Master of Film Music',
+# 'CineMusic - Films Live in Concert', 'Charli xcx - Music, Fashion, Film Tour').
+_FILM_NOT_PAT = _re.compile(r"film music|filmmuziek|cinemusic|in concert|\btour\b")
+_FILM_PAT = _re.compile(r"\bfilm\b|\bfilms\b|kidsfilm|sinterklaasfilm|bioscoop|filmhuis|filmclub|filmavond|filmvoorstelling")
 
 
 def classify(title, cats, source=''):
@@ -354,7 +368,7 @@ def classify(title, cats, source=''):
     if _kinderen_pat.search(t): return 'kinderen'
     cat_map = {'toneel':'theater','theater':'theater','cabaret':'cabaret','musical':'musical',
                'klassiek':'klassiek','opera':'klassiek','dans':'dans','ballet':'dans',
-               'familie':'kinderen','kinderen':'kinderen','jazz':'jazz','pop':'pop',
+               'familie':'kinderen','kinderen':'kinderen','jazz':'jazz','pop':'pop','film':'film',
                # 'actief' als betrouwbaar genre-signaal (bv. scrape_staatsbosbeheer.py,
                # overleg.md punt 15, 2026-08-18) -- titels als "Beleef het
                # Boomkroonpad" bevatten geen van de titel-keywords hieronder
@@ -408,7 +422,13 @@ def classify(title, cats, source=''):
         # vaste Concertgebouw-reeksen die niet klassiek zijn (2026-11-29)
         if _re.search(r'scherpdenkers|spraakmakers', t): return 'overig'          # praatprogramma's
         if _re.search(r'basement sessions|the music of|legend lives on|hommage', t): return 'pop'
-        return 'klassiek'
+        # scrape_concertgebouw.py markeert kaarten ZONDER componisten/werkenlijst als 'niet-klassiek'
+        # (2026-11-29, overleg 32); zonder dat signaal (oude rij, opmaak gewijzigd) blijft klassiek de terugval.
+        if 'niet-klassiek' not in cats: return 'klassiek'
+        if _KLASSIEK_CUE_PAT.search(t): return 'klassiek'
+    # Film / Bioscoop (2026-11-29): na de klassieke trefwoorden, zodat 'Filmmuziek ... orkest' klassiek blijft;
+    # 'filmmuziek' zelf raakt niet door de woordgrens.
+    if _FILM_PAT.search(t) and not _FILM_NOT_PAT.search(t): return 'film'
     if any(w in t for w in ['expositie','tentoonstelling','galerie','biënnale','biennale',
                              'storyworld','stripverhaal','stripmuseum','stripkunst','marilyn']): return 'expo'
     if any(w in t for w in [' theater',' toneel','toneelstuk','voorstelling']): return 'theater'
@@ -1917,6 +1937,7 @@ body{{font-family:system-ui,sans-serif;background:var(--bg);color:var(--text);fo
 .btn[data-genre="actief"].active{{background:#006064;color:#fff;border-color:#006064;}}
 .btn[data-genre="sport"].active{{background:#1565c0;color:#fff;border-color:#1565c0;}}
 .btn[data-genre="kinderen"].active{{background:#f57f17;color:#fff;border-color:#f57f17;}}
+.btn[data-genre="film"].active{{background:#37474f;color:#fff;border-color:#37474f;}}
 .btn[data-genre="overig"].active{{background:#555;color:#fff;border-color:#555;}}
 .g-theater{{background:#fce4ec;color:#880e4f;}} .g-cabaret{{background:#fff3e0;color:#e65100;}}
 .g-musical{{background:#f3e5f5;color:#6a1b9a;}} .g-klassiek{{background:#e8eaf6;color:#283593;}}
@@ -1924,6 +1945,7 @@ body{{font-family:system-ui,sans-serif;background:var(--bg);color:var(--text);fo
 .g-dans{{background:#fdf3e7;color:#bf360c;}} .g-expo{{background:#e8f5e9;color:#1b5e20;}}
 .g-actief{{background:#e0f7fa;color:#006064;}} .g-sport{{background:#e3f2fd;color:#1565c0;}}
 .g-kinderen{{background:#fff8e1;color:#f57f17;}}
+.g-film{{background:#eceff1;color:#37474f;}}
 .g-overig{{background:#f5f5f5;color:#555;}}
 .addr-row{{display:flex;align-items:center;gap:6px;flex-wrap:wrap;width:100%;}}
 .addr-row label{{font-size:0.78rem;color:var(--muted);white-space:nowrap;}}
@@ -2091,6 +2113,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{{outline:2px solid #156
   <button class="btn" data-genre="actief">🥾 Actief</button>
   <button class="btn" data-genre="sport">🏆 Sport</button>
   <button class="btn" data-genre="kinderen">🎈 Kinderen</button>
+  <button class="btn" data-genre="film">🎬 Film</button>
   <button class="btn" data-genre="overig">• Overig</button>
 </div>
 

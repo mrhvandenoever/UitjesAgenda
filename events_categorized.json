@@ -1453,7 +1453,10 @@
     "time": "19:30",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46325257-ben-folds"
+    "url": "https://www.concertgebouw.nl/concerten/46325257-ben-folds",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Bezerkus Bingo",
@@ -1753,7 +1756,10 @@
     "time": "14:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45795831-de-weg-naar-bach-ontwikkeling-van-de-sonate"
+    "url": "https://www.concertgebouw.nl/concerten/45795831-de-weg-naar-bach-ontwikkeling-van-de-sonate",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Def & brittneySGAT",
@@ -2471,7 +2477,10 @@
     "time": "11:00",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37473497-spaanse-zondagochtend-thomas-beijer-speelt-falla"
+    "url": "https://www.concertgebouw.nl/concerten/37473497-spaanse-zondagochtend-thomas-beijer-speelt-falla",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Spruit Cinema",
@@ -2861,7 +2870,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43931226-bugge-wesseltoft---its-still-snowing-on-my-piano"
+    "url": "https://www.concertgebouw.nl/concerten/43931226-bugge-wesseltoft---its-still-snowing-on-my-piano",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Cheeky Monday: LOCO!",
@@ -3180,7 +3192,10 @@
     "city": "Delfzijl",
     "province": "Groningen",
     "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/3655585710/digger-1",
-    "category": "Film"
+    "category": "Film",
+    "cats": [
+      "film"
+    ]
   },
   {
     "title": "Disney's Hexed NL",
@@ -3222,6 +3237,20 @@
     ]
   },
   {
+    "title": "Film: Vier Minus Drei",
+    "date": "2026-12-01",
+    "source": "visitgroningen",
+    "genre": "overig",
+    "time": "20:00",
+    "city": "Winschoten",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/4217298965/film-vier-minus-drei",
+    "category": "Film",
+    "cats": [
+      "film"
+    ]
+  },
+  {
     "title": "Go Ahead Eagles - TOP Oss",
     "date": "2026-12-01",
     "source": "goahead",
@@ -3257,7 +3286,10 @@
     "genre": "overig",
     "time": "19:30",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/39937286-handels-messiah-door-maarten-engeltjes-prjct-amsterdam-en-vlaams-radiokoor"
+    "url": "https://www.concertgebouw.nl/concerten/39937286-handels-messiah-door-maarten-engeltjes-prjct-amsterdam-en-vlaams-radiokoor",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "I Play Rocky",
@@ -3436,7 +3468,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37899483-samuel-hasselhorn-en-ammiel-bushakevitz-schubert"
+    "url": "https://www.concertgebouw.nl/concerten/37899483-samuel-hasselhorn-en-ammiel-bushakevitz-schubert",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Schoentje Zetten: Sinterklaas at Usva",
@@ -3681,7 +3716,10 @@
     "genre": "overig",
     "time": "20:15",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/41701219-cellist-isaac-lottman-speelt-ravel-en-poulenc"
+    "url": "https://www.concertgebouw.nl/concerten/41701219-cellist-isaac-lottman-speelt-ravel-en-poulenc",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Chuck Prophet & The Amsterdam String Ensemble",
@@ -3803,6 +3841,20 @@
     "url": "https://denieuwekolk.nl/bios/agenda/feestelijk-plezier-met-peppa-pig"
   },
   {
+    "title": "Film: NAZA",
+    "date": "2026-12-02",
+    "source": "visitgroningen",
+    "genre": "overig",
+    "time": "20:00",
+    "city": "Winschoten",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/1861007255/film-naza",
+    "category": "Film",
+    "cats": [
+      "film"
+    ]
+  },
+  {
     "title": "First Aid Kit",
     "date": "2026-12-02",
     "source": "doornroosje",
@@ -3827,7 +3879,10 @@
     "genre": "overig",
     "time": "12:30",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46170140-gratis-lunchconcert-composer-in-residence---carlos-simon"
+    "url": "https://www.concertgebouw.nl/concerten/46170140-gratis-lunchconcert-composer-in-residence---carlos-simon",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Harrekidee! | REPRISE - Plien en Bianca",
@@ -3900,7 +3955,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45889153-ivan-fischer-leidt-stravinskys-vuurvogel-bij-het-concertgebouworkest"
+    "url": "https://www.concertgebouw.nl/concerten/45889153-ivan-fischer-leidt-stravinskys-vuurvogel-bij-het-concertgebouworkest",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Jimmy Carr - Laughs funny Chambers Touring presents",
@@ -3955,6 +4013,20 @@
     "location": "Rotterdam",
     "url": "https://www.rotown.nl/agenda/kids-with-buns-1/",
     "image": "https://www.rotown.nl/wp-content/uploads/2026/03/Kids-With-Buns-1_kl.jpg"
+  },
+  {
+    "title": "Kidsfilm: De Grote Sinterklaas film en de Vliegende Pieten",
+    "date": "2026-12-02",
+    "source": "visitgroningen",
+    "genre": "overig",
+    "time": "14:30",
+    "city": "Winschoten",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/1698330038/kidsfilm-de-grote-sinterklaas-film-en-de-vliegende-pieten-1",
+    "category": "Film",
+    "cats": [
+      "film"
+    ]
   },
   {
     "title": "Kleintje Koffie",
@@ -4493,6 +4565,20 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2367594098/ferhalefjoer-plaats-voor-verhalen"
   },
   {
+    "title": "Film: Vier Minus Drei",
+    "date": "2026-12-03",
+    "source": "visitgroningen",
+    "genre": "overig",
+    "time": "20:00",
+    "city": "Winschoten",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/306005280/film-vier-minus-drei-1",
+    "category": "Film",
+    "cats": [
+      "film"
+    ]
+  },
+  {
     "title": "Froukje",
     "date": "2026-12-03",
     "source": "tivolivredenburg",
@@ -4622,7 +4708,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45889152-ivan-fischer-leidt-stravinskys-vuurvogel-bij-het-concertgebouworkest"
+    "url": "https://www.concertgebouw.nl/concerten/45889152-ivan-fischer-leidt-stravinskys-vuurvogel-bij-het-concertgebouworkest",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Jack AND THE Weatherman",
@@ -5020,7 +5109,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/41414670-silje-nergaard"
+    "url": "https://www.concertgebouw.nl/concerten/41414670-silje-nergaard",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Soft Power Playground",
@@ -5324,7 +5416,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/41701220-antoine-tamestit-james-ehnes-en-vrienden-spelen-brahms-strijkkwintet-nr.-2"
+    "url": "https://www.concertgebouw.nl/concerten/41701220-antoine-tamestit-james-ehnes-en-vrienden-spelen-brahms-strijkkwintet-nr.-2",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "BRO’S - BROMENS",
@@ -5496,6 +5591,20 @@
     "url": "https://neushoorn.nl/programma"
   },
   {
+    "title": "Film: Wen er maar aan",
+    "date": "2026-12-04",
+    "source": "visitgroningen",
+    "genre": "overig",
+    "time": "20:00",
+    "city": "Winschoten",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/335490839/film-wen-er-maar-aan-1",
+    "category": "Film",
+    "cats": [
+      "film"
+    ]
+  },
+  {
     "title": "Filmhuis Noordwolde draait \"Champagne\"",
     "date": "2026-12-04",
     "source": "friesland.nl",
@@ -5631,7 +5740,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45889151-ivan-fischer-leidt-stravinskys-vuurvogel-bij-het-concertgebouworkest"
+    "url": "https://www.concertgebouw.nl/concerten/45889151-ivan-fischer-leidt-stravinskys-vuurvogel-bij-het-concertgebouworkest",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "JUWLS",
@@ -6349,7 +6461,10 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46013085-12e-jaarlijkse-chanoekaconcert---vrijheid"
+    "url": "https://www.concertgebouw.nl/concerten/46013085-12e-jaarlijkse-chanoekaconcert---vrijheid",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Alice Olsthoorn",
@@ -6490,6 +6605,20 @@
     "city": "Ruinen",
     "province": "Drenthe",
     "url": "https://www.drenthe.nl/evenementen-activiteiten/3941179876/feestavond-1"
+  },
+  {
+    "title": "Film: Wen er maar aan",
+    "date": "2026-12-05",
+    "source": "visitgroningen",
+    "genre": "overig",
+    "time": "20:00",
+    "city": "Winschoten",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/2331410093/film-wen-er-maar-aan-2",
+    "category": "Film",
+    "cats": [
+      "film"
+    ]
   },
   {
     "title": "Fons Veurink in Tante Sientje",
@@ -6689,7 +6818,10 @@
     "time": "14:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45743783-koorconcert-met-schnittke-tijdgenoten"
+    "url": "https://www.concertgebouw.nl/concerten/45743783-koorconcert-met-schnittke-tijdgenoten",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "LOTR: The Two Towers (Extended)",
@@ -7374,7 +7506,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/38466034-kerst-met-john-holiday-en-amsterdam-sinfonietta"
+    "url": "https://www.concertgebouw.nl/concerten/38466034-kerst-met-john-holiday-en-amsterdam-sinfonietta",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Kerstmarkt",
@@ -7533,7 +7668,10 @@
     "time": "11:00",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37899484-mahler-4-met-karina-canellakis"
+    "url": "https://www.concertgebouw.nl/concerten/37899484-mahler-4-met-karina-canellakis",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Maite Hontelé & LA NOVIA",
@@ -7668,7 +7806,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45884312-salvador-sobral"
+    "url": "https://www.concertgebouw.nl/concerten/45884312-salvador-sobral",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Singer-songwriter Dayna Kurtz",
@@ -8146,7 +8287,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43931231-scherpdenkers-brankele-frank"
+    "url": "https://www.concertgebouw.nl/concerten/43931231-scherpdenkers-brankele-frank",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Sense and Sensibility",
@@ -8197,7 +8341,10 @@
     "genre": "overig",
     "time": "20:15",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/38255293-vijf-eeuwen-kerstmuziek-met-sir-john-eliot-gardiner"
+    "url": "https://www.concertgebouw.nl/concerten/38255293-vijf-eeuwen-kerstmuziek-met-sir-john-eliot-gardiner",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Westerbork Magisch Kerstdorp",
@@ -8277,7 +8424,10 @@
     "time": "11:30",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/44728370-babyconcert-0-t-m-18-maanden"
+    "url": "https://www.concertgebouw.nl/concerten/44728370-babyconcert-0-t-m-18-maanden",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Belle & Sebastian - + Radhika",
@@ -8314,7 +8464,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43714214-cecilia-bartoli-celestial-harmonies---music-from-heaven-and-earth"
+    "url": "https://www.concertgebouw.nl/concerten/43714214-cecilia-bartoli-celestial-harmonies---music-from-heaven-and-earth",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Christine And The Queens - Rendez-vous",
@@ -8364,6 +8517,20 @@
     "province": "Groningen",
     "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/4056521963/filharmonie-der-aa-la-dolce-musica-zonnig-italiaans-programma",
     "category": "Klassieke muziek"
+  },
+  {
+    "title": "Film: Amarga Navidad",
+    "date": "2026-12-08",
+    "source": "visitgroningen",
+    "genre": "overig",
+    "time": "20:00",
+    "city": "Winschoten",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/4159039021/film-amarga-navidad",
+    "category": "Film",
+    "cats": [
+      "film"
+    ]
   },
   {
     "title": "GST speelt: De Vloer Op!",
@@ -8677,7 +8844,10 @@
     "city": "Delfzijl",
     "province": "Groningen",
     "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/2394589793/wicker-1",
-    "category": "Film"
+    "category": "Film",
+    "cats": [
+      "film"
+    ]
   },
   {
     "title": "ZOO MOOI sounds Kids Angelslo",
@@ -8893,7 +9063,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45889150-fabio-luisi-en-het-concertgebouworkest-met-brahms-symfonie-nr.-2"
+    "url": "https://www.concertgebouw.nl/concerten/45889150-fabio-luisi-en-het-concertgebouworkest-met-brahms-symfonie-nr.-2",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Firma Frictie",
@@ -8926,7 +9099,10 @@
     "genre": "overig",
     "time": "12:30",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46022645-gratis-lunchconcert-openbare-repetitie-concertgebouworkest"
+    "url": "https://www.concertgebouw.nl/concerten/46022645-gratis-lunchconcert-openbare-repetitie-concertgebouworkest",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Gurriers + Enola Gay",
@@ -9080,6 +9256,20 @@
     "subtitle": "Evenementenkalender gemeente Hardenberg",
     "cats": [
       "evenement"
+    ]
+  },
+  {
+    "title": "Kidsfilm: Yugly",
+    "date": "2026-12-09",
+    "source": "visitgroningen",
+    "genre": "overig",
+    "time": "14:30",
+    "city": "Winschoten",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/2162349755/kidsfilm-yugly",
+    "category": "Film",
+    "cats": [
+      "film"
     ]
   },
   {
@@ -9240,7 +9430,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37401728-opus13-speelt-schuberts-der-tod-und-das-madchen"
+    "url": "https://www.concertgebouw.nl/concerten/37401728-opus13-speelt-schuberts-der-tod-und-das-madchen",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Proefles Drums",
@@ -9620,6 +9813,20 @@
     "city": "Leeuwarden",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2881025585/inzamelingsactie-kerstboom-opening-van-de-kerstboom-wachten-op-de-check"
+  },
+  {
+    "title": "Film: Wen er maar aan",
+    "date": "2026-12-10",
+    "source": "visitgroningen",
+    "genre": "overig",
+    "time": "20:00",
+    "city": "Winschoten",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/2185482447/film-wen-er-maar-aan-3",
+    "category": "Film",
+    "cats": [
+      "film"
+    ]
   },
   {
     "title": "Filmhuis Joure",
@@ -10505,7 +10712,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45889149-fabio-luisi-en-het-concertgebouworkest-met-brahms-symfonie-nr.-2"
+    "url": "https://www.concertgebouw.nl/concerten/45889149-fabio-luisi-en-het-concertgebouworkest-met-brahms-symfonie-nr.-2",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Fakkeltocht",
@@ -11105,7 +11315,10 @@
     "time": "20:30",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37473498-masterpieces-unboxed-beethovens-waldstein-sonate"
+    "url": "https://www.concertgebouw.nl/concerten/37473498-masterpieces-unboxed-beethovens-waldstein-sonate",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Midwintertied",
@@ -12063,7 +12276,10 @@
     "time": "21:00",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45889234-concertgebouworkest-essentials-brahms-symfonie-nr.-2"
+    "url": "https://www.concertgebouw.nl/concerten/45889234-concertgebouworkest-essentials-brahms-symfonie-nr.-2",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "David Linszen",
@@ -13066,7 +13282,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46003674-meesters-op-de-gitaar-marcin-dylla-met-spaans-mexicaans-programma"
+    "url": "https://www.concertgebouw.nl/concerten/46003674-meesters-op-de-gitaar-marcin-dylla-met-spaans-mexicaans-programma",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Meppel Winterfair | 12 tot 19 uur",
@@ -13495,7 +13714,10 @@
     "time": "14:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45743782-sibelius-sohy-muziek-rond-wo1"
+    "url": "https://www.concertgebouw.nl/concerten/45743782-sibelius-sohy-muziek-rond-wo1",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Stadsomroepers concours",
@@ -14328,7 +14550,10 @@
     "time": "11:00",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37899485-familieconcert-tsjaikovskis-de-notenkraker-6"
+    "url": "https://www.concertgebouw.nl/concerten/37899485-familieconcert-tsjaikovskis-de-notenkraker-6",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Fanfareorkest Jeduthun Sellingen",
@@ -14435,7 +14660,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/41200341-grote-pianisten-igor-levit-speelt-sonates-van-beethoven"
+    "url": "https://www.concertgebouw.nl/concerten/41200341-grote-pianisten-igor-levit-speelt-sonates-van-beethoven",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Hardlopen Stadspark",
@@ -14913,7 +15141,10 @@
     "time": "14:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37899486-magdalena-kozena-en-malcolm-martineau-met-janacek-wolf-en-dvorak"
+    "url": "https://www.concertgebouw.nl/concerten/37899486-magdalena-kozena-en-malcolm-martineau-met-janacek-wolf-en-dvorak",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Medialab Instuif",
@@ -15200,7 +15431,10 @@
     "time": "14:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45551822-sfeervol-kerstconcert-door-nederlands-kamerorkest"
+    "url": "https://www.concertgebouw.nl/concerten/45551822-sfeervol-kerstconcert-door-nederlands-kamerorkest",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "SlodDe & VoS in Winter Wonderland (3+)",
@@ -15500,7 +15734,7 @@
     "date": "2026-12-14",
     "source": "forum.nl",
     "genre": "overig",
-    "date_end": "2026-12-15",
+    "date_end": "2026-12-16",
     "venue": "Forum Groningen",
     "url": "https://forum.nl/nl/agenda/het-clubhuis"
   },
@@ -15521,7 +15755,10 @@
     "genre": "overig",
     "time": "20:15",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43931228-jan-van-duikeren-marcel-veenendaal"
+    "url": "https://www.concertgebouw.nl/concerten/43931228-jan-van-duikeren-marcel-veenendaal",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "KMT",
@@ -15696,7 +15933,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43353324-close-up-concertgebouworkest-allungherese"
+    "url": "https://www.concertgebouw.nl/concerten/43353324-close-up-concertgebouworkest-allungherese",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "De theatershow - Huis van Broederliefde",
@@ -15867,7 +16107,10 @@
     "genre": "overig",
     "time": "20:15",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43931229-kurt-elling-jazz-orchestra-of-the-concertgebouw-swinging-holidays"
+    "url": "https://www.concertgebouw.nl/concerten/43931229-kurt-elling-jazz-orchestra-of-the-concertgebouw-swinging-holidays",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Laatbloeier",
@@ -16052,7 +16295,10 @@
     "time": "19:30",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/39937287-bachs-weihnachtsoratorium-door-nederlands-kamerkoor-en-cappella-mediterranea"
+    "url": "https://www.concertgebouw.nl/concerten/39937287-bachs-weihnachtsoratorium-door-nederlands-kamerkoor-en-cappella-mediterranea",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "BoekStart ochtend 0-4 jaar",
@@ -16140,7 +16386,10 @@
     "genre": "overig",
     "time": "12:30",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46170139-gratis-lunchconcert-winnaar-dutch-classical-talent"
+    "url": "https://www.concertgebouw.nl/concerten/46170139-gratis-lunchconcert-winnaar-dutch-classical-talent",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Guido Weijers - Oudejaarsconference 2026",
@@ -16473,7 +16722,10 @@
     "genre": "overig",
     "time": "20:15",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/42778350-violist-ava-bahari-speelt-poulenc-en-sarasate"
+    "url": "https://www.concertgebouw.nl/concerten/42778350-violist-ava-bahari-speelt-poulenc-en-sarasate",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Wat heb jij gevonden? Kom naar het archeologisch spreekuur!",
@@ -16533,7 +16785,10 @@
     "time": "20:30",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45473371-amsterdams-andalusisch-orkest-andalusian-currents"
+    "url": "https://www.concertgebouw.nl/concerten/45473371-amsterdams-andalusisch-orkest-andalusian-currents",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Andreas Hannes - Anthology",
@@ -17028,7 +17283,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45889233-saint-saens-door-sheku-kanneh-mason-en-het-concertgebouworkest"
+    "url": "https://www.concertgebouw.nl/concerten/45889233-saint-saens-door-sheku-kanneh-mason-en-het-concertgebouworkest",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Scapino Ballet Rotterdam La Mer",
@@ -17334,7 +17592,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43714216-christmas-classics-at-the-movies"
+    "url": "https://www.concertgebouw.nl/concerten/43714216-christmas-classics-at-the-movies",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Dayseeker",
@@ -17375,7 +17636,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43714215-dupree-feng-la-marca-en-steckel-met-schumann-mozart-en-mahler"
+    "url": "https://www.concertgebouw.nl/concerten/43714215-dupree-feng-la-marca-en-steckel-met-schumann-mozart-en-mahler",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Dylan LeBlanc + support: Barbara Forstner",
@@ -18421,7 +18685,10 @@
     "time": "16:00",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43497501-celebrate-christmas-wishful-singing-voces8-scholars-ensemble"
+    "url": "https://www.concertgebouw.nl/concerten/43497501-celebrate-christmas-wishful-singing-voces8-scholars-ensemble",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Christelijk Mannenkoor Assen",
@@ -18509,7 +18776,10 @@
     "time": "13:00",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45892414-concertgebouworkest-kinderconcert-kleine-sheku-en-het-dierenorkest-4"
+    "url": "https://www.concertgebouw.nl/concerten/45892414-concertgebouworkest-kinderconcert-kleine-sheku-en-het-dierenorkest-4",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Crazy Pianos",
@@ -18574,7 +18844,10 @@
     "city": "Delfzijl",
     "province": "Groningen",
     "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/1046209193/ebenezer-a-christmas-carol",
-    "category": "Film"
+    "category": "Film",
+    "cats": [
+      "film"
+    ]
   },
   {
     "title": "Emo Night Mainland",
@@ -18611,7 +18884,10 @@
     "genre": "overig",
     "time": "20:15",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45553210-feestconcert-met-lorenzo-viotti"
+    "url": "https://www.concertgebouw.nl/concerten/45553210-feestconcert-met-lorenzo-viotti",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Fien & Teun - Het Wonderlijke Winterfeest (2+)",
@@ -19049,7 +19325,10 @@
     "time": "14:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43931230-kerstmatinee-sing-along-met-loes-luca"
+    "url": "https://www.concertgebouw.nl/concerten/43931230-kerstmatinee-sing-along-met-loes-luca",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Kerstmuziek 3-daagse",
@@ -20147,7 +20426,10 @@
     "time": "19:30",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45929265-handels-messiah-door-de-nederlandse-handelvereniging-onder-leiding-van-ed-spanjaard"
+    "url": "https://www.concertgebouw.nl/concerten/45929265-handels-messiah-door-de-nederlandse-handelvereniging-onder-leiding-van-ed-spanjaard",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Indoor Kerstmarkt 2026",
@@ -20233,7 +20515,10 @@
     "time": "11:00",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37899487-kerst-met-the-choir-of-st-johns-college-cambridge"
+    "url": "https://www.concertgebouw.nl/concerten/37899487-kerst-met-the-choir-of-st-johns-college-cambridge",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Kerst met Voorwaarts",
@@ -20612,7 +20897,10 @@
     "time": "14:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45889232-saint-saens-door-sheku-kanneh-mason-en-het-concertgebouworkest"
+    "url": "https://www.concertgebouw.nl/concerten/45889232-saint-saens-door-sheku-kanneh-mason-en-het-concertgebouworkest",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Salsa - dansmiddag",
@@ -20731,7 +21019,10 @@
     "time": "14:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/44148383-thomas-oliemans-cor-bakker-en-bert-van-den-brink-van-brel-tot-bennett"
+    "url": "https://www.concertgebouw.nl/concerten/44148383-thomas-oliemans-cor-bakker-en-bert-van-den-brink-van-brel-tot-bennett",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Top 2000 Popquiz 2026",
@@ -20969,7 +21260,10 @@
     "time": "15:30",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/44800942-familieconcert-let-it-snow-4"
+    "url": "https://www.concertgebouw.nl/concerten/44800942-familieconcert-let-it-snow-4",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Feestconcert door het Nederlands Philharmonisch",
@@ -20988,7 +21282,10 @@
     "genre": "overig",
     "time": "20:15",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45553209-feestconcert-met-lorenzo-viotti"
+    "url": "https://www.concertgebouw.nl/concerten/45553209-feestconcert-met-lorenzo-viotti",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Freek Vonk in december 2026",
@@ -21260,7 +21557,10 @@
     "time": "19:30",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45912748-authentieke-uitvoering-van-handels-messiah"
+    "url": "https://www.concertgebouw.nl/concerten/45912748-authentieke-uitvoering-van-handels-messiah",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Club Guy & Roni, Tryater - Grondtonen",
@@ -21292,7 +21592,10 @@
     "city": "Delfzijl",
     "province": "Groningen",
     "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/602644233/coyote-vs-acme-nl",
-    "category": "Film"
+    "category": "Film",
+    "cats": [
+      "film"
+    ]
   },
   {
     "title": "Dag Mama — Wat jij moet weten over dementie",
@@ -21336,7 +21639,10 @@
     "city": "Delfzijl",
     "province": "Groningen",
     "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/2070589629/dieren-vieren-kerst-nl",
-    "category": "Film"
+    "category": "Film",
+    "cats": [
+      "film"
+    ]
   },
   {
     "title": "En Fanfare",
@@ -21357,7 +21663,10 @@
     "time": "15:30",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/44800947-familieconcert-let-it-snow-4"
+    "url": "https://www.concertgebouw.nl/concerten/44800947-familieconcert-let-it-snow-4",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "George Michael, The Faith Tour -",
@@ -21368,7 +21677,10 @@
     "city": "Delfzijl",
     "province": "Groningen",
     "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/2234389718/george-michael-the-faith-tour",
-    "category": "Film"
+    "category": "Film",
+    "cats": [
+      "film"
+    ]
   },
   {
     "title": "Het Ashton Brothers Kerstcircus - PART III",
@@ -21404,7 +21716,10 @@
     "genre": "overig",
     "time": "20:15",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45991427-illia-fialko-kruipt-in-de-huid-van-youri-egorov-schubert-chopin-en-schumann"
+    "url": "https://www.concertgebouw.nl/concerten/45991427-illia-fialko-kruipt-in-de-huid-van-youri-egorov-schubert-chopin-en-schumann",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Illia Fialko met Schubert, Chopin en Schumann",
@@ -21511,7 +21826,10 @@
     "time": "15:00",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/44800946-peuterconcert-zes-mooie-ballen-en-andere-winterliedjes-2"
+    "url": "https://www.concertgebouw.nl/concerten/44800946-peuterconcert-zes-mooie-ballen-en-andere-winterliedjes-2",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Pippi en de Piraten (6+) Theater Terra",
@@ -21718,7 +22036,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45892416-concertgebouworkest-en-klaus-makela-spelen-mozart-en-tsjaikovski"
+    "url": "https://www.concertgebouw.nl/concerten/45892416-concertgebouworkest-en-klaus-makela-spelen-mozart-en-tsjaikovski",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Cul's Cult",
@@ -21864,7 +22185,10 @@
     "genre": "overig",
     "time": "12:30",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46174123-gratis-lunchconcert-concertgebouw-young-talent-award-2026"
+    "url": "https://www.concertgebouw.nl/concerten/46174123-gratis-lunchconcert-concertgebouw-young-talent-award-2026",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Guido Weijers",
@@ -22076,7 +22400,10 @@
     "time": "14:00",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45913703-zing-cirkel-concertgebouw"
+    "url": "https://www.concertgebouw.nl/concerten/45913703-zing-cirkel-concertgebouw",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "058 Jazzcafé: The Northern Sandwich",
@@ -22105,7 +22432,10 @@
     "time": "14:45",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45912747-classical-christmas-concert-met-jan-vayne"
+    "url": "https://www.concertgebouw.nl/concerten/45912747-classical-christmas-concert-met-jan-vayne",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "De Grote Zeppos Kerstshow",
@@ -22200,7 +22530,10 @@
     "genre": "overig",
     "time": "20:00",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46111113-kerstavond-in-het-concertgebouw"
+    "url": "https://www.concertgebouw.nl/concerten/46111113-kerstavond-in-het-concertgebouw",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Kerstavond met Urker Gemengd Koor Immanuël",
@@ -22492,7 +22825,10 @@
     "time": "14:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45896692-concertgebouworkest-kerstmatinee-met-klaus-makela"
+    "url": "https://www.concertgebouw.nl/concerten/45896692-concertgebouworkest-kerstmatinee-met-klaus-makela",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Het Ashton Brothers Kerstcircus - PART III",
@@ -22612,7 +22948,10 @@
     "time": "19:30",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45912746-authentieke-uitvoering-van-handels-messiah"
+    "url": "https://www.concertgebouw.nl/concerten/45912746-authentieke-uitvoering-van-handels-messiah",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Christmas Down Under - Mirusia",
@@ -22770,7 +23109,10 @@
     "time": "14:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45894863-kerstrecital-regina-albrink-met-chopin-en-gershwin"
+    "url": "https://www.concertgebouw.nl/concerten/45894863-kerstrecital-regina-albrink-met-chopin-en-gershwin",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Kerstspecial – Yoga & Piano",
@@ -22970,7 +23312,10 @@
     "time": "14:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45912745-authentieke-uitvoering-van-handels-messiah"
+    "url": "https://www.concertgebouw.nl/concerten/45912745-authentieke-uitvoering-van-handels-messiah",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Barok op zondagmiddag: Shunske Sato en vrienden",
@@ -22989,7 +23334,10 @@
     "genre": "overig",
     "time": "15:25",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/39937288-barok-op-zondagmiddag-koninklijke-muziek-van-bach-quantz-en-frederik-de-grote"
+    "url": "https://www.concertgebouw.nl/concerten/39937288-barok-op-zondagmiddag-koninklijke-muziek-van-bach-quantz-en-frederik-de-grote",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Barre Krystkuier Easterlittens",
@@ -23382,7 +23730,10 @@
     "genre": "overig",
     "time": "11:00",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37899488-romantische-liederen-schumann-brahms-en-debussy"
+    "url": "https://www.concertgebouw.nl/concerten/37899488-romantische-liederen-schumann-brahms-en-debussy",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Samar en de bange koning (8+) GEORGE TOBAL PRODUCTIES & DE KRAKELING",
@@ -23455,7 +23806,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45872015-wibi-soerjadi-kerstgala"
+    "url": "https://www.concertgebouw.nl/concerten/45872015-wibi-soerjadi-kerstgala",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "40UP Big Bang",
@@ -23816,7 +24170,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46355971-the-story-lisztomania"
+    "url": "https://www.concertgebouw.nl/concerten/46355971-the-story-lisztomania",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Verborgen Juwelen: Eline Hensels",
@@ -24025,7 +24382,10 @@
     "time": "15:30",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45840311-familieconcert-de-wonderhoorn-5"
+    "url": "https://www.concertgebouw.nl/concerten/45840311-familieconcert-de-wonderhoorn-5",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Finaleavond Tytsjerksteradiel Toernooi",
@@ -24502,7 +24862,10 @@
     "genre": "overig",
     "time": "12:30",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46170228-gratis-lunchconcert-voor-kinderen-muziekschool-amsterdam-academie-6"
+    "url": "https://www.concertgebouw.nl/concerten/46170228-gratis-lunchconcert-voor-kinderen-muziekschool-amsterdam-academie-6",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Grondtonen (9+) Het Houten Huis (try-out)",
@@ -25013,7 +25376,10 @@
     "genre": "overig",
     "time": "15:00",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46294330-nieuwjaarsconcert-2027-de-generale---nederlands-blazers-ensemble"
+    "url": "https://www.concertgebouw.nl/concerten/46294330-nieuwjaarsconcert-2027-de-generale---nederlands-blazers-ensemble",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Oliebollenloop Burgum",
@@ -25280,7 +25646,10 @@
     "genre": "overig",
     "time": "16:30",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46174443-nieuwjaarsconcert-2027---nederlands-blazers-ensemble"
+    "url": "https://www.concertgebouw.nl/concerten/46174443-nieuwjaarsconcert-2027---nederlands-blazers-ensemble",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Nieuwjaarsconcert Noordbroek",
@@ -25580,7 +25949,10 @@
     "time": "11:00",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37899489-een-weens-nieuwjaarsconcert"
+    "url": "https://www.concertgebouw.nl/concerten/37899489-een-weens-nieuwjaarsconcert",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Folle Lok & Rock",
@@ -25772,7 +26144,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45939256-master-of-film-music-ennio-morricone"
+    "url": "https://www.concertgebouw.nl/concerten/45939256-master-of-film-music-ennio-morricone",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Ruben Terlou & Jelle Brandt Corstius",
@@ -25853,7 +26228,10 @@
     "genre": "overig",
     "time": "20:15",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37899490-elisa-maayeshi-met-poulencs-la-voix-humaine"
+    "url": "https://www.concertgebouw.nl/concerten/37899490-elisa-maayeshi-met-poulencs-la-voix-humaine",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Friso - Jumbo Virena Autogroep Sudosa DS 1",
@@ -25873,7 +26251,10 @@
     "genre": "overig",
     "time": "12:30",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46170229-gratis-lunchconcert-nederlandse-strijkkwartet-academie"
+    "url": "https://www.concertgebouw.nl/concerten/46170229-gratis-lunchconcert-nederlandse-strijkkwartet-academie",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Jonge Nederlanders: sopraan Elisa Maayeshi met Poulencs La voix humaine",
@@ -25902,7 +26283,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45939255-master-of-film-music-ennio-morricone"
+    "url": "https://www.concertgebouw.nl/concerten/45939255-master-of-film-music-ennio-morricone",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Nieuwjaarsconcert",
@@ -26151,7 +26535,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155982&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155982&lang=en"
   },
   {
     "title": "Voor Haar - De Frans Halsema Musical",
@@ -26172,7 +26556,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45896778-yunchan-lim-ivan-fischer-en-concertgebouworkest-met-liszt"
+    "url": "https://www.concertgebouw.nl/concerten/45896778-yunchan-lim-ivan-fischer-en-concertgebouworkest-met-liszt",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "samen@dedrait",
@@ -26423,7 +26810,10 @@
     "genre": "overig",
     "time": "20:15",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/38255289-nicolas-van-poucke-speelt-beethoven-en-chopin"
+    "url": "https://www.concertgebouw.nl/concerten/38255289-nicolas-van-poucke-speelt-beethoven-en-chopin",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Noord Nederlands Orkest",
@@ -26528,7 +26918,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=156015&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=156015&lang=en"
   },
   {
     "title": "The 70's Unplugged",
@@ -26562,7 +26952,10 @@
     "city": "Delfzijl",
     "province": "Groningen",
     "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/4144127488/the-hunger-games-sunrise-on-the-reaping",
-    "category": "Film"
+    "category": "Film",
+    "cats": [
+      "film"
+    ]
   },
   {
     "title": "The James Brown Experience",
@@ -26611,7 +27004,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45896896-yunchan-lim-ivan-fischer-en-concertgebouworkest-met-liszt"
+    "url": "https://www.concertgebouw.nl/concerten/45896896-yunchan-lim-ivan-fischer-en-concertgebouworkest-met-liszt",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "gladde paling presenteert: VISSA",
@@ -26775,7 +27171,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154372&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154372&lang=en"
   },
   {
     "title": "Hackberry (GRN) + Perfect Storm (GRN) + A Liquid Landscape (GRN)",
@@ -27300,7 +27696,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/41271742-grote-pianisten-mitsuko-uchida-speelt-schubert"
+    "url": "https://www.concertgebouw.nl/concerten/41271742-grote-pianisten-mitsuko-uchida-speelt-schubert",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Het Rob de Nijs Songbook",
@@ -27384,7 +27783,10 @@
     "time": "14:45",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45939254-master-of-film-music-ennio-morricone"
+    "url": "https://www.concertgebouw.nl/concerten/45939254-master-of-film-music-ennio-morricone",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Monsters of Rock – Gojira · Nirvana · Slayer · Pantera",
@@ -27405,7 +27807,10 @@
     "time": "11:00",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37899491-mozart-en-tsjaikovski-door-het-fibonacci-quartet"
+    "url": "https://www.concertgebouw.nl/concerten/37899491-mozart-en-tsjaikovski-door-het-fibonacci-quartet",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Nieuwjaarsconcert",
@@ -27528,7 +27933,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45838790-amsterdam-sinfonietta-huub-van-der-lubbe"
+    "url": "https://www.concertgebouw.nl/concerten/45838790-amsterdam-sinfonietta-huub-van-der-lubbe",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Hedon Academy: Van Volgers Naar Fans: Bouw Je Eigen Community",
@@ -27663,7 +28071,10 @@
     "genre": "overig",
     "time": "12:30",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46170230-gratis-lunchconcert-nederlands-jeugd-strijkorkest"
+    "url": "https://www.concertgebouw.nl/concerten/46170230-gratis-lunchconcert-nederlands-jeugd-strijkorkest",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Jasper van der Veen - Op scherp",
@@ -27962,7 +28373,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45470244-reichs-different-trains"
+    "url": "https://www.concertgebouw.nl/concerten/45470244-reichs-different-trains",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "SDM EINDSHOWS 2026",
@@ -28176,7 +28590,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43931234-dutch-jazz-heritage-hommage-aan-ella-fitzgerald"
+    "url": "https://www.concertgebouw.nl/concerten/43931234-dutch-jazz-heritage-hommage-aan-ella-fitzgerald",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Eurosonic vrijdag 2027",
@@ -28385,7 +28802,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/44655807-sjostakovitsj-symfonie-nr.-13-babi-jar-en-schonbergs-a-survivor-from-warsaw"
+    "url": "https://www.concertgebouw.nl/concerten/44655807-sjostakovitsj-symfonie-nr.-13-babi-jar-en-schonbergs-a-survivor-from-warsaw",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "The Bentleys",
@@ -28801,7 +29221,10 @@
     "time": "14:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45743894-karina-canellakis-dirigeert-ravel-de-raaff-en-janacek"
+    "url": "https://www.concertgebouw.nl/concerten/45743894-karina-canellakis-dirigeert-ravel-de-raaff-en-janacek",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Lisa Schol, Brigitte Heitzer - Vlieg Met Me Mee",
@@ -28919,7 +29342,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37899493-nicolas-altstaedt-en-maxim-emelyanychev-in-beethoven-britten-schumann-en-brahms"
+    "url": "https://www.concertgebouw.nl/concerten/37899493-nicolas-altstaedt-en-maxim-emelyanychev-in-beethoven-britten-schumann-en-brahms",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Nieuwjaarsconcert - Noord Nederlands Orkest",
@@ -29237,7 +29663,10 @@
     "genre": "overig",
     "time": "20:15",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46173575-amicitia-landsmeer---durf-te-dromen"
+    "url": "https://www.concertgebouw.nl/concerten/46173575-amicitia-landsmeer---durf-te-dromen",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Anna Fedorova speelt Rhapsody in Blue",
@@ -29247,7 +29676,10 @@
     "time": "11:00",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37899492-anna-fedorova-speelt-rhapsody-in-blue"
+    "url": "https://www.concertgebouw.nl/concerten/37899492-anna-fedorova-speelt-rhapsody-in-blue",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Aquatica de Zeemeermin Show bij De Drentse Koe!",
@@ -29431,7 +29863,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45900546-jamie-duffy"
+    "url": "https://www.concertgebouw.nl/concerten/45900546-jamie-duffy",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Jasper van der veen - OP SCHERP",
@@ -29643,7 +30078,10 @@
     "time": "14:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45896895-sjostakovitsj-symfonie-nr.-13-babi-jar-en-schonbergs-a-survivor-from-warsaw"
+    "url": "https://www.concertgebouw.nl/concerten/45896895-sjostakovitsj-symfonie-nr.-13-babi-jar-en-schonbergs-a-survivor-from-warsaw",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Sunday Jam",
@@ -29736,7 +30174,10 @@
     "time": "11:30",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/44728374-babyconcert-0-t-m-18-maanden"
+    "url": "https://www.concertgebouw.nl/concerten/44728374-babyconcert-0-t-m-18-maanden",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Carolina Deslandes",
@@ -29769,7 +30210,10 @@
     "genre": "overig",
     "time": "20:15",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46012854-madison-cunningham-metropole-orkest"
+    "url": "https://www.concertgebouw.nl/concerten/46012854-madison-cunningham-metropole-orkest",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Minder telefoon, meer leven Thijs Launspach",
@@ -29831,7 +30275,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43714218-canto-ostinato-op-vier-vleugels-en-orgel-door-jeroen-van-veen-friends"
+    "url": "https://www.concertgebouw.nl/concerten/43714218-canto-ostinato-op-vier-vleugels-en-orgel-door-jeroen-van-veen-friends",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Cursus Klassieke Muziek 3 De Romantiek",
@@ -29943,7 +30390,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43931235-nieuwe-blik-terug-surinaamse-componisten"
+    "url": "https://www.concertgebouw.nl/concerten/43931235-nieuwe-blik-terug-surinaamse-componisten",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Novastar",
@@ -29982,7 +30432,10 @@
     "city": "Delfzijl",
     "province": "Groningen",
     "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/1997553403/the-debut",
-    "category": "Film"
+    "category": "Film",
+    "cats": [
+      "film"
+    ]
   },
   {
     "title": "aespa LIVE TOUR – SYNK : COMPLæXITY – in AMSTERDAM",
@@ -30052,7 +30505,10 @@
     "genre": "overig",
     "time": "12:30",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46186375-gratis-lunchconcert-young-classical-artists-trust"
+    "url": "https://www.concertgebouw.nl/concerten/46186375-gratis-lunchconcert-young-classical-artists-trust",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Het Concertgebouworkest speelt Rachmaninoff",
@@ -30062,7 +30518,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45896894-het-concertgebouworkest-speelt-rachmaninoff"
+    "url": "https://www.concertgebouw.nl/concerten/45896894-het-concertgebouworkest-speelt-rachmaninoff",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Hopper Pubquiz",
@@ -30151,7 +30610,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45947064-van-muffat-tot-beethoven-richard-egarr-en-alexandra-nepomnyashchaya"
+    "url": "https://www.concertgebouw.nl/concerten/45947064-van-muffat-tot-beethoven-richard-egarr-en-alexandra-nepomnyashchaya",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Voor Haar, de Frans Halsema Musical - met Soy Kroon als Frans Halsema",
@@ -30170,7 +30632,10 @@
     "genre": "overig",
     "time": "09:30",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45980784-vriendenrepetitie-het-concertgebouworkest-speelt-rachmaninoff"
+    "url": "https://www.concertgebouw.nl/concerten/45980784-vriendenrepetitie-het-concertgebouworkest-speelt-rachmaninoff",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Zing-Cirkel Concertgebouw",
@@ -30180,7 +30645,10 @@
     "time": "14:00",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45913701-zing-cirkel-concertgebouw"
+    "url": "https://www.concertgebouw.nl/concerten/45913701-zing-cirkel-concertgebouw",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Ayra Starr",
@@ -30293,7 +30761,10 @@
     "genre": "overig",
     "time": "11:00",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46320002-entree-study-sessions"
+    "url": "https://www.concertgebouw.nl/concerten/46320002-entree-study-sessions",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Fay Lovsky - Hakken in het zand",
@@ -30312,7 +30783,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45896893-het-concertgebouworkest-speelt-rachmaninoff"
+    "url": "https://www.concertgebouw.nl/concerten/45896893-het-concertgebouworkest-speelt-rachmaninoff",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "J. Bernardt",
@@ -30320,7 +30794,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=153040&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=153040&lang=en"
   },
   {
     "title": "J. Bernardt (BEL) + support",
@@ -30542,7 +31016,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43425440-van-haydn-tot-liszt-door-magdalene-ho"
+    "url": "https://www.concertgebouw.nl/concerten/43425440-van-haydn-tot-liszt-door-magdalene-ho",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "VanWyck",
@@ -30612,7 +31089,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37331022-borodin-quartet-speelt-debussy-en-sjostakovitsj"
+    "url": "https://www.concertgebouw.nl/concerten/37331022-borodin-quartet-speelt-debussy-en-sjostakovitsj",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Bywater Call",
@@ -30771,7 +31251,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45896892-het-concertgebouworkest-speelt-rachmaninoff"
+    "url": "https://www.concertgebouw.nl/concerten/45896892-het-concertgebouworkest-speelt-rachmaninoff",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Hiltje",
@@ -31065,7 +31548,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154613&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154613&lang=en"
   },
   {
     "title": "THE Dirty Daddies",
@@ -31317,7 +31800,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37331023-borodin-quartet-speelt-debussy-en-sjostakovitsj"
+    "url": "https://www.concertgebouw.nl/concerten/37331023-borodin-quartet-speelt-debussy-en-sjostakovitsj",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Breken de tent af! - Arie & Silvester",
@@ -31387,7 +31873,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/41271743-dvoraks-vioolconcert-met-stella-chen"
+    "url": "https://www.concertgebouw.nl/concerten/41271743-dvoraks-vioolconcert-met-stella-chen",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Emo’s Tijdgeest 1175-1237 in Engelbert",
@@ -31831,7 +32320,10 @@
     "time": "13:00",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45744081-vivaldis-laatste-opera-rosmira-fedele"
+    "url": "https://www.concertgebouw.nl/concerten/45744081-vivaldis-laatste-opera-rosmira-fedele",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Woordvloed @ De Harmonie",
@@ -32158,7 +32650,10 @@
     "time": "11:00",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37899494-moesorgskis-schilderijententoonstelling-met-markus-stenz"
+    "url": "https://www.concertgebouw.nl/concerten/37899494-moesorgskis-schilderijententoonstelling-met-markus-stenz",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "NK Afstanden",
@@ -32285,7 +32780,10 @@
     "genre": "overig",
     "time": "20:15",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46173574-tbilisi-symphony-orchestra-vakhtang-kakhidzes-requiem"
+    "url": "https://www.concertgebouw.nl/concerten/46173574-tbilisi-symphony-orchestra-vakhtang-kakhidzes-requiem",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "The Grand Pillow Society",
@@ -32320,7 +32818,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154765&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154765&lang=en"
   },
   {
     "title": "The Ocean (GER) + support",
@@ -32548,7 +33046,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43353325-close-up-concertgebouworkest-musique-de-scene"
+    "url": "https://www.concertgebouw.nl/concerten/43353325-close-up-concertgebouworkest-musique-de-scene",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Dinsdagochtend Concert: Duo Lebhaft",
@@ -32619,7 +33120,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45106347-jakub-jozef-orlinski-zingt-werk-van-giovanni-alberto-ristori"
+    "url": "https://www.concertgebouw.nl/concerten/45106347-jakub-jozef-orlinski-zingt-werk-van-giovanni-alberto-ristori",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Julien Clerc",
@@ -32733,7 +33237,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154380&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154380&lang=en"
   },
   {
     "title": "Caravana 2027",
@@ -32800,7 +33304,10 @@
     "genre": "overig",
     "time": "12:30",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46186374-gratis-lunchconcert-naarden-pianofestival"
+    "url": "https://www.concertgebouw.nl/concerten/46186374-gratis-lunchconcert-naarden-pianofestival",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Grunnsonic",
@@ -32870,7 +33377,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45896891-klaus-makela-en-het-concertgebouworkest-in-beethovens-symfonie-nr.-7"
+    "url": "https://www.concertgebouw.nl/concerten/45896891-klaus-makela-en-het-concertgebouworkest-in-beethovens-symfonie-nr.-7",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "LUNA Nights 2027",
@@ -32949,7 +33459,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43497502-schonbergs-verklarte-nacht-door-trio-zadig"
+    "url": "https://www.concertgebouw.nl/concerten/43497502-schonbergs-verklarte-nacht-door-trio-zadig",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Slow Living Retreat",
@@ -33211,7 +33724,10 @@
     "time": "20:15",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45896890-klaus-makela-en-het-concertgebouworkest-in-beethovens-symfonie-nr.-7"
+    "url": "https://www.concertgebouw.nl/concerten/45896890-klaus-makela-en-het-concertgebouworkest-in-beethovens-symfonie-nr.-7",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Kovacs",
@@ -33445,7 +33961,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45896889-concertgebouworkest-annual-gala-met-klaus-makela"
+    "url": "https://www.concertgebouw.nl/concerten/45896889-concertgebouworkest-annual-gala-met-klaus-makela",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Dagny",
@@ -33785,7 +34304,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=153203&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=153203&lang=en"
   },
   {
     "title": "Syb van der Ploeg - Wereldzangers",
@@ -34158,7 +34677,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45868612-kleutersinfonietta-stuiterstokken-4-en-5-jaar"
+    "url": "https://www.concertgebouw.nl/concerten/45868612-kleutersinfonietta-stuiterstokken-4-en-5-jaar",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Metal Battle 2027",
@@ -34240,7 +34762,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45996224-noa-wildschut-soleert-in-beethovens-vioolconcert"
+    "url": "https://www.concertgebouw.nl/concerten/45996224-noa-wildschut-soleert-in-beethovens-vioolconcert",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "OG Capitals Leeuwarden - Red Eagles 's-Hertogenbosch",
@@ -34334,7 +34859,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43931236-quirine-viersen-en-calefax-rietkwintet-van-serenade-tot-fantasie"
+    "url": "https://www.concertgebouw.nl/concerten/43931236-quirine-viersen-en-calefax-rietkwintet-van-serenade-tot-fantasie",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "REACTiVATE 2027",
@@ -34406,7 +34934,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45744082-samy-moussa-poolse-invloeden"
+    "url": "https://www.concertgebouw.nl/concerten/45744082-samy-moussa-poolse-invloeden",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Seven Wonders – 50 Years of Rumours",
@@ -34710,7 +35241,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45744619-hohe-messe-van-bach-door-choeur-de-chambre-de-namur-il-gardellino-solisten"
+    "url": "https://www.concertgebouw.nl/concerten/45744619-hohe-messe-van-bach-door-choeur-de-chambre-de-namur-il-gardellino-solisten",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Infloyd",
@@ -34752,7 +35286,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43714219-julia-lezhneva-en-alexander-melnikov-met-rachmaninoff"
+    "url": "https://www.concertgebouw.nl/concerten/43714219-julia-lezhneva-en-alexander-melnikov-met-rachmaninoff",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Kids blind date - muziek & brein (8+)",
@@ -34805,7 +35342,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37899495-koor--en-pianoromantiek-door-groot-omroepkoor-nathalia-milstein"
+    "url": "https://www.concertgebouw.nl/concerten/37899495-koor--en-pianoromantiek-door-groot-omroepkoor-nathalia-milstein",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Kunst op Pootjes | 2+ - Pim & Pom | THEATERWEEKEND",
@@ -35226,7 +35766,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/41271745-25-jaar-huwelijk-willem-alexander-en-maxima-misa-criolla-en-adios-nonino-met-carel-kraayenhof"
+    "url": "https://www.concertgebouw.nl/concerten/41271745-25-jaar-huwelijk-willem-alexander-en-maxima-misa-criolla-en-adios-nonino-met-carel-kraayenhof",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Alex Ploeg Niks Persoonlijks (try-out)",
@@ -35256,7 +35799,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/38886334-ben-folds"
+    "url": "https://www.concertgebouw.nl/concerten/38886334-ben-folds",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Benefiet diner Bedumer Winterloop",
@@ -35485,7 +36031,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46186373-gratis-lunchconcert-conservatorium-van-amsterdam"
+    "url": "https://www.concertgebouw.nl/concerten/46186373-gratis-lunchconcert-conservatorium-van-amsterdam",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Götterdämmerung - The Royal Opera",
@@ -35620,7 +36169,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37899496-sopraan-camila-mandillo-van-monteverdi-via-schubert-naar-berio"
+    "url": "https://www.concertgebouw.nl/concerten/37899496-sopraan-camila-mandillo-van-monteverdi-via-schubert-naar-berio",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "The Story of George Michael",
@@ -35653,7 +36205,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46151408-vu-orkest-speelt-prokofjev-5"
+    "url": "https://www.concertgebouw.nl/concerten/46151408-vu-orkest-speelt-prokofjev-5",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Wim Kieft - Na de kopbal van Kieft",
@@ -35918,7 +36473,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43931227-scherpdenkers-ruben-mersch"
+    "url": "https://www.concertgebouw.nl/concerten/43931227-scherpdenkers-ruben-mersch",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Signs of the Swarm",
@@ -36326,7 +36884,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45553208-lorenzo-viotti-dirigeert-wagners-der-ring-ohne-worte"
+    "url": "https://www.concertgebouw.nl/concerten/45553208-lorenzo-viotti-dirigeert-wagners-der-ring-ohne-worte",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Lunchconcert klassiek",
@@ -36417,7 +36978,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37899497-pianist-albert-cano-smit-met-hoogtepunten-van-bach-en-faure"
+    "url": "https://www.concertgebouw.nl/concerten/37899497-pianist-albert-cano-smit-met-hoogtepunten-van-bach-en-faure",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Seven Wonders 50 Years of Rumours",
@@ -36679,7 +37243,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37899498-busch-trio-maria-milstein-miguel-da-silva-dvorak"
+    "url": "https://www.concertgebouw.nl/concerten/37899498-busch-trio-maria-milstein-miguel-da-silva-dvorak",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Carnaval",
@@ -36960,7 +37527,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45744213-karina-canellakis-barbara-hannigan-met-barber-ives-stravinsky"
+    "url": "https://www.concertgebouw.nl/concerten/45744213-karina-canellakis-barbara-hannigan-met-barber-ives-stravinsky",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Lisa Ostermann",
@@ -37103,7 +37673,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/39937289-rachmaninoffs-pianoconcert-nr.-2-met-nikola-meeuwsen-sjostakovitsj-5"
+    "url": "https://www.concertgebouw.nl/concerten/39937289-rachmaninoffs-pianoconcert-nr.-2-met-nikola-meeuwsen-sjostakovitsj-5",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Ricky Risolles 3",
@@ -37302,7 +37875,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37899499-beethoven-7-en-julia-hagen-speelt-saint-saens"
+    "url": "https://www.concertgebouw.nl/concerten/37899499-beethoven-7-en-julia-hagen-speelt-saint-saens",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Beethoven! Ronald Brautigam speelt o.a. 'Der Sturm', 'Waldstein' en 'Les adieux'",
@@ -37310,7 +37886,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37970585-beethoven-ronald-brautigam-speelt-o.a.-der-sturm-waldstein-en-les-adieux"
+    "url": "https://www.concertgebouw.nl/concerten/37970585-beethoven-ronald-brautigam-speelt-o.a.-der-sturm-waldstein-en-les-adieux",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Beethoven! Ronald Brautigam speelt pianosonates (deel 2)",
@@ -37496,7 +38075,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45799864-hemelse-klanken-vivaldi-corelli-en-franse-tijdgenoten"
+    "url": "https://www.concertgebouw.nl/concerten/45799864-hemelse-klanken-vivaldi-corelli-en-franse-tijdgenoten",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Het Houten Huis & Nordland Visual Theatre, Tryater en Club Guy & Roni - Grondtonen (9+)",
@@ -37593,7 +38175,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45554689-lorenzo-viotti-dirigeert-wagners-der-ring-ohne-worte"
+    "url": "https://www.concertgebouw.nl/concerten/45554689-lorenzo-viotti-dirigeert-wagners-der-ring-ohne-worte",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "MAL-O-MANIACS",
@@ -37640,7 +38225,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=152860&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=152860&lang=en"
   },
   {
     "title": "NAFT (BEL) + support",
@@ -37941,7 +38526,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43353323-erika-baikoff-en-roman-borisov-schumann-barber-en-rachmaninoff"
+    "url": "https://www.concertgebouw.nl/concerten/43353323-erika-baikoff-en-roman-borisov-schumann-barber-en-rachmaninoff",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Firma Mes & Nic Bruckman Projecten - Wapens",
@@ -37959,7 +38547,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43931237-metropole-orkest-presenteert-de-stem-van-water---met-henk-ovink-en-sophie-hilbrand"
+    "url": "https://www.concertgebouw.nl/concerten/43931237-metropole-orkest-presenteert-de-stem-van-water---met-henk-ovink-en-sophie-hilbrand",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Nabil Daar is hij weer!",
@@ -38113,7 +38704,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46186370-gratis-lunchconcert-conservatorium-van-utrecht"
+    "url": "https://www.concertgebouw.nl/concerten/46186370-gratis-lunchconcert-conservatorium-van-utrecht",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Henk Neven & Imogen Cooper Winterreise Schubert",
@@ -38239,7 +38833,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37331024-viano-quartet-speelt-dvorak-en-mendelssohn"
+    "url": "https://www.concertgebouw.nl/concerten/37331024-viano-quartet-speelt-dvorak-en-mendelssohn",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "WArd/waRD - Facing Transitions",
@@ -38444,7 +39041,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155062&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155062&lang=en"
   },
   {
     "title": "Mart Hillen - The big six",
@@ -38575,7 +39172,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43353326-spotlight-op-lucie-horsch-bach-en-schumann"
+    "url": "https://www.concertgebouw.nl/concerten/43353326-spotlight-op-lucie-horsch-bach-en-schumann",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "The Bootleg Beatles",
@@ -38595,7 +39195,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46072030-the-vernon-spring---a-plane-over-woods-5-year-anniversary-tour"
+    "url": "https://www.concertgebouw.nl/concerten/46072030-the-vernon-spring---a-plane-over-woods-5-year-anniversary-tour",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Uit de streek op je bord",
@@ -38802,7 +39405,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46302750-hearandnow-speelt-het-pianokwintet-van-schumann"
+    "url": "https://www.concertgebouw.nl/concerten/46302750-hearandnow-speelt-het-pianokwintet-van-schumann",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Knock Out Comedy Crew",
@@ -38924,7 +39530,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=152264&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=152264&lang=en"
   },
   {
     "title": "Rapalje - Easy & Free",
@@ -39118,7 +39724,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43353327-arsenii-moon-speelt-chopin-en-ravel"
+    "url": "https://www.concertgebouw.nl/concerten/43353327-arsenii-moon-speelt-chopin-en-ravel",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Bazart",
@@ -39426,7 +40035,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45554688-nederlands-kamerorkest-speelt-rossini-paganini-en-schubert"
+    "url": "https://www.concertgebouw.nl/concerten/45554688-nederlands-kamerorkest-speelt-rossini-paganini-en-schubert",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Nienke Plas",
@@ -40028,7 +40640,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46330238-love-you-madly---valentijn-vier-je-in-het-concertgebouw"
+    "url": "https://www.concertgebouw.nl/concerten/46330238-love-you-madly---valentijn-vier-je-in-het-concertgebouw",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Mothica",
@@ -40160,7 +40775,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43714220-valentine-classics-at-the-movies"
+    "url": "https://www.concertgebouw.nl/concerten/43714220-valentine-classics-at-the-movies",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Voor Haar, de Frans Halsema Musical",
@@ -40231,7 +40849,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37970586-yeol-eum-son-speelt-ravel-emilia-hoving-dirigeert-sibelius-6"
+    "url": "https://www.concertgebouw.nl/concerten/37970586-yeol-eum-son-speelt-ravel-emilia-hoving-dirigeert-sibelius-6",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Amsterdam Sinfonietta & ISH Dance Collective Till Death Do Us Part (or Not)",
@@ -40301,7 +40922,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45837066-laat-me---hommage-aan-ramses-shaffy-liesbeth-list"
+    "url": "https://www.concertgebouw.nl/concerten/45837066-laat-me---hommage-aan-ramses-shaffy-liesbeth-list",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Madra Salach",
@@ -40309,7 +40933,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154849&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154849&lang=en"
   },
   {
     "title": "Quadeca",
@@ -40400,7 +41024,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45837146-laat-me---hommage-aan-ramses-shaffy-liesbeth-list"
+    "url": "https://www.concertgebouw.nl/concerten/45837146-laat-me---hommage-aan-ramses-shaffy-liesbeth-list",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Lezing Philip Huff",
@@ -40611,7 +41238,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46186369-gratis-lunchconcert-koninklijk-conservatorium"
+    "url": "https://www.concertgebouw.nl/concerten/46186369-gratis-lunchconcert-koninklijk-conservatorium",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Jan Beuving - Dekpunt",
@@ -40749,7 +41379,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45990871-the-music-of-simon-garfunkel"
+    "url": "https://www.concertgebouw.nl/concerten/45990871-the-music-of-simon-garfunkel",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Tineke Schouten",
@@ -40768,7 +41401,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37899500-trio-gaspard-met-tsjechisch-programma-smetana-en-dvorak"
+    "url": "https://www.concertgebouw.nl/concerten/37899500-trio-gaspard-met-tsjechisch-programma-smetana-en-dvorak",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Verteltheater Nachtreis - Sahand Sahebdivani",
@@ -40786,7 +41422,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45913699-zing-cirkel-concertgebouw"
+    "url": "https://www.concertgebouw.nl/concerten/45913699-zing-cirkel-concertgebouw",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "2E Eise Eisinga Lezing - DE ZOEKTOCHT  NAAR BUITENAARDS LEVEN - INGE LOES TEN KATE",
@@ -40803,7 +41442,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46271709-an-orchestral-ode-to-the-neptunes"
+    "url": "https://www.concertgebouw.nl/concerten/46271709-an-orchestral-ode-to-the-neptunes",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Bent Van Looy x Baroque Orchestration X (B.O.X)",
@@ -40811,7 +41453,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46166777-bent-van-looy-x-baroque-orchestration-x-b.o.x"
+    "url": "https://www.concertgebouw.nl/concerten/46166777-bent-van-looy-x-baroque-orchestration-x-b.o.x",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Club Guy & Roni invites",
@@ -41325,7 +41970,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37331025-juilliard-string-quartet-speelt-ravel-en-grieg"
+    "url": "https://www.concertgebouw.nl/concerten/37331025-juilliard-string-quartet-speelt-ravel-en-grieg",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Kans",
@@ -41429,7 +42077,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/41271746-pekka-kuusisto-speelt-en-dirigeert-sibelius-vioolconcert"
+    "url": "https://www.concertgebouw.nl/concerten/41271746-pekka-kuusisto-speelt-en-dirigeert-sibelius-vioolconcert",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Rinzen",
@@ -41706,7 +42357,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45744214-de-jussens-stravinskys-vuurvogel"
+    "url": "https://www.concertgebouw.nl/concerten/45744214-de-jussens-stravinskys-vuurvogel",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "De Revue van Nu - Geïnspireerd door André van Duin",
@@ -41889,7 +42543,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154379&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154379&lang=en"
   },
   {
     "title": "Hurry-Up DS1 - Bouwbedrijf Gebr. Meijer/Wijhe'92 DS1",
@@ -41957,7 +42611,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37331026-juilliard-string-quartet-speelt-ravel-en-grieg"
+    "url": "https://www.concertgebouw.nl/concerten/37331026-juilliard-string-quartet-speelt-ravel-en-grieg",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Klein Amsterdam Producties",
@@ -42338,7 +42995,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46127307-bachs-matthaus-passion-door-het-amsterdams-gemengd-koor"
+    "url": "https://www.concertgebouw.nl/concerten/46127307-bachs-matthaus-passion-door-het-amsterdams-gemengd-koor",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Ballet Vibes (6+) - Junior Company Nationale Ballet",
@@ -42391,7 +43051,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45901520-ciconia---the-hague-string-orchestra-hawijch-elders-echos-van-de-balkan"
+    "url": "https://www.concertgebouw.nl/concerten/45901520-ciconia---the-hague-string-orchestra-hawijch-elders-echos-van-de-balkan",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Class of Fidelio",
@@ -42425,7 +43088,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37970587-dvoraks-symfonie-nr.-8-chaussons-poeme-door-arabella-steinbacher"
+    "url": "https://www.concertgebouw.nl/concerten/37970587-dvoraks-symfonie-nr.-8-chaussons-poeme-door-arabella-steinbacher",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Felix Maginn - MOKE / IRELAND / ME",
@@ -42630,7 +43296,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45909526-pianoduo-nosbaum-mantale-speelt-debussy-en-ravel"
+    "url": "https://www.concertgebouw.nl/concerten/45909526-pianoduo-nosbaum-mantale-speelt-debussy-en-ravel",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Pianotrio’s van Rachmaninov en Tsjaikovski",
@@ -42807,7 +43476,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43931239-bill-laurance-michael-league"
+    "url": "https://www.concertgebouw.nl/concerten/43931239-bill-laurance-michael-league",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Charli xcx - Music, Fashion, Film Tour",
@@ -42833,7 +43505,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46143618-intouchables-in-concert"
+    "url": "https://www.concertgebouw.nl/concerten/46143618-intouchables-in-concert",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Junior Company | Het Nationale Ballet Ballet Vibes",
@@ -42938,7 +43613,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43497503-adele-charvet-en-florian-caroubi-franse-liederen"
+    "url": "https://www.concertgebouw.nl/concerten/43497503-adele-charvet-en-florian-caroubi-franse-liederen",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Beth Orton",
@@ -43012,7 +43690,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46035908-intouchables-in-concert"
+    "url": "https://www.concertgebouw.nl/concerten/46035908-intouchables-in-concert",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Jake Vaadeland and The Sturgeon River Boys",
@@ -43292,7 +43973,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46277735-intouchables-in-concert"
+    "url": "https://www.concertgebouw.nl/concerten/46277735-intouchables-in-concert",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Jake Vaadeland",
@@ -43489,7 +44173,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46097093-blade-runner-live"
+    "url": "https://www.concertgebouw.nl/concerten/46097093-blade-runner-live",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Chase & Status",
@@ -43753,7 +44440,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155074&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155074&lang=en"
   },
   {
     "title": "YIN YIN",
@@ -43825,7 +44512,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43353328-classical-highlights-fluitklassiekers-door-jasmine-choi"
+    "url": "https://www.concertgebouw.nl/concerten/43353328-classical-highlights-fluitklassiekers-door-jasmine-choi",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Club Guy & Roni",
@@ -43843,7 +44533,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154026&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154026&lang=en"
   },
   {
     "title": "Dana Winner",
@@ -43905,7 +44595,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/44728376-familieconcert-sofie-en-het-wonder-van-fez-6"
+    "url": "https://www.concertgebouw.nl/concerten/44728376-familieconcert-sofie-en-het-wonder-van-fez-6",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Fatoumata Diawara",
@@ -44239,7 +44932,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154502&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154502&lang=en"
   },
   {
     "title": "Aukje Nauta",
@@ -44357,7 +45050,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45744215-een-imaginaire-vespers-met-pygmalion"
+    "url": "https://www.concertgebouw.nl/concerten/45744215-een-imaginaire-vespers-met-pygmalion",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Evil Invaders • Heathen • Exhorder • Warfield – Triple Thrash Alliance Tour",
@@ -44417,7 +45113,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45557504-hartmut-haenchen-en-nederlands-philharmonisch-met-bruckner-6"
+    "url": "https://www.concertgebouw.nl/concerten/45557504-hartmut-haenchen-en-nederlands-philharmonisch-met-bruckner-6",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Help Pake en Beppe de vakantie door",
@@ -44496,7 +45195,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43497504-meesters-op-de-gitaar-rafael-aguirre---van-giuliani-tot-chopin"
+    "url": "https://www.concertgebouw.nl/concerten/43497504-meesters-op-de-gitaar-rafael-aguirre---van-giuliani-tot-chopin",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Mega Indoor Springkussen Festival 2027",
@@ -44804,7 +45506,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37970589-barok-op-zondagmiddag-ensemble-diderot-speelt-triosonates"
+    "url": "https://www.concertgebouw.nl/concerten/37970589-barok-op-zondagmiddag-ensemble-diderot-speelt-triosonates",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Bernth, Charles Berthoud, Mike Dawes & Ola Englund",
@@ -44882,7 +45587,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/41271747-grote-pianisten-mao-fujita-speelt-rachmaninoff-en-debussy"
+    "url": "https://www.concertgebouw.nl/concerten/41271747-grote-pianisten-mao-fujita-speelt-rachmaninoff-en-debussy",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Hartmut Haenchen en Nederlands Philharmonisch met Bruckner 6",
@@ -44891,7 +45599,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45558883-hartmut-haenchen-en-nederlands-philharmonisch-met-bruckner-6"
+    "url": "https://www.concertgebouw.nl/concerten/45558883-hartmut-haenchen-en-nederlands-philharmonisch-met-bruckner-6",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Hermine Deurloo & Anton Goudsmit",
@@ -45101,7 +45812,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37970588-strijkkwintetten-van-beethoven-en-brahms-door-quatuor-agate"
+    "url": "https://www.concertgebouw.nl/concerten/37970588-strijkkwintetten-van-beethoven-en-brahms-door-quatuor-agate",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "The Grand Pillow Society",
@@ -45175,7 +45889,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/39937290-fazil-say-en-het-mozarteumorchester-in-mozart-schumann-en-say"
+    "url": "https://www.concertgebouw.nl/concerten/39937290-fazil-say-en-het-mozarteumorchester-in-mozart-schumann-en-say",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Jeroens Clan JUK",
@@ -45207,7 +45924,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45913194-zing-en-ontdek-beethoven"
+    "url": "https://www.concertgebouw.nl/concerten/45913194-zing-en-ontdek-beethoven",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "75 jaar Nederlands Studenten Orkest",
@@ -45243,7 +45963,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43353329-close-up-concertgebouworkest-beethovens-fakkeldragers"
+    "url": "https://www.concertgebouw.nl/concerten/43353329-close-up-concertgebouworkest-beethovens-fakkeldragers",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "De Gouden Jaren - Erik van Muiswinkel en Cor Bakker, e.a.",
@@ -45311,7 +46034,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/39937291-pergolesis-stabat-mater-door-maarten-engeltjes-julia-lezhneva-en-prjct-amsterdam"
+    "url": "https://www.concertgebouw.nl/concerten/39937291-pergolesis-stabat-mater-door-maarten-engeltjes-julia-lezhneva-en-prjct-amsterdam",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Robert Finley",
@@ -45349,7 +46075,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46320161-75-jaar-nederlands-studenten-orkest-met-sjostakovitsj-en-rachmaninoff"
+    "url": "https://www.concertgebouw.nl/concerten/46320161-75-jaar-nederlands-studenten-orkest-met-sjostakovitsj-en-rachmaninoff",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "A tribute to John Denver",
@@ -45366,7 +46095,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37970590-amelio-trio-speelt-beethovens-aartshertog-trio"
+    "url": "https://www.concertgebouw.nl/concerten/37970590-amelio-trio-speelt-beethovens-aartshertog-trio",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "BODEGA",
@@ -45374,7 +46106,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154770&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154770&lang=en"
   },
   {
     "title": "BODEGA (USA) + support",
@@ -45618,7 +46350,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45900753-concertgebouworkest-met-jorg-widmann-en-mendelssohn"
+    "url": "https://www.concertgebouw.nl/concerten/45900753-concertgebouworkest-met-jorg-widmann-en-mendelssohn",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "De Staat",
@@ -45937,7 +46672,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43858753-classical-highlights-celloklassiekers-door-camille-thomas"
+    "url": "https://www.concertgebouw.nl/concerten/43858753-classical-highlights-celloklassiekers-door-camille-thomas",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Clouseau",
@@ -45955,7 +46693,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45900754-concertgebouworkest-met-jorg-widmann-en-mendelssohn"
+    "url": "https://www.concertgebouw.nl/concerten/45900754-concertgebouworkest-met-jorg-widmann-en-mendelssohn",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Cor Bakker en David Linx - Crossroads",
@@ -46300,7 +47041,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=153946&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=153946&lang=en"
   },
   {
     "title": "Roosbeef (NL) + Sandy Good (BEL)",
@@ -46446,7 +47187,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37473499-beethoven-belcea-quartet-speelt-alle-strijkkwartetten-deel-1"
+    "url": "https://www.concertgebouw.nl/concerten/37473499-beethoven-belcea-quartet-speelt-alle-strijkkwartetten-deel-1",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Big Binge of Comedy",
@@ -46543,7 +47287,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/39937292-daniel-lozakovich-en-amsterdam-sinfonietta-in-tsjaikovski-en-mozart"
+    "url": "https://www.concertgebouw.nl/concerten/39937292-daniel-lozakovich-en-amsterdam-sinfonietta-in-tsjaikovski-en-mozart",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "De Grote Dino Show",
@@ -46882,7 +47629,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45744211-peltokoski-meeuwsen-met-prokofjevs-pianoconcert-nr.-2"
+    "url": "https://www.concertgebouw.nl/concerten/45744211-peltokoski-meeuwsen-met-prokofjevs-pianoconcert-nr.-2",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Pieter Verelst - ALTIJD AAN",
@@ -47101,7 +47851,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37473500-beethoven-belcea-quartet-speelt-alle-strijkkwartetten-deel-2"
+    "url": "https://www.concertgebouw.nl/concerten/37473500-beethoven-belcea-quartet-speelt-alle-strijkkwartetten-deel-2",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Bert Hadders",
@@ -47197,7 +47950,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45744618-countertenor-tim-mead-zingt-de-mooiste-barokarias-van-monteverdi-tot-purcell"
+    "url": "https://www.concertgebouw.nl/concerten/45744618-countertenor-tim-mead-zingt-de-mooiste-barokarias-van-monteverdi-tot-purcell",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Céline Janssen - Opera op Reis",
@@ -47290,7 +48046,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37970591-filmmuziek-van-john-williams---van-star-wars-tot-e.t."
+    "url": "https://www.concertgebouw.nl/concerten/37970591-filmmuziek-van-john-williams---van-star-wars-tot-e.t.",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Frank Cools & Florian De Schepper.﻿  BÉCAUD",
@@ -47436,7 +48195,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45912744-matthaus-passion-met-passie"
+    "url": "https://www.concertgebouw.nl/concerten/45912744-matthaus-passion-met-passie",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Mini Vintage Brassband een Ode aan Eric Ball",
@@ -47590,7 +48352,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43931242-angelique-kidjo-metropole-orkest-african-symphony"
+    "url": "https://www.concertgebouw.nl/concerten/43931242-angelique-kidjo-metropole-orkest-african-symphony",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Clouseau",
@@ -47715,7 +48480,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45913193-zing-en-ontdek-beethoven"
+    "url": "https://www.concertgebouw.nl/concerten/45913193-zing-en-ontdek-beethoven",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Alice Coltrane 90th Anniversary - Ravi Coltrane’s Translinear Light",
@@ -47724,7 +48492,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45499585-alice-coltrane-90th-anniversary---ravi-coltranes-translinear-light"
+    "url": "https://www.concertgebouw.nl/concerten/45499585-alice-coltrane-90th-anniversary---ravi-coltranes-translinear-light",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "An Evening with Gabor Maté",
@@ -47741,7 +48512,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37473501-beethoven-belcea-quartet-speelt-alle-strijkkwartetten-deel-3"
+    "url": "https://www.concertgebouw.nl/concerten/37473501-beethoven-belcea-quartet-speelt-alle-strijkkwartetten-deel-3",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Cursus Klassieke Muziek 4 De 20e eeuw",
@@ -47886,7 +48660,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37473502-beethoven-belcea-quartet-speelt-alle-strijkkwartetten-deel-4"
+    "url": "https://www.concertgebouw.nl/concerten/37473502-beethoven-belcea-quartet-speelt-alle-strijkkwartetten-deel-4",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Christel de Laat - Kende da!?",
@@ -47904,7 +48681,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45900755-concertgebouworkest-klaus-makela-beethovens-missa-solemnis"
+    "url": "https://www.concertgebouw.nl/concerten/45900755-concertgebouworkest-klaus-makela-beethovens-missa-solemnis",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Cursus Klassieke Muziek 4 De 20e eeuw",
@@ -48065,7 +48845,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155294&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155294&lang=en"
   },
   {
     "title": "Smote (UK) + support",
@@ -48162,7 +48942,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155287&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155287&lang=en"
   },
   {
     "title": "Basht. (IRE) + support",
@@ -48548,7 +49328,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37473503-beethoven-belcea-quartet-speelt-alle-strijkkwartetten-deel-5"
+    "url": "https://www.concertgebouw.nl/concerten/37473503-beethoven-belcea-quartet-speelt-alle-strijkkwartetten-deel-5",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Bertolf",
@@ -48615,7 +49398,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45900875-concertgebouworkest-klaus-makela-beethovens-missa-solemnis"
+    "url": "https://www.concertgebouw.nl/concerten/45900875-concertgebouworkest-klaus-makela-beethovens-missa-solemnis",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "DE MEIDEN van toen - NAAR DE GETVER",
@@ -49005,7 +49791,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37473504-beethoven-belcea-quartet-speelt-alle-strijkkwartetten-deel-6"
+    "url": "https://www.concertgebouw.nl/concerten/37473504-beethoven-belcea-quartet-speelt-alle-strijkkwartetten-deel-6",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Bluefinger Volume 2 - Bertolf",
@@ -49198,7 +49987,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=153081&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=153081&lang=en"
   },
   {
     "title": "JM Teaterwurk - Hulde!",
@@ -49254,7 +50043,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46160286-kcov-amsterdam-zingt-bachs-matthaus-passion"
+    "url": "https://www.concertgebouw.nl/concerten/46160286-kcov-amsterdam-zingt-bachs-matthaus-passion",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Kleine Moere cross",
@@ -49438,7 +50230,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45558882-rachmaninoffs-pianoconcert-nr.-3-met-behzod-abduraimov"
+    "url": "https://www.concertgebouw.nl/concerten/45558882-rachmaninoffs-pianoconcert-nr.-3-met-behzod-abduraimov",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Rudeboy X BOSKAT",
@@ -49608,7 +50403,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46346285-amaro-freitas-quintet"
+    "url": "https://www.concertgebouw.nl/concerten/46346285-amaro-freitas-quintet",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Beethoven en Bruch - Gauguin Ensemble",
@@ -49628,7 +50426,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37970592-beethovens-pianoconcert-nr.-2-door-martin-helmchen"
+    "url": "https://www.concertgebouw.nl/concerten/37970592-beethovens-pianoconcert-nr.-2-door-martin-helmchen",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Boef",
@@ -49659,7 +50460,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45900872-concertgebouworkest-klaus-makela-beethovens-missa-solemnis"
+    "url": "https://www.concertgebouw.nl/concerten/45900872-concertgebouworkest-klaus-makela-beethovens-missa-solemnis",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "DOS '46/VDK Groep 1 - LDODK/Rinsma Modeplein 1",
@@ -49733,7 +50537,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/41271748-grote-pianisten-yunchan-lim-speelt-mozart"
+    "url": "https://www.concertgebouw.nl/concerten/41271748-grote-pianisten-yunchan-lim-speelt-mozart",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Growth Dance Competition | Voorronde 3",
@@ -49949,7 +50756,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/44728379-babyconcert-0-t-m-18-maanden"
+    "url": "https://www.concertgebouw.nl/concerten/44728379-babyconcert-0-t-m-18-maanden",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Basht.",
@@ -50005,7 +50815,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45558881-rachmaninoffs-pianoconcert-nr.-3-met-behzod-abduraimov"
+    "url": "https://www.concertgebouw.nl/concerten/45558881-rachmaninoffs-pianoconcert-nr.-3-met-behzod-abduraimov",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Schoolconcert: Groove Beest met Sanne Sanne (groep 6 t/m 8)",
@@ -50034,7 +50847,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45913192-zing-en-ontdek-beethoven"
+    "url": "https://www.concertgebouw.nl/concerten/45913192-zing-en-ontdek-beethoven",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Anthrax",
@@ -50082,7 +50898,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/38255294-dvoraks-symfonie-nr.-9-en-kian-soltani-soleert-in-elgar"
+    "url": "https://www.concertgebouw.nl/concerten/38255294-dvoraks-symfonie-nr.-9-en-kian-soltani-soleert-in-elgar",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Gavin Reijnders",
@@ -50336,7 +51155,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45912971-pergolesis-stabat-mater"
+    "url": "https://www.concertgebouw.nl/concerten/45912971-pergolesis-stabat-mater",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "ROMES",
@@ -50362,7 +51184,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43931232-scherpdenkers-joke-j.-hermsen"
+    "url": "https://www.concertgebouw.nl/concerten/43931232-scherpdenkers-joke-j.-hermsen",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Stormram: Nieuwe Noordelijke Makers",
@@ -50423,7 +51248,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45913698-zing-cirkel-concertgebouw"
+    "url": "https://www.concertgebouw.nl/concerten/45913698-zing-cirkel-concertgebouw",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Anna Sollewijn",
@@ -50457,7 +51285,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46273210-basement-sessions-enji"
+    "url": "https://www.concertgebouw.nl/concerten/46273210-basement-sessions-enji",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Burning City",
@@ -50610,7 +51441,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45912970-matthaus-passion-met-passie"
+    "url": "https://www.concertgebouw.nl/concerten/45912970-matthaus-passion-met-passie",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Nick Schilder",
@@ -50726,7 +51560,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45900873-bachs-matthaus-passion-met-het-concertgebouworkest"
+    "url": "https://www.concertgebouw.nl/concerten/45900873-bachs-matthaus-passion-met-het-concertgebouworkest",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Britpop – A Flashback to the Nineties",
@@ -51287,7 +52124,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45558880-bachs-matthaus-passion-met-nederlands-kamerorkest"
+    "url": "https://www.concertgebouw.nl/concerten/45558880-bachs-matthaus-passion-met-nederlands-kamerorkest",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Beach Boys' Best",
@@ -51403,7 +52243,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/44800949-familieconcert-zing-mee---slodde-vos-4"
+    "url": "https://www.concertgebouw.nl/concerten/44800949-familieconcert-zing-mee---slodde-vos-4",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Fimiguerrero",
@@ -51455,7 +52298,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45744212-karina-canellakis-dirigeert-debussys-pelleas-et-melisande"
+    "url": "https://www.concertgebouw.nl/concerten/45744212-karina-canellakis-dirigeert-debussys-pelleas-et-melisande",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Kees van Amstel - Mogen we eerder weg?",
@@ -51537,7 +52383,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43425441-meesters-op-de-gitaar-petrit-ceku-speelt-barber-paganini-en-rodrigo"
+    "url": "https://www.concertgebouw.nl/concerten/43425441-meesters-op-de-gitaar-petrit-ceku-speelt-barber-paganini-en-rodrigo",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Mega Après-ski Kolkzicht",
@@ -51734,7 +52583,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155382&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155382&lang=en"
   },
   {
     "title": "The Skatalites",
@@ -51848,7 +52697,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45900874-bachs-matthaus-passion-met-het-concertgebouworkest"
+    "url": "https://www.concertgebouw.nl/concerten/45900874-bachs-matthaus-passion-met-het-concertgebouworkest",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Band of Friends",
@@ -52030,7 +52882,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46322412-kcov-excelsior-met-bachs-matthaus-passion"
+    "url": "https://www.concertgebouw.nl/concerten/46322412-kcov-excelsior-met-bachs-matthaus-passion",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Kamerorkest v/h Noorden & Marco Danesi - Dromen, gebeden en rubberlaarzen",
@@ -52259,7 +53114,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37970599-vroege-strijkkwartetten-door-ensemble-les-recreations"
+    "url": "https://www.concertgebouw.nl/concerten/37970599-vroege-strijkkwartetten-door-ensemble-les-recreations",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Welkom bij de ‘Alvetsjerkentoer’ van Peter en Engbert!",
@@ -52277,7 +53135,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45558879-bachs-matthaus-passion-met-nederlands-kamerorkest"
+    "url": "https://www.concertgebouw.nl/concerten/45558879-bachs-matthaus-passion-met-nederlands-kamerorkest",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Emei",
@@ -52293,7 +53154,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46184993-freddie-mercury---the-legend-lives-on"
+    "url": "https://www.concertgebouw.nl/concerten/46184993-freddie-mercury---the-legend-lives-on",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Huub van der Lubbe en Jan Robijns NEEM HET LICHT",
@@ -52324,7 +53188,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37899501-trio-wanderer-speelt-mendelssohn-en-ravel"
+    "url": "https://www.concertgebouw.nl/concerten/37899501-trio-wanderer-speelt-mendelssohn-en-ravel",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Winschoter Stadsjournaal",
@@ -52359,7 +53226,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46186372-freddie-mercury---the-legend-lives-on"
+    "url": "https://www.concertgebouw.nl/concerten/46186372-freddie-mercury---the-legend-lives-on",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Ivgi&Greben - What we leave behind",
@@ -52446,7 +53316,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43931243-will-liverman-mahlers-kindertotenlieder-en-art-songs-volgens-liverman"
+    "url": "https://www.concertgebouw.nl/concerten/43931243-will-liverman-mahlers-kindertotenlieder-en-art-songs-volgens-liverman",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Will Livermann: Mahlers Kindertotenlieder en 'art songs' volgens Liverman",
@@ -52499,7 +53372,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/39937293-matthaus-passion-ton-koopman-en-amsterdam-baroque-orchestra-choir"
+    "url": "https://www.concertgebouw.nl/concerten/39937293-matthaus-passion-ton-koopman-en-amsterdam-baroque-orchestra-choir",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Meester Mark - Later word ik 7",
@@ -52600,7 +53476,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46164958-amimea"
+    "url": "https://www.concertgebouw.nl/concerten/46164958-amimea",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Alizade",
@@ -52769,7 +53648,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155308&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155308&lang=en"
   },
   {
     "title": "Nabil",
@@ -53113,7 +53992,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45912969-matthaus-passion-met-passie"
+    "url": "https://www.concertgebouw.nl/concerten/45912969-matthaus-passion-met-passie",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Micky Overman Netherlands 2027",
@@ -53263,7 +54145,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46119711-toonkunstkoor-amsterdam-zingt-bachs-matthaus-passion"
+    "url": "https://www.concertgebouw.nl/concerten/46119711-toonkunstkoor-amsterdam-zingt-bachs-matthaus-passion",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Veulpoepers",
@@ -53461,7 +54346,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=153947&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=153947&lang=en"
   },
   {
     "title": "Hannah Mae",
@@ -53560,7 +54445,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45912968-matthaus-passion-met-passie"
+    "url": "https://www.concertgebouw.nl/concerten/45912968-matthaus-passion-met-passie",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Miss Montreal",
@@ -53632,7 +54520,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45912967-pergolesis-stabat-mater"
+    "url": "https://www.concertgebouw.nl/concerten/45912967-pergolesis-stabat-mater",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Personal Trainer",
@@ -53793,7 +54684,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45912966-authentieke-uitvoering-van-handels-messiah"
+    "url": "https://www.concertgebouw.nl/concerten/45912966-authentieke-uitvoering-van-handels-messiah",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Autismeweek: activiteiten Friesland",
@@ -53854,7 +54748,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46170709-jean-michel-blais"
+    "url": "https://www.concertgebouw.nl/concerten/46170709-jean-michel-blais",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Mendelssohns Vioolconcert door Alexandra Conunova & Beethoven 8",
@@ -53863,7 +54760,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37970594-mendelssohns-vioolconcert-door-alexandra-conunova-beethoven-8"
+    "url": "https://www.concertgebouw.nl/concerten/37970594-mendelssohns-vioolconcert-door-alexandra-conunova-beethoven-8",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "NIEUW! Happen en Stappen in de Kolonie",
@@ -54064,7 +54964,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45912965-vivaldis-vier-jaargetijden"
+    "url": "https://www.concertgebouw.nl/concerten/45912965-vivaldis-vier-jaargetijden",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Vos & Haas samen in het bos",
@@ -54126,7 +55029,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45946846-coltrane-100---joshua-redman-jazz-orchestra-of-the-concertgebouw"
+    "url": "https://www.concertgebouw.nl/concerten/45946846-coltrane-100---joshua-redman-jazz-orchestra-of-the-concertgebouw",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Dudok Quartet",
@@ -54160,7 +55066,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37899502-lukas-sternath-speelt-schubert-en-liszt"
+    "url": "https://www.concertgebouw.nl/concerten/37899502-lukas-sternath-speelt-schubert-en-liszt",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "OnderOns creatieve workshop: mozaïek",
@@ -54206,7 +55115,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155777&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155777&lang=en"
   },
   {
     "title": "Bad Nerves (UK) + support",
@@ -54309,7 +55218,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45929555-jorge-drexler"
+    "url": "https://www.concertgebouw.nl/concerten/45929555-jorge-drexler",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Maya Fridman en het Muziek",
@@ -54568,7 +55480,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46013600-mahlers-vijfde-en-beethovens-tripelconcert-met-sinfonia"
+    "url": "https://www.concertgebouw.nl/concerten/46013600-mahlers-vijfde-en-beethovens-tripelconcert-met-sinfonia",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Marjolein Meijers",
@@ -54688,7 +55603,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154766&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154766&lang=en"
   },
   {
     "title": "Zeke (USA) + support",
@@ -54899,7 +55814,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155791&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155791&lang=en"
   },
   {
     "title": "Janine Jansen en Concertgebouworkest in Beethovens Vioolconcert",
@@ -54908,7 +55823,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45900868-janine-jansen-en-concertgebouworkest-in-beethovens-vioolconcert"
+    "url": "https://www.concertgebouw.nl/concerten/45900868-janine-jansen-en-concertgebouworkest-in-beethovens-vioolconcert",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Joeso Peters",
@@ -55040,7 +55958,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37331015-schumann-quartett-speelt-brahms-strijkkwartet-nr.-2"
+    "url": "https://www.concertgebouw.nl/concerten/37331015-schumann-quartett-speelt-brahms-strijkkwartet-nr.-2",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Stefan de Walle, Achraf Koutet e.a. - Het uur van de waarheid",
@@ -55118,7 +56039,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45901519-vriendenrepetitie-janine-jansen-en-concertgebouworkest-in-beethovens-vioolconcert"
+    "url": "https://www.concertgebouw.nl/concerten/45901519-vriendenrepetitie-janine-jansen-en-concertgebouworkest-in-beethovens-vioolconcert",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Weg Ermee (5+)",
@@ -55454,7 +56378,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46165272-kinderen-voor-kinderen-zangworkshop-6"
+    "url": "https://www.concertgebouw.nl/concerten/46165272-kinderen-voor-kinderen-zangworkshop-6",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Kleuren moeten ook slapen",
@@ -55472,7 +56399,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45868608-kleutersinfonietta-stuiterstokken-4-en-5-jaar"
+    "url": "https://www.concertgebouw.nl/concerten/45868608-kleutersinfonietta-stuiterstokken-4-en-5-jaar",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Lebbis Satan is moe",
@@ -55495,7 +56425,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45558878-lorenzo-viotti-en-gautier-capucon-met-elgar-en-tsjaikovski"
+    "url": "https://www.concertgebouw.nl/concerten/45558878-lorenzo-viotti-en-gautier-capucon-met-elgar-en-tsjaikovski",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Luuk Weggemans - Lach maar om mij",
@@ -55629,7 +56562,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37331016-schumann-quartett-speelt-brahms-strijkkwartet-nr.-2"
+    "url": "https://www.concertgebouw.nl/concerten/37331016-schumann-quartett-speelt-brahms-strijkkwartet-nr.-2",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Sem Konijn - Populisme De Musical",
@@ -55647,7 +56583,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45744210-sjostakovitsj-15-berios-sinfonia-onder-petrenko"
+    "url": "https://www.concertgebouw.nl/concerten/45744210-sjostakovitsj-15-berios-sinfonia-onder-petrenko",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Sven Ratzke - Kopfkino",
@@ -55753,7 +56692,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45909525-betoverende-canto-ostinato-door-pianoduo-scholtes-janssens"
+    "url": "https://www.concertgebouw.nl/concerten/45909525-betoverende-canto-ostinato-door-pianoduo-scholtes-janssens",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Bluesclub Kielzog",
@@ -55833,7 +56775,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37970595-familieconcert-carmen-een-stierlijk-muzikaal-verhaal-6"
+    "url": "https://www.concertgebouw.nl/concerten/37970595-familieconcert-carmen-een-stierlijk-muzikaal-verhaal-6",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Frans Kalf",
@@ -55916,7 +56861,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45900869-janine-jansen-en-concertgebouworkest-in-beethovens-vioolconcert"
+    "url": "https://www.concertgebouw.nl/concerten/45900869-janine-jansen-en-concertgebouworkest-in-beethovens-vioolconcert",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Klassieke Vrienden Tim Nobel ontvangt The Ghost, the King and I",
@@ -55959,7 +56907,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45868605-kleutersinfonietta-stuiterstokken-4-en-5-jaar"
+    "url": "https://www.concertgebouw.nl/concerten/45868605-kleutersinfonietta-stuiterstokken-4-en-5-jaar",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Ladies Night Run Emmen",
@@ -55988,7 +56939,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43931244-laurence-kilsby-en-ella-oneill-de-kleine-zeemeermin"
+    "url": "https://www.concertgebouw.nl/concerten/43931244-laurence-kilsby-en-ella-oneill-de-kleine-zeemeermin",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Leonard Cohen tribute",
@@ -56247,7 +57201,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46174281-gabriel-rios-augusto-bracho-ruben-samama-present-sietepe"
+    "url": "https://www.concertgebouw.nl/concerten/46174281-gabriel-rios-augusto-bracho-ruben-samama-present-sietepe",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Het Houten Huis & Nordland Visual Theatre, Tryater en Club Guy & Roni",
@@ -56307,7 +57264,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/38255295-beethovens-symfonie-nr.-9-met-ivan-fischer-budapest-festival-orchestra"
+    "url": "https://www.concertgebouw.nl/concerten/38255295-beethovens-symfonie-nr.-9-met-ivan-fischer-budapest-festival-orchestra",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Christian van Eijkelenburg Smalltalk",
@@ -56476,7 +57436,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37970597-elionor-martinez-van-monteverdi-tot-handel"
+    "url": "https://www.concertgebouw.nl/concerten/37970597-elionor-martinez-van-monteverdi-tot-handel",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Ilse Warringa, Theo Maassen e.a. RATATATATA!",
@@ -56558,7 +57521,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37970596-rachmaninoffs-pianoconcert-nr.-2-door-seong-jin-cho"
+    "url": "https://www.concertgebouw.nl/concerten/37970596-rachmaninoffs-pianoconcert-nr.-2-door-seong-jin-cho",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Rising Stars: sopraan Elionor Martínez",
@@ -56809,7 +57775,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45900870-mitsuko-uchida-concertgebouworkest-met-beethoven"
+    "url": "https://www.concertgebouw.nl/concerten/45900870-mitsuko-uchida-concertgebouworkest-met-beethoven",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Motorpsycho",
@@ -56907,7 +57876,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43931233-scherpdenkers-rasit-elibol"
+    "url": "https://www.concertgebouw.nl/concerten/43931233-scherpdenkers-rasit-elibol",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Sem Konijn - Populisme De Musical",
@@ -57230,7 +58202,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45900871-mitsuko-uchida-concertgebouworkest-met-beethoven"
+    "url": "https://www.concertgebouw.nl/concerten/45900871-mitsuko-uchida-concertgebouworkest-met-beethoven",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Motel Westcoast 20 Years!",
@@ -57439,7 +58414,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154962&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154962&lang=en"
   },
   {
     "title": "Bonte Markt Vlootdag",
@@ -57478,7 +58453,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45901019-concertgebouworkest-essentials-beethovens-pianoconcert-nr.-2"
+    "url": "https://www.concertgebouw.nl/concerten/45901019-concertgebouworkest-essentials-beethovens-pianoconcert-nr.-2",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Creedence Clearwater Revival by The Fortunate Sons",
@@ -57606,7 +58584,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45884566-italiaans-vuur-met-alon-sariel-en-combattimento"
+    "url": "https://www.concertgebouw.nl/concerten/45884566-italiaans-vuur-met-alon-sariel-en-combattimento",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Ivo Pogorelich",
@@ -57642,7 +58623,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43714221-janines-beethoven-alle-vioolsonates-met-denis-kozhukhin-deel-1"
+    "url": "https://www.concertgebouw.nl/concerten/43714221-janines-beethoven-alle-vioolsonates-met-denis-kozhukhin-deel-1",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Jim Gardner",
@@ -57674,7 +58658,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45868602-kleutersinfonietta-stuiterstokken-4-en-5-jaar"
+    "url": "https://www.concertgebouw.nl/concerten/45868602-kleutersinfonietta-stuiterstokken-4-en-5-jaar",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Lach maar om mij - Luuk Weggemans",
@@ -57758,7 +58745,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46358339-nino-gvetadze-speelt-rachmaninoff-en-prokofjev-in-de-schijnwerpers"
+    "url": "https://www.concertgebouw.nl/concerten/46358339-nino-gvetadze-speelt-rachmaninoff-en-prokofjev-in-de-schijnwerpers",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "O’DREAMS",
@@ -58020,7 +59010,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45912964-authentieke-uitvoering-van-mozarts-requiem"
+    "url": "https://www.concertgebouw.nl/concerten/45912964-authentieke-uitvoering-van-mozarts-requiem",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Brucified | tribute to Bruce Springsteen - Working on a Dream",
@@ -58117,7 +59110,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/41271749-grote-pianisten-nikolai-lugansky-speelt-chopin-en-schumann"
+    "url": "https://www.concertgebouw.nl/concerten/41271749-grote-pianisten-nikolai-lugansky-speelt-chopin-en-schumann",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Janke Dekker - De Mooie Dingen",
@@ -58286,7 +59282,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37970598-saint-saens-orgelsymfonie-onder-leiding-van-aurel-dawidiuk"
+    "url": "https://www.concertgebouw.nl/concerten/37970598-saint-saens-orgelsymfonie-onder-leiding-van-aurel-dawidiuk",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "SenTjerra",
@@ -58407,7 +59406,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/44728382-babyconcert-0-t-m-18-maanden"
+    "url": "https://www.concertgebouw.nl/concerten/44728382-babyconcert-0-t-m-18-maanden",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Dylan",
@@ -58442,7 +59444,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/38255296-janines-beethoven-alle-vioolsonates-met-denis-kozhukhin-deel-2"
+    "url": "https://www.concertgebouw.nl/concerten/38255296-janines-beethoven-alle-vioolsonates-met-denis-kozhukhin-deel-2",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Muzikale Herinneringen",
@@ -58476,7 +59481,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/38255297-janines-beethoven-alle-vioolsonates-met-denis-kozhukhin-deel-3"
+    "url": "https://www.concertgebouw.nl/concerten/38255297-janines-beethoven-alle-vioolsonates-met-denis-kozhukhin-deel-3",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Kees Prins YESTERDAY",
@@ -58765,7 +59773,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/41773098-barragan-wildschut-la-marca-en-ionita-in-mozarts-klarinetkwartet"
+    "url": "https://www.concertgebouw.nl/concerten/41773098-barragan-wildschut-la-marca-en-ionita-in-mozarts-klarinetkwartet",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Black Doldrums",
@@ -58773,7 +59784,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=153826&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=153826&lang=en"
   },
   {
     "title": "Clean Pete Klassieke Revue met Thomas Beijer",
@@ -59072,7 +60083,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/39937294-beethoven-7-en-griegs-pianoconcert-door-orkest-phion-en-denis-kozhukhin"
+    "url": "https://www.concertgebouw.nl/concerten/39937294-beethoven-7-en-griegs-pianoconcert-door-orkest-phion-en-denis-kozhukhin",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Blackbird",
@@ -59427,7 +60441,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43353330-sheku-kanneh-mason-en-benjamin-grosvenor-in-beethoven-en-rachmaninoff"
+    "url": "https://www.concertgebouw.nl/concerten/43353330-sheku-kanneh-mason-en-benjamin-grosvenor-in-beethoven-en-rachmaninoff",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Skroetbalg",
@@ -59435,7 +60452,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155798&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155798&lang=en"
   },
   {
     "title": "Steeds lichter",
@@ -59663,7 +60680,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=156029&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=156029&lang=en"
   },
   {
     "title": "Fomies (CH) + support",
@@ -59836,7 +60853,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43641531-meesters-op-de-gitaar-marcin-dylla-met-spaans-mexicaans-programma"
+    "url": "https://www.concertgebouw.nl/concerten/43641531-meesters-op-de-gitaar-marcin-dylla-met-spaans-mexicaans-programma",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Mendelssohns Vioolconcert door Christian Tetzlaff",
@@ -59845,7 +60865,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45728373-mendelssohns-vioolconcert-door-christian-tetzlaff"
+    "url": "https://www.concertgebouw.nl/concerten/45728373-mendelssohns-vioolconcert-door-christian-tetzlaff",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Meneer Monster - De Waanzinnige Boomhut Met 78 Verdiepingen",
@@ -59884,7 +60907,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45255040-nederlandse-bachvereniging-lucie-horsch-bach-toen-nu"
+    "url": "https://www.concertgebouw.nl/concerten/45255040-nederlandse-bachvereniging-lucie-horsch-bach-toen-nu",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Ocobar - BEST OF CLAPTON",
@@ -60066,7 +61092,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37970600-barok-op-zondagmiddag-helsinki-baroque-orchestra-met-klavecimbelconcerten-van-bach"
+    "url": "https://www.concertgebouw.nl/concerten/37970600-barok-op-zondagmiddag-helsinki-baroque-orchestra-met-klavecimbelconcerten-van-bach",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Beethoven en Sjostakovitsj door het Paddington Trio",
@@ -60075,7 +61104,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37970593-beethoven-en-sjostakovitsj-door-het-paddington-trio"
+    "url": "https://www.concertgebouw.nl/concerten/37970593-beethoven-en-sjostakovitsj-door-het-paddington-trio",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Café Klassiek",
@@ -60099,7 +61131,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45901017-concertgebouworkest-kinderconcert-sacre-du-printemps-8"
+    "url": "https://www.concertgebouw.nl/concerten/45901017-concertgebouworkest-kinderconcert-sacre-du-printemps-8",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "DE BESTORMING",
@@ -60260,7 +61295,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45868599-kleutersinfonietta-stuiterstokken-4-en-5-jaar"
+    "url": "https://www.concertgebouw.nl/concerten/45868599-kleutersinfonietta-stuiterstokken-4-en-5-jaar",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Landstede Hammers - Kangoeroes Basket Mechelen",
@@ -60587,7 +61625,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45965224-mariza"
+    "url": "https://www.concertgebouw.nl/concerten/45965224-mariza",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Mattias Spee - Insomnia",
@@ -60596,7 +61637,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45991426-mattias-spee---insomnia"
+    "url": "https://www.concertgebouw.nl/concerten/45991426-mattias-spee---insomnia",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "New Wave - All Stars",
@@ -60688,7 +61732,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45901016-de-grillige-zee-van-britten-en-debussy-met-het-concertgebouworkest"
+    "url": "https://www.concertgebouw.nl/concerten/45901016-de-grillige-zee-van-britten-en-debussy-met-het-concertgebouworkest",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Elba Ramalho",
@@ -60714,7 +61761,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37401729-goldmund-quartett-speelt-fazil-say-en-dvorak"
+    "url": "https://www.concertgebouw.nl/concerten/37401729-goldmund-quartett-speelt-fazil-say-en-dvorak",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Hopper Pubquiz",
@@ -60850,7 +61900,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45913695-zing-cirkel-concertgebouw"
+    "url": "https://www.concertgebouw.nl/concerten/45913695-zing-cirkel-concertgebouw",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "tindersticks",
@@ -60906,7 +61959,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45901015-de-grillige-zee-van-britten-en-debussy-met-het-concertgebouworkest"
+    "url": "https://www.concertgebouw.nl/concerten/45901015-de-grillige-zee-van-britten-en-debussy-met-het-concertgebouworkest",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Die Spitz",
@@ -61240,7 +62296,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43931245-classical-highlights-operaklassiekers-door-sophia-burgos-en-linard-vrielink"
+    "url": "https://www.concertgebouw.nl/concerten/43931245-classical-highlights-operaklassiekers-door-sophia-burgos-en-linard-vrielink",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Concertgebouworkest Essentials: Debussy's La mer",
@@ -61249,7 +62308,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45901014-concertgebouworkest-essentials-debussys-la-mer"
+    "url": "https://www.concertgebouw.nl/concerten/45901014-concertgebouworkest-essentials-debussys-la-mer",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "DRUKWERK",
@@ -61593,7 +62655,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45728590-alexander-melnikov-met-pianoconcert-nr.-2-van-sjostakovitsj"
+    "url": "https://www.concertgebouw.nl/concerten/45728590-alexander-melnikov-met-pianoconcert-nr.-2-van-sjostakovitsj",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "An Evening With The Pineapple Thief",
@@ -61851,7 +62916,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154037&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154037&lang=en"
   },
   {
     "title": "Moss (NL) + Danny van der Wielen (NL)",
@@ -61959,7 +63024,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45744277-respighi-moussa-met-deneve-lamsma"
+    "url": "https://www.concertgebouw.nl/concerten/45744277-respighi-moussa-met-deneve-lamsma",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Richard Thompson Band",
@@ -62075,7 +63143,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46037243-verklaar-de-nacht---strauss-schonberg"
+    "url": "https://www.concertgebouw.nl/concerten/46037243-verklaar-de-nacht---strauss-schonberg",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Volviers",
@@ -62092,7 +63163,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45728589-alexander-melnikov-met-pianoconcert-nr.-2-van-sjostakovitsj"
+    "url": "https://www.concertgebouw.nl/concerten/45728589-alexander-melnikov-met-pianoconcert-nr.-2-van-sjostakovitsj",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Bruchs Vioolconcert door Maria Ioudenitch & Prokofjevs Assepoester",
@@ -62101,7 +63175,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37970601-bruchs-vioolconcert-door-maria-ioudenitch-prokofjevs-assepoester"
+    "url": "https://www.concertgebouw.nl/concerten/37970601-bruchs-vioolconcert-door-maria-ioudenitch-prokofjevs-assepoester",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Cirque Acrobatique - Amilia",
@@ -62119,7 +63196,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43353331-close-up-concertgebouworkest-andante-cantabile"
+    "url": "https://www.concertgebouw.nl/concerten/43353331-close-up-concertgebouworkest-andante-cantabile",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Deryck Whibley  (Sum 41)",
@@ -62626,7 +63706,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45929936-sven-figee---the-listening-room"
+    "url": "https://www.concertgebouw.nl/concerten/45929936-sven-figee---the-listening-room",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "BeeGees by Maincourse",
@@ -62954,7 +64037,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/41773097-ferschtman-karizna-en-pace-met-brahms-en-het-echtpaar-schumann"
+    "url": "https://www.concertgebouw.nl/concerten/41773097-ferschtman-karizna-en-pace-met-brahms-en-het-echtpaar-schumann",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Freek de Jonge Wisten wij veel",
@@ -63150,7 +64236,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45901013-van-bach-tot-handel-met-het-concertgebouworkest"
+    "url": "https://www.concertgebouw.nl/concerten/45901013-van-bach-tot-handel-met-het-concertgebouworkest",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Vitesse - FC Volendam",
@@ -63355,7 +64444,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45868894-herdenkingsconcert-lou-10"
+    "url": "https://www.concertgebouw.nl/concerten/45868894-herdenkingsconcert-lou-10",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Het uur van de waarheid",
@@ -63490,7 +64582,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45744276-the-tallis-scholars-zingen-palestrina-muhly"
+    "url": "https://www.concertgebouw.nl/concerten/45744276-the-tallis-scholars-zingen-palestrina-muhly",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Victor Wooten & The Wooten Brothers",
@@ -63598,7 +64693,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37970602-kwintetten-voor-piano-en-blazers-door-musici-van-het-concertgebouworkest"
+    "url": "https://www.concertgebouw.nl/concerten/37970602-kwintetten-voor-piano-en-blazers-door-musici-van-het-concertgebouworkest",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Loes Luca & The Ramblers - RAMBLIN’ WITH LOES",
@@ -63641,7 +64739,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/44800952-peuterconcert-een-kist-vol-lenteliedjes-2"
+    "url": "https://www.concertgebouw.nl/concerten/44800952-peuterconcert-een-kist-vol-lenteliedjes-2",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Pippi en de Piraten (6+)",
@@ -63676,7 +64777,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45901154-van-bach-tot-handel-met-het-concertgebouworkest"
+    "url": "https://www.concertgebouw.nl/concerten/45901154-van-bach-tot-handel-met-het-concertgebouworkest",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Vos en Haas",
@@ -63779,7 +64883,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46340163-the-music-of-simon-garfunkel"
+    "url": "https://www.concertgebouw.nl/concerten/46340163-the-music-of-simon-garfunkel",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Theater Na de Dam — De Lawei Producties",
@@ -63884,7 +64991,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46340008-the-music-of-simon-garfunkel"
+    "url": "https://www.concertgebouw.nl/concerten/46340008-the-music-of-simon-garfunkel",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Theater Na de Dam — De Lawei Producties",
@@ -63964,7 +65074,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43931246-karsu"
+    "url": "https://www.concertgebouw.nl/concerten/43931246-karsu",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Lambrini Girls",
@@ -64232,7 +65345,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45901153-lang-lang-klaus-makela-en-het-concertgebouworkest-met-saint-saens"
+    "url": "https://www.concertgebouw.nl/concerten/45901153-lang-lang-klaus-makela-en-het-concertgebouworkest-met-saint-saens",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Lunchconcert klassiek",
@@ -64428,7 +65544,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43714222-bram-van-sambeek-animato-kwartet-feest-voor-fagot-en-strijkkwartet"
+    "url": "https://www.concertgebouw.nl/concerten/43714222-bram-van-sambeek-animato-kwartet-feest-voor-fagot-en-strijkkwartet",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Crazy Piano's",
@@ -64455,7 +65574,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45744302-de-tribale-trommels-van-ortiz-en-revueltas"
+    "url": "https://www.concertgebouw.nl/concerten/45744302-de-tribale-trommels-van-ortiz-en-revueltas",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Donar Groningen - Zorg en Zekerheid Leiden",
@@ -64634,7 +65756,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45728588-lorenzo-viotti-leidt-mahler-7-bij-het-nederlands-philharmonisch"
+    "url": "https://www.concertgebouw.nl/concerten/45728588-lorenzo-viotti-leidt-mahler-7-bij-het-nederlands-philharmonisch",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Martijn Crins - Kooiapen (try-out)",
@@ -64742,7 +65867,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=156010&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=156010&lang=en"
   },
   {
     "title": "Theater Utrecht THE SCREAM",
@@ -64825,7 +65950,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37970604-beethoven-ronald-brautigam-speelt-o.a.-sonate-nr.-32-en-diabelli-variaties"
+    "url": "https://www.concertgebouw.nl/concerten/37970604-beethoven-ronald-brautigam-speelt-o.a.-sonate-nr.-32-en-diabelli-variaties",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Beethoven! Ronald Brautigam speelt pianosonates (deel 3)",
@@ -64867,7 +65995,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/41271750-grote-pianisten-arcadi-volodos"
+    "url": "https://www.concertgebouw.nl/concerten/41271750-grote-pianisten-arcadi-volodos",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "JazzProSessies",
@@ -64900,7 +66031,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45901322-lang-lang-klaus-makela-en-het-concertgebouworkest-met-saint-saens"
+    "url": "https://www.concertgebouw.nl/concerten/45901322-lang-lang-klaus-makela-en-het-concertgebouworkest-met-saint-saens",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Mees Kees - De Husselrace (7+)",
@@ -64918,7 +66052,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37970603-mendelssohns-italiaanse-en-sterviolist-elli-choi-speelt-paganini"
+    "url": "https://www.concertgebouw.nl/concerten/37970603-mendelssohns-italiaanse-en-sterviolist-elli-choi-speelt-paganini",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Moederdag Themadiner",
@@ -65068,7 +66205,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/44728385-babyconcert-0-t-m-18-maanden"
+    "url": "https://www.concertgebouw.nl/concerten/44728385-babyconcert-0-t-m-18-maanden",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Gracie Abrams: The Look at My Life Tour",
@@ -65103,7 +66243,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45728587-lorenzo-viotti-leidt-mahler-7-bij-het-nederlands-philharmonisch"
+    "url": "https://www.concertgebouw.nl/concerten/45728587-lorenzo-viotti-leidt-mahler-7-bij-het-nederlands-philharmonisch",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Motetten van Bach",
@@ -65129,7 +66272,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37899503-trio-con-brio-copenhagen-weinberg-en-schubert"
+    "url": "https://www.concertgebouw.nl/concerten/37899503-trio-con-brio-copenhagen-weinberg-en-schubert",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Ólafur Arnalds",
@@ -65185,7 +66331,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43931247-dutch-jazz-heritage-surinaamse-jazz-kid-dynamite"
+    "url": "https://www.concertgebouw.nl/concerten/43931247-dutch-jazz-heritage-surinaamse-jazz-kid-dynamite",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Feestwike Stynsgea",
@@ -65656,7 +66805,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45901321-riccardo-chailly-leidt-rachmaninoff-bij-het-concertgebouworkest"
+    "url": "https://www.concertgebouw.nl/concerten/45901321-riccardo-chailly-leidt-rachmaninoff-bij-het-concertgebouworkest",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Ronald Snijders en Pieter Jouke Staat van Verwarring",
@@ -65679,7 +66831,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/8507459-spraakmakers-georgina-verbaan-jan-decleir-over-angst-en-erfelijk-koningschap"
+    "url": "https://www.concertgebouw.nl/concerten/8507459-spraakmakers-georgina-verbaan-jan-decleir-over-angst-en-erfelijk-koningschap",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Syb van der Ploeg, Noord Nederlands Orkest - Noord Nederlands Orkest x De Kast",
@@ -65774,7 +66929,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155052&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155052&lang=en"
   },
   {
     "title": "Codeine (USA) + support",
@@ -65965,7 +67120,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/39937295-otilka-quartet-van-schubert-tot-sjostakovitsj"
+    "url": "https://www.concertgebouw.nl/concerten/39937295-otilka-quartet-van-schubert-tot-sjostakovitsj",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Pinksterfeesten en Vlaggetjesdag",
@@ -66023,7 +67181,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45901320-riccardo-chailly-leidt-rachmaninoff-bij-het-concertgebouworkest"
+    "url": "https://www.concertgebouw.nl/concerten/45901320-riccardo-chailly-leidt-rachmaninoff-bij-het-concertgebouworkest",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Robert Jon & The Wreck",
@@ -66366,7 +67527,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43714223-meesters-op-de-gitaar-stephanie-jones-speelt-piazzollas-de-vier-jaargetijden"
+    "url": "https://www.concertgebouw.nl/concerten/43714223-meesters-op-de-gitaar-stephanie-jones-speelt-piazzollas-de-vier-jaargetijden",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Meneer Monster - De Gruffalo (3+)",
@@ -66463,7 +67627,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45901319-riccardo-chailly-leidt-rachmaninoff-bij-het-concertgebouworkest"
+    "url": "https://www.concertgebouw.nl/concerten/45901319-riccardo-chailly-leidt-rachmaninoff-bij-het-concertgebouworkest",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Teun Van den Elzen - ZE MOESTEN EENS WETEN",
@@ -66517,7 +67684,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155796&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155796&lang=en"
   },
   {
     "title": "Windhand (USA) + support",
@@ -66536,7 +67703,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45913191-authentieke-uitvoering-van-mozarts-requiem"
+    "url": "https://www.concertgebouw.nl/concerten/45913191-authentieke-uitvoering-van-mozarts-requiem",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Culturele bijeenkomst Oudeschoot",
@@ -66592,7 +67762,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/44800954-familieconcert-bon-dia-in-de-jungle-4"
+    "url": "https://www.concertgebouw.nl/concerten/44800954-familieconcert-bon-dia-in-de-jungle-4",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Gavran + Thistle Sifter",
@@ -66718,7 +67891,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37970605-ravels-meesterlijke-balletmuziek-daphnis-et-chloe"
+    "url": "https://www.concertgebouw.nl/concerten/37970605-ravels-meesterlijke-balletmuziek-daphnis-et-chloe",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Saga - 50Th Anniversary",
@@ -66774,7 +67950,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46303963-yuri-honing-acoustic-quartet---this-is-not-david-bowie"
+    "url": "https://www.concertgebouw.nl/concerten/46303963-yuri-honing-acoustic-quartet---this-is-not-david-bowie",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Allie Sherlock",
@@ -66878,7 +68057,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46361723-svaneborg-kardyb"
+    "url": "https://www.concertgebouw.nl/concerten/46361723-svaneborg-kardyb",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Vivaldi's Vier jaargetijden",
@@ -66887,7 +68069,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45912963-vivaldis-vier-jaargetijden"
+    "url": "https://www.concertgebouw.nl/concerten/45912963-vivaldis-vier-jaargetijden",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Amsterdam Sinfonietta & VOCES8",
@@ -66949,7 +68134,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43714224-julian-pregardien-zingt-beethoven-en-schubert"
+    "url": "https://www.concertgebouw.nl/concerten/43714224-julian-pregardien-zingt-beethoven-en-schubert",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Kyle Gordon",
@@ -66975,7 +68163,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37970606-sir-simon-rattle-dirigeert-mahler-en-beethoven"
+    "url": "https://www.concertgebouw.nl/concerten/37970606-sir-simon-rattle-dirigeert-mahler-en-beethoven",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "A. Blomqvist",
@@ -66983,7 +68174,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46304206-a.-blomqvist"
+    "url": "https://www.concertgebouw.nl/concerten/46304206-a.-blomqvist",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Brand New Musicals: Dionne Verwey - Kapsalon de Musical (try-out)",
@@ -67099,7 +68293,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43714225-piano-nights-de-mooiste-pianomuziek-van-alle-tijden"
+    "url": "https://www.concertgebouw.nl/concerten/43714225-piano-nights-de-mooiste-pianomuziek-van-alle-tijden",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Shanna Slaap, Teuntje Post - Dolly Dots de musical",
@@ -67145,7 +68342,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45913693-zing-cirkel-concertgebouw"
+    "url": "https://www.concertgebouw.nl/concerten/45913693-zing-cirkel-concertgebouw",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "bdrmm",
@@ -67153,7 +68353,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155766&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155766&lang=en"
   },
   {
     "title": "bdrmm (UK) + support",
@@ -67264,7 +68464,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37899504-jeneba-kanneh-mason-speelt-chopins-ballades"
+    "url": "https://www.concertgebouw.nl/concerten/37899504-jeneba-kanneh-mason-speelt-chopins-ballades",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Kapsalon de Musical",
@@ -67336,7 +68539,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46370373-the-music-of-fleetwood-mac"
+    "url": "https://www.concertgebouw.nl/concerten/46370373-the-music-of-fleetwood-mac",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "The Story: Beethoven & Napoleon",
@@ -67345,7 +68551,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43714226-the-story-beethoven-napoleon"
+    "url": "https://www.concertgebouw.nl/concerten/43714226-the-story-beethoven-napoleon",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "20 jaar 3JS - 3JS",
@@ -67591,7 +68800,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46370372-the-music-of-fleetwood-mac"
+    "url": "https://www.concertgebouw.nl/concerten/46370372-the-music-of-fleetwood-mac",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "The NextStreet Boys",
@@ -67611,7 +68823,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43714227-the-story-beethoven-napoleon"
+    "url": "https://www.concertgebouw.nl/concerten/43714227-the-story-beethoven-napoleon",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Viggo Waas & Eddie B Wahr - Eigenlijk",
@@ -67827,7 +69042,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43931249-nieuwe-blik-terug-classical-spirituals"
+    "url": "https://www.concertgebouw.nl/concerten/43931249-nieuwe-blik-terug-classical-spirituals",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Nikola Meeuwsen speelt Mozarts Pianoconcert nr. 23",
@@ -67836,7 +69054,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45728586-nikola-meeuwsen-speelt-mozarts-pianoconcert-nr.-23"
+    "url": "https://www.concertgebouw.nl/concerten/45728586-nikola-meeuwsen-speelt-mozarts-pianoconcert-nr.-23",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Pierre-Laurent Aimard speelt Beethovens Pianoconcert nr. 5",
@@ -67845,7 +69066,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45744330-pierre-laurent-aimard-speelt-beethovens-pianoconcert-nr.-5"
+    "url": "https://www.concertgebouw.nl/concerten/45744330-pierre-laurent-aimard-speelt-beethovens-pianoconcert-nr.-5",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Rapalje - Easy and free",
@@ -67919,7 +69143,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37970607-avrotros-virtuoos-talenten"
+    "url": "https://www.concertgebouw.nl/concerten/37970607-avrotros-virtuoos-talenten",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Barok op zondagmiddag: Goldberg-variaties door Justin Taylor",
@@ -67928,7 +69155,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/42132480-barok-op-zondagmiddag-goldberg-variaties-door-justin-taylor"
+    "url": "https://www.concertgebouw.nl/concerten/42132480-barok-op-zondagmiddag-goldberg-variaties-door-justin-taylor",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Beste Zangers Live",
@@ -68007,7 +69237,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45909678-mahlers-symfonie-nr.-2-door-neon-het-nederlands-projectkoor"
+    "url": "https://www.concertgebouw.nl/concerten/45909678-mahlers-symfonie-nr.-2-door-neon-het-nederlands-projectkoor",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Memphis May Fire + Dead By April",
@@ -68099,7 +69332,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45912962-vivaldis-vier-jaargetijden"
+    "url": "https://www.concertgebouw.nl/concerten/45912962-vivaldis-vier-jaargetijden",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "sc Heerenveen - PSV",
@@ -68213,7 +69449,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/41773099-fantasie-ensemble-met-schuberts-octet"
+    "url": "https://www.concertgebouw.nl/concerten/41773099-fantasie-ensemble-met-schuberts-octet",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Romeo en Julia - The Royal Ballet",
@@ -68253,7 +69492,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46008200-bachs-goldberg-variaties-door-abel-hox"
+    "url": "https://www.concertgebouw.nl/concerten/46008200-bachs-goldberg-variaties-door-abel-hox",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Bertie Newman",
@@ -68659,7 +69901,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155239&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155239&lang=en"
   },
   {
     "title": "Frans Kalf (BEL) + support",
@@ -68788,7 +70030,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37401730-tetzlaff-quartett-speelt-mendelssohn-en-schubert"
+    "url": "https://www.concertgebouw.nl/concerten/37401730-tetzlaff-quartett-speelt-mendelssohn-en-schubert",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Toneelgroep Maastricht De Erfenis",
@@ -68811,7 +70056,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/39937296-tsjaikovskis-symfonie-nr.-6-en-anastasia-kobekina-speelt-dvoraks-celloconcert"
+    "url": "https://www.concertgebouw.nl/concerten/39937296-tsjaikovskis-symfonie-nr.-6-en-anastasia-kobekina-speelt-dvoraks-celloconcert",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "ABBA Experience",
@@ -68842,7 +70090,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45744329-andrea-marcon-la-cetra-met-vivaldi-muffat"
+    "url": "https://www.concertgebouw.nl/concerten/45744329-andrea-marcon-la-cetra-met-vivaldi-muffat",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Bassolino",
@@ -68859,7 +70110,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45728822-brahms-derde-en-elgars-vioolconcert-met-nikolaj-szeps-znaider"
+    "url": "https://www.concertgebouw.nl/concerten/45728822-brahms-derde-en-elgars-vioolconcert-met-nikolaj-szeps-znaider",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Bécaud - Frank Cools en Florian de Schepper",
@@ -69101,7 +70355,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37401731-tetzlaff-quartett-speelt-mendelssohn-en-schubert"
+    "url": "https://www.concertgebouw.nl/concerten/37401731-tetzlaff-quartett-speelt-mendelssohn-en-schubert",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "The Orchestra - CARRY THE TORCH TOUR",
@@ -69186,7 +70443,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45728821-brahms-derde-en-elgars-vioolconcert-met-nikolaj-szeps-znaider"
+    "url": "https://www.concertgebouw.nl/concerten/45728821-brahms-derde-en-elgars-vioolconcert-met-nikolaj-szeps-znaider",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "De Circusbroers",
@@ -69226,7 +70486,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45103664-loes-luca-the-ramblers"
+    "url": "https://www.concertgebouw.nl/concerten/45103664-loes-luca-the-ramblers",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Lucas & Arthur Jussen",
@@ -69333,7 +70596,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37970608-tsjaikovskis-symfonie-nr.-5-met-dima-slobodeniouk"
+    "url": "https://www.concertgebouw.nl/concerten/37970608-tsjaikovskis-symfonie-nr.-5-met-dima-slobodeniouk",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "William Barrett Band",
@@ -69397,7 +70663,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46358196-dustin-ohalloran"
+    "url": "https://www.concertgebouw.nl/concerten/46358196-dustin-ohalloran",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Expositie Martini Ziekenhuis",
@@ -69604,7 +70873,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37473505-classical-highlights-vioolklassiekers-door-stella-chen"
+    "url": "https://www.concertgebouw.nl/concerten/37473505-classical-highlights-vioolklassiekers-door-stella-chen",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "De nog grotere slijmmusical — Slijm is terug! (6+)",
@@ -69850,7 +71122,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45801434-van-canon-tot-concert-pachelbel-bach-vivaldi-leclair"
+    "url": "https://www.concertgebouw.nl/concerten/45801434-van-canon-tot-concert-pachelbel-bach-vivaldi-leclair",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Veteranendag (vooraankondiging)",
@@ -69922,7 +71197,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43353332-close-up-concertgebouworkest-inferno"
+    "url": "https://www.concertgebouw.nl/concerten/43353332-close-up-concertgebouworkest-inferno",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Finale Dutch Classical Talent",
@@ -69939,7 +71217,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/41271751-grote-pianisten-grigory-sokolov"
+    "url": "https://www.concertgebouw.nl/concerten/41271751-grote-pianisten-grigory-sokolov",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Noga Erez",
@@ -69970,7 +71251,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45744921-stabat-mater-nisi-dominus-altus-alexander-chance-sopraan-silvia-frigato"
+    "url": "https://www.concertgebouw.nl/concerten/45744921-stabat-mater-nisi-dominus-altus-alexander-chance-sopraan-silvia-frigato",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Survivalrun De Knipe",
@@ -70121,7 +71405,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/39937297-yuja-wang-speelt-brahms-pianoconcerten-nr.-1-en-2"
+    "url": "https://www.concertgebouw.nl/concerten/39937297-yuja-wang-speelt-brahms-pianoconcerten-nr.-1-en-2",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Dolly Dots de Musical",
@@ -70313,7 +71600,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37473506-vivaldis-de-vier-jaargetijden"
+    "url": "https://www.concertgebouw.nl/concerten/37473506-vivaldis-de-vier-jaargetijden",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "80 jarig bestaan Buurtvereniging Flora",
@@ -70353,7 +71643,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45728820-john-adams-philip-glass-en-john-williams-star-wars-suite"
+    "url": "https://www.concertgebouw.nl/concerten/45728820-john-adams-philip-glass-en-john-williams-star-wars-suite",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Lunchconcert klassiek",
@@ -70370,7 +71663,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37473507-masterpieces-unboxed-vivaldis-de-vier-jaargetijden"
+    "url": "https://www.concertgebouw.nl/concerten/37473507-masterpieces-unboxed-vivaldis-de-vier-jaargetijden",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Slotconcert: Karina Canellakis dirigeert Mendelssohns Elias",
@@ -70477,7 +71773,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45728819-john-adams-philip-glass-en-john-williams-star-wars-suite"
+    "url": "https://www.concertgebouw.nl/concerten/45728819-john-adams-philip-glass-en-john-williams-star-wars-suite",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Motel Westcoast - De allergrootste hits van de Amerikaanse Westcoast",
@@ -70556,7 +71855,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46339819-basement-sessions-abigail-lapell"
+    "url": "https://www.concertgebouw.nl/concerten/46339819-basement-sessions-abigail-lapell",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Composer in residence: Carlos Simon en zijn Gardner Suite",
@@ -70565,7 +71867,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43931248-composer-in-residence-carlos-simon-en-zijn-gardner-suite"
+    "url": "https://www.concertgebouw.nl/concerten/43931248-composer-in-residence-carlos-simon-en-zijn-gardner-suite",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Feestweek Sinoan Harkema",
@@ -70588,7 +71893,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46109911-irina-lankova-speelt-schubert-en-rachmaninoff"
+    "url": "https://www.concertgebouw.nl/concerten/46109911-irina-lankova-speelt-schubert-en-rachmaninoff",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Musica Gloria",
@@ -70639,7 +71947,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45901518-concertgebouworkest-en-karina-canellakis-met-sjostakovitsj-symfonie-nr.-5"
+    "url": "https://www.concertgebouw.nl/concerten/45901518-concertgebouworkest-en-karina-canellakis-met-sjostakovitsj-symfonie-nr.-5",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "De Jukebox",
@@ -70720,7 +72031,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45901517-concertgebouworkest-en-karina-canellakis-met-sjostakovitsj-symfonie-nr.-5"
+    "url": "https://www.concertgebouw.nl/concerten/45901517-concertgebouworkest-en-karina-canellakis-met-sjostakovitsj-symfonie-nr.-5",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Country Time!",
@@ -70879,7 +72193,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46325009-anna-fedorova-friends---versailles-davidsbundler-adventures"
+    "url": "https://www.concertgebouw.nl/concerten/46325009-anna-fedorova-friends---versailles-davidsbundler-adventures",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Dansvoorstellingen",
@@ -70993,7 +72310,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43931251-bruno-de-sa-en-pedro-beriso-van-villa-lobos-tot-rachmaninoff-en-ravel"
+    "url": "https://www.concertgebouw.nl/concerten/43931251-bruno-de-sa-en-pedro-beriso-van-villa-lobos-tot-rachmaninoff-en-ravel",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Dansvoorstellingen",
@@ -71031,7 +72351,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/41271752-grote-pianisten-helene-grimaud-speelt-beethoven-en-schubert"
+    "url": "https://www.concertgebouw.nl/concerten/41271752-grote-pianisten-helene-grimaud-speelt-beethoven-en-schubert",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Matheu Hinzen, Judith van der Wijst - De NOG Grotere Slijmmusical (6+)",
@@ -71269,7 +72592,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46320160-harry-potter-and-the-philosophers-stone-in-concert"
+    "url": "https://www.concertgebouw.nl/concerten/46320160-harry-potter-and-the-philosophers-stone-in-concert",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Lunchconcert klassiek",
@@ -71329,7 +72655,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46320158-harry-potter-and-the-philosophers-stone-in-concert"
+    "url": "https://www.concertgebouw.nl/concerten/46320158-harry-potter-and-the-philosophers-stone-in-concert",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Merke Akkrum",
@@ -72713,7 +74042,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46339219-the-legend-of-zelda-40th-anniversary-concert"
+    "url": "https://www.concertgebouw.nl/concerten/46339219-the-legend-of-zelda-40th-anniversary-concert",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Noah Hill + Tennynson Nobel",
@@ -72745,7 +74077,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46346284-the-legend-of-zelda-40th-anniversary-concert"
+    "url": "https://www.concertgebouw.nl/concerten/46346284-the-legend-of-zelda-40th-anniversary-concert",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Japans schilderen op tegeltableau",
@@ -74950,7 +76285,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=151209&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=151209&lang=en"
   },
   {
     "title": "NFF - Marjolein Robertson: Trows (WIP)",
@@ -75631,7 +76966,10 @@
     "genre": "overig",
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/43931223-kayhan-kalhor-ensemble"
+    "url": "https://www.concertgebouw.nl/concerten/43931223-kayhan-kalhor-ensemble",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Mika - Live in Cartoon Motion",
@@ -75681,7 +77019,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46332513-het-grote-klassieke-muziek-festijn-2027-met-jamai"
+    "url": "https://www.concertgebouw.nl/concerten/46332513-het-grote-klassieke-muziek-festijn-2027-met-jamai",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Level Up",
@@ -75724,7 +77065,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46332725-het-grote-klassieke-muziek-festijn-2027-met-jamai"
+    "url": "https://www.concertgebouw.nl/concerten/46332725-het-grote-klassieke-muziek-festijn-2027-met-jamai",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Kovacs (Nieuwe datum)",
@@ -75809,7 +77153,10 @@
     "source": "concertgebouw",
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46364212-het-grote-klassieke-muziek-festijn-2027-met-jamai"
+    "url": "https://www.concertgebouw.nl/concerten/46364212-het-grote-klassieke-muziek-festijn-2027-met-jamai",
+    "cats": [
+      "niet-klassiek"
+    ]
   },
   {
     "title": "Huiskamerconcert | Vocaal ensemble Kwartens",

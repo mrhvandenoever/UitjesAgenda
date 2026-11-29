@@ -117,6 +117,8 @@ en `scrape_handmatig.py` (zie ✋ hieronder).
 
 > **Tijden (2026-11-29):** lijstpagina's noemen vaak geen starttijd; `enrich_times.py` vult die elke nacht aan uit de detailpagina's (zie decisions.md). Bronnen waar dat niet lukt: AHOY (401), uitdrachten ('Hele dag'), gemeentevermeldingen.
 
+> **Genre Film (2026-11-29):** `visitgroningen` leest ook de regiopagina's (`/nl/plekken/<regio>/uitagenda-<regio>`; films in Winschoten/Veendam) en geeft tag 'Film' door als `cats=['film']`; titelwoorden (film, kidsfilm, filmavond, filmhuis) doen hetzelfde. Bioscopen als bron: nog te onderzoeken (plan.md). `concertgebouw` geeft een genre-signaal door (werkenlijst = klassiek, zie decisions.md 2026-11-29).
+
 ## 🤝 Handmatig door Claude in Chrome (geplande taak)
 
 | Bron | Aanpak |

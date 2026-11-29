@@ -1163,8 +1163,8 @@ na een regelwijziging. Meerdere tijden op één dag, 00:00 of niets = geen tijd.
 ### Plaatsnamen en indeling
 - `build_plaatsen.clean_city()` (in `insert_event`): postcode, haakjes, 'Gemeente X' en provincienamen weg; typefout van precies één
   teken bij >= 8 tekens. `plaatsen.json` is voor de provincie, niet voor weergave.
-- `gen_uitjes.classify()`: `MUSIC_VENUES` = Pop / Rock als terugval; `CLASSICAL_VENUES` (Concertgebouw) = Klassiek als terugval, vóór de
-  brede 'concert'-trefwoorden; `_KLASSIEK_KOOR_PAT` voor koren/oratoria/orgel. De tooltip op de kaart toont de ondertitel/beschrijving.
+- `gen_uitjes.classify()`: genre `film` (Film / Bioscoop): bron-cats `film` of titelwoorden (`_FILM_PAT`, behalve `_FILM_NOT_PAT`: concerten met filmmuziek en tours); `MUSIC_VENUES` = Pop / Rock als terugval; `CLASSICAL_VENUES` (Concertgebouw) = Klassiek als terugval, vóór de
+  brede 'concert'-trefwoorden, mét het bron-signaal van `scrape_concertgebouw.py` (`cats` `klassiek` = werkenlijst, `niet-klassiek` = geen; zonder signaal blijft klassiek de terugval; `_KLASSIEK_CUE_PAT` vangt klassieke events zonder werkenlijst); `_KLASSIEK_KOOR_PAT` voor koren/oratoria/orgel. Let op bij patch-scripts: een regex met `\b` kan als backspace-teken in het bestand belanden; `test_classify.py` controleert dat. De tooltip op de kaart toont de ondertitel/beschrijving.
 
 ### Tests (draai ze na een wijziging in het betreffende onderdeel)
 `test_dedupe.py` (28), `test_enrich_times.py` (24), `test_clean_city.py` (12),
