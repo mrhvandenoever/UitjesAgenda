@@ -3,7 +3,7 @@
 # meldt via het alarm-issue zodra een URL weer 200 geeft zonder challenge: dan kan er gebouwd worden.
 # Formaat: naam | url
 posthuistheater | https://www.posthuistheater.nl/agenda/
-lawei           | https://www.lawei.nl/
+lawei           | https://www.lawei.nl/agenda
 dedoelen        | https://www.dedoelen.nl/nl/agenda
 paard           | https://denhaag.com/nl/agenda/paard
 gem_assen       | https://www.assen.nl/
