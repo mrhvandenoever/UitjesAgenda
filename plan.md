@@ -39,7 +39,7 @@ Levend document. Vink af / verplaats naar "Later" zodra iets besproken of gedaan
 - [ ] Admin-scherm (read-only status) — overleg 11
 - [ ] Landelijke uitbreiding — overleg 6; Exposities-scope — overleg 13
 - [ ] Gedeelde browser-instance voor Playwright (opstarttijd) — laag
-**Afgerond 2026-11-29**: 10 gemeentebronnen (255 -> 306 events incl. Hardenberg-paginering), Uit Drachten (tweede aggregator voor De Lawei + Iduna), ontdubbelen uitgebreid (141 -> 348, 25 tests), maandelijkse hertest geblokkeerde bronnen, alarm-mail getest en werkend (issue #1 gesloten, geen 'ALARM-MELDING mislukt' in refresh_log), Posthuis compleet + geplande 2-wekelijkse ververs, eerlijke UA in alle scrapers. **Afgerond 2026-11-28**: Lawei/Van Beresteyn/EM2 (scripts), Groninger Museum, Martini (artiest), jaarplanning grote evenementen, Summerstage, tijd+tooltip op de kaart, Doornroosje/Merleyn per zaal, Stadspark, alarm via GitHub-issue.
+**Afgerond 2026-11-29**: 10 gemeentebronnen (255 -> 306 events incl. Hardenberg-paginering), Uit Drachten (tweede aggregator voor De Lawei + Iduna), ontdubbelen uitgebreid (141 -> 348, 24 tests), maandelijkse hertest geblokkeerde bronnen, alarm-mail getest en werkend (issue #1 gesloten, geen 'ALARM-MELDING mislukt' in refresh_log), Posthuis compleet + geplande 2-wekelijkse ververs, eerlijke UA in alle scrapers. **Afgerond 2026-11-28**: Lawei/Van Beresteyn/EM2 (scripts), Groninger Museum, Martini (artiest), jaarplanning grote evenementen, Summerstage, tijd+tooltip op de kaart, Doornroosje/Merleyn per zaal, Stadspark, alarm via GitHub-issue.
 
 ## Sessie 2026-08-10/11 — afgerond
 - [x] GitHub-toegang gecheckt
