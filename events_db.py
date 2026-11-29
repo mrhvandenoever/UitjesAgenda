@@ -232,7 +232,9 @@ def insert_event(event: dict) -> bool:
     if not title or not date:
         return False
 
-    title_norm = normalize_title(title)
+    # Status-markeringen ('(UITVERKOCHT)', 'Geannuleerd:') horen niet bij de identiteit: zonder dit krijgt een event dat
+    # uitverkocht raakt een tweede rij naast de eerste (2026-11-29, scrapers zetten de status in de titel).
+    title_norm = normalize_title(split_status(title)[0])
     new_source = event.get('source', 'onbekend')
     values = _event_values(event, title, title_norm, date)
 
