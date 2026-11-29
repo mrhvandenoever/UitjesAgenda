@@ -9,8 +9,6 @@ van de punten 1-31) staat in git: `git show bf885a3:overleg.md`.
 
 ## Open vragen / te bespreken
 
-### 35. Richting: BHAG en moonshots (nieuw 2026-11-29, `visie.md`)
-
 ### 20. Account-systeem (Supabase) verder trekken? — LATER (Michiel 2026-11-29)
 - Supabase draait (Auth + `favorites`-tabel met RLS) voor Favorieten. Nog niet besloten: komt er ooit OAuth ('inloggen met Google'), en wordt het accountsysteem breder getrokken dan Favorieten (instellingen, of Admin, zie punt 11)? Open aanbeveling uit de advisor: 'Leaked Password Protection' in Supabase zelf aanzetten.
 

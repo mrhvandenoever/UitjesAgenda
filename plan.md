@@ -5,10 +5,9 @@ Levend document, **alleen wat nog open staat** (aangescherpt 2026-11-29, Michiel
 De volledige oude tekst (sessiesecties 2026-08 t/m 2026-11-28, ~170 afgevinkte punten) staat in git: `git show bf885a3:plan.md`.
 
 ## Laatste sessie: 2026-11-29
-Gemeentelijke evenementenkalenders als bron (10 gemeenten), Uit Drachten (Iduna/De Lawei), ontdubbelen uitgebreid (omgekeerde titels, zelfde bron,
-provincie, rangorde gemeten), maandelijkse hertest van geblokkeerde bronnen, Posthuis compleet + elke 2 weken een geplande Claude-taak
-(`manual_refresh.md`), starttijden aangevuld (`enrich_times.py`: 69% -> 16% zonder tijd), EM2 TOP2000, plaatsnamen opgeschoond, indeling koren/Concertgebouw,
-Oldambt uitgezocht, beleid scrapen/Chrome/Playwright/AI vastgelegd. Details: `decisions.md` 2026-11-29. Stand: 92/92 scrapers OK, geen alarmen, 4 testbestanden groen.
+Gemeentelijke evenementenkalenders (10 gemeenten), Uit Drachten, ontdubbelen uitgebreid, enrich_times (69% -> 16% zonder tijd), Posthuis elke 2 weken, Supabase hervat + alarm, Cloudflare-telling,
+`visie.md` (BHAG, moonshots), **blind-nabouwexperiment** (5/10 streng, rest door onvolledige referentie), **reparatietest 5/5**, **fout gevonden en opgelost: 248 spookrijen een jaar vooruit** (`test_year_rollover.py`),
+Vera/Doornroosje/OntdekPoort/Hunebedcentrum/De Nieuwe Kolk herbouwd. Details: `decisions.md` 2026-11-29. Stand: 93/93 scrapers OK, geen alarmen, 6 testbestanden groen.
 
 ## Open
 
@@ -16,15 +15,15 @@ Oldambt uitgezocht, beleid scrapen/Chrome/Playwright/AI vastgelegd. Details: `de
 - [ ] Na 1 dec: is de geplande Posthuis-ververs gelukt? Klik in de app bij de taak (`posthuis-agenda-verversen`) één keer op 'Run now' om toestemmingen vooraf goed te keuren
 - [ ] Kiezen welk museum in Drenthe/Friesland als eerste een scraper krijgt (overleg 13)
 - [ ] Telling bekijken: Cloudflare-dashboard -> Workers & Pages -> uitjesagenda -> Metrics -> Web Analytics (aan sinds 2026-11-29; data na de eerstvolgende deployment). Je eigen bezoeken tellen mee
-- [ ] Jaar bij dag+maand-bronnen die nog Playwright gebruiken of het jaar raden (Neushoorn, Paradiso, Concertgebouw, Koornbeurs, Grand Theatre, Visit Groningen, Drenthe/Friesland): een evenement > 12 maanden vooruit krijgt daar nog het verkeerde jaar. Alleen Doornroosje en Vera zijn hierop omgebouwd
-- [ ] Tweede blind-experiment: de nog resterende Playwright-scrapers (Neushoorn, Paradiso, Concertgebouw, Koornbeurs, Effenaar, GelreDome, Grand Theatre, Princessehof, De Doelen, In Natura) door een blinde agent laten nabouwen; Vera en Doornroosje bleken zonder browser te kunnen
-- [ ] Bioscoop-overzicht bouwen (Michiel: 'later'): eigen weergave voor het reguliere filmprogramma van bioscopen, los van de uitjes; De Nieuwe Kolk 'bios' en Visit Groningen categorie Film zijn de eerste bronnen
-- [ ] Alarm voor spookrijen overwegen: een bron met >= 5 rijen die op D+1 zijn aangemaakt met datum D+365 (nu alleen afgedekt door `test_year_rollover.py` op de broncode)
 - [ ] Eigen logboek van vier weken (n=1): per weekend noteren wat je koos en deed, en of het via de agenda kwam (visie.md §6)
 
 **Ik kan oppakken**
 - [ ] **Bioscopen als bron** (Michiel 2026-11-29: 'mooie toevoeging, goede categorie bij de uitjes'; een bioscoop is iets anders dan een eenmalige film in een dorpshuis): de categorie `film` bestaat nu (Film / Bioscoop, filterknop 🎬). Zoeken welke bioscopen in Groningen/Drenthe/Friesland/Overijssel scrapebaar zijn (bv. Pathé, Euroscoop/Kinepolis, Slieker Film, Cinema Winschoten via Visit Groningen); ontwerpvraag: één rij per film per dag met meerdere tijden i.p.v. elke voorstelling apart
 - [ ] **Musea Drenthe/Friesland** (overleg 13): scrapers voor Museum Belvédère (Oranjewoud; datumbereiken staan in de tekst, bv. '9 October 2026 – 17 January 2027', paginas `/en/current/<zaal>/`), Drents Museum (pagina van 600 KB zonder JSON-LD of datum-patroon: waarschijnlijk Playwright/JSON-endpoint zoeken; zelfde Craft CMS als het Groninger Museum), Fries Museum, Museum Havezate Mensinge (Roden, 'Pronken met Porselein' t/m 2 mei 2027), Keramisch Museum Goedewaagen (Nieuw-Buinen), Museum Indruk (Meppel), Fries Scheepvaartmuseum (Sneek), Natuurmuseum Fryslân (Leeuwarden). `museum.nl` is geen bron (geen einddata)
+- [ ] Jaar bij dag+maand-bronnen die nog Playwright gebruiken of het jaar raden (Neushoorn, Paradiso, Concertgebouw, Koornbeurs, Grand Theatre, Visit Groningen, Drenthe/Friesland): een evenement > 12 maanden vooruit krijgt daar nog het verkeerde jaar. Alleen Doornroosje en Vera zijn hierop omgebouwd
+- [ ] Tweede blind-experiment: de nog resterende Playwright-scrapers (Neushoorn, Paradiso, Concertgebouw, Koornbeurs, Effenaar, GelreDome, Grand Theatre, Princessehof, De Doelen, In Natura) door een blinde agent laten nabouwen; Vera en Doornroosje bleken zonder browser te kunnen
+- [ ] Alarm voor spookrijen overwegen: een bron met >= 5 rijen die op D+1 zijn aangemaakt met datum D+365 (nu alleen afgedekt door `test_year_rollover.py` op de broncode)
+- [ ] Bioscoop-overzicht bouwen (Michiel 2026-11-29: 'later'): eigen weergave voor het gewone filmprogramma van bioscopen, los van de uitjes; hoort bij 'Bioscopen als bron' hierboven. De Nieuwe Kolk neemt nu alleen eenmalige films mee
 - [ ] Alarm op een **gedeeltelijke lijst** (Hardenberg gaf 17 van 68 zonder alarm): per bron het verwachte aantal uit de pagina lezen ('pagina 1 van 18', 'N resultaten') en een dip-alarm op de mediaan van de afgelopen 30 dagen (let op: `drenthe.nl` deelt een bronnaam met drie scripts, gebruik het maximum per run-batch)
 - [ ] **Status per event bewaren** (geannuleerd / uitverkocht / wachtlijst / kaarten): Posthuis toont het per event, we slaan nu geannuleerde events over en negeren de rest
 - [ ] `scrape_uitdrachten.py`: `delete_stale()` heroverwegen (een verdwenen kaart kan een annulering zijn; nu wissen we met een 50%-rem), zie visie.md §5
