@@ -15,7 +15,9 @@ Oldambt uitgezocht, beleid scrapen/Chrome/Playwright/AI vastgelegd. Details: `de
 **Wacht op Michiel**
 - [ ] Na 1 dec: is de geplande Posthuis-ververs gelukt? Klik in de app bij de taak (`posthuis-agenda-verversen`) één keer op 'Run now' om toestemmingen vooraf goed te keuren
 - [ ] Kiezen welk museum in Drenthe/Friesland als eerste een scraper krijgt (overleg 13)
-- [ ] Richting kiezen: BHAG/moonshots uit `visie.md`, en of de twee nulmetingen (volledigheidssteekproef, telling aanzetten) en het M1-experiment mogen draaien (overleg 35)
+- [ ] **Supabase-project controleren** (alleen jij kunt dat): `ojstbhiklmehshxpgzyb.supabase.co` lost niet meer op, waarschijnlijk gepauzeerd of verwijderd. Gevolg: Favorieten werkt waarschijnlijk niet. Open het Supabase-dashboard, herstel het project als het gepauzeerd is, plak daarna `supabase/telling.sql` één keer in de SQL Editor, open de site één keer met `?eigen=1` (zodat jouw bezoeken niet tellen) en lees de aantallen met `python telling_overzicht.py`. Daarna zet ik de melding 'bezoeken worden anoniem geteld' terug in de pagina
+- [ ] Mag het blind-nabouwen-experiment (M1, visie.md §4) als volgende stap? (overleg 35)
+- [ ] Eigen logboek van vier weken (n=1): per weekend noteren wat je koos en deed, en of het via de agenda kwam (visie.md §6)
 
 **Ik kan oppakken**
 - [ ] **Bioscopen als bron** (Michiel 2026-11-29: 'mooie toevoeging, goede categorie bij de uitjes'; een bioscoop is iets anders dan een eenmalige film in een dorpshuis): de categorie `film` bestaat nu (Film / Bioscoop, filterknop 🎬). Zoeken welke bioscopen in Groningen/Drenthe/Friesland/Overijssel scrapebaar zijn (bv. Pathé, Euroscoop/Kinepolis, Slieker Film, Cinema Winschoten via Visit Groningen); ontwerpvraag: één rij per film per dag met meerdere tijden i.p.v. elke voorstelling apart
@@ -25,6 +27,7 @@ Oldambt uitgezocht, beleid scrapen/Chrome/Playwright/AI vastgelegd. Details: `de
 - [ ] `scrape_uitdrachten.py`: `delete_stale()` heroverwegen (een verdwenen kaart kan een annulering zijn; nu wissen we met een 50%-rem), zie visie.md §5
 - [ ] Uit Drachten: John Corabi staat op 2 én 3 dec (de bron meldt beide; niet geraden); 'Evil Invaders' op 14, 20 en 27 feb en 5 mrt: tourdata van andere zalen onder Iduna? nagaan
 - [ ] Resterende events zonder tijd (komende week 16%): friesland.nl/drenthe.nl markten en hele-dag-events, vera 16, forum.nl 14, grand theatre 13: per bron nagaan of de detailpagina toch een tijd heeft
+- [ ] Volledigheidssteekproef maandelijks herhalen (`python coverage_sample.py`, trend in `coverage_log.md`); eerste nulmeting 2026-11-29: Eventbrite Groningen 5%, Visit Leeuwarden 59% (per laag lezen). Echte gaten om te onderzoeken: Leeuwarden-stadsevenementen, de expat-/gemeenschapslaag, Slieker Film (bioscoop)
 - [ ] Gemeente-scrapers (10) hebben geen eigen unittests (testniveau 'ran'); bij een sitewijziging vangt de alarmcontrole dat
 - [ ] Design-suggesties nog niet geprioriteerd met Michiel: zoekveld, datumfilter, filterbalk -> toolbar+popover, kleurstrategie, mobiele touch-targets, filterstate in URL/localStorage, sorteren voor Uitjes, aria-pressed/role=group
 

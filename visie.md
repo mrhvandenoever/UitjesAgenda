@@ -99,3 +99,12 @@ vijf weken stilstand).
 1. Blind nabouwen (één dag, door mij): toets of het aanbod kan schalen.
 2. Concierge-test zodra Michiel de gezelschappen heeft, met vooraf vastgelegde drempels en als signaal, niet als besluit.
 3. Kleine, nu al zinvolle veiligheden uit de tegenlezing: `LIVE:`-alarm (klaar), dip-alarm en verwacht-aantal-controle, `status`-veld.
+
+## 6. Context (Michiel, 2026-11-29): hobbyproject, Michiel is ongeveer de enige gebruiker
+
+Dit verandert de lezing van alles hierboven:
+- **De BHAG is een richting, geen plan.** '100.000 huishoudens' en '>= 90% dekking in 2036' zijn geen bedrijfsdoelen; ze dienen om keuzes te sturen. Het getal 100.000 is geschrapt tot er een nulmeting is; zinvolle mijlpalen zijn relatief ('meer dan vorige maand').
+- **Waarde per moonshot voor één gebruiker:** M1 (bronnen die zichzelf ontsluiten/repareren) bespaart rechtstreeks Michiels tijd en is daarom het meest zinvol; M2 (één model per voorstelling) maakt de agenda correcter voor hemzelf; M3 (donderdagvoorstel) is dan een persoonlijk voorstel voor hem, met vrienden als bonus.
+- **De concierge-test met 12 gezelschappen vervalt** (er zijn geen gezelschappen). Vervangen door een **eigen logboek van vier weken (n=1)**: per weekend noteren wat gekozen en gedaan is en of dat via de agenda kwam. Komen er vrienden op de site (zie de telling), dan kan de test later alsnog.
+- **De telling is gebouwd voor het geval dat er vrienden komen** (Michiel 2026-11-29: 'bouw toch maar alvast'): anonieme aantallen per dag, eigen bezoeken tellen niet mee (`?eigen=1`). Status en een blokkade: zie plan.md (Supabase-project bereikbaar?).
+- **Volledigheid is de enige maat die nu al zin heeft en meteen werkt**: `coverage_sample.py` / `coverage_log.md`.
