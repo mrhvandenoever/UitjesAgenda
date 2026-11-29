@@ -22,6 +22,8 @@ Laatst samengesteld: 2026-08-13, bijgewerkt 2026-08-15.
 
 ## ✅ Geautomatiseerd (92 bronnen)
 
+> **Stand 2026-11-29 (avond):** 92 scripts, alle 92 OK in de nachtelijke run (gecontroleerd met `weekly_refresh.ps1`), geen quarantaine, geen alarmen. Nieuw sinds 2026-11-28: 10 gemeentebronnen (`scrape_gem_*.py`), `scrape_uitdrachten.py` (Iduna, De Lawei, Drachten) en `enrich_times.py` (starttijden uit detailpagina's; komende week 69% -> 16% zonder tijd). Geblokkeerd/handmatig: zie `blocked_sources.txt` (maandelijkse hertest) en `manual_refresh.md` (Posthuis, elke 2 weken via een geplande Claude-taak). User-Agent: 46 scrapers `uitjesagenda-bot`, 22 een browser-UA (grijs gebied, beleid Michiel 2026-11-29: toegestaan, nooit een bot-controle passeren).
+
 > **Stand 2026-11-28 (laat):** alle 81 scripts draaien (75 + jaarplanning, Summerstage, Van Beresteyn, EM2, De Lawei, OntdekPoort). 17 scripts waren eerder in quarantaine gezet (bijna steeds door eenmalige fouten) en zijn teruggezet; USVA, Simplon, Geke Hoogstins, Omnisport, Cambuur (+3 andere ESPN-clubs), Martiniplaza, Paradiso en Posthuis zijn herbouwd/gerepareerd (decisions.md 2026-11-28). **Bot-challenge, bewust niet omzeild:** `scrape_dedoelen.py`, `scrape_paard.py` geven 0 events (Michiel: laten staan, oplossing later); alarmen via `check_alarms.py`.
 
 | Bron | Script |

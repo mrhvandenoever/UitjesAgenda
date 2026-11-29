@@ -9,31 +9,38 @@ Praktische gids om dit project over te nemen of mee te draaien. Voor de technisc
 - **Python 3** lokaal geïnstalleerd (voor de scrapers en `gen_uitjes.py`). De meeste scrapers zijn pure stdlib; sinds 2026-08-15 is er ook `playwright` nodig voor een paar headless-browser-scrapers — `pip install -r requirements.txt && playwright install chromium` (eenmalig).
 - **Git** lokaal geïnstalleerd.
 
-## De wekelijkse cyclus
+## De nachtelijke cyclus (stand 2026-11-29)
 
-Elke maandag (gepland 08:04) horen de volgende stappen te draaien vanaf een lokale clone:
+De Windows Taakplanner-taak `uitjes-agenda-refresh` draait **elke dag om 03:00** op `C:\dev\uitjesagenda` (alleen als `mrhva` is ingelogd;
+een gemiste run wordt ingehaald zodra de laptop weer aan staat) en start `weekly_refresh.ps1`. Dat doet, in `run_weekly_refresh.py`:
 
 ```
-cd C:\dev\uitjesagenda
-python scrape_drenthe.py
-python scrape_visitgroningen.py
-python scrape_friesland.py
-python scrape_handmatig.py
-python scrape_naarzuidlaren.py
-python events_db.py export
-python gen_uitjes.py
-git add -A
-git commit -m "auto refresh"
-git push
+alle scrape_*.py (parallel)  ->  plaatsentabel  ->  enrich_times.py (starttijden)  ->  events_db.py export  ->  gen_uitjes.py
+->  check_alarms.py (alarm via GitHub-issue)  ->  git add / commit / push   (Cloudflare bouwt daarna zelf, ~30-60 s)
 ```
 
-Na de push bouwt Cloudflare Pages automatisch (`python3 gen_uitjes.py`), live binnen ~30–60 seconden. **Cloudflare draait zelf nooit de scrapers** — die moeten altijd lokaal.
+**Cloudflare draait zelf nooit de scrapers** — die draaien altijd lokaal. Staat de laptop uit, dan staat de site stil tot de volgende run.
+Meer detail (volgorde, taakinstellingen, valkuilen): [ARCHITECTURE.md](ARCHITECTURE.md) §Wekelijkse refresh.
 
-Dit liep via een Cowork scheduled task op een vaste pc. Als die pc niet beschikbaar is, staat de site stil totdat iemand de stappen hierboven handmatig (of vanaf een andere machine) draait.
+Twee dingen buiten de run: de **hertest van geblokkeerde bronnen** zit in `check_alarms.py` (1x per 28 dagen, `blocked_sources.txt`), en de
+**Posthuis-agenda** wordt elke 2 weken door een geplande Claude-taak in Michiels Chrome ververst ([manual_refresh.md](manual_refresh.md)).
+
+## Tests draaien
+
+Na een wijziging aan ontdubbelen, tijden, plaatsnamen of de indeling:
+
+```
+python test_dedupe.py
+python test_enrich_times.py
+python test_clean_city.py
+python test_classify.py
+```
+
+Elk geeft exitcode 1 bij een mislukte test. Draai bij een nieuwe aggregator ook de verwijderde paren door (zie ARCHITECTURE.md §Nieuwe bron toevoegen).
 
 ## Zelf een keer handmatig draaien
 
-Zie de stappen hierboven. Controleer na `gen_uitjes.py` altijd eerst `git diff` / `git status` voordat je commit+pusht — dat is de live site.
+Alleen scrapen + exporteren + genereren, zonder commit/push: `python run_weekly_refresh.py`. De volledige run zoals de Taakplanner hem draait (inclusief commit + push): `powershell.exe -NoProfile -ExecutionPolicy Bypass -File weekly_refresh.ps1`. Eén bron: `python scrape_<bron>.py --dry-run` (toont wat er zou komen) en daarna zonder `--dry-run`, gevolgd door `python events_db.py export` en `python gen_uitjes.py`. Controleer altijd eerst `git diff` / `git status` voordat je handmatig commit+pusht — dat is de live site.
 
 ## Als er iets misgaat
 

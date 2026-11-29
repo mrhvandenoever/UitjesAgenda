@@ -157,11 +157,11 @@
   "lawei": {
     "display_name": "De Lawei",
     "agenda_url": "https://www.lawei.nl/agenda/",
-    "render_type": "resolved_locally",
+    "render_type": "unresolved",
     "scrape_code": "",
-    "notes": "OPGELOST (2026-07-05, bevestigd door Michiel): 320 events staan al in events_categorized.json. AJAX-probleem uit juni is verholpen via lokale scraping op Michiels PC, deels met Claude-in-Chrome-extensie-overname wanneer statische fetch niet werkte. Exacte huidige methode niet in deze sessie gereconstrueerd (scraping gebeurt buiten dit environment).",
+    "notes": "De eigen site (lawei.nl/agenda) zit achter een BunnyCDN-JavaScript-challenge: NIET omzeild (hertest 1x/28 dagen via blocked_sources.txt). Workaround: `scrape_lawei.py` leest de theater.nl-venuepagina (https://www.theater.nl/drachten/de-lawei, ~210 events, artiest uit JSON-LD `performer`) en `scrape_uitdrachten.py` vult aan (o.a. Hopper Pubquiz, films, expo-openingen). Het Posthuis verkoopt ook kaarten voor 'Klassiek/Dans in de Lawei': die horen hier.",
     "sample_event_url": "https://www.lawei.nl/agenda/the-tasters-445f",
-    "last_verified": "2026-07-05"
+    "last_verified": "2026-11-29"
   },
   "atlastheater": {
     "display_name": "Atlas Emmen",
@@ -363,12 +363,12 @@
   },
   "posthuistheater": {
     "display_name": "Posthuis",
-    "agenda_url": "https://www.posthuistheater.nl/agenda/",
-    "render_type": "static",
-    "scrape_code": "import requests, re\nfrom datetime import datetime\nfor pg in range(1, 10):\n    url = f\"https://www.posthuistheater.nl/agenda/?page={pg}\" if pg > 1 else \"https://www.posthuistheater.nl/agenda/\"\n    r = requests.get(url)\n    pairs = re.findall(r'data-production-title=\"([^\"]+)\"[^>]*data-event-start=\"([^\"]+)\"', r.text)\n    pairs += [(t,d) for d,t in re.findall(r'data-event-start=\"([^\"]+)\"[^>]*data-production-title=\"([^\"]+)\"', r.text)]\n    for title, dt_str in pairs:\n        try: dt = datetime.fromisoformat(dt_str).date().isoformat()\n        except: pass\n    if not pairs: break",
-    "notes": "~77 events, paginering via ?page=N.",
+    "agenda_url": "https://www.posthuistheater.nl/agenda",
+    "render_type": "manual",
+    "scrape_code": "",
+    "notes": "De eigen site zit sinds eind nov 2026 achter een BunnyCDN-JavaScript-challenge (403 voor scripts, ook met een eerlijke UA): NIET omzeild. Twee routes: (1) nachtelijk `scrape_posthuistheater.py`, dat terugvalt op de theater.nl-venuepagina (~97 events t/m juni; mist af en toe een event); (2) elke 2 weken (1e en 15e) een geplande Claude-taak die de agenda in Michiels Chrome leest en ontbrekende events toevoegt met `add_manual_events.py` (procedure: manual_refresh.md). Paginering op de eigen site: `?p54_page=N` (NIET `?page=N`, die geeft steeds pagina 1), 18 pagina's, ~7 events per pagina; events met zaal '... Lawei' horen bij De Lawei en worden overgeslagen. Eerste volledige ververs 2026-11-29: 13 toegevoegd van ~120.",
     "sample_event_url": "https://www.posthuistheater.nl/agenda",
-    "last_verified": "2026-07-05"
+    "last_verified": "2026-11-29"
   },
   "ontdekpoort": {
     "display_name": "OntdekPoort",
@@ -777,5 +777,23 @@
     "notes": "Plain urllib. Regex op self.__next_f.push([1,\"...\"]) -> json.loads van de samengevoegde string -> '\"markten\":[' -> JSONDecoder.raw_decode. Velden: naam, plaats, adres, positie{lat,lng}, dagen[{datum,van,tot}], beschrijving, website. Faalt hard als de payload-structuur verandert (quarantaine i.p.v. stil 0 events).",
     "sample_event_url": "https://kaarten.rtvnoord.nl/kerstmarkten",
     "last_verified": "2026-11-28"
+  },
+  "uitdrachten": {
+    "display_name": "Uit Drachten",
+    "agenda_url": "https://uitdrachten.com/events/",
+    "render_type": "static",
+    "scrape_code": "",
+    "notes": "Aggregator (tier 1) voor Drachten: Iduna, De Lawei, Brede Scholen, Tante Sientje, Museum Dr8888 e.a. Zie scrape_uitdrachten.py. Alleen de HTML-pagina's `/events/?pagina=N` (volg de 'Volgende'-link, ~4 pagina's, 2 s pauze): robots.txt verbiedt `?ical=` en `/feed/`, die gebruiken we NIET. Eén `<article class=\"event-card\">` per speeldatum: titel (h3), stempel '29 nov' / '12–13 dec', tag 'zo · 14:00' of 'zo · Hele dag' (de weekdag geeft het jaar), locatie 'Zaal · Plaats'. Dubbele kaarten per voorstelling (titelvarianten, 'Hele dag' + tijd): in de scraper ontdubbeld (zelfde dag + zaal + titelwoorden; bij Iduna/Lawei gedeeld naamwoord). Bibliotheek-dienstverlening (spreekuur, taalhuis, schuldhulp...) wordt overgeslagen. `delete_stale()` wist rijen die de site niet meer meldt. ~155 events.",
+    "sample_event_url": "https://uitdrachten.com/event/john-corabi-friends/",
+    "last_verified": "2026-11-29"
+  },
+  "gem_*": {
+    "display_name": "Gemeente X (10 gemeenten)",
+    "agenda_url": "Achtkarspelen: https://www.achtkarspelen.nl/evenementenkalender; De Fryske Marren: https://www.defryskemarren.nl/direct-regelen/vergunningen-toestemming/evenementenkalender/; Eemsdelta: https://www.eemsdelta.nl/evenementenkalender; Hardenberg: https://www.hardenberg.nl/evenementen/vergunning/overzicht-evenementen; Heerenveen: https://www.heerenveen.nl/vergunningen/evenementenkalender/; Het Hogeland: https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender; Leeuwarden: https://www.leeuwarden.nl/document/evenementenkalender/; Tytsjerksteradiel: https://www.t-diel.nl/evenementenkalender; Veendam: https://www.veendam.nl/Onderwerpen/Recreatie_sport_en_evenementen/Activiteit_of_evenement_organiseren/Evenementenkalender; Waadhoeke: https://www.waadhoeke.nl/evenementenkalender",
+    "render_type": "static",
+    "scrape_code": "",
+    "notes": "Evenementenkalenders van gemeenten (vergunde publieke evenementen; alleen als BRON, geen gemeentefilter). Eén `scrape_gem_<slug>.py` per gemeente, per site een eigen parser (HTML-tabel, geneste lijst, vetgedrukte titelblokken). Ruisfilter: besloten/privé/collecte/verjaardag/bruiloft/huwelijk/receptie. Tier 2 bij het ontdubbelen. Hardenberg is gepagineerd (volg de paginalinks, cHash). Geblokkeerd door een WAF (403, niet omzeild): Assen, Borne, Coevorden, Dalfsen, Emmen, Enschede, Losser, Raalte, Zwolle, Oldambt (`gemeente-oldambt.nl`; let op: `oldambt.nl` is een veevoederbedrijf) -> blocked_sources.txt.",
+    "sample_event_url": "",
+    "last_verified": "2026-11-29"
   }
 }

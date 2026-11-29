@@ -26,6 +26,10 @@ Levend document. Vink af / verplaats naar "Later" zodra iets besproken of gedaan
 - [ ] Optioneel: mail aan Posthuis Theater (info@posthuistheater.nl) en/of De Lawei met de vraag om een feed/ICS of allowlist voor onze bot — conceptmail kan ik schrijven
 **Ik kan oppakken**
 - [ ] Visit Groningen: '2x Film: Vier Minus Drei' staan alleen op de regiopagina (`/nl/plekken/<regio>/uitagenda-<regio>`), niet in de hoofdlijst `uitgaan`; onderzoeken of de regiopagina's een extra bron zijn voor films
+- [ ] Concertgebouw: ~10 popartiesten staan onder Klassiek (overleg 32); De Doelen/Tivoli zijn gemengd en houden de pop-terugval
+- [ ] Mobiel controleren: tooltip (hover bestaat niet op een telefoon) en de tijd-vóór-plaats (overleg 25)
+- [ ] Visit Groningen-regiopagina's als extra bron voor films? (overleg 34)
+- [ ] Mail aan Posthuis/De Lawei/De Doelen voor een feed? (overleg 33)
 - [ ] Hullabaloo 2027: line-up nog niet gepubliceerd; blijf volgen (Michiel 2026-11-29), eigen bron zoeken zodra bekend
 - [ ] Uit Drachten: John Corabi staat op 2 dec én 3 dec (de bron zegt zelf beide; niet geraden)
 - [ ] 'Evil Invaders' (Iduna) staat in uitdrachten op 14, 20 en 27 feb en 5 mrt: tourdata van andere zalen onder Iduna? nagaan
@@ -39,7 +43,7 @@ Levend document. Vink af / verplaats naar "Later" zodra iets besproken of gedaan
 - [ ] Admin-scherm (read-only status) — overleg 11
 - [ ] Landelijke uitbreiding — overleg 6; Exposities-scope — overleg 13
 - [ ] Gedeelde browser-instance voor Playwright (opstarttijd) — laag
-**Afgerond 2026-11-29 (nacht)**: starttijden aanvullen (69% -> 16% zonder tijd), EM2 TOP2000 (30 dec 21:00), Winterkerstfair Veendam ontdubbeld, plaatsnamen opgeschoond, Drachten opgeruimd, Oldambt uitgezocht (gemeente verwijst naar Visit Groningen; 'Musical of Show' toegevoegd, +28 events), zelfde-bron ontdubbelen (Grand Pillow Society e.a.), rangorde gemeten. **Eerder 2026-11-29**: 10 gemeentebronnen (306 events), Uit Drachten, ontdubbelen uitgebreid, maandelijkse hertest geblokkeerde bronnen, alarm-mail getest, Posthuis compleet + geplande 2-wekelijkse ververs. **Afgerond 2026-11-28**: Lawei/Van Beresteyn/EM2 (scripts), Groninger Museum, Martini (artiest), jaarplanning grote evenementen, Summerstage, tijd+tooltip op de kaart, Doornroosje/Merleyn per zaal, Stadspark, alarm via GitHub-issue.
+**Afgerond 2026-11-29 (nacht)**: indeling koren/klassiek + Concertgebouw (301 events verschoven, ANÚNA = Klassiek), beleid scrapen/Chrome/AI vastgelegd, starttijden aanvullen (69% -> 16% zonder tijd), EM2 TOP2000 (30 dec 21:00), Winterkerstfair Veendam ontdubbeld, plaatsnamen opgeschoond, Drachten opgeruimd, Oldambt uitgezocht (gemeente verwijst naar Visit Groningen; 'Musical of Show' toegevoegd, +28 events), zelfde-bron ontdubbelen (Grand Pillow Society e.a.), rangorde gemeten. **Eerder 2026-11-29**: 10 gemeentebronnen (306 events), Uit Drachten, ontdubbelen uitgebreid, maandelijkse hertest geblokkeerde bronnen, alarm-mail getest, Posthuis compleet + geplande 2-wekelijkse ververs. **Afgerond 2026-11-28**: Lawei/Van Beresteyn/EM2 (scripts), Groninger Museum, Martini (artiest), jaarplanning grote evenementen, Summerstage, tijd+tooltip op de kaart, Doornroosje/Merleyn per zaal, Stadspark, alarm via GitHub-issue.
 
 ## Sessie 2026-08-10/11 — afgerond
 - [x] GitHub-toegang gecheckt
@@ -75,7 +79,7 @@ Volledige uitwerking in overleg.md punt 2 en decisions.md 2026-08-16.
 ## Sessie 2026-08-15
 - [x] Lokale repo gesynchroniseerd met GitHub (17 commits achter, fast-forward — onderweg een stale `.git/HEAD.lock` opgeruimd)
 - [x] Windows Taakplanner-taak "uitjes-agenda-refresh" ingesteld: ma/wo/za 04:00, draait `weekly_refresh.ps1` (nieuw, pure PowerShell/geen AI) → `run_weekly_refresh.py` + commit/push bij wijzigingen
-- [x] Taak-principal op S4U gezet (draait ongeacht inlogstatus) — vereiste een handmatige stap door Michiel in een Administrator-PowerShell
+- [x] Taak-principal op S4U gezet (draait ongeacht inlogstatus; NB 2026-11-29 gecontroleerd: staat nu op Interactive, dagelijks 03:00, zie ARCHITECTURE.md §Wekelijkse refresh) — vereiste een handmatige stap door Michiel in een Administrator-PowerShell
 - [x] `refresh_log.txt` toegevoegd aan `.gitignore`
 - [x] `.gitignore` + `weekly_refresh.ps1` gecommit en gepusht
 - [x] ARCHITECTURE.md / decisions.md / overleg.md bijgewerkt met de nieuwe taak-opzet

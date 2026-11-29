@@ -835,7 +835,7 @@ zomertijdregel in plaats daarvan, wettelijk vastgelegd en dus stabiel).
 
 ### Wekelijkse refresh (Windows Taakplanner-taak)
 
-Elke **dag om 04:00** draait Windows Taakplanner-taak "uitjes-agenda-refresh"
+Elke **dag om 03:00** (controle 2026-11-29: `schtasks`) draait Windows Taakplanner-taak "uitjes-agenda-refresh"
 op `C:\dev\uitjesagenda` (deze laptop, `mrhva`). De taak roept
 `weekly_refresh.ps1` aan, die:
 
@@ -850,15 +850,23 @@ git push
 
 en alles logt naar `refresh_log.txt` (lokaal, staat in `.gitignore`).
 
+**Volgorde in `run_weekly_refresh.py` (stand 2026-11-29)**: alle `scrape_*.py` (parallel, één herkansing na 20 s, harde fout =
+quarantaine `fix_*.py`) → `build_plaatsen.update()` (plaatsentabel) → `enrich_times.main()` (ontbrekende starttijden uit de
+detailpagina's) → `events_db.py export` (ontdubbelen: tussen bronnen en binnen één bron) → `gen_uitjes.py` →
+`check_alarms.main()` (NUL/STIL/QUARANTAINE/HERTEST, issue via `gh`); daarna commit + push door `weekly_refresh.ps1`.
+Alles na de scrapers is in een `try/except` gezet: een fout daar laat de run nooit mislukken.
+
+**Naast de nachtelijke run, mét AI (bewust apart, niet in de run zelf)**: de geplande Claude-taak `posthuis-agenda-verversen`
+(1e en 15e van de maand, 10:00) leest de Posthuis-agenda in Michiels eigen Chrome en voegt ontbrekende events toe met
+`add_manual_events.py`; procedure en grenzen in `manual_refresh.md`. Beleid (scripts eerst, dan goedkope AI, dan dure AI;
+geen actieve bot-controle passeren): `decisions.md` 2026-11-29 'Beleid'.
+
+
 **Zonder AI**: de taak is puur `schtasks`/Taakplanner + een PowerShell-script,
 geen Cowork-sessie of Claude bij betrokken — sluit aan bij het einddoel
 "wekelijkse refresh volledig no-ai-needed" (zie `decisions.md`).
 
-Taak-principal staat op **S4U** (`LogonType S4U`, `RunLevel Limited`): draait
-ongeacht of `mrhva` is ingelogd, zonder dat er een wachtwoord is opgeslagen.
-Dit moest vanuit een **verhoogde** PowerShell ingesteld worden (`Set-ScheduledTask`
-met een nieuwe `-Principal`) — de standaard (niet-elevated) registratie geeft
-alleen `LogonType Interactive` (draait alleen als er een ingelogde sessie is).
+Taak-principal staat op **Interactive** (`LogonType Interactive`, `RunLevel Limited`, gecontroleerd 2026-11-29): de taak draait dus alleen als `mrhva` is ingelogd; `StartWhenAvailable = True` haalt een gemiste run in zodra de laptop weer aan staat, `WakeToRun = False` (geen wekker), `ExecutionTimeLimit` 2 uur. Een eerdere versie van dit document noemde S4U (draait ook zonder inlog); dat staat er niet meer en is hier gecorrigeerd. Een run duurt ~2 minuten, met `enrich_times.py` in de eerste nachten iets langer (400 detailpagina's per nacht).
 
 Taak bekijken/aanpassen:
 ```powershell
@@ -1034,13 +1042,24 @@ zonder lokale Python-omgeving (bijv. in CI). Niet onderdeel van de standaard flo
 
 ## Nieuwe bron toevoegen
 
-1. Voeg toe aan `SRC`: `'sleutel': ('Naam', 'emoji', '#kleur')`
-2. Voeg toe aan `VENUE_LOC`: `'sleutel': (lat, lon, 'Provincie')`
-3. Voeg toe aan de juiste venue-set (`MUSIC_VENUES`, `THEATER_VENUES`, of `EXPO_VENUES`) als fallback voor `classify()`
-4. Voeg events toe aan `events_categorized.json` met `"source": "sleutel"`
-5. Documenteer scraping-methode in `scraping_recipes.json`
-6. Run `python3 gen_uitjes.py` lokaal ter verificatie
-7. Push
+1. Eén klein, zelfstandig `scrape_<bron>.py` (geen gedeeld scraper-bestand; zie de conventie hierboven). Begin met de eerlijke
+   UA `uitjesagenda/1.0 (hobbyproject regionale uitjes-agenda)`; een browser-UA alleen als de site anders een gewone pagina
+   weigert zónder bot-controle (beleid 2026-11-29). Print `✓ Klaar:` of `Dry-run:`; gebruik `page_cache.unchanged()`.
+2. **Controleer op paginering** en leg het aantal events naast de zichtbare telling op de site (Hardenberg miste 51 van 68
+   events omdat alleen pagina 1 werd gelezen).
+3. Voeg toe aan `SRC`: `'sleutel': ('Naam', 'emoji', '#kleur')` en aan `VENUE_LOC`: `'sleutel': (lat, lon, 'Provincie')`
+   (via `open().read()` → `str.replace()` → `ast.parse()`, nooit de Edit-tool op `gen_uitjes.py`).
+4. Voeg toe aan de juiste venue-set (`MUSIC_VENUES`, `THEATER_VENUES`, `EXPO_VENUES`, `CLASSICAL_VENUES`) als fallback voor
+   `classify()`. Let op: `MUSIC_VENUES` geeft ELK event zonder trefwoord Pop / Rock; zet een klassieke of gemengde zaal daar niet in.
+5. Is het een **aggregator** of een gemeente-/planningsbron? Registreer die in `events_db.py` (`AGGREGATOR_SOURCES`,
+   `AGGREGATOR_ORDER`; `gem_*` is automatisch tier 2) en in `AGGREGATOR_PROVINCE` van `gen_uitjes.py`. Direct = default.
+6. Geeft de lijstpagina geen starttijd? `enrich_times.py` probeert de detailpagina automatisch; werkt dat niet voor deze bron,
+   voeg dan een regel toe in `SOURCE_RULES` / `DATE_TIME_SOURCES` met een test in `test_enrich_times.py`.
+7. Een bron achter een bot-controle (403, 'Establishing a secure connection', CAPTCHA)? Niet omzeilen: zet hem in
+   `blocked_sources.txt` (maandelijkse hertest) en kijk of een Chrome-sessie volgens `manual_refresh.md` past.
+8. Draai de tests (`test_dedupe.py`, `test_enrich_times.py`, `test_clean_city.py`, `test_classify.py`) en een dry-run; kijk bij
+   een nieuwe aggregator de verwijderde paren door (valse ontdubbeling is erger dan een dubbele rij).
+9. Documenteer: `SCRAPERS.md` (rij + aantal), `scraping_recipes.json`, en bij een keuze `decisions.md`/`overleg.md`.
 
 ### Sport club toevoegen
 
@@ -1108,19 +1127,45 @@ Verplaatst naar `plan.md` (levend to-do-document, met datering per gevonden issu
 
 
 
-### Gemeentebronnen (`gem_*`) en algemene titelwoorden (2026-11-29)
-- `scrape_gem_<slug>.py` (10 stuks) leveren evenementen uit gemeentelijke evenementenkalenders; bron `gem_<slug>`, in `events_db._source_rank` altijd tier 2 (laagste, zoals `groningen_jaarplanning`). In `gen_uitjes.py`: `SRC` (label 'Gemeente X') + `VENUE_LOC` (centrum gemeente, alleen voor kaart/afstand-terugval). De gemeente is bewust géén filter en staat niet in de kaartinfo.
-- Ontdubbelen (`find_cross_source_duplicates`): een titelkern die alleen uit algemene type-woorden bestaat (`_GENERIC_TITLE_WORDS`: kerstmarkt, winterfair, concert, ...) matcht alleen met bewijs van dezelfde plaats of starttijd (`_same_place_or_time`). 17 tests in `test_dedupe.py` (draaien na elke wijziging aan de ontdubbelregels).
+## Stand 2026-11-29: bronnen, ontdubbelen, tijden, plaatsen en indeling
 
-- `check_alarms.py` kent sinds 2026-11-29 ook `HERTEST:` — `blocked_sources.txt` wordt hooguit 1x per 28 dagen getest (`find_unblocked`, state `.blocked_state.json`); alleen melden, nooit omzeilen.
+### Bronnen
+- **Gemeentebronnen** (`scrape_gem_<slug>.py`, 10 stuks): evenementenkalenders (vergunde publieke evenementen) van Achtkarspelen,
+  Veendam, Hardenberg (gepagineerd), Leeuwarden, Heerenveen, Eemsdelta, Het Hogeland, Tytsjerksteradiel, De Fryske Marren en
+  Waadhoeke; bron `gem_<slug>`, altijd tier 2. In `gen_uitjes.py`: `SRC` ('Gemeente X') + `VENUE_LOC`. De gemeente is bewust géén
+  filter en staat niet in de kaartinfo.
+- **Uit Drachten** (`scrape_uitdrachten.py`): aggregator (tier 1, na de andere in `AGGREGATOR_ORDER`); alleen de HTML-pagina's
+  (robots.txt verbiedt `?ical=` en `/feed/`), eigen in-bron-ontdubbeling (zelfde dag + zaal + titelwoorden, en bij Iduna/Lawei een
+  gedeeld naamwoord) en `delete_stale()` voor rijen die de site niet meer meldt.
+- **Geblokkeerde bronnen**: `blocked_sources.txt` (13 + Oldambt) wordt door `check_alarms.find_unblocked()` hooguit 1x per 28 dagen
+  getest (`.blocked_state.json`, `HERTEST:`-alarm). Nooit omzeilen. Handmatige route: `manual_refresh.md` + `add_manual_events.py`.
 
-- **Uit Drachten** (`scrape_uitdrachten.py`, 2026-11-29): aggregator-tier-1-bron (laatste in `AGGREGATOR_ORDER`), eigen in-bron-ontdubbeling. Cross-source ontdubbelen kent sinds 2026-11-29 ook: omgekeerde titelvolgorde (`_words_in`), gedeelde zaalwoorden weghalen (`_shared_venue_tokens`/`_drop_words`), verwante kernen niet dubbelzinnig (`_cores_related`) en `_province_conflict` (zie decisions.md). `find_cross_source_duplicates` krijgt in productie `sqlite3.Row`, in tests dicts: gebruik `_col()`. 24 tests in `test_dedupe.py`.
+### Ontdubbelen en rangorde
+- `find_cross_source_duplicates()` (tussen bronnen) en `find_same_source_duplicates()` (zelfde bron + datum + url, titel is het
+  begin van de andere, nooit bij verschillende tijden/plaatsen/algemene titel) worden in `export_json()` toegepast. In productie
+  krijgen ze `sqlite3.Row`, in tests dicts: gebruik `_col()` voor optionele kolommen.
+- Rangorde (`_source_rank`): tier 0 = directe bron (eigen site/kaartverkoop van de zaal, ook als de data via theater.nl komen),
+  tier 1 = aggregator (`AGGREGATOR_SOURCES`; onderling `AGGREGATOR_ORDER`, alleen bij EXACT gelijke titel), tier 2 = planning en
+  `gem_*`. Gemeten (363 ontdubbelingen): 360 direct-tegen-aggregator, 1 aggregator-tegen-aggregator: de volgorde tussen
+  aggregators doet in de praktijk bijna niets.
+- Regels in `_cross_titles_match`: hele woorden, korte kernen alleen met bewijs (zelfde tijd of venuewoord), generieke woorden
+  (`_GENERIC_TITLE_WORDS`) alleen met dezelfde plaats of tijd, omgekeerde titelvolgorde (`_words_in`), gedeelde zaalwoorden uit de
+  titel (`_shared_venue_tokens`), verwante kernen niet dubbelzinnig (`_cores_related`), en `_province_conflict` (expliciete provincie
+  tegenover een aggregator met een andere vaste provincie). Bewust GEEN regel 'zelfde plaats + gedeeld zeldzaam woord':
+  twee kinderconcerten op één festivaldag zijn twee concerten.
 
-### Starttijden, plaatsnamen en zelfde-bron-ontdubbeling (2026-11-29)
-- `enrich_times.py` draait nachtelijk vóór de export en vult alleen LEGE tijden aan uit de detailpagina (zie decisions.md voor de regels per bron); cache `detail_time_cache` in events.db. Een scraper die zelf een tijd levert wint altijd.
-- `build_plaatsen.clean_city()` wordt in `insert_event` toegepast; de plaatsentabel (`plaatsen.json`) is voor provincie, niet voor weergave.
-- `events_db.find_same_source_duplicates()` (naast `find_cross_source_duplicates`) wordt in `export_json` toegepast; beide krijgen in productie `sqlite3.Row` (gebruik `_col()` voor optionele kolommen).
-- Rangorde bij ontdubbelen: tier 0 direct, 1 aggregator (`AGGREGATOR_SOURCES`/`AGGREGATOR_ORDER`), 2 planning en `gem_*`; zie decisions.md 2026-11-29 voor de meting.
-- Tests: `test_dedupe.py` (28), `test_enrich_times.py` (15), `test_clean_city.py` (12). Draai alle drie na een wijziging in die onderdelen.
+### Starttijden (`enrich_times.py`)
+Nachtelijk vóór de export; vult alleen LEGE tijden. Volgorde: expliciet 'Aanvang' (Tivoli: JSON-LD `startDate` is de inloop) →
+JSON-LD `startDate` van precies die dag (De Nieuwe Kolk: UTC omrekenen) → per-bron-regels (`SOURCE_RULES`) → 'datum + tijd'
+(`DATE_TIME_SOURCES`). Cache `detail_time_cache` in events.db, hooguit 400 pagina's per nacht, 2 verzoeken per host, `--forget-none`
+na een regelwijziging. Meerdere tijden op één dag, 00:00 of niets = geen tijd.
 
-- Indeling (`gen_uitjes.classify`): `test_classify.py` (14 tests) laadt de functie met ast (gen_uitjes.py draait bij import). Klassieke zalen: `CLASSICAL_VENUES`; koorwoorden: `_KLASSIEK_KOOR_PAT`. Zie decisions.md 2026-11-29.
+### Plaatsnamen en indeling
+- `build_plaatsen.clean_city()` (in `insert_event`): postcode, haakjes, 'Gemeente X' en provincienamen weg; typefout van precies één
+  teken bij >= 8 tekens. `plaatsen.json` is voor de provincie, niet voor weergave.
+- `gen_uitjes.classify()`: `MUSIC_VENUES` = Pop / Rock als terugval; `CLASSICAL_VENUES` (Concertgebouw) = Klassiek als terugval, vóór de
+  brede 'concert'-trefwoorden; `_KLASSIEK_KOOR_PAT` voor koren/oratoria/orgel. De tooltip op de kaart toont de ondertitel/beschrijving.
+
+### Tests (draai ze na een wijziging in het betreffende onderdeel)
+`test_dedupe.py` (28), `test_enrich_times.py` (24), `test_clean_city.py` (12),
+`test_classify.py` (14; laadt `classify()` via `ast`, want `gen_uitjes.py` draait bij import).
