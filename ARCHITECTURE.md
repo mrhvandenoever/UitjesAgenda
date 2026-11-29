@@ -853,7 +853,7 @@ en alles logt naar `refresh_log.txt` (lokaal, staat in `.gitignore`).
 **Volgorde in `run_weekly_refresh.py` (stand 2026-11-29)**: alle `scrape_*.py` (parallel, één herkansing na 20 s, harde fout =
 quarantaine `fix_*.py`) → `build_plaatsen.update()` (plaatsentabel) → `enrich_times.main()` (ontbrekende starttijden uit de
 detailpagina's) → `events_db.py export` (ontdubbelen: tussen bronnen en binnen één bron) → `gen_uitjes.py` →
-`check_alarms.main()` (NUL/STIL/QUARANTAINE/HERTEST/LIVE, issue via `gh`; LIVE leest de stempel 'Bijgewerkt: ...' van de live site en alarmeert bij > 36 uur); daarna commit + push door `weekly_refresh.ps1`.
+`check_alarms.main()` (NUL/STIL/QUARANTAINE/HERTEST/LIVE/SUPABASE, issue via `gh`; SUPABASE roept het Favorieten-project aan en alarmeert als het gepauzeerd is; LIVE leest de stempel 'Bijgewerkt: ...' van de live site en alarmeert bij > 36 uur); daarna commit + push door `weekly_refresh.ps1`.
 Alles na de scrapers is in een `try/except` gezet: een fout daar laat de run nooit mislukken.
 
 **Naast de nachtelijke run, mét AI (bewust apart, niet in de run zelf)**: de geplande Claude-taak `posthuis-agenda-verversen`

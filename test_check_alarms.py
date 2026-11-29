@@ -2,7 +2,7 @@
 import sys
 from datetime import datetime
 
-from check_alarms import find_live_stale, parse_live_stamp
+from check_alarms import find_live_stale, find_supabase_down, parse_live_stamp
 
 FAILED = []
 
@@ -32,6 +32,28 @@ def boom():
 
 check("Netwerkfout: geen (vals) alarm", find_live_stale(NOW, fetch=boom), [])
 check("Pagina zonder stempel: geen alarm", find_live_stale(NOW, fetch=lambda: '<html></html>'), [])
+
+check("Supabase antwoordt 200: geen alarm", find_supabase_down(ping=lambda: 200, retry_wait=0), [])
+
+
+def dns_fout():
+    raise OSError('getaddrinfo failed')
+
+
+alarm = find_supabase_down(ping=dns_fout, retry_wait=0)
+check("Supabase onbereikbaar (gepauzeerd): alarm met uitleg", len(alarm) == 1 and alarm[0].startswith('SUPABASE:') and 'Resume project' in alarm[0], True)
+calls = []
+
+
+def eerst_fout_dan_goed():
+    calls.append(1)
+    if len(calls) == 1:
+        raise OSError('hapering')
+    return 200
+
+
+check("Eén netwerkhapering geeft geen alarm (tweede poging slaagt)", find_supabase_down(ping=eerst_fout_dan_goed, retry_wait=0), [])
+check("HTTP 503 twee keer: alarm", len(find_supabase_down(ping=lambda: 503, retry_wait=0)), 1)
 
 print()
 if FAILED:

@@ -15,7 +15,6 @@ Oldambt uitgezocht, beleid scrapen/Chrome/Playwright/AI vastgelegd. Details: `de
 **Wacht op Michiel**
 - [ ] Na 1 dec: is de geplande Posthuis-ververs gelukt? Klik in de app bij de taak (`posthuis-agenda-verversen`) één keer op 'Run now' om toestemmingen vooraf goed te keuren
 - [ ] Kiezen welk museum in Drenthe/Friesland als eerste een scraper krijgt (overleg 13)
-- [ ] **Supabase-project controleren** (alleen jij kunt dat): `ojstbhiklmehshxpgzyb.supabase.co` lost niet meer op, waarschijnlijk gepauzeerd of verwijderd. Gevolg: Favorieten werkt waarschijnlijk niet meer. Open het Supabase-dashboard en herstel het project als het gepauzeerd is
 - [ ] Telling bekijken: Cloudflare-dashboard -> Workers & Pages -> uitjesagenda -> Metrics -> Web Analytics (aan sinds 2026-11-29; data na de eerstvolgende deployment). Je eigen bezoeken tellen mee
 - [ ] Mag het blind-nabouwen-experiment (M1, visie.md §4) als volgende stap? (overleg 35)
 - [ ] Eigen logboek van vier weken (n=1): per weekend noteren wat je koos en deed, en of het via de agenda kwam (visie.md §6)

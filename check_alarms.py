@@ -150,6 +150,38 @@ def find_live_stale(now: datetime, fetch=_fetch_live) -> list[str]:
     return []
 
 
+def _supabase_ping() -> int:
+    """GET op de favorites-tabel met de publieke sleutel uit gen_uitjes.py (één bron voor URL en sleutel). 200 = project actief."""
+    import urllib.request
+    src = open(os.path.join(SCRIPT_DIR, 'gen_uitjes.py'), encoding='utf-8').read()
+    url = re.search(r"SUPABASE_URL='([^']+)'", src).group(1)
+    key = re.search(r"SUPABASE_ANON_KEY='([^']+)'", src).group(1)
+    req = urllib.request.Request(f'{url}/rest/v1/favorites?select=id&limit=1', headers={'apikey': key, 'Authorization': f'Bearer {key}'})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return r.status
+
+
+def find_supabase_down(ping=_supabase_ping, retry_wait: float = 5.0) -> list[str]:
+    """Nachtelijke aanroep van het Supabase-project: houdt het actief en alarmeert als het niet antwoordt. Aanleiding (2026-11-29):
+    het gratis project was na inactiviteit GEPAUZEERD (adres loste niet meer op) en Favorieten werkte onopgemerkt niet meer.
+    Twee pogingen, zodat een netwerkhapering geen vals alarm geeft. Of een aanroep de pauzeklok ook echt reset, is niet door ons
+    geverifieerd; het alarm vangt het in elk geval binnen een dag."""
+    import time
+    last = None
+    for attempt in range(2):
+        try:
+            status = ping()
+            if status == 200:
+                return []
+            last = f'HTTP {status}'
+        except Exception as e:
+            last = str(e)[:80]
+        if attempt == 0 and retry_wait:
+            time.sleep(retry_wait)
+    return [f"SUPABASE: het project (Favorieten) antwoordt niet ({last}); waarschijnlijk gepauzeerd na inactiviteit: "
+            f"open het Supabase-dashboard en kies 'Resume project' (herstelbaar tot de datum die het dashboard noemt)"]
+
+
 def find_alarms(now: datetime | None = None) -> list[str]:
     now = now or datetime.now()
     ignored = load_ignored()
@@ -203,6 +235,7 @@ def find_alarms(now: datetime | None = None) -> list[str]:
         alarms.append(f"QUARANTAINE: {name} draait niet meer (hernoemd na een harde fout)")
     alarms += find_unblocked(now)
     alarms += find_live_stale(now)
+    alarms += find_supabase_down()
     return alarms
 
 
