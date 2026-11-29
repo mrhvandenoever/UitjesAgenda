@@ -112,6 +112,12 @@ Laatst samengesteld: 2026-08-13, bijgewerkt 2026-08-15.
 Plus `scrape_naarzuidlaren.py` (lokale Zuidlaren-evenementen, geen eigen SRC-badge)
 en `scrape_handmatig.py` (zie ✋ hieronder).
 
+## 🤝 Handmatig door Claude in Chrome (geplande taak)
+
+| Bron | Aanpak |
+|---|---|
+| Posthuis Theater (Heerenveen) | eigen site achter BunnyCDN-challenge; elke 2 weken (1e/15e) leest Claude de agenda in Michiels Chrome en voegt ontbrekende events toe met `add_manual_events.py`; procedure en grenzen: `manual_refresh.md`. Daarnaast `scrape_posthuistheater.py` (theater.nl-terugval, nachtelijk). |
+
 ## 🌐 AI/Chrome nodig — geparkeerd als "moeilijk" (5 bronnen)
 
 Michiel, 2026-08-15: "parkeren we deze even als moeilijk, pakken we stuk
