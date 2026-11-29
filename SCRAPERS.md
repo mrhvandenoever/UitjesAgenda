@@ -122,7 +122,7 @@ en `scrape_handmatig.py` (zie ✋ hieronder).
 |---|---|
 | Posthuis Theater (Heerenveen) | eigen site achter BunnyCDN-challenge; elke 2 weken (1e/15e) leest Claude de agenda in Michiels Chrome en voegt ontbrekende events toe met `add_manual_events.py`; procedure en grenzen: `manual_refresh.md`. Daarnaast `scrape_posthuistheater.py` (theater.nl-terugval, nachtelijk). |
 
-## 🌐 AI/Chrome nodig — geparkeerd als "moeilijk" (5 bronnen)
+## 🌐 AI/Chrome nodig — geparkeerd als "moeilijk" (3 bronnen, stand 2026-11-29)
 
 Michiel, 2026-08-15: "parkeren we deze even als moeilijk, pakken we stuk
 voor stuk op als we zin hebben" — geen actieve vervolgstap gepland, dit is
@@ -140,17 +140,13 @@ Playwright-netwerkcheck blootlegde. **Drents Museum draait op dezelfde Craft
 CMS** — waarschijnlijk een vergelijkbare `/api/exhibitions`-achtige endpoint,
 nog niet apart herchecked, maar een sterke kandidaat om ook op te lossen.
 
-OntdekPoort en Hunebedcentrum zijn hier bewust anders dan de andere 3:
-échte bot-bescherming (403), een principiële grens (nooit omzeild), geen
-"nog niet gelukt".
+Let op: een notitie "403/bot-bescherming" in deze lijst is een momentopname; test hem opnieuw met de eerlijke UA voordat je hem aan iemand meldt (OntdekPoort en Hunebedcentrum bleken later gewoon bereikbaar). Echte bot-controles (BunnyCDN/Akamai/WAF) staan in `blocked_sources.txt`.
 
 | Bron | Verwachte omvang | Notitie |
 |---|---|---|
-| EM2 Groningen | ~21 events | WordPress met custom `event`-post-type, WEL via `/wp-json/wp/v2/event` opvraagbaar — maar de evenementdatum staat los in vrije tekst zonder vast patroon ("De Gipsy Jazz Sessie op 12 juli is...", datum niet aan het begin zoals bij Zuidhaege) en sommige entries lijken terugkerende events zonder duidelijke enkele datum. Deels opgelost (API gevonden) maar datum-extractie te onbetrouwbaar bevonden om nu te bouwen. |
 | Drents Museum | onbekend | zelfde Craft CMS als Groninger Museum (nu opgelost, zie hierboven) — waarschijnlijk een vergelijkbare `/api/exhibitions`-achtige JSON-endpoint, nog niet herchecked sinds die vondst. |
 | Zummerbühne | ~25 events | Ticketwidget in iframe, geen data in ruwe HTML. Met Playwright de iframe geïdentificeerd: een widget van platform "Slinger" — bleek bij nader onderzoek een **ride-share/carpool-widget** te zijn (rides/routebeschrijving), niet de ticketverkoop zelf. Doodlopend spoor, geen Ticketmaster-match ook. |
-| ~~OntdekPoort~~ | — | OPGELOST 2026-11-28: site weer bereikbaar, zie `scrape_ontdekpoort.py` hierboven |
-| Hunebedcentrum | onbekend | Bot-bescherming, 403 (2026-08-13, herbevestigd 2026-08-15) |
+| Hunebedcentrum | ~12 events per pagina | **Niet meer geblokkeerd (2026-11-29):** `hunebedcentrum.eu/events/` geeft met de eerlijke UA 200 (de oude notitie "403, 2026-08-13" is verouderd). JSON-LD-events, paginering `/events/page/N/`: kan gebouwd worden (plan.md). |
 
 ## 🔧 Kan zonder AI — structureel lastig te automatiseren (0 bronnen)
 

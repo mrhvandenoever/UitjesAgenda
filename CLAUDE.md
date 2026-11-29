@@ -24,7 +24,8 @@ eind alles in bulk proberen te reconstrueren:
 ## Bij einde van de sessie
 Voor er wordt afgesloten: controleer of alles wat besproken/gebouwd is ook
 echt in de juiste bestanden staat (niet alleen in de chat) — en werk bij wat
-nog ontbreekt. Vraag het gerust expliciet na als dat niet vanzelf duidelijk is.
+nog ontbreekt.
+**Afgeronde punten verdwijnen uit `plan.md` en `overleg.md`** (Michiel, 2026-11-29): leg ze eerst vast in `decisions.md` (en waar nodig `ARCHITECTURE.md`/`SCRAPERS.md`) en haal ze dan weg; die twee bestanden tonen alleen wat OPEN staat. De oude tekst blijft in git. Controleer ook `SCRAPERS.md` op verouderde 'geblokkeerd/AI nodig'-notities (test ze opnieuw met de eerlijke UA). Vraag het gerust expliciet na als dat niet vanzelf duidelijk is.
 
 ## Als iets onduidelijk is
 Niet zelf een aanname doen bij een keuze die impact heeft — noteer de vraag in
