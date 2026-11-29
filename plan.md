@@ -4,6 +4,7 @@ Levend document. Vink af / verplaats naar "Later" zodra iets besproken of gedaan
 
 
 ## MOET NOG OPGELOST WORDEN (Michiel, 2026-11-28) — status na de middagronde (Michiel weg, 'doe zoveel mogelijk')
+- [x] TivoliVredenburg gaf 02:00 eenmalig 0 (alarm, 2026-11-29) -> herpoging toegevoegd, zie decisions.md.
 - [x] **TOTO** — opgelost met de goedgekeurde regel (korte naam + extra bewijs: gedeeld venuewoord 'Stadspark' of zelfde starttijd), vastgelegd in `test_dedupe.py` (13 tests). Verifiëren op de live site na deze run.
 - [x] **OntdekPoort** — bleek GEEN aggregator nodig: `ontdekpoort.nl` is weer bereikbaar; `scrape_ontdekpoort.py` (192 events met alle speeldata + tijd). Oude notitie '403' in SCRAPERS.md was achterhaald.
 - [ ] **Posthuis Theater** — nog niet compleet. Tweede aggregator onderzocht, GEEN bruikbare gevonden (DagjeWeg 403, Ticketmaster 0 events, Songkick/Kidsproof niche). Wat er is: theater.nl + friesland.nl + oude rijen, met de nieuwe ontdubbeling. *Suggestie:* Michiel vragen of hij de komende 10 dagen echt mist; anders: de eigen site later opnieuw proberen (challenge kan verdwijnen, zoals bij OntdekPoort gebeurde) — een maandelijkse hertest-check toevoegen.
@@ -12,7 +13,9 @@ Levend document. Vink af / verplaats naar "Later" zodra iets besproken of gedaan
 
 ## Provincie/gemeente (Michiel, 2026-11-28)
 - [x] Provincie: bestond al; 30 events op 'Onbekend' gerepareerd (nu 0), plaatsentabel `plaatsen.json` + `build_plaatsen.py` gebouwd.
-- [x] Gemeentefilter: NIET bouwen (Michiel wil geen gemeente bij de info). Open: wat 'A' betekent en welke gemeenten als bron — overleg.md punt 31.
+- [x] Gemeentefilter: NIET bouwen (Michiel wil geen gemeente bij de info). Gemeenten als BRON van evenementen: gebouwd voor 10 gemeenten (255 events), zie overleg.md punt 31 en decisions.md 2026-11-29.
+- [ ] Overige gemeenten (55): 9 geblokkeerd door een WAF (Assen, Borne, Coevorden, Dalfsen, Emmen, Enschede, Losser, Raalte, Zwolle; + Oldambt) -> opnemen in de maandelijkse hertest; de rest heeft geen publieke evenementenkalender. *Suggestie:* bij een hertest opnieuw `gem_probe` draaien (scratchpad) en alleen nieuwe vindplaatsen bouwen.
+- [ ] Hardenberg-lijst lijkt beperkt tot 21 rijen (17 events): nagaan of er een 'toon meer'-knop/paginering is.
 - [ ] Opschonen van rommelige `city`-waarden ('.Groningen', '7811 Ed Emmen', 'Drenthe', 'Friesland', ...; 60 plaatsnamen) in de aggregator-scrapers.
 
 ## Todo-overzicht (bijgewerkt 2026-11-28, laat) — dit is de actuele lijst; oudere `[ ]`-items hieronder zijn deels achterhaald
