@@ -87,7 +87,8 @@ Ze bouwen op elkaar: M1 is de schaal, M2 de kwaliteit, M3 het product.
 - **Streng gemeten** (de criteria hierboven, productie als maatstaf): **5 van 10** halen recall >= 90% en precisie >= 95%. **Criterium niet gehaald.** De andere vijf falen allemaal doordat de *referentie* (productie) onvolledig, vervuild of smaller is, niet doordat de agent iets miste; dat is mijn lezing en ik heb er per bron een steekproef van 3 op gedaan (rotown, denieuwekolk, uitdrachten: alle 9 bestaan), niet alles nagekeken.
 - **Totaal recall** over alle bronnen: 1005/1088 (92%), inclusief de 61 Vera-spoken in de noemer.
 - **Kosten/tijd:** 80 tot 113 duizend tokens per bron, 1 tot 8 minuten. Een bedrag in euro's heb ik niet gemeten, dus het criterium '< 1 euro' is **niet getoetst**.
-- **Reparatietest (stap 4) is nog niet gedaan.**
+- **Reparatietest (stap 4), gedaan 2026-11-29:** 5 van 5 bronnen hersteld met uitvoer gelijk aan de vorige goede run (criterium >= 3 van 5 gehaald), 30 tot 40 seconden en 78 tot 85 duizend tokens per bron. **Voorbehoud:** de mutaties zijn door mij gemaakt en eenvoudig (hernoemde klassen, id's en JSON-sleutels, `Event` -> `MusicEvent`); de agent zag de kapotte scraper (afwijking van 'zonder de oude code te zien'); alleen opgeslagen antwoorden, niet live. Het bewijst dat een agent een kleine, mechanische sitewijziging kan herstellen, niet dat hij een herontwerp aankan. Details in `decisions.md` 2026-11-29 (avond).
+- **Gevolg voor M1:** de bouw- en reparatietest samen zijn een eerste ondersteuning dat bronnen met gestructureerde of server-gerenderde data zonder menselijke code te ontsluiten zijn; de betere routes zijn voor vijf productie-scrapers overgenomen.
 - **Belangrijkste bijvangst: het experiment vond een echte productiefout.** Zie `decisions.md` 2026-11-29 'Spookrijen'.
 
 **Twee gratis nulmetingen ernaast (30 minuten elk)** zonder welke de BHAG een gok blijft:

@@ -8,18 +8,26 @@ Gebruik:
 Toegevoegd 2026-11-29. Eerder stond deze bron als 'bot-bescherming, 403' (notitie van 2026-08-13); een hertest met de eerlijke
 User-Agent gaf 200 (zelfde patroon als OntdekPoort). Zie decisions.md 2026-11-29.
 
-`https://www.hunebedcentrum.eu/events/` bevat per voorkomen (dag) een JSON-LD `Event`. Een doorlopende expositie staat dus als een los
-event op ELKE openingsdag ('Expositie OERbotanie' 10x). Die dagen voegen we samen tot één event met datumbereik (de Exposities-modus
-kan dat tonen). Het bereik loopt zo ver als de lijst van de site reikt (nu ~3 weken vooruit): de site geeft nergens de echte einddatum;
-elke nacht schuift het bereik mee. Pagina 2 (`/events/page/2/`) geeft geen events meer; we lezen door tot een pagina zonder events.
+WordPress + Modern Events Calendar ('list'-skin). `/events/` toont maar de eerste 12 voorkomens; de rest laadt de site zelf met de
+'Meer laden'-knop = POST `admin-ajax.php` met `action=mec_list_load_more` (niet verboden door robots.txt). Dat ontdekte het
+blind-nabouwexperiment (2026-11-29): onze eerste versie las alleen die eerste 12 en miste daardoor 16 van de 19 events ('pagina 2 is
+leeg' was een conclusie zonder controle van een totaal). De startwaarden voor de POST staan in het `mecListView({...})`-blok van de
+eerste pagina; elk antwoord geeft `end_date`, `offset`, `current_month_divider` en `has_more_event` voor het volgende verzoek.
+
+Elk voorkomen (dag) heeft een JSON-LD `Event`. Opeenvolgende dagen van hetzelfde event worden samengevoegd tot één event met datumbereik:
+zonder tijd (expositie met sluitingsdagen) mag er maximaal een week tussen zitten, met tijd (weekend) alleen aansluitende dagen. Anders
+blijft elke datum een eigen event, zoals de maandelijkse audiowandeling. Die herhaalt oneindig (de site toont tot 2034): we houden een
+horizon van een jaar aan.
 """
 
 import argparse
 import html as htmllib
 import json
 import re
+import time
+import urllib.parse
 import urllib.request
-from datetime import date
+from datetime import date, timedelta
 
 from events_db import insert_event, log_scrape, init_db
 from page_cache import unchanged
@@ -28,38 +36,21 @@ from ssl_fix import create_context
 SSL_CTX = create_context()
 
 SOURCE   = 'hunebedcentrum'
-BASE_URL = 'https://www.hunebedcentrum.eu/events/'
+BASE_URL = 'https://www.hunebedcentrum.eu'
+START    = BASE_URL + '/events/'
+AJAX     = BASE_URL + '/wp-admin/admin-ajax.php'
 VENUE    = 'Hunebedcentrum, Borger'
 UA       = 'uitjesagenda/1.0 (hobbyproject regionale uitjes-agenda)'
 TODAY    = date.today().isoformat()
-MAX_PAGES = 6
+HORIZON  = (date.today() + timedelta(days=366)).isoformat()
+MAX_REQUESTS = 40
+PAUSE_S  = 1.1
 
 
-def fetch(url: str) -> str:
-    req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept-Language': 'nl-NL,nl;q=0.9'})
-    with urllib.request.urlopen(req, timeout=30, context=SSL_CTX) as r:
+def http(url: str, data: bytes | None = None) -> str:
+    req = urllib.request.Request(url, data=data, headers={'User-Agent': UA, 'Accept-Language': 'nl-NL,nl;q=0.9'})
+    with urllib.request.urlopen(req, timeout=40, context=SSL_CTX) as r:
         return r.read().decode('utf-8', errors='replace')
-
-
-def parse_events(page: str) -> list[dict]:
-    found = []
-
-    def walk(node):
-        if isinstance(node, dict):
-            if 'Event' in str(node.get('@type', '')) and node.get('startDate'):
-                found.append(node)
-            for v in node.values():
-                walk(v)
-        elif isinstance(node, list):
-            for v in node:
-                walk(v)
-
-    for block in re.findall(r'<script[^>]*ld\+json[^>]*>(.*?)</script>', page, re.S | re.I):
-        try:
-            walk(json.loads(block))
-        except ValueError:
-            continue
-    return found
 
 
 def clean(text: str, limit: int = 180) -> str | None:
@@ -69,55 +60,91 @@ def clean(text: str, limit: int = 180) -> str | None:
     return t if len(t) <= limit else t[:limit].rsplit(' ', 1)[0].rstrip(',.;:') + '…'
 
 
-def build_events(raw: list[dict]) -> list[dict]:
-    """Groepeer per (naam, url): één event, bij meerdere dagen met datumbereik."""
-    groups: dict = {}
-    for e in raw:
-        name = htmllib.unescape(e.get('name', '')).strip()
-        url = (e.get('offers') or {}).get('url') or BASE_URL
-        start = str(e['startDate'])
-        groups.setdefault((name, url), []).append((start, e))
-    events = []
-    for (name, url), items in groups.items():
-        days = sorted({s[:10] for s, _ in items if s[:10] >= TODAY})
-        if not name or not days:
+def parse_occurrences(fragment: str) -> list[dict]:
+    out = []
+    for block in re.findall(r'<script[^>]*ld\+json[^>]*>(.*?)</script>', fragment, re.S | re.I):
+        try:
+            d = json.loads(block)
+        except ValueError:
             continue
-        first = next(e for s, e in items if s[:10] == days[0])
-        start_s = next(s for s, _ in items if s[:10] == days[0])
-        time_ = start_s[11:16] if len(start_s) >= 16 and start_s[11:16] != '00:00' else None
-        price = (first.get('offers') or {}).get('price')
+        if not (isinstance(d, dict) and 'Event' in str(d.get('@type', '')) and d.get('startDate')):
+            continue
+        start = str(d['startDate'])
+        offers = d.get('offers') or {}
+        out.append({
+            'title': htmllib.unescape(d.get('name', '')).strip(),
+            'date': start[:10],
+            'time': start[11:16] if len(start) >= 16 and start[11:16] != '00:00' else None,
+            'url': ((d.get('url') or offers.get('url') or BASE_URL + '/events/').split('?')[0]),
+            'subtitle': clean(d.get('description')),
+            'price': offers.get('price'),
+        })
+    return out
+
+
+def fetch_occurrences() -> list[dict]:
+    """Eerste pagina plus alle 'Meer laden'-verzoeken tot de site zegt dat er niets meer is."""
+    page = http(START)
+    occ = parse_occurrences(page)
+    cfg = re.search(r'mecListView\(\s*\{(.*?)\}\s*\);', page, re.S)
+    if not occ or not cfg:
+        raise RuntimeError('geen JSON-LD-events of mecListView-blok op /events/ (structuur gewijzigd?)')
+
+    def setting(key: str) -> str:
+        return re.search(key + r': "([^"]*)"', cfg.group(1)).group(1)
+
+    end_date, offset, month = setting('end_date'), setting('offset'), setting('current_month_divider')
+    atts = urllib.parse.unquote(setting('atts'))
+    for _ in range(MAX_REQUESTS - 1):
+        time.sleep(PAUSE_S)
+        data = urllib.parse.urlencode({
+            'action': 'mec_list_load_more', 'mec_start_date': end_date, 'mec_offset': offset,
+            'atts': atts, 'current_month_divider': month, 'apply_sf_date': '0'}).encode()
+        reply = json.loads(http(AJAX, data))
+        occ += parse_occurrences(reply.get('html', ''))
+        if not reply.get('has_more_event') or not reply.get('count'):
+            break
+        end_date, offset, month = reply['end_date'], reply['offset'], reply['current_month_divider']
+    return occ
+
+
+def build_events(occ: list[dict]) -> list[dict]:
+    """Voorkomens (komende, binnen de horizon) samenvoegen tot events met datumbereik."""
+    seen, uniq = set(), []
+    for o in occ:
+        key = (o['url'], o['title'], o['date'], o['time'])
+        if o['date'] >= TODAY and o['date'] <= HORIZON and o['title'] and key not in seen:
+            seen.add(key)
+            uniq.append(o)
+    uniq.sort(key=lambda o: (o['date'], o['time'] or ''))
+    events, open_run = [], {}
+    for o in uniq:
+        run = open_run.get(o['url'])
+        if run:
+            gap = (date.fromisoformat(o['date']) - date.fromisoformat(run['_last'])).days
+            if gap <= (7 if o['time'] is None and run['time'] is None else 1):
+                run['_last'] = o['date']
+                run['date_end'] = o['date']
+                continue
         ev = {
-            'title': name, 'date': days[0], 'time': time_, 'venue': VENUE, 'city': 'Borger', 'province': 'Drenthe',
-            'url': url, 'source': SOURCE, 'subtitle': clean(first.get('description')),
+            'title': o['title'], 'date': o['date'], 'time': o['time'], 'venue': VENUE, 'city': 'Borger',
+            'province': 'Drenthe', 'url': o['url'], 'source': SOURCE, 'subtitle': o['subtitle'], '_last': o['date'],
         }
-        if len(days) > 1:
-            ev['date_end'] = days[-1]
-        if price not in (None, '', '0', 0):
-            ev['price'] = f'€ {price}'
-        if re.search(r'\bexpositie\b|\btentoonstelling\b', name, re.I):
+        if o['price'] not in (None, '', '0', 0):
+            ev['price'] = f"€ {o['price']}"
+        if re.search(r'\bexpositie\b|\btentoonstelling\b', o['title'], re.I):
             ev['cats'] = ['expositie']
         events.append(ev)
+        open_run[o['url']] = ev
+    for ev in events:
+        ev.pop('_last')
     return events
 
 
 def scrape(dry_run: bool = False) -> tuple[int, int]:
     init_db()
     try:
-        raw, seen = [], set()
-        for page in range(1, MAX_PAGES + 1):
-            url = BASE_URL if page == 1 else f'{BASE_URL}page/{page}/'
-            try:
-                batch = parse_events(fetch(url))
-            except urllib.error.HTTPError:
-                break
-            new = [b for b in batch if (b.get('name'), b.get('startDate')) not in seen]
-            if not new:
-                break
-            seen.update((b.get('name'), b.get('startDate')) for b in new)
-            raw += new
-        if not raw:
-            raise RuntimeError('geen JSON-LD-events gevonden (structuur gewijzigd?)')
-        all_events = build_events(raw)
+        all_events = build_events(fetch_occurrences())
     except Exception as e:
         print(f"  FOUT: {e}")
         return 0, 0

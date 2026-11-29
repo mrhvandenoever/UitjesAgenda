@@ -1,30 +1,38 @@
 """
-scrape_doornroosje.py — Doornroosje (Nijmegen) via headless browser (Playwright)
+scrape_doornroosje.py — Doornroosje (Nijmegen) via de server-gerenderde programma-pagina, zonder browser
 
 Gebruik:
     python scrape_doornroosje.py              # scrape, sla op in DB
     python scrape_doornroosje.py --dry-run    # toon events zonder op te slaan
 
-Stond als "AI/Chrome nodig" in SCRAPERS.md ("WordPress bevestigd, geen
-bruikbaar events-type via REST"). De programma-pagina zelf rendert een
-`c-program__item`-lijst zodra Playwright de JS uitvoert — geen browser-
-onafhankelijke API gevonden, dus toch een Playwright-scraper (zevende).
+Route (blind-nabouwexperiment 2026-11-29): /programma stuurt door naar de homepage, en die
+bevat het hele programma al in de HTML (`c-program__item`-lijst, gegroepeerd per maand). Een
+GET met een eerlijke User-Agent volstaat; Playwright is niet nodig (eerdere aanname 2026-11-28).
+Eén verzoek per run.
 
-Meerdere shows op dezelfde dag delen één datum-blok: het eerste item van
-die dag heeft de datum, de volgende (`c-program__item--samedate`) hebben
-een leeg datum-blok — de laatst geziene datum wordt dan hergebruikt.
+Jaar: elke maand heeft een kop `<h2 class="c-program__month">december 2027</h2>`. Het jaar
+komt daaruit, niet uit een raadregel (die gaf evenementen meer dan 12 maanden vooruit het
+verkeerde jaar: Kovacs, Tröckener Kecks en Rianne stonden op 2026 i.p.v. 2027).
+Meerdere shows op dezelfde dag delen één datum-blok: het eerste item van die dag heeft de
+datum, de volgende (`c-program__item--samedate`) hebben een leeg datum-blok; de laatst
+geziene datum wordt hergebruikt. Afgelaste events (`c-program__status` 'Afgelast') worden
+overgeslagen. Tijden vult enrich_times.py uit de detailpagina's aan.
 """
 
 import re
 import html as html_lib
 import argparse
+import urllib.request
 from datetime import date
-from playwright.sync_api import sync_playwright
 from events_db import insert_event, log_scrape, init_db
 from page_cache import unchanged
+from ssl_fix import create_context
+
+SSL_CTX = create_context()
 
 SOURCE = 'doornroosje'
 URL    = 'https://www.doornroosje.nl/programma'
+UA     = 'uitjesagenda/1.0 (hobbyproject regionale uitjes-agenda)'
 VENUE  = 'Doornroosje, Nijmegen'
 VENUE_MERLEYN = 'Merleyn, Nijmegen'
 
@@ -53,77 +61,72 @@ INFO_PATTERN = re.compile(r'<div class="c-program__info[^"]*">\s*([^<]*?)\s*</di
 DATE_SPAN_PATTERN = re.compile(r'<span>([^<]+)</span>')
 
 
-def fetch_rendered_html() -> str:
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        page = browser.new_page(user_agent=(
-            'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
-            '(KHTML, like Gecko) Chrome/120.0 Safari/537.36'
-        ))
-        page.goto(URL, timeout=30000, wait_until='networkidle')
-        # Wachten tot de programma-items er echt staan i.p.v. een vaste pauze
-        # (2026-11-28, overleg punt 27): in een volledige run draaien 3 Playwright-
-        # scrapers + ~20 andere scripts tegelijk, waardoor de pagina soms trager
-        # rendert dan 2 s -> 'content()' zonder items -> 0 events (181 om 11:29,
-        # 0 om 11:38, daarna weer 181 bij losse runs).
-        try:
-            page.wait_for_selector('a.c-program__item', timeout=25000)
-        except Exception:
-            pass   # geen items binnen 25 s: laat de parser '0' melden (alarm vangt dat op)
-        page.wait_for_timeout(500)
-        html = page.content()
-        browser.close()
-        return html
+def fetch_html() -> str:
+    req = urllib.request.Request(URL, headers={'User-Agent': UA, 'Accept-Language': 'nl-NL,nl;q=0.9'})
+    with urllib.request.urlopen(req, timeout=40, context=SSL_CTX) as r:
+        return r.read().decode('utf-8', errors='replace')
 
 
-def parse_date(day: int, month_str: str) -> str | None:
-    month = NL_MONTHS.get(month_str.lower())
-    if not month:
+MONTH_HEADER = re.compile(r'<h2 class="c-program__month">\s*([A-Za-z]+)\s+(\d{4})\s*</h2>')
+FULL_MONTHS = ['januari', 'februari', 'maart', 'april', 'mei', 'juni', 'juli', 'augustus',
+               'september', 'oktober', 'november', 'december']
+
+
+def parse_cards(html_text: str) -> list[tuple]:
+    """(url, jaar, maand_kop_nummer, date_html, main, small, is_merleyn, status) per item, met het jaar uit de maandkop."""
+    tokens = re.compile(MONTH_HEADER.pattern + '|' + ITEM_SPLIT.pattern, re.S)
+    year = month = None
+    cards = []
+    for m in tokens.finditer(html_text):
+        if m.group(1):
+            if m.group(1).lower() in FULL_MONTHS:
+                month, year = FULL_MONTHS.index(m.group(1).lower()) + 1, int(m.group(2))
+            continue
+        url, body = m.group(3), m.group(4)
+        parts = BODY_PATTERN.search(body)
+        if not parts:
+            continue
+        infos = [t.strip() for t in INFO_PATTERN.findall(body)]
+        status = re.search(r'c-program__status[^"]*">([^<]*)<', body)
+        cards.append((url, year, month, parts.group(1), parts.group(2), parts.group(3),
+                      'Merleyn' in infos, status.group(1).strip() if status else ''))
+    return cards
+
+
+def to_iso(year: int | None, header_month: int | None, spans: list[str]) -> str | None:
+    """Datum uit het datumblok ('<wd> <dag> <mnd>'), jaar uit de maandkop; de maand in het blok wint bij een afwijking."""
+    if year is None:
         return None
-    today = date.today()
+    month = NL_MONTHS.get(spans[2].lower()[:3], header_month)
     try:
-        d = date(today.year, month, day)
-    except ValueError:
+        return date(year, month, int(spans[1])).isoformat()
+    except (ValueError, TypeError):
         return None
-    # Een evenement dat net voorbij is, blijft een paar dagen op de lijst staan: dat hoort bij dit jaar (export toont alleen toekomst), niet bij volgend jaar
-    if (today - d).days > 30:
-        try:
-            d = date(today.year + 1, month, day)
-        except ValueError:
-            return None
-    return d.isoformat()
 
 
 def scrape(dry_run: bool = False) -> tuple[int, int]:
     init_db()
     try:
-        html_text = fetch_rendered_html()
+        html_text = fetch_html()
     except Exception as e:
         print(f"  FOUT: {e}")
         return 0, 0
 
-    # Per item eerst de hele <a>-kaart pakken, dan de velden eruit halen: nodig om
-    # de zaal per event te kennen (het programma mengt Doornroosje en Merleyn).
-    matches = []   # (url, date_html, main, small, is_merleyn)
-    for m in ITEM_SPLIT.finditer(html_text):
-        url, body = m.groups()
-        parts = BODY_PATTERN.search(body)
-        if not parts:
-            continue
-        infos = [t.strip() for t in INFO_PATTERN.findall(body)]
-        matches.append((url, parts.group(1), parts.group(2), parts.group(3), 'Merleyn' in infos))
-    print(f"  {len(matches)} events op de gerenderde programma-pagina")
+    cards = parse_cards(html_text)
+    print(f"  {len(cards)} events op de programma-pagina")
 
     found = added = 0
     all_events = []
     last_date = None
-    for url, date_html, main, small, is_merleyn in matches:
+    for url, year, header_month, date_html, main, small, is_merleyn, status in cards:
         spans = DATE_SPAN_PATTERN.findall(date_html)
         if len(spans) >= 3:
-            iso_date = parse_date(int(spans[1]), spans[2])
+            iso_date = to_iso(year, header_month, spans)
             last_date = iso_date
         else:
             iso_date = last_date  # "samedate"-item, deelt de vorige datum
+        if status.lower() == 'afgelast':
+            continue
 
         main = html_lib.unescape(main).strip()
         small = html_lib.unescape(small).strip() if small else ''
@@ -165,5 +168,5 @@ if __name__ == '__main__':
     parser.add_argument('--dry-run', action='store_true')
     args = parser.parse_args()
 
-    print(f"Scraping Doornroosje (Playwright, headless) [{'dry-run' if args.dry_run else 'live'}]...")
+    print(f"Scraping Doornroosje (plain urllib) [{'dry-run' if args.dry_run else 'live'}]...")
     scrape(dry_run=args.dry_run)

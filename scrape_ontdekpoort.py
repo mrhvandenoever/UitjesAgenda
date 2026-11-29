@@ -23,14 +23,12 @@ heeft GEEN jaartal: het jaar volgt uit de weekdag in de tekst ('za 28 november' 
 2026 op een zaterdag). Tijd ontbreekt in dit blok; twee events hebben ook geen datum
 (lines[0] leeg) en worden overgeslagen. Plain urllib, geen browser.
 
-BELANGRIJK: die lijst bevat elke productie maar EENMAAL, met de eerste speeldatum
-('The Illusionists' 2 en 3 dec staat er alleen op 2 dec). De detailpagina van elke
-productie toont alle speeldata met jaartal en aanvangstijd ("wo 02 december 2026
-Aanvang 20:15 tickets do 03 december 2026 Aanvang 20:15 tickets"). Daarom halen we per
-productie de detailpagina (parallel, 5 tegelijk) en maken we een event per speeldatum,
-met tijd. Alleen datums mét 'Aanvang HH:MM' tellen: 'gerelateerde events' lager op de
-pagina hebben geen 'Aanvang' en worden zo niet meegenomen. Lukt de detailpagina niet,
-dan valt dat event terug op de lijstdatum (liever één datum dan geen event).
+SPEELDATA EN TIJDEN (blind-nabouwexperiment 2026-11-29): de Navbar-lijst bevat elke productie
+maar EENMAAL (eerste speeldatum). Dezelfde pagina bevat ook `<script id="Programma_Items">` met per
+productie alle speeldata als `date_spans` met `start_ts` (UNIX-tijd). Die tijd is wandkloktijd als UTC
+(ts 15:30 UTC == 'Aanvang 15:30' op de detailpagina), dus NIET omzetten naar Europe/Amsterdam. Dat
+levert alle speeldata en aanvangstijden in ÉÉN verzoek; eerder haalden we per productie de detailpagina
+(~167 verzoeken). Controle tegen die oude route: 187 van 189 events gelijk, de overige 2 hadden toen geen tijd.
 """
 
 import argparse
@@ -38,10 +36,9 @@ import html as htmllib
 import json
 import re
 import urllib.request
-from datetime import date
+from datetime import date, datetime, timezone
 
 from events_db import insert_event, log_scrape, init_db
-from parallel_fetch import fetch_many
 from page_cache import unchanged
 from ssl_fix import create_context
 
@@ -107,31 +104,27 @@ def cats_from_tags(item: dict) -> list[str]:
     return cats[:2]
 
 
-PERF_PAT = re.compile(
-    r'(?:ma|di|wo|do|vr|za|zo)\s+(\d{1,2})\s+(januari|februari|maart|april|mei|juni|juli|augustus|'
-    r'september|oktober|november|december)\s+(\d{4})\s+Aanvang\s+(\d{1,2}):(\d{2})')
-
-
-def parse_performances(detail_html: str) -> list[tuple[str, str]]:
-    """Alle (datum, 'HH:MM') uit de detailpagina; alleen regels met 'Aanvang'."""
-    text = re.sub(r'\s+', ' ', htmllib.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'<script.*?</script>|<style.*?</style>', '', detail_html, flags=re.S))))
-    out = []
-    for day, month, year, hh, mm in PERF_PAT.findall(text):
-        try:
-            iso = date(int(year), MONTHS[month], int(day)).isoformat()
-        except ValueError:
+def parse_spans(page: str) -> dict[str, list[tuple[str, str | None]]]:
+    """url -> [(datum, 'HH:MM')] uit Programma_Items (wandkloktijd als UTC)."""
+    m = re.search(r'<script[^>]*id="Programma_Items"[^>]*>(.*?)</script>', page, re.S)
+    if not m:
+        raise RuntimeError('Programma_Items-blok niet gevonden (site-structuur gewijzigd?)')
+    out = {}
+    for item in json.loads(m.group(1)):
+        href = re.search(r'href="([^"]+)"', item.get('html', ''))
+        if not href:
             continue
-        item = (iso, f'{int(hh):02d}:{mm}')
-        if item not in out:
-            out.append(item)
+        spans = []
+        for span in item.get('date_spans', []):
+            dt = datetime.fromtimestamp(span['start_ts'], timezone.utc)
+            hhmm = dt.strftime('%H:%M')
+            spans.append((dt.strftime('%Y-%m-%d'), None if hhmm == '00:00' else hhmm))
+        out[htmllib.unescape(href.group(1))] = spans
     return out
 
 
-def build_events(items: list[dict]) -> tuple[list[dict], int]:
-    """Eén event per speeldatum. Detailpagina's parallel; terugval op de lijstdatum."""
-    urls = [it.get('url') for it in items]
-    details = fetch_many([u for u in urls if u], fetch, max_workers=5)
-    by_url = dict(zip([u for u in urls if u], details))
+def build_events(items: list[dict], spans_by_url: dict) -> tuple[list[dict], int]:
+    """Eén event per speeldatum; terugval op de lijstdatum als een productie geen speeldata heeft."""
     events, undated, fallback = [], 0, 0
     for it in items:
         lines = it.get('lines') or []
@@ -139,10 +132,7 @@ def build_events(items: list[dict]) -> tuple[list[dict], int]:
         if not title:
             continue
         loc = lines[2] if len(lines) > 2 else ''
-        perfs = []
-        html_, exc = by_url.get(it.get('url'), (None, None))
-        if html_ and not exc:
-            perfs = parse_performances(html_)
+        perfs = spans_by_url.get(it.get('url')) or []
         if not perfs:
             iso = parse_date(lines[0] if lines else '')
             if not iso:
@@ -167,14 +157,15 @@ def build_events(items: list[dict]) -> tuple[list[dict], int]:
                 ev['cats'] = cats
             events.append(ev)
     if fallback:
-        print(f"  {fallback} producties zonder leesbare detailpagina: lijstdatum gebruikt")
+        print(f"  {fallback} producties zonder speeldata in Programma_Items: lijstdatum gebruikt")
     return events, undated
 
 
 def scrape(dry_run: bool = False) -> tuple[int, int]:
     init_db()
     try:
-        all_events, undated = build_events(parse_items(fetch(PAGE_URL)))
+        page = fetch(PAGE_URL)
+        all_events, undated = build_events(parse_items(page), parse_spans(page))
     except Exception as e:
         print(f"  FOUT: {e}")
         return 0, 0

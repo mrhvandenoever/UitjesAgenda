@@ -1,114 +1,148 @@
 """
-scrape_denieuwekolk.py — De Nieuwe Kolk (Assen)
+scrape_denieuwekolk.py — De Nieuwe Kolk (Assen): theater, plus eenmalige films en bieb-activiteiten
 
 Gebruik:
     python scrape_denieuwekolk.py              # scrape, sla op in DB
     python scrape_denieuwekolk.py --dry-run    # toon events zonder op te slaan
 
-De Nieuwe Kolk combineert bibliotheek (/bieb/), bioscoop (/bios/) en theater
-(/theater/) op één agenda — we nemen alleen /theater/ en /bios/ mee, de
-/bieb/-activiteiten (taalcafé, adviesplein, cursussen) zijn geen "uitjes".
+De agenda is server-gerenderd HTML (Phoenix/HTMX), domein denieuwekolk.nl (NIET nieuwekolk.nl). De eerste pagina toont alles tot eind
+december; daarna volgt een 'meer laden'-fragment (`hx-get` / `data-load-url`) dat naar het volgende verwijst, tot die link ontbreekt. Per
+dag-groep (`id="day-YYYY-MM-DD"`) staat per productie een `<article>`. Geen detailpagina's nodig (~14 verzoeken, eerlijke UA volstaat).
 
-Domein is denieuwekolk.nl, NIET nieuwekolk.nl. Vereist header HX-Request:
-true en een volledige browser-UA. Per maand een aparte fetch
-(?load_from=YYYY-MM-01), elke dag-groep bevat de link dubbel (mobiel+desktop
-layout) — dedupliceren op (href, dag).
+Eerdere versie haalde per maand alleen het eerste fragment (`?load_from=`) en kreeg 84 van ~350 events; het blind-nabouwexperiment
+(2026-11-29) volgde de keten en vond alles. Tijd staat in de aria-label van de bestelknop ('Bestel tickets voor X, zondag 29 november 13:10').
+
+Scope (Michiel 2026-11-29): theater altijd. Film (/bios/) alleen als een titel precies één keer vertoond wordt (een film als eenmalig
+evenement); het gewone bioscoopprogramma komt later in een eigen bioscoop-overzicht. Bieb (/bieb/) alleen activiteiten: geen
+dienstverlening (taalcafé, adviesplein, digitaal spreekuur, oefentafel) en geen wekelijks terugkerend aanbod (titel meer dan twee keer).
 """
 
-import urllib.request
-import re
 import argparse
-from datetime import date
+import html as htmllib
+import re
+import time
+import urllib.request
+from datetime import date, timedelta
+
 from events_db import insert_event, log_scrape, init_db
 from page_cache import unchanged
+from ssl_fix import create_context
+
+SSL_CTX = create_context()
 
 SOURCE   = 'denieuwekolk.nl'
-BASE_URL = 'https://denieuwekolk.nl/agenda'
 DOMAIN   = 'https://denieuwekolk.nl'
+START    = '/agenda'
 VENUE    = 'De Nieuwe Kolk, Assen'
-UA       = ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
-            '(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36')
-KEEP_PREFIXES = ('/theater/agenda/', '/bios/agenda/')
+UA       = 'uitjesagenda/1.0 (hobbyproject regionale uitjes-agenda)'
+MAX_REQUESTS = 40
+PAUSE_S  = 1.1
+TODAY    = date.today().isoformat()
+
+# Dienstverlening van de bibliotheek: geen uitje, ook niet als de titel maar één keer voorkomt
+BIEB_SERVICE = re.compile(r'taalcaf|adviesplein|spreekuur|taalhuis|oefentafel|praathuis|digi(?:handig|veiliger|vitaler|d)|klik\s*&\s*tik|'
+                          r'basisvaardigheden|schrijfcaf|inloop|schuldhulp|cursus', re.I)
+BIEB_MAX_REPEATS = 2
 
 
-def unescape(s: str) -> str:
-    return (s.replace('&#39;', "'").replace('&amp;', '&').replace('&quot;', '"')
-             .replace('&lt;', '<').replace('&gt;', '>')).strip()
-
-
-def fetch(load_from: str) -> str:
-    url = f'{BASE_URL}?_dnk_fragment=agenda&d=asc&load_from={load_from}&sort=starts_at'
-    req = urllib.request.Request(url, headers={'User-Agent': UA, 'HX-Request': 'true'})
-    with urllib.request.urlopen(req, timeout=20) as r:
+def fetch(path: str) -> str:
+    req = urllib.request.Request(DOMAIN + path, headers={'User-Agent': UA, 'HX-Request': 'true'})
+    with urllib.request.urlopen(req, timeout=30, context=SSL_CTX) as r:
         return r.read().decode('utf-8', errors='replace')
 
 
-def month_starts(n: int = 14):
-    today = date.today()
-    y, m = today.year, today.month
-    for _ in range(n):
-        yield f'{y:04d}-{m:02d}-01'
-        m += 1
-        if m > 12:
-            m = 1
-            y += 1
+def parse_articles(page: str) -> list[tuple]:
+    """(dag, url-pad, titel, [tijden]) uit één pagina."""
+    rows = []
+    parts = re.split(r'<div id="day-(\d{4}-\d\d-\d\d)"', page)
+    for i in range(1, len(parts), 2):
+        day, body = parts[i], parts[i + 1]
+        for art in re.findall(r'<article.*?</article>', body, flags=re.S):
+            link = re.search(r'href="(/(?:bios|theater|bieb)/agenda/[^"/#]+)"', art)
+            title = re.search(r'<h3[^>]*>(.*?)</h3>', art, flags=re.S)
+            if not (link and title):
+                continue
+            times = re.findall(r'aria-label="Bestel tickets voor [^"]*? (\d{1,2}:\d\d)"', art)
+            rows.append((day, link.group(1), htmllib.unescape(re.sub(r'<[^>]+>', ' ', title.group(1))).strip(), sorted(set(times))))
+    return rows
+
+
+def fetch_rows() -> list[tuple]:
+    rows, path, seen_paths = [], START, set()
+    while path and path not in seen_paths and len(seen_paths) < MAX_REQUESTS:
+        if seen_paths:
+            time.sleep(PAUSE_S)
+        seen_paths.add(path)
+        page = fetch(path)
+        rows += parse_articles(page)
+        nxt = re.search(r'(?:data-load-url|hx-get)="(/agenda\?_dnk_fragment=agenda[^"]*)"', page)
+        path = htmllib.unescape(nxt.group(1)) if nxt else None
+    if not rows:
+        raise RuntimeError('geen events gevonden (site-structuur gewijzigd?)')
+    return rows
+
+
+def is_wanted(section: str, title: str, days_of_title: int) -> bool:
+    if section == 'theater':
+        return True
+    if section == 'bios':
+        return days_of_title == 1                       # een film als eenmalig evenement
+    return not BIEB_SERVICE.search(title) and days_of_title <= BIEB_MAX_REPEATS
+
+
+def build_events(rows: list[tuple]) -> list[dict]:
+    """Eén event per (url, dag), met vroegste tijd; aaneengesloten dagen zonder tijd (expositie) samengevoegd tot een bereik."""
+    per = {}
+    for day, path, title, times in rows:
+        if day >= TODAY and (path, day) not in per:
+            per[(path, day)] = {'section': path.split('/')[1], 'title': title, 'date': day,
+                                'time': times[0] if times else None, 'path': path}
+    days_of = {}
+    for (path, day) in per:
+        days_of.setdefault(path, set()).add(day)
+
+    events, last = [], {}
+    for e in sorted(per.values(), key=lambda e: (e['date'], e['time'] or '', e['title'])):
+        if not is_wanted(e['section'], e['title'], len(days_of[e['path']])):
+            continue
+        prev = last.get(e['path'])
+        if e['time'] is None and prev and prev['time'] is None and \
+                date.fromisoformat(e['date']) - date.fromisoformat(prev.get('date_end', prev['date'])) == timedelta(days=1):
+            prev['date_end'] = e['date']
+            continue
+        ev = {'title': e['title'], 'date': e['date'], 'time': e['time'], 'venue': VENUE,
+              'url': DOMAIN + e['path'], 'source': SOURCE}
+        if e['section'] == 'bios':
+            ev['cats'] = ['film']
+        events.append(ev)
+        last[e['path']] = ev
+    return events
 
 
 def scrape(dry_run: bool = False) -> tuple[int, int]:
     init_db()
-    found = added = 0
-    all_events = []
-    seen = set()
+    try:
+        all_events = build_events(fetch_rows())
+    except Exception as e:
+        print(f"  FOUT: {e}")
+        return 0, 0
 
-    for load_from in month_starts():
-        try:
-            html = fetch(load_from)
-        except Exception as e:
-            print(f"  {load_from} fout: {e}")
-            continue
-
-        blocks = re.split(r'(?=id="day-\d{4}-\d{2}-\d{2}")', html)
-        for b in blocks:
-            dm = re.match(r'id="day-(\d{4}-\d{2}-\d{2})"', b)
-            if not dm:
-                continue
-            dag = dm.group(1)
-            for href, title in re.findall(
-                r'href="([^"]+)"[^>]*aria-label="Meer info over ([^"]+)"', b, re.S
-            ):
-                if not href.startswith(KEEP_PREFIXES):
-                    continue
-                key = (href, dag)
-                if key in seen:
-                    continue
-                seen.add(key)
-
-                found += 1
-                ev = {
-                    'title':  unescape(title),
-                    'date':   dag,
-                    'venue':  VENUE,
-                    'url':    DOMAIN + href,
-                    'source': SOURCE,
-                }
-                if dry_run:
-                    print(f"    [{ev['date']}] {ev['title']}")
-                else:
-                    all_events.append(ev)
-
-    if not dry_run:
-        if unchanged(SOURCE, all_events):
-            log_scrape(SOURCE, found, 0, notes='ongewijzigd sinds vorige run, geskipt')
-            print(f"✓ Klaar: {found} gevonden, geen wijzigingen sinds vorige run (geskipt)")
-            return found, 0
+    found = len(all_events)
+    if dry_run:
         for ev in all_events:
-            if insert_event(ev):
-                added += 1
-        log_scrape(SOURCE, found, added)
-        print(f"✓ Klaar: {found} gevonden, {added} nieuw in DB")
-    else:
+            end_txt = f" t/m {ev['date_end']}" if ev.get('date_end') else ''
+            print(f"    [{ev['date']}{end_txt} {ev['time'] or '?'}] {ev['title']}  ({ev['url'].split('/')[3]})")
         print(f"\nDry-run: {found} events gevonden (niets opgeslagen)")
+        return found, 0
 
+    if unchanged(SOURCE, all_events):
+        log_scrape(SOURCE, found, 0, notes='ongewijzigd sinds vorige run, geskipt')
+        print(f"✓ Klaar: {found} gevonden, geen wijzigingen sinds vorige run (geskipt)")
+        return found, 0
+
+    added = sum(1 for ev in all_events if insert_event(ev))
+    log_scrape(SOURCE, found, added)
+    print(f"✓ Klaar: {found} gevonden, {added} nieuw in DB")
     return found, added
 
 
