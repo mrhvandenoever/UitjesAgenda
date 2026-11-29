@@ -48,6 +48,10 @@ ALARM_FILE  = os.path.join(SCRIPT_DIR, 'alarm.txt')
 IGNORE_FILE = os.path.join(SCRIPT_DIR, 'alarm_ignore.txt')
 STATE_FILE  = os.path.join(SCRIPT_DIR, '.alarm_state.json')   # gitignored; welke alarmen al gemeld zijn
 ISSUE_TITLE = 'Alarm: bronnen die stilvallen (uitjesagenda)'
+BLOCKED_FILE = os.path.join(SCRIPT_DIR, 'blocked_sources.txt')
+BLOCKED_STATE = os.path.join(SCRIPT_DIR, '.blocked_state.json')   # gitignored; wanneer voor het laatst getest
+BLOCKED_RETEST_DAYS = 28
+HONEST_UA = 'uitjesagenda/1.0 (hobbyproject regionale uitjes-agenda)'
 
 ZERO_LOOKBACK_DAYS = 90
 SILENT_AFTER_DAYS  = 3
@@ -67,6 +71,44 @@ def load_ignored() -> dict[str, str]:
     except FileNotFoundError:
         pass
     return ignored
+
+
+def find_unblocked(now: datetime) -> list[str]:
+    """Test de bronnen uit blocked_sources.txt hooguit 1x per BLOCKED_RETEST_DAYS dagen.
+    Een bron geldt als weer open bij een 200 zonder challenge-tekst. Dat ZEGT niets over
+    een bruikbare agenda; het is het signaal om opnieuw te onderzoeken (OntdekPoort liet
+    zien dat 403's kunnen verdwijnen). We omzeilen nooit een challenge."""
+    import urllib.request
+    try:
+        with open(BLOCKED_STATE, encoding='utf-8') as f:
+            last = datetime.fromisoformat(json.load(f)['last_run'])
+        if now - last < timedelta(days=BLOCKED_RETEST_DAYS):
+            return []
+    except Exception:
+        pass
+    alarms = []
+    try:
+        with open(BLOCKED_FILE, encoding='utf-8') as f:
+            lines = [l.strip() for l in f if l.strip() and not l.startswith('#')]
+    except OSError:
+        return []
+    for line in lines:
+        name, _, url = (part.strip() for part in line.partition('|'))
+        try:
+            req = urllib.request.Request(url, headers={'User-Agent': HONEST_UA})
+            with urllib.request.urlopen(req, timeout=25) as r:
+                body = r.read(300000).decode('utf-8', 'replace').lower()
+                status = r.status
+        except Exception:
+            continue
+        if status == 200 and 'enable javascript' not in body and 'secure connection' not in body:
+            alarms.append(f"HERTEST: {name} is weer bereikbaar zonder challenge ({url}); opnieuw onderzoeken of er een scraper gebouwd kan worden, daarna uit blocked_sources.txt halen")
+    try:
+        with open(BLOCKED_STATE, 'w', encoding='utf-8') as f:
+            json.dump({'last_run': now.isoformat(timespec='seconds')}, f)
+    except OSError:
+        pass
+    return alarms
 
 
 def find_alarms(now: datetime | None = None) -> list[str]:
@@ -120,6 +162,7 @@ def find_alarms(now: datetime | None = None) -> list[str]:
         if key in ignored or any(s.startswith(key) for s in ignored):
             continue
         alarms.append(f"QUARANTAINE: {name} draait niet meer (hernoemd na een harde fout)")
+    alarms += find_unblocked(now)
     return alarms
 
 

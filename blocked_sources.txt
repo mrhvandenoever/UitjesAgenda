@@ -1,0 +1,17 @@
+# Bronnen die we (nog) niet kunnen lezen omdat de site een bot-challenge/WAF toont (403 met onze eerlijke UA).
+# Wij omzeilen dat NIET (decisions.md). check_alarms.py test deze lijst hooguit 1x per 28 dagen en
+# meldt via het alarm-issue zodra een URL weer 200 geeft zonder challenge: dan kan er gebouwd worden.
+# Formaat: naam | url
+posthuistheater | https://www.posthuistheater.nl/agenda/
+lawei           | https://www.lawei.nl/
+dedoelen        | https://www.dedoelen.nl/nl/agenda
+paard           | https://denhaag.com/nl/agenda/paard
+gem_assen       | https://www.assen.nl/
+gem_borne       | https://www.borne.nl/
+gem_coevorden   | https://www.coevorden.nl/
+gem_dalfsen     | https://www.dalfsen.nl/
+gem_emmen       | https://www.emmen.nl/
+gem_enschede    | https://www.enschede.nl/
+gem_losser      | https://www.losser.nl/
+gem_raalte      | https://www.raalte.nl/
+gem_zwolle      | https://www.zwolle.nl/

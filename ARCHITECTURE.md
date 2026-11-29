@@ -1111,3 +1111,5 @@ Verplaatst naar `plan.md` (levend to-do-document, met datering per gevonden issu
 ### Gemeentebronnen (`gem_*`) en algemene titelwoorden (2026-11-29)
 - `scrape_gem_<slug>.py` (10 stuks) leveren evenementen uit gemeentelijke evenementenkalenders; bron `gem_<slug>`, in `events_db._source_rank` altijd tier 2 (laagste, zoals `groningen_jaarplanning`). In `gen_uitjes.py`: `SRC` (label 'Gemeente X') + `VENUE_LOC` (centrum gemeente, alleen voor kaart/afstand-terugval). De gemeente is bewust géén filter en staat niet in de kaartinfo.
 - Ontdubbelen (`find_cross_source_duplicates`): een titelkern die alleen uit algemene type-woorden bestaat (`_GENERIC_TITLE_WORDS`: kerstmarkt, winterfair, concert, ...) matcht alleen met bewijs van dezelfde plaats of starttijd (`_same_place_or_time`). 17 tests in `test_dedupe.py` (draaien na elke wijziging aan de ontdubbelregels).
+
+- `check_alarms.py` kent sinds 2026-11-29 ook `HERTEST:` — `blocked_sources.txt` wordt hooguit 1x per 28 dagen getest (`find_unblocked`, state `.blocked_state.json`); alleen melden, nooit omzeilen.

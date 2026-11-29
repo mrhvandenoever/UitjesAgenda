@@ -145,6 +145,27 @@ def parse(html_: str):
     return rows
 
 
+def parse_all_pages(max_pages: int = 30):
+    """De tabel is gepagineerd (21 rijen per pagina, 2026-11-29 ontdekt: eerst alleen pagina 1).
+    De paginalinks bevatten een cHash die we niet zelf kunnen maken: volg dus de links die de
+    pagina geeft."""
+    import html as _html
+    from urllib.parse import urljoin
+    todo, done, rows = [URL], set(), []
+    while todo and len(done) < max_pages:
+        url = todo.pop(0)
+        if url in done:
+            continue
+        done.add(url)
+        page = fetch(url)
+        rows += parse(page)
+        for href in re.findall(r'href="([^"]*currentPage%5D=\d+[^"]*)"', page):
+            nxt = urljoin(url, _html.unescape(href))
+            if nxt not in done and nxt not in todo:
+                todo.append(nxt)
+    return rows
+
+
 def build_events(rows):
     events, seen = [], set()
     for r in rows:
@@ -182,7 +203,7 @@ def build_events(rows):
 def scrape(dry_run: bool = False) -> tuple[int, int]:
     init_db()
     try:
-        rows = parse(fetch(URL))
+        rows = parse_all_pages()
         if not rows:
             raise RuntimeError('geen events gevonden op de kalenderpagina (structuur gewijzigd?)')
         all_events = build_events(rows)

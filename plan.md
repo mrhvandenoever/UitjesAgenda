@@ -9,18 +9,18 @@ Levend document. Vink af / verplaats naar "Later" zodra iets besproken of gedaan
 - [x] **OntdekPoort** — bleek GEEN aggregator nodig: `ontdekpoort.nl` is weer bereikbaar; `scrape_ontdekpoort.py` (192 events met alle speeldata + tijd). Oude notitie '403' in SCRAPERS.md was achterhaald.
 - [ ] **Posthuis Theater** — nog niet compleet. Tweede aggregator onderzocht, GEEN bruikbare gevonden (DagjeWeg 403, Ticketmaster 0 events, Songkick/Kidsproof niche). Wat er is: theater.nl + friesland.nl + oude rijen, met de nieuwe ontdubbeling. *Suggestie:* Michiel vragen of hij de komende 10 dagen echt mist; anders: de eigen site later opnieuw proberen (challenge kan verdwijnen, zoals bij OntdekPoort gebeurde) — een maandelijkse hertest-check toevoegen.
 - [ ] **De Lawei** — idem als Posthuis (eigen site achter challenge). 119 oude rijen blijven staan. *Suggestie:* zelfde maandelijkse hertest van lawei.nl.
-- [ ] **Maandelijkse hertest van geblokkeerde bronnen** (posthuistheater.nl, lawei.nl, dedoelen.nl, denhaag.com): OntdekPoort liet zien dat 403's weer kunnen verdwijnen. *Suggestie:* kleine check in `check_alarms.py` of apart script dat 1x per maand een 200 test en een issue maakt als een bron weer open is.
+- [x] (GEBOUWD 2026-11-29: `blocked_sources.txt` + `check_alarms.find_unblocked`, 1x per 28 dagen, alarm `HERTEST:`) **Maandelijkse hertest van geblokkeerde bronnen** (posthuistheater.nl, lawei.nl, dedoelen.nl, denhaag.com): OntdekPoort liet zien dat 403's weer kunnen verdwijnen. *Suggestie:* kleine check in `check_alarms.py` of apart script dat 1x per maand een 200 test en een issue maakt als een bron weer open is.
 
 ## Provincie/gemeente (Michiel, 2026-11-28)
 - [x] Provincie: bestond al; 30 events op 'Onbekend' gerepareerd (nu 0), plaatsentabel `plaatsen.json` + `build_plaatsen.py` gebouwd.
 - [x] Gemeentefilter: NIET bouwen (Michiel wil geen gemeente bij de info). Gemeenten als BRON van evenementen: gebouwd voor 10 gemeenten (255 events), zie overleg.md punt 31 en decisions.md 2026-11-29.
 - [ ] Overige gemeenten (55): 9 geblokkeerd door een WAF (Assen, Borne, Coevorden, Dalfsen, Emmen, Enschede, Losser, Raalte, Zwolle; + Oldambt) -> opnemen in de maandelijkse hertest; de rest heeft geen publieke evenementenkalender. *Suggestie:* bij een hertest opnieuw `gem_probe` draaien (scratchpad) en alleen nieuwe vindplaatsen bouwen.
-- [ ] Hardenberg-lijst lijkt beperkt tot 21 rijen (17 events): nagaan of er een 'toon meer'-knop/paginering is.
+- [x] Hardenberg-lijst: paginering gevonden en opgelost (17 -> 68 events), 2026-11-29.
 - [ ] Opschonen van rommelige `city`-waarden ('.Groningen', '7811 Ed Emmen', 'Drenthe', 'Friesland', ...; 60 plaatsnamen) in de aggregator-scrapers.
 
 ## Todo-overzicht (bijgewerkt 2026-11-28, laat) — dit is de actuele lijst; oudere `[ ]`-items hieronder zijn deels achterhaald
 **Wacht op Michiel**
-- [ ] Mail-test alarm: komt er een mail van testissue #1? (zo niet: GitHub -> Settings -> Notifications -> Email -> 'Include your own updates' aan) — overleg 28
+- [x] Mail-test alarm: geslaagd 2026-11-29 (overleg 28).
 - [ ] Kijk even in de browser (desktop + mobiel) of tijd-vóór-plaats en tooltips er goed uitzien — overleg 25
 - [ ] Posthuis en De Lawei: theater.nl mist de komende ~10 dagen deels; vul je aan via friesland.nl, of wil je een completere route? — overleg 27
 **Ik kan oppakken**

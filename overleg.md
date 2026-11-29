@@ -21,12 +21,13 @@ archief, niet hernummerd of verwijderd.
 
 ### 31. Gemeente als bron van evenementen — BESLOTEN EN GEBOUWD 2026-11-29
 - Michiel: 'A' had niets met een gemeentefilter te maken; gemeenten alleen als bron van evenementen/achtergrond, geen afstand/locatie via gemeente; provincies Friesland, Groningen, Drenthe, Overijssel. Gebouwd voor **10 gemeenten** (255 events, tier 2 = laagste prioriteit); overzicht, ruisfilter en de lijst van geblokkeerde/ontbrekende gemeenten: decisions.md 2026-11-29.
+- **Bijgewerkt later op 2026-11-29**: Hardenberg had paginering (nu 68 events); maandelijkse hertest gebouwd (`blocked_sources.txt`); Playwright bewust niet (zou de challenge omzeilen, zie decisions.md).
 - **Open voor jou**: (a) 9 gemeenten (Assen, Borne, Coevorden, Dalfsen, Emmen, Enschede, Losser, Raalte, Zwolle) geven 403 aan een eerlijke bot — wij omzeilen dat niet; suggestie: maandelijks hertesten (zie plan.md) of de gemeente om een feed vragen. (b) Drenthe heeft met drenthe.nl al een goede aggregator; gemeentebronnen leveren daar weinig extra's op.
 
 ### 29. EM2: feed-datum 'TOP2000 Band' klopt waarschijnlijk niet (nieuw 2026-11-28)
 - De EM2-agenda geeft 'TOP2000 Band' op 2026-11-30T00:00, terwijl de tekst op de site zegt 'Op 30 december beginnen wij vast met aftellen met de TOP2000 Band'. `scrape_em2groningen.py` slaat events met starttijd 00:00 daarom over (onzekere datum). Suggestie: EM2 een berichtje sturen, of laten staan; na een correctie door EM2 komt het event vanzelf mee.
 
-### 28. Alarm-aflevering — GEKOZEN 2026-11-28: GitHub-issue (mail-test loopt)
+### 28. Alarm-aflevering — OPGELOST 2026-11-29: GitHub-issue + mail werkt (testmail ontvangen, issue #1 gesloten)
 - Michiel: 'gh-issue is prima, als ik dan een mail krijg'. `check_alarms.py` maakt nu één doorlopend issue ('Alarm: bronnen die stilvallen (uitjesagenda)') bij een NIEUW alarm, vult het aan bij extra alarmen en sluit het als alles weg is (sleutel = soort + bron; getest met een nagebootste `gh`). Testissue: https://github.com/mrhvandenoever/UitjesAgenda/issues/1.
 - **Open**: komt er daadwerkelijk een mail? GitHub mailt je normaal niet over je *eigen* acties; omdat `gh` als jou inlogt kan het zijn dat je niets krijgt. Zo ja: GitHub -> Settings -> Notifications -> Email -> vink 'Include your own updates' aan (exacte naam niet geverifieerd). Werkt het dan nog niet: Windows-melding (b) als aanvulling. Sluit testissue #1 daarna.
 - Controle morgen: staat er in `refresh_log.txt` na de run van 29 nov 03:00 geen 'ALARM-MELDING via GitHub mislukt'? (De taak draait als jouw interactieve gebruiker, dus `gh` met jouw keyring-login hoort te werken, maar dat is niet 's nachts geverifieerd.)
