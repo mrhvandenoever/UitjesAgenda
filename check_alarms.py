@@ -111,6 +111,45 @@ def find_unblocked(now: datetime) -> list[str]:
     return alarms
 
 
+LIVE_URL = 'https://uitjesagenda.pages.dev'
+LIVE_MAX_AGE_HOURS = 36        # de run is dagelijks 03:00; de check draait vóór de push, dus ~24 uur oud is normaal
+_NL_MONTHS = {'januari': 1, 'februari': 2, 'maart': 3, 'april': 4, 'mei': 5, 'juni': 6, 'juli': 7,
+              'augustus': 8, 'september': 9, 'oktober': 10, 'november': 11, 'december': 12}
+_STAMP_PAT = re.compile(r'Bijgewerkt:\s*(\d{1,2})\s+([A-Za-z]+)\s+(\d{4}),\s*(\d{1,2}):(\d{2})')
+
+
+def parse_live_stamp(page: str):
+    """'Bijgewerkt: 29 November 2026, 13:29' -> datetime, of None als de stempel ontbreekt."""
+    m = _STAMP_PAT.search(page)
+    if not m or m.group(2).lower() not in _NL_MONTHS:
+        return None
+    return datetime(int(m.group(3)), _NL_MONTHS[m.group(2).lower()], int(m.group(1)), int(m.group(4)), int(m.group(5)))
+
+
+def _fetch_live() -> str:
+    import urllib.request
+    req = urllib.request.Request(LIVE_URL, headers={'User-Agent': HONEST_UA})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return r.read(600_000).decode('utf-8', errors='replace')     # de stempel staat bovenaan de pagina
+
+
+def find_live_stale(now: datetime, fetch=_fetch_live) -> list[str]:
+    """Alarm als de LIVE site een oude stand toont. Aanleiding (2026-11-29, tegenlezing OpenAI op visie.md): de site stond
+    5 weken stil (Cloudflare<->GitHub-koppeling, decisions.md 2026-10-18) terwijl elke push slaagde en geen enkele
+    scraper-alarm afging. Netwerkfout of ontbrekende stempel geeft GEEN alarm (liever stil dan een vals alarm)."""
+    try:
+        stamp = parse_live_stamp(fetch())
+    except Exception:
+        return []
+    if stamp is None:
+        return []
+    age_h = (now - stamp).total_seconds() / 3600
+    if age_h > LIVE_MAX_AGE_HOURS:
+        return [f"LIVE: de live site toont stand {stamp:%Y-%m-%d %H:%M} ({age_h:.0f} uur oud, norm {LIVE_MAX_AGE_HOURS}); "
+                f"controleer de Cloudflare<->GitHub-koppeling en of de laatste push is gebouwd"]
+    return []
+
+
 def find_alarms(now: datetime | None = None) -> list[str]:
     now = now or datetime.now()
     ignored = load_ignored()
@@ -163,6 +202,7 @@ def find_alarms(now: datetime | None = None) -> list[str]:
             continue
         alarms.append(f"QUARANTAINE: {name} draait niet meer (hernoemd na een harde fout)")
     alarms += find_unblocked(now)
+    alarms += find_live_stale(now)
     return alarms
 
 

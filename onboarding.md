@@ -34,6 +34,7 @@ python test_dedupe.py
 python test_enrich_times.py
 python test_clean_city.py
 python test_classify.py
+python test_check_alarms.py
 ```
 
 Elk geeft exitcode 1 bij een mislukte test. Draai bij een nieuwe aggregator ook de verwijderde paren door (zie ARCHITECTURE.md §Nieuwe bron toevoegen).

@@ -72,3 +72,30 @@ Ze bouwen op elkaar: M1 is de schaal, M2 de kwaliteit, M3 het product.
 **Twee gratis nulmetingen ernaast (30 minuten elk)** zonder welke de BHAG een gok blijft:
 - **Volledigheidssteekproef**: neem 30 events van één weekend uit lokale krant en affiches van één regio en tel hoeveel er in de agenda staan. Dat is het eerste echte getal voor doel 1.
 - **Telling aanzetten** (Cloudflare Web Analytics, geen cookies) en twee weken laten lopen: wordt de site gebruikt, en welke filters?
+
+## 5. Tegenlezing (OpenAI, 2026-11-29) en wat ik ervan overneem
+
+De tegenlezing herformuleert de BHAG naar **uitkomst** (huishoudens die een gekozen uitje ook echt doen, bevestigd achteraf, plus een test of iemand binnen twee minuten
+een passende optie vindt) en houdt mijn aanbodcijfers als ondergrens. Haar feiten kloppen met onze data (7.411 events, 511 van 609 met tijd, 44 prijsvelden, 51 van 68 gemist bij Hardenberg,
+vijf weken stilstand).
+
+**Overnemen (beter dan mijn eerste versie):**
+1. **Uitkomst boven catalogus.** Mijn BHAG mat het aanbod, niet of iemand er iets aan heeft. Voorstel: de uitkomstmaat erbij (gezelschappen die een gekozen uitje bevestigen), het aanbod als ondergrens.
+2. **Steekproef uitsplitsen** naar provincie, stad/dorp en type aanbieder, zodat een volle theateragenda een blinde vlek bij dorpshuizen niet verhult.
+3. **Bronwaarnemingen bewaren, samenvoegen omkeerbaar** (M2): een verdwenen bronkaart kan annulering of publicatiewijziging zijn. Let op: mijn eigen `scrape_uitdrachten.py` heeft `delete_stale()`, precies het patroon dat hier wordt gewaarschuwd. Het heeft een 50%-rem, maar wist wel. Heroverwegen zodra M2 start.
+4. **Een gedeeltelijke lijst ziet er gezond uit** (Hardenberg gaf 17 van 68 en geen alarm). `NUL` en `STIL` vangen dat niet; nodig zijn een verwacht aantal uit de pagina ('pagina 1 van 18', 'N resultaten') en een dip-alarm.
+5. **Eind-tot-eind-controle van de belofte 'binnen 24 uur'**: de site stond vijf weken stil terwijl elke push slaagde. **Gebouwd (2026-11-29): `LIVE:`-alarm** in `check_alarms.py` (leest de stempel 'Bijgewerkt: ...' van de live pagina; alarm bij > 36 uur; geen alarm bij een netwerkfout); 7 tests in `test_check_alarms.py`.
+6. **Status is data die we nu weggooien**: Posthuis toont per event 'geannuleerd', 'uitverkocht', 'wachtlijst', 'kaarten'; we slaan geannuleerde events over en negeren de rest. Een `status`-veld is de basis voor 'bijsturen bij een annulering'.
+7. **Een test van de vraag, niet alleen van de techniek** (concierge-test).
+
+**Betwisten of aanvullen:**
+- **100.000 huishoudens per jaar is gekozen zonder nulmeting.** We weten niet of er nu 100 of 10.000 gebruikers zijn. Leg dat getal pas vast na drie maanden meting; begin met 'gezelschappen per maand die bevestigen'. Bevestiging achteraf is zelfrapportage met lage respons en dus een ondergrens; voeg een proxy toe (klik naar tickets of route).
+- **De concierge-test heeft weinig bewijskracht**: 12 gezelschappen, drempels (8 van 12, +4, 6 van 12) zonder rekenkundige onderbouwing (een verschil van 4 op 12 komt bij 12 gezelschappen grofweg 1 keer op 10 door toeval voor, berekend bij een basiskans van 50%: een signaal, geen bewijs), weer en weekend als storende factoren, werving via Michiels netwerk. Hij toetst bovendien menselijke curatie, geen automatisering: een 'ja' bewijst niet dat een algoritme het kan met prijs bij 0,6% van de events. Waardevol als eerste vraagtoets, niet als beslisbewijs.
+- **Mijn eigen experiment (blind nabouwen) toetst aanbod en schaal, niet vraag.** De twee zijn complementair, geen alternatief.
+- **Ontbreekt in de tegenlezing:** het schaalrisico van een API voor derden (voorwaarden, databankenrecht; 'hobby' is dan niet genoeg) en de AI-kostenregel ('scripts eerst'); ze houdt wel terecht de runs deterministisch.
+
+**Aanbevolen volgorde (goedkoopste test eerst):**
+0. Nulmetingen nu: volledigheidssteekproef + telling aanzetten (30 min elk). Zonder verkeer test je de concierge-test met 12 kennissen van een product waar niemand komt.
+1. Blind nabouwen (één dag, door mij): toets of het aanbod kan schalen.
+2. Concierge-test zodra Michiel de gezelschappen heeft, met vooraf vastgelegde drempels en als signaal, niet als besluit.
+3. Kleine, nu al zinvolle veiligheden uit de tegenlezing: `LIVE:`-alarm (klaar), dip-alarm en verwacht-aantal-controle, `status`-veld.
