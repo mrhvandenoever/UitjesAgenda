@@ -24,7 +24,7 @@ Bronnen achter een bot-controle worden niet omzeild: de Posthuis-agenda wordt el
 ## Documentatie
 
 `CLAUDE.md` (werkwijze) · `plan.md` (wat staat open) · `overleg.md` (keuzes voor Michiel) · `decisions.md` (besluiten en hun waarom) ·
-`ARCHITECTURE.md` (techniek) · `SCRAPERS.md` (status per bron) · `onboarding.md` (overnemen/meedraaien)
+`ARCHITECTURE.md` (techniek) · `SCRAPERS.md` (status per bron) · `onboarding.md` (overnemen/meedraaien) · `visie.md` (BHAG en moonshots)
 
 ## Contact
 

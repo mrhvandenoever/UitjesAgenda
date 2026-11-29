@@ -15,6 +15,7 @@ Oldambt uitgezocht, beleid scrapen/Chrome/Playwright/AI vastgelegd. Details: `de
 **Wacht op Michiel**
 - [ ] Na 1 dec: is de geplande Posthuis-ververs gelukt? Klik in de app bij de taak (`posthuis-agenda-verversen`) één keer op 'Run now' om toestemmingen vooraf goed te keuren
 - [ ] Kiezen welk museum in Drenthe/Friesland als eerste een scraper krijgt (overleg 13)
+- [ ] Richting kiezen: BHAG/moonshots uit `visie.md`, en of de twee nulmetingen (volledigheidssteekproef, telling aanzetten) en het M1-experiment mogen draaien (overleg 35)
 
 **Ik kan oppakken**
 - [ ] **Bioscopen als bron** (Michiel 2026-11-29: 'mooie toevoeging, goede categorie bij de uitjes'; een bioscoop is iets anders dan een eenmalige film in een dorpshuis): de categorie `film` bestaat nu (Film / Bioscoop, filterknop 🎬). Zoeken welke bioscopen in Groningen/Drenthe/Friesland/Overijssel scrapebaar zijn (bv. Pathé, Euroscoop/Kinepolis, Slieker Film, Cinema Winschoten via Visit Groningen); ontwerpvraag: één rij per film per dag met meerdere tijden i.p.v. elke voorstelling apart
