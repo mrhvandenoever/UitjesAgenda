@@ -7,7 +7,7 @@ Levend document. Vink af / verplaats naar "Later" zodra iets besproken of gedaan
 - [x] TivoliVredenburg gaf 02:00 eenmalig 0 (alarm, 2026-11-29) -> herpoging toegevoegd, zie decisions.md.
 - [x] **TOTO** — opgelost met de goedgekeurde regel (korte naam + extra bewijs: gedeeld venuewoord 'Stadspark' of zelfde starttijd), vastgelegd in `test_dedupe.py` (13 tests). Verifiëren op de live site na deze run.
 - [x] **OntdekPoort** — bleek GEEN aggregator nodig: `ontdekpoort.nl` is weer bereikbaar; `scrape_ontdekpoort.py` (192 events met alle speeldata + tijd). Oude notitie '403' in SCRAPERS.md was achterhaald.
-- [x] **Posthuis Theater** — 2026-11-29 compleet (alle 18 pagina's via Chrome, 13 events toegevoegd) en elke 2 weken automatisch ververst via een geplande taak (`manual_refresh.md`). Eerste geplande run: 1 dec 2026, controleer het resultaat. Oorspronkelijk: structureel blijft de eigen site dicht. Oorspronkelijk: nog niet compleet. Tweede aggregator onderzocht, GEEN bruikbare gevonden (DagjeWeg 403, Ticketmaster 0 events, Songkick/Kidsproof niche). Wat er is: theater.nl + friesland.nl + oude rijen, met de nieuwe ontdubbeling. *Suggestie:* Michiel vragen of hij de komende 10 dagen echt mist; anders: de eigen site later opnieuw proberen (challenge kan verdwijnen, zoals bij OntdekPoort gebeurde) — een maandelijkse hertest-check toevoegen.
+- [x] **Posthuis Theater** — 2026-11-29 compleet (alle 18 pagina's via Chrome, 13 events toegevoegd) en elke 2 weken ververst via een geplande taak (`manual_refresh.md`). Eerste geplande run: 1 dec 2026, controleer het resultaat. Eigen site blijft achter de challenge; `scrape_posthuistheater.py` (theater.nl) loopt nachtelijk.
 - [x] **De Lawei** — grotendeels opgelost 2026-11-29: tweede aggregator `uitdrachten` (Uit Drachten) vult de gaten van theater.nl aan (o.a. Golden Spurtle, Toutes Directions, Hopper Pubquiz). Eigen site blijft achter de challenge (hertest 1x/28 dagen). Oorspronkelijk: idem als Posthuis (eigen site achter challenge). 119 oude rijen blijven staan. *Suggestie:* zelfde maandelijkse hertest van lawei.nl.
 - [x] (GEBOUWD 2026-11-29: `blocked_sources.txt` + `check_alarms.find_unblocked`, 1x per 28 dagen, alarm `HERTEST:`) **Maandelijkse hertest van geblokkeerde bronnen** (posthuistheater.nl, lawei.nl, dedoelen.nl, denhaag.com): OntdekPoort liet zien dat 403's weer kunnen verdwijnen. *Suggestie:* kleine check in `check_alarms.py` of apart script dat 1x per maand een 200 test en een issue maakt als een bron weer open is.
 
@@ -18,24 +18,28 @@ Levend document. Vink af / verplaats naar "Later" zodra iets besproken of gedaan
 - [x] Hardenberg-lijst: paginering gevonden en opgelost (17 -> 68 events), 2026-11-29.
 - [ ] Opschonen van rommelige `city`-waarden ('.Groningen', '7811 Ed Emmen', 'Drenthe', 'Friesland', ...; 60 plaatsnamen) in de aggregator-scrapers.
 
-## Todo-overzicht (bijgewerkt 2026-11-28, laat) — dit is de actuele lijst; oudere `[ ]`-items hieronder zijn deels achterhaald
+## Todo-overzicht (bijgewerkt 2026-11-29, avond) — dit is de actuele lijst; oudere `[ ]`-items hieronder zijn deels achterhaald
 **Wacht op Michiel**
-- [x] Mail-test alarm: geslaagd 2026-11-29 (overleg 28).
-- [ ] Kijk even in de browser (desktop + mobiel) of tijd-vóór-plaats en tooltips er goed uitzien — overleg 25
-- [ ] Posthuis en De Lawei: theater.nl mist de komende ~10 dagen deels; vul je aan via friesland.nl, of wil je een completere route? — overleg 27
+- [ ] Kijk in de browser (desktop + mobiel) of tijd-vóór-plaats en tooltips er goed uitzien — overleg 25
+- [ ] Na 1 dec: is de geplande Posthuis-ververs gelukt? Klik in de app bij de taak één keer op 'Run now' om toestemmingen vooraf goed te keuren (`posthuis-agenda-verversen`)
+- [ ] Optioneel: mail aan Posthuis Theater (info@posthuistheater.nl) en/of De Lawei met de vraag om een feed/ICS of allowlist voor onze bot — conceptmail kan ik schrijven (decisions.md 2026-11-29)
 **Ik kan oppakken**
-- [ ] EM2: feed-datum van 'TOP2000 Band' (30 nov 00:00 vs tekst '30 december') klopt waarschijnlijk niet; EM2 vragen/controleren (overleg 29)
-- [ ] Winterkerstfair Veendam / Winterkerstfair & Dickens Festival (19/20 dec) vermoedelijk dubbel — niet geraden
+- [ ] EM2: feed-datum van 'TOP2000 Band' (30 nov 00:00 vs tekst '30 december') klopt waarschijnlijk niet (overleg 29)
+- [ ] Winterkerstfair Veendam: 'Winterkerstfair & Dickens Festival' en 'Winterkerstfair Veendam' (beide rtvnoord_kerstmarkten) + 'Ven van winterkerstfair' (gem_veendam, 19 en 20 dec): vermoedelijk één event, nog niet ontdubbeld (twee rijen van één bron, niet geraden)
+- [ ] Opschonen van rommelige `city`-waarden ('.Groningen', '7811 Ed Emmen', 'Drenthe', 'Friesland', ...; ~60 plaatsnamen) in de aggregator-scrapers
+- [ ] Uit Drachten: 'Týr • Twilight Force' en 'Týr, Dragonland in Drachten' staan nog dubbel (titelwoorden verschillen); John Corabi op 2 én 3 dec (bron meldt beide)
+- [ ] Oldambt: homepage is bereikbaar, evenementenkalender-URL nog niet gevonden
+- [ ] Gemeente-scrapers (10) hebben geen eigen unittests (testniveau 'ran'); bij een sitewijziging vangt de alarmcontrole het
 - [ ] Hullabaloo 2027: line-up nog niet gepubliceerd; eigen bron zoeken zodra bekend
-- [ ] Controle na de nacht van 29 nov: 'ALARM-MELDING mislukt' in `refresh_log.txt`? issue-aanmaak onder Taakplanner?
 **Wachten op de tijd**
+- [ ] Maandelijkse hertest geblokkeerde bronnen draait zelf (`HERTEST:`-alarm): De Doelen, Paard, Lawei, Posthuis (eigen site), 9 gemeenten (Assen, Borne, Coevorden, Dalfsen, Emmen, Enschede, Losser, Raalte, Zwolle)
 - [ ] Lycurgus/Sudosa/Friso: tweede seizoenshelft volleybal nog niet gepubliceerd (herscrapen loopt vanzelf mee)
-- [ ] De Doelen + Paard: bot-challenge, bewust niet omzeild (Michiel: oplossing later)
+- [ ] De overige ~55 gemeenten hebben geen publieke evenementenkalender of zitten achter een WAF; opnieuw proberen bij een hertest
 **Ideeën / groter**
 - [ ] Admin-scherm (read-only status) — overleg 11
 - [ ] Landelijke uitbreiding — overleg 6; Exposities-scope — overleg 13
 - [ ] Gedeelde browser-instance voor Playwright (opstarttijd) — laag
-**Afgerond 2026-11-28 (deze sessie)**: Lawei/Van Beresteyn/EM2 (scripts), Groninger Museum, Martini (artiest), jaarplanning grote evenementen, Summerstage, tijd+tooltip op de kaart, Doornroosje/Merleyn per zaal, Stadspark (via Summerstage + jaarplanning), alarm via GitHub-issue.
+**Afgerond 2026-11-29**: 10 gemeentebronnen (255 -> 306 events incl. Hardenberg-paginering), Uit Drachten (tweede aggregator voor De Lawei + Iduna), ontdubbelen uitgebreid (141 -> 348, 25 tests), maandelijkse hertest geblokkeerde bronnen, alarm-mail getest en werkend (issue #1 gesloten, geen 'ALARM-MELDING mislukt' in refresh_log), Posthuis compleet + geplande 2-wekelijkse ververs, eerlijke UA in alle scrapers. **Afgerond 2026-11-28**: Lawei/Van Beresteyn/EM2 (scripts), Groninger Museum, Martini (artiest), jaarplanning grote evenementen, Summerstage, tijd+tooltip op de kaart, Doornroosje/Merleyn per zaal, Stadspark, alarm via GitHub-issue.
 
 ## Sessie 2026-08-10/11 — afgerond
 - [x] GitHub-toegang gecheckt
