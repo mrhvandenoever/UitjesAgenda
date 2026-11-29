@@ -20,9 +20,9 @@ Laatst samengesteld: 2026-08-13, bijgewerkt 2026-08-15.
 | ❌ Geblokkeerd | Bekend probleem (404, DNS-fout, site geeft geen data) — zie notitie in `scraping_recipes.json` |
 | ❓ Onbekend | Nog nooit geprobeerd |
 
-## ✅ Geautomatiseerd (92 bronnen)
+## ✅ Geautomatiseerd (93 bronnen)
 
-> **Stand 2026-11-29 (avond):** 92 scripts, alle 92 OK in de nachtelijke run (gecontroleerd met `weekly_refresh.ps1`), geen quarantaine, geen alarmen. Nieuw sinds 2026-11-28: 10 gemeentebronnen (`scrape_gem_*.py`), `scrape_uitdrachten.py` (Iduna, De Lawei, Drachten) en `enrich_times.py` (starttijden uit detailpagina's; komende week 69% -> 16% zonder tijd). Geblokkeerd/handmatig: zie `blocked_sources.txt` (maandelijkse hertest) en `manual_refresh.md` (Posthuis, elke 2 weken via een geplande Claude-taak). User-Agent: 46 scrapers `uitjesagenda-bot`, 22 een browser-UA (grijs gebied, beleid Michiel 2026-11-29: toegestaan, nooit een bot-controle passeren).
+> **Stand 2026-11-29 (avond):** 93 scripts (92 in de laatste volledige run, alle OK met `weekly_refresh.ps1`; `scrape_hunebedcentrum.py` is daarna toegevoegd en draait vanaf de volgende nacht mee), geen quarantaine, geen alarmen. Nieuw sinds 2026-11-28: 10 gemeentebronnen (`scrape_gem_*.py`), `scrape_uitdrachten.py` (Iduna, De Lawei, Drachten) en `enrich_times.py` (starttijden uit detailpagina's; komende week 69% -> 16% zonder tijd). Geblokkeerd/handmatig: zie `blocked_sources.txt` (maandelijkse hertest) en `manual_refresh.md` (Posthuis, elke 2 weken via een geplande Claude-taak). User-Agent: 46 scrapers `uitjesagenda-bot`, 22 een browser-UA (grijs gebied, beleid Michiel 2026-11-29: toegestaan, nooit een bot-controle passeren).
 
 > **Stand 2026-11-28 (laat):** alle 81 scripts draaien (75 + jaarplanning, Summerstage, Van Beresteyn, EM2, De Lawei, OntdekPoort). 17 scripts waren eerder in quarantaine gezet (bijna steeds door eenmalige fouten) en zijn teruggezet; USVA, Simplon, Geke Hoogstins, Omnisport, Cambuur (+3 andere ESPN-clubs), Martiniplaza, Paradiso en Posthuis zijn herbouwd/gerepareerd (decisions.md 2026-11-28). **Bot-challenge, bewust niet omzeild:** `scrape_dedoelen.py`, `scrape_paard.py` geven 0 events (Michiel: laten staan, oplossing later); alarmen via `check_alarms.py`.
 
@@ -106,6 +106,7 @@ Laatst samengesteld: 2026-08-13, bijgewerkt 2026-08-15.
 | Summerstage (SPOT, Stadspark Groningen) | `scrape_summerstage.py` (2026-11-28, tip Michiel — `Event`-JSON-LD op de detailpagina's `/events/summerstage/programma/<act>/`; 4 acts 2027) |
 | Gemeentelijke evenementenkalenders (10) | `scrape_gem_achtkarspelen.py`, `_veendam`, `_hardenberg` (gepagineerd, volgt paginalinks; 68 events), `_leeuwarden`, `_heerenveen`, `_eemsdelta`, `_hethogeland`, `_tytsjerksteradiel`, `_defryskemarren`, `_waadhoeke` (2026-11-29 — HTML-kalenders van vergunde publieke evenementen, geen JS nodig; per site eigen parser; tier 2 in de ontdubbeling; ruisfilter voor privé/collecte. 9 gemeenten geblokkeerd door WAF, zie decisions.md 2026-11-29) |
 | Uit Drachten (aggregator: Iduna, De Lawei, lokale Drachten-events) | `scrape_uitdrachten.py` (2026-11-29, tip Michiel — HTML `/events/?pagina=N` (robots.txt staat toe; iCal/feed Disallow, niet gebruikt); kaarten met weekdag->jaar, ontdubbeling binnen de bron, dienstverlening gefilterd; 159 events) |
+| Hunebedcentrum (Borger) | `scrape_hunebedcentrum.py` (2026-11-29 — stond als '403'; met de eerlijke UA gewoon 200. JSON-LD `Event` per voorkomen op `/events/`; een doorlopende expositie staat daar op elke dag apart en wordt samengevoegd tot één event met datumbereik (bereik = zo ver als de lijst van de site reikt, nu ~3 weken). 3 events) |
 | Theater vanBeresteyn (Veendam) | `scrape_vanberesteyn.py` (2026-11-28 — was eenmalig geladen, nooit ververst; JSON via `admin-ajax.php?action=bs_get_events&page=N`, 91 events) |
 | EM2 Groningen | `scrape_em2groningen.py` (2026-11-28 — was eenmalig geladen met kapotte tekens; JSON-LD `ItemList` van /agenda/, events met starttijd 00:00 overgeslagen (onzekere datum), 13 events) |
 | De Lawei (Drachten) | `scrape_lawei.py` (2026-11-28 — eigen site achter JS-challenge, niet omzeild; theater.nl-venuepagina, artiest uit `performer` voor de titel. **Beperking:** theater.nl mist veel events in de komende weken; 119 oude rijen blijven staan) |
@@ -122,7 +123,7 @@ en `scrape_handmatig.py` (zie ✋ hieronder).
 |---|---|
 | Posthuis Theater (Heerenveen) | eigen site achter BunnyCDN-challenge; elke 2 weken (1e/15e) leest Claude de agenda in Michiels Chrome en voegt ontbrekende events toe met `add_manual_events.py`; procedure en grenzen: `manual_refresh.md`. Daarnaast `scrape_posthuistheater.py` (theater.nl-terugval, nachtelijk). |
 
-## 🌐 AI/Chrome nodig — geparkeerd als "moeilijk" (3 bronnen, stand 2026-11-29)
+## 🌐 AI/Chrome nodig — geparkeerd als "moeilijk" (2 bronnen, stand 2026-11-29)
 
 Michiel, 2026-08-15: "parkeren we deze even als moeilijk, pakken we stuk
 voor stuk op als we zin hebben" — geen actieve vervolgstap gepland, dit is
@@ -146,7 +147,6 @@ Let op: een notitie "403/bot-bescherming" in deze lijst is een momentopname; tes
 |---|---|---|
 | Drents Museum | onbekend | zelfde Craft CMS als Groninger Museum (nu opgelost, zie hierboven) — waarschijnlijk een vergelijkbare `/api/exhibitions`-achtige JSON-endpoint, nog niet herchecked sinds die vondst. |
 | Zummerbühne | ~25 events | Ticketwidget in iframe, geen data in ruwe HTML. Met Playwright de iframe geïdentificeerd: een widget van platform "Slinger" — bleek bij nader onderzoek een **ride-share/carpool-widget** te zijn (rides/routebeschrijving), niet de ticketverkoop zelf. Doodlopend spoor, geen Ticketmaster-match ook. |
-| Hunebedcentrum | ~12 events per pagina | **Niet meer geblokkeerd (2026-11-29):** `hunebedcentrum.eu/events/` geeft met de eerlijke UA 200 (de oude notitie "403, 2026-08-13" is verouderd). JSON-LD-events, paginering `/events/page/N/`: kan gebouwd worden (plan.md). |
 
 ## 🔧 Kan zonder AI — structureel lastig te automatiseren (0 bronnen)
 

@@ -428,10 +428,10 @@
     "display_name": "Hunebedcentrum",
     "agenda_url": "https://www.hunebedcentrum.eu/events/",
     "render_type": "static",
-    "scrape_code": "urllib, statisch.",
-    "notes": "LET OP: domein is hunebedcentrum.eu, NIET .nl (DNS op .nl faalde in juni-sessie) - .eu werkt en is bevestigd via events_categorized.json sample-URL.",
-    "sample_event_url": "https://www.hunebedcentrum.eu/events/expositie-oerbotanie-botanische-kunst/?occurrence=2026-06-25",
-    "last_verified": "2026-07-05"
+    "scrape_code": "",
+    "notes": "Zie scrape_hunebedcentrum.py. Eerder 'bot-bescherming, 403' (2026-08-13); met de eerlijke UA geeft de site sinds (minstens) 2026-11-29 gewoon 200. JSON-LD `Event` per voorkomen (dag) op `/events/`; pagina 2 geeft geen events meer. Een doorlopende expositie staat op elke dag apart: samengevoegd tot één event met datumbereik (de site geeft geen echte einddatum, het bereik loopt zo ver als de lijst reikt). ~3 events.",
+    "sample_event_url": "https://www.hunebedcentrum.eu/events/expositie-oerbotanie-botanische-kunst/",
+    "last_verified": "2026-11-29"
   },
   "koornbeurs": {
     "display_name": "Koornbeurs",

@@ -18,7 +18,6 @@ Oldambt uitgezocht, beleid scrapen/Chrome/Playwright/AI vastgelegd. Details: `de
 - [ ] Kiezen: Concertgebouw-artiesten (overleg 32), mail aan geblokkeerde zalen (overleg 33), Visit Groningen-regiopagina's voor films (overleg 34)
 
 **Ik kan oppakken**
-- [ ] Hunebedcentrum: de oude notitie '403' is verouderd; `hunebedcentrum.eu/events/` geeft met de eerlijke UA 200, 12 JSON-LD-events per pagina, paginering `/events/page/N/` (met `?occurrence=`): bouwen als `scrape_hunebedcentrum.py`
 - [ ] Drents Museum: zelfde Craft CMS als het Groninger Museum (waarschijnlijk een `/api/exhibitions`-achtige JSON-endpoint), nog niet herchecked
 - [ ] Uit Drachten: John Corabi staat op 2 én 3 dec (de bron meldt beide; niet geraden); 'Evil Invaders' op 14, 20 en 27 feb en 5 mrt: tourdata van andere zalen onder Iduna? nagaan
 - [ ] Resterende events zonder tijd (komende week 16%): friesland.nl/drenthe.nl markten en hele-dag-events, vera 16, forum.nl 14, grand theatre 13: per bron nagaan of de detailpagina toch een tijd heeft
