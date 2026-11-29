@@ -9,8 +9,8 @@ Twee routes, in deze volgorde:
 
 1. De eigen site (posthuistheater.nl/agenda/): statische HTML met data-
    attributen per event (data-production-title, data-event-start) — geen JS
-   nodig. Paginering via ?page=N. Vereist een volledige browser-UA (simpele
-   bot-UA geeft 403). Volledigst: de hele programmering, ook de komende weken.
+   nodig. Paginering via ?page=N. (Vroeger met een browser-UA; sinds 2026-11-29 eerlijke
+   UA, zie UA hieronder. De site zit nu sowieso achter een challenge.) Volledigst: de hele programmering, ook de komende weken.
 
 2. TERUGVAL (2026-11-28, overleg.md punt 27): sinds eind nov 2026 zit de eigen
    site achter een JavaScript-challenge ("Establishing a secure connection…
@@ -40,8 +40,7 @@ SOURCE   = 'posthuistheater'
 BASE_URL = 'https://www.posthuistheater.nl/agenda/'
 FALLBACK_URL = 'https://www.theater.nl/heerenveen/posthuis-theater-heerenveen'
 VENUE    = 'Posthuis Theater, Heerenveen'
-UA       = ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
-            '(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36')
+UA       = 'uitjesagenda/1.0 (hobbyproject regionale uitjes-agenda)'   # eerlijke UA (2026-11-29; was een browser-UA)
 
 
 def fetch(page: int) -> str:
