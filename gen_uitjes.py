@@ -1192,40 +1192,6 @@ document.getElementById('search-input').addEventListener('input',function(){{
 }});
 
 // ============================================================
-// Telling (2026-11-29, overleg 35): alleen AANTALLEN per dag (tabel `telling`, zie supabase/telling.sql): geen cookies, geen
-// ID's, geen IP-adres. Eigen bezoeken tellen niet mee: open de site één keer met ?eigen=1 (zet de vlag), ?eigen=0 haalt hem weg.
-// Mislukt het tellen (tabel nog niet aangemaakt, offline), dan merkt de bezoeker er niets van.
-// ============================================================
-const _tellenGedaan=new Set();
-function tel(soort,eenmaalPerSessie){{
-  try{{
-    if(localStorage.getItem('uitjes_eigen')==='1') return;
-    if(eenmaalPerSessie){{ if(_tellenGedaan.has(soort)) return; _tellenGedaan.add(soort); }}
-    // SUPABASE_URL/SUPABASE_ANON_KEY staan verderop in dit script (const): tel() draait pas na het laden, dus dat is veilig.
-    fetch(SUPABASE_URL+'/rest/v1/rpc/track',{{method:'POST',keepalive:true,
-      headers:{{'Content-Type':'application/json',apikey:SUPABASE_ANON_KEY,Authorization:'Bearer '+SUPABASE_ANON_KEY}},
-      body:JSON.stringify({{p_soort:soort}})}}).catch(()=>{{}});
-  }}catch(e){{}}
-}}
-(function(){{
-  try{{
-    const q=new URLSearchParams(location.search).get('eigen');
-    if(q==='1') localStorage.setItem('uitjes_eigen','1');
-    if(q==='0') localStorage.removeItem('uitjes_eigen');
-  }}catch(e){{}}
-  setTimeout(()=>tel('bezoek',true),0);   // uitgesteld: de const's hieronder bestaan dan al (anders: TDZ-fout)
-  document.addEventListener('click',ev=>{{
-    const t=ev.target;
-    if(!t||!t.closest) return;
-    if(t.closest('.event a[href^="http"]')) tel('uitklik',false);
-    else if(t.closest('.btn')) tel('filter',true);
-  }});
-  const si=document.getElementById('search-input');
-  let zt=null;
-  if(si) si.addEventListener('input',()=>{{ clearTimeout(zt); zt=setTimeout(()=>{{ if(si.value.trim().length>=2) tel('zoek',true); }},1200); }});
-}})();
-
-// ============================================================
 // Favorieten (5e topniveau-modus, 2026-08-19): bewaarde zoektermen,
 // cross-device via Supabase (Auth + 1 "favorites"-tabel met row-level
 // security) i.p.v. localStorage -- Michiel wilde expliciet cross-device
@@ -1356,7 +1322,6 @@ function showAddRow(){{
     const term=input.value.trim();
     if(!term) return;
     await sbClient.from('favorites').insert({{term,user_id:sbSession.user.id}});
-    tel('favoriet',false);
     refreshFavoritesList();
   }});
   input.addEventListener('keydown',e=>{{ if(e.key==='Enter') row.querySelector('#fav-add-confirm').click(); }});

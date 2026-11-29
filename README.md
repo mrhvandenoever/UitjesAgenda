@@ -17,7 +17,7 @@ Bronnen achter een bot-controle worden niet omzeild: de Posthuis-agenda wordt el
 - `events_db.py` / `events.db` — SQLite met alle events, ontdubbelen en export; `events_categorized.json` — de export (brondata voor de generator)
 - `scrape_*.py` — één script per bron; `run_weekly_refresh.py` + `weekly_refresh.ps1` — de nachtelijke run; `check_alarms.py` — alarm via GitHub-issue
 - `enrich_times.py`, `build_plaatsen.py`, `add_manual_events.py` — starttijden aanvullen, plaatsentabel/-opschoning, handmatig gelezen events toevoegen
-- `blocked_sources.txt` — bronnen achter een bot-controle (maandelijkse hertest); `manual_refresh.md` — procedure voor de Chrome-ververs; `coverage_sample.py` / `coverage_log.md` — volledigheidssteekproef; `supabase/telling.sql` + `telling_overzicht.py` — anonieme telling (nog niet actief)
+- `blocked_sources.txt` — bronnen achter een bot-controle (maandelijkse hertest); `manual_refresh.md` — procedure voor de Chrome-ververs; `coverage_sample.py` / `coverage_log.md` — volledigheidssteekproef
 - `test_*.py` — regressietests (ontdubbelen, tijden, plaatsnamen, indeling)
 - `scraping_recipes.json` — scraping-methode per bron
 
