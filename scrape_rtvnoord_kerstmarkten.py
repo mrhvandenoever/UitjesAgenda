@@ -154,6 +154,24 @@ def build_events(markten: list[dict]) -> list[dict]:
     return events
 
 
+def merge_same_city_day(events: list[dict]) -> list[dict]:
+    """Twee marktrijen voor dezelfde plaats en startdag die een zeldzaam woord delen
+    ('Winterkerstfair & Dickens Festival' en 'Winterkerstfair Veendam', 2026-11-29) zijn één markt
+    die RTV Noord uit twee bronnen haalt. Houd de rij met starttijd (anders de langste titel).
+    Woorden >= 10 tekens die niet algemeen zijn; één kerstmarkt per plaats per dag is hier de aanname."""
+    def rare_words(title):
+        return {w for w in re.findall(r'[a-z0-9]{10,}', title.lower()) if not _GENERIC.search(w)}
+
+    keep = []
+    for ev in sorted(events, key=lambda e: (not e['time'], -len(e['title']))):
+        twin = next((k for k in keep if k['city'] and k['city'].lower() == (ev['city'] or '').lower()
+                     and k['date'] == ev['date'] and rare_words(k['title']) & rare_words(ev['title'])), None)
+        if twin:
+            continue
+        keep.append(ev)
+    return keep
+
+
 def _core(title: str) -> str:
     t = _GENERIC.sub(' ', title.lower())
     return re.sub(r'[^a-z0-9]+', '', t)
@@ -184,7 +202,7 @@ def scrape(dry_run: bool = False) -> tuple[int, int]:
     init_db()
     # Faalt hard bij netwerk-/structuurfout: bewust niet afgevangen (zie docstring).
     markten = parse_markten(fetch(PAGE_URL))
-    all_events = build_events(markten)
+    all_events = merge_same_city_day(build_events(markten))
     found = len(all_events)
 
     if dry_run:

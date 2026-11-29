@@ -18,28 +18,28 @@ Levend document. Vink af / verplaats naar "Later" zodra iets besproken of gedaan
 - [x] Hardenberg-lijst: paginering gevonden en opgelost (17 -> 68 events), 2026-11-29.
 - [ ] Opschonen van rommelige `city`-waarden ('.Groningen', '7811 Ed Emmen', 'Drenthe', 'Friesland', ...; 60 plaatsnamen) in de aggregator-scrapers.
 
-## Todo-overzicht (bijgewerkt 2026-11-29, avond) — dit is de actuele lijst; oudere `[ ]`-items hieronder zijn deels achterhaald
+## Todo-overzicht (bijgewerkt 2026-11-29, nacht) — dit is de actuele lijst; oudere `[ ]`-items hieronder zijn deels achterhaald
 **Wacht op Michiel**
-- [ ] Kijk in de browser (desktop + mobiel) of tijd-vóór-plaats en tooltips er goed uitzien — overleg 25
+- [ ] Kijk in de browser (desktop + mobiel) of de tijden, tooltips en de nieuwe tijd-vóór-plaats goed uitzien — overleg 25 (sinds 29 nov hebben veel meer events een tijd)
 - [ ] Na 1 dec: is de geplande Posthuis-ververs gelukt? Klik in de app bij de taak één keer op 'Run now' om toestemmingen vooraf goed te keuren (`posthuis-agenda-verversen`)
-- [ ] Optioneel: mail aan Posthuis Theater (info@posthuistheater.nl) en/of De Lawei met de vraag om een feed/ICS of allowlist voor onze bot — conceptmail kan ik schrijven (decisions.md 2026-11-29)
+- [ ] Beslissen: de 22 scrapers met een volledige Chrome/Safari-UA omzetten naar de eerlijke UA (lijst in mistakes.md 2026-11-29)? Mijn voorstel: ja, één voor één met een test; scrapers die dan 403 geven vallen terug of worden gemeld
+- [ ] Optioneel: mail aan Posthuis Theater (info@posthuistheater.nl) en/of De Lawei met de vraag om een feed/ICS of allowlist voor onze bot — conceptmail kan ik schrijven
 **Ik kan oppakken**
-- [ ] EM2: feed-datum van 'TOP2000 Band' (30 nov 00:00 vs tekst '30 december') klopt waarschijnlijk niet (overleg 29)
-- [ ] Winterkerstfair Veendam: 'Winterkerstfair & Dickens Festival' en 'Winterkerstfair Veendam' (beide rtvnoord_kerstmarkten) + 'Ven van winterkerstfair' (gem_veendam, 19 en 20 dec): vermoedelijk één event, nog niet ontdubbeld (twee rijen van één bron, niet geraden)
-- [ ] Opschonen van rommelige `city`-waarden ('.Groningen', '7811 Ed Emmen', 'Drenthe', 'Friesland', ...; ~60 plaatsnamen) in de aggregator-scrapers
-- [ ] Uit Drachten: 'Týr • Twilight Force' en 'Týr, Dragonland in Drachten' staan nog dubbel (titelwoorden verschillen); John Corabi op 2 én 3 dec (bron meldt beide)
-- [ ] Oldambt: homepage is bereikbaar, evenementenkalender-URL nog niet gevonden
-- [ ] Gemeente-scrapers (10) hebben geen eigen unittests (testniveau 'ran'); bij een sitewijziging vangt de alarmcontrole het
-- [ ] Hullabaloo 2027: line-up nog niet gepubliceerd; eigen bron zoeken zodra bekend
+- [ ] Visit Groningen: '2x Film: Vier Minus Drei' staan alleen op de regiopagina (`/nl/plekken/<regio>/uitagenda-<regio>`), niet in de hoofdlijst `uitgaan`; onderzoeken of de regiopagina's een extra bron zijn voor films
+- [ ] Hullabaloo 2027: line-up nog niet gepubliceerd; blijf volgen (Michiel 2026-11-29), eigen bron zoeken zodra bekend
+- [ ] Uit Drachten: John Corabi staat op 2 dec én 3 dec (de bron zegt zelf beide; niet geraden)
+- [ ] 'Evil Invaders' (Iduna) staat in uitdrachten op 14, 20 en 27 feb en 5 mrt: tourdata van andere zalen onder Iduna? nagaan
+- [ ] Gemeente-scrapers (10) hebben geen eigen unittests (testniveau 'ran'); bij een sitewijziging vangt de alarmcontrole dat
+- [ ] Resterende events zonder tijd (komende week 16%): friesland.nl/drenthe.nl markten en hele-dag-events, vera 16, forum.nl 14, grand theatre 13: per bron nagaan of de detailpagina toch een tijd heeft
 **Wachten op de tijd**
-- [ ] Maandelijkse hertest geblokkeerde bronnen draait zelf (`HERTEST:`-alarm): De Doelen, Paard, Lawei, Posthuis (eigen site), 9 gemeenten (Assen, Borne, Coevorden, Dalfsen, Emmen, Enschede, Losser, Raalte, Zwolle)
+- [ ] Maandelijkse hertest geblokkeerde bronnen draait zelf (`HERTEST:`-alarm): De Doelen, Paard, Lawei, Posthuis (eigen site), 10 gemeenten (Assen, Borne, Coevorden, Dalfsen, Emmen, Enschede, Losser, Raalte, Zwolle, Oldambt)
 - [ ] Lycurgus/Sudosa/Friso: tweede seizoenshelft volleybal nog niet gepubliceerd (herscrapen loopt vanzelf mee)
 - [ ] De overige ~55 gemeenten hebben geen publieke evenementenkalender of zitten achter een WAF; opnieuw proberen bij een hertest
 **Ideeën / groter**
 - [ ] Admin-scherm (read-only status) — overleg 11
 - [ ] Landelijke uitbreiding — overleg 6; Exposities-scope — overleg 13
 - [ ] Gedeelde browser-instance voor Playwright (opstarttijd) — laag
-**Afgerond 2026-11-29**: 10 gemeentebronnen (255 -> 306 events incl. Hardenberg-paginering), Uit Drachten (tweede aggregator voor De Lawei + Iduna), ontdubbelen uitgebreid (141 -> 348, 24 tests), maandelijkse hertest geblokkeerde bronnen, alarm-mail getest en werkend (issue #1 gesloten, geen 'ALARM-MELDING mislukt' in refresh_log), Posthuis compleet + geplande 2-wekelijkse ververs, eerlijke UA in alle scrapers. **Afgerond 2026-11-28**: Lawei/Van Beresteyn/EM2 (scripts), Groninger Museum, Martini (artiest), jaarplanning grote evenementen, Summerstage, tijd+tooltip op de kaart, Doornroosje/Merleyn per zaal, Stadspark, alarm via GitHub-issue.
+**Afgerond 2026-11-29 (nacht)**: starttijden aanvullen (69% -> 16% zonder tijd), EM2 TOP2000 (30 dec 21:00), Winterkerstfair Veendam ontdubbeld, plaatsnamen opgeschoond, Drachten opgeruimd, Oldambt uitgezocht (gemeente verwijst naar Visit Groningen; 'Musical of Show' toegevoegd, +28 events), zelfde-bron ontdubbelen (Grand Pillow Society e.a.), rangorde gemeten. **Eerder 2026-11-29**: 10 gemeentebronnen (306 events), Uit Drachten, ontdubbelen uitgebreid, maandelijkse hertest geblokkeerde bronnen, alarm-mail getest, Posthuis compleet + geplande 2-wekelijkse ververs. **Afgerond 2026-11-28**: Lawei/Van Beresteyn/EM2 (scripts), Groninger Museum, Martini (artiest), jaarplanning grote evenementen, Summerstage, tijd+tooltip op de kaart, Doornroosje/Merleyn per zaal, Stadspark, alarm via GitHub-issue.
 
 ## Sessie 2026-08-10/11 — afgerond
 - [x] GitHub-toegang gecheckt

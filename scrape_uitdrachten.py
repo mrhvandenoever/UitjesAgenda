@@ -33,7 +33,7 @@ import urllib.request
 from datetime import date
 from urllib.parse import urljoin
 
-from events_db import insert_event, log_scrape, init_db
+from events_db import get_conn, insert_event, log_scrape, init_db
 from page_cache import unchanged
 from ssl_fix import create_context
 
@@ -159,6 +159,22 @@ def is_same_event(a: frozenset, b: frozenset) -> bool:
     return bool(small) and small <= big and len(''.join(small)) >= 4
 
 
+GENERIC_NAME_WORDS = STOP_WORDS | {'iduna', 'lawei', 'poppodium', 'poppoadium', 'schouwburg', 'the', 'van', 'der', 'den',
+                                   'night', 'band', 'show', 'party', 'concert', 'festival', 'special', 'support'}
+
+
+def shares_name_word(a: dict, b: dict) -> bool:
+    """Bij Iduna en De Lawei (één event per avond) gelden twee kaarten op dezelfde dag en zaal die een
+    naamwoord van >= 3 letters delen als hetzelfde event: 'Týr • Twilight Force' / 'Týr, Dragonland in
+    Drachten', 'Rick de Leeuw Tröckener Kecks' / 'Rick de Leeuw – Iduna'. Cijfers (jaartallen) tellen niet."""
+    if venue_key(a['venue']) not in ('iduna', 'lawei'):
+        return False
+
+    def names(t):
+        return {w for w in re.findall(r'[^\W\d_]{3,}', t.lower()) if w not in GENERIC_NAME_WORDS}
+    return bool(names(a['title']) & names(b['title']))
+
+
 def build_events(items: list[dict]) -> list[dict]:
     """Eén kaart per dag/zaal/voorstelling: de kaart met tijd wint, dan de kortste titel."""
     upcoming = [it for it in items if (it['end'] or it['start']) >= TODAY and not SKIP_TITLE.search(it['title'])]
@@ -167,7 +183,7 @@ def build_events(items: list[dict]) -> list[dict]:
     for it in upcoming:
         words = title_words(it['title'])
         if any(k['start'] == it['start'] and venue_key(k['venue']) == venue_key(it['venue'])
-               and is_same_event(k['words'], words) for k in kept):
+               and (is_same_event(k['words'], words) or shares_name_word(k, it)) for k in kept):
             continue
         kept.append({**it, 'words': words})
     events = []
@@ -204,6 +220,24 @@ def fetch_all() -> list[dict]:
     return items
 
 
+def delete_stale(events: list[dict]) -> int:
+    """Verwijder toekomstige rijen van DEZE bron die de site nu niet meer meldt (een titelvariant die
+    de site inmiddels samenvoegde of corrigeerde; een scraper wist anders nooit iets). Veiligheid:
+    niets verwijderen bij een gedeeltelijke run (minder dan de helft van wat er stond)."""
+    conn = get_conn()
+    rows = conn.execute('SELECT id, title, date FROM events WHERE source=? AND date>=?',
+                        (SOURCE, TODAY.isoformat())).fetchall()
+    keep = {(e['title'].strip(), e['date']) for e in events}
+    stale = [r['id'] for r in rows if (r['title'].strip(), r['date']) not in keep]
+    if not rows or len(events) < 0.5 * len(rows) or not stale:
+        conn.close()
+        return 0
+    conn.executemany('DELETE FROM events WHERE id=?', [(i,) for i in stale])
+    conn.commit()
+    conn.close()
+    return len(stale)
+
+
 def scrape(dry_run: bool = False) -> tuple[int, int]:
     init_db()
     try:
@@ -226,6 +260,9 @@ def scrape(dry_run: bool = False) -> tuple[int, int]:
         return found, 0
 
     added = sum(1 for ev in all_events if insert_event(ev))
+    stale = delete_stale(all_events)
+    if stale:
+        print(f"  {stale} verouderde rijen van deze bron verwijderd (de site meldt ze niet meer)")
     log_scrape(SOURCE, found, added)
     print(f"✓ Klaar: {found} gevonden, {added} nieuw in DB")
     return found, added

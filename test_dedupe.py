@@ -11,7 +11,7 @@ aan de ontdubbelregels of de bron-prioriteit (SOURCE_TIER_OVERRIDE, AGGREGATOR_O
 
 import sys
 
-from events_db import find_cross_source_duplicates
+from events_db import find_cross_source_duplicates, find_same_source_duplicates
 
 _next_id = [0]
 
@@ -140,6 +140,34 @@ a = row('drenthe.nl', 'Nieuwjaarsconcert Noord Nederlands Orkest', date='2027-01
 d = row('spotgroningen.nl', 'Noord Nederlands Orkest Hanzevast Nieuwjaarsconcert', date='2027-01-07', time='20:15', venue='Oosterpoort, Groningen')
 d['province'] = 'Groningen'
 check("Aggregator van een andere provincie dan de directe bron (zelfde orkest, dezelfde dag) -> blijven allebei", removed(a, d), set())
+
+# ---- twee rijen van DEZELFDE bron voor één event (2026-11-29) ----
+def removed_same(*rows):
+    gone = find_same_source_duplicates(list(rows))
+    return {r['title'] for r in rows if r['id'] in gone}
+
+
+def urlrow(source, title, url, **kw):
+    r = row(source, title, **kw)
+    r['url'] = url
+    return r
+
+
+a = urlrow('grandtheatregroningen', 'The Grand Pillow Society -', 'https://x/pillow-november', date='2026-11-29')
+b = urlrow('grandtheatregroningen', 'The Grand Pillow Society - United We Stand, open mic special', 'https://x/pillow-november', date='2026-11-29')
+check("Zelfde bron + zelfde url, titel is begin van de andere -> korte valt weg", removed_same(a, b), {a['title']})
+
+a = urlrow('x', 'Hamlet', 'https://x/hamlet', date='2027-01-05', time='14:00')
+b = urlrow('x', 'Hamlet - matinee', 'https://x/hamlet', date='2027-01-05', time='20:15')
+check("Zelfde url, titelbegin maar twee verschillende tijden -> blijven allebei", removed_same(a, b), set())
+
+a = urlrow('rtvnoord_kerstmarkten', 'Kerstmarkt', 'https://rtv/lijst', date='2026-12-11', city='Siddeburen')
+b = urlrow('rtvnoord_kerstmarkten', 'Kerstmarkt Meeden', 'https://rtv/lijst', date='2026-12-11', city='Meeden')
+check("Zelfde lijst-url maar twee plaatsen ('Kerstmarkt' / 'Kerstmarkt Meeden') -> blijven allebei", removed_same(a, b), set())
+
+a = urlrow('rtvnoord_kerstmarkten', 'Kerstmarkt', 'https://rtv/lijst', date='2026-12-11')
+b = urlrow('rtvnoord_kerstmarkten', 'Kerstmarkt Bellingwolde', 'https://rtv/lijst', date='2026-12-11')
+check("Algemene titel zonder plaats, zelfde lijst-url -> blijft (kan een ander dorp zijn)", removed_same(a, b), set())
 
 print()
 if FAILED:

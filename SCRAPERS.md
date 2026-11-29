@@ -112,6 +112,8 @@ Laatst samengesteld: 2026-08-13, bijgewerkt 2026-08-15.
 Plus `scrape_naarzuidlaren.py` (lokale Zuidlaren-evenementen, geen eigen SRC-badge)
 en `scrape_handmatig.py` (zie ✋ hieronder).
 
+> **Tijden (2026-11-29):** lijstpagina's noemen vaak geen starttijd; `enrich_times.py` vult die elke nacht aan uit de detailpagina's (zie decisions.md). Bronnen waar dat niet lukt: AHOY (401), uitdrachten ('Hele dag'), gemeentevermeldingen.
+
 ## 🤝 Handmatig door Claude in Chrome (geplande taak)
 
 | Bron | Aanpak |

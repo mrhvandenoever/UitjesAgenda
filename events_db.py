@@ -44,7 +44,7 @@ JSON_PATH  = os.path.join(SCRIPT_DIR, 'events_categorized.json')
 # Regionale agenda's die events herlisten die al rechtstreeks van de venue-site
 # gescraped zijn (vaak met net iets andere titel: support-act, subtitel, landcode).
 AGGREGATOR_SOURCES = {'visitgroningen', 'drenthe.nl', 'friesland.nl', 'kunstpuntgroningen', 'uitzinnig',
-                      'groningen_jaarplanning', 'uitdrachten'}   # planning (verwachting), directe bronnen winnen
+                      'groningen_jaarplanning', 'uitdrachten', 'rtvnoord_kerstmarkten'}   # planning (verwachting), directe bronnen winnen
 CROSS_DUPE_MIN_CORE_LEN = 10  # kortere titels zijn te generiek om veilig te matchen
 
 SCHEMA = """
@@ -223,6 +223,11 @@ def insert_event(event: dict) -> bool:
     # op de site ('Records, DJs &amp; Drinks') en gaven dubbele rijen, omdat
     # 'X &#8211; Y' en 'X - Y' een andere title_norm hebben.
     title = html.unescape((event.get('title') or '')).strip()
+    if event.get('city'):
+        import build_plaatsen
+        event['city'], prov_hint = build_plaatsen.clean_city(event['city'])
+        if prov_hint and not event.get('province'):
+            event['province'] = prov_hint
     date  = (event.get('date')  or '').strip()
     if not title or not date:
         return False
@@ -322,7 +327,7 @@ def _cross_dupe_norm(title: str) -> str:
 # aggregators voor Posthuis/De Lawei/OntdekPoort); voorheen alleen aggregator
 # vs direct.
 SOURCE_TIER_OVERRIDE = {'groningen_jaarplanning': 2}
-AGGREGATOR_ORDER = ['visitgroningen', 'friesland.nl', 'drenthe.nl', 'kunstpuntgroningen', 'uitzinnig', 'uitdrachten']
+AGGREGATOR_ORDER = ['visitgroningen', 'friesland.nl', 'drenthe.nl', 'kunstpuntgroningen', 'uitzinnig', 'uitdrachten', 'rtvnoord_kerstmarkten']
 
 
 def _source_rank(src: str) -> tuple:
@@ -563,6 +568,50 @@ def find_cross_source_duplicates(rows) -> set:
     return {l for w, l, _ in pairs if l not in ambiguous_loser and w not in ambiguous_winner}
 
 
+def _times_conflict(a, b) -> bool:
+    ta, tb = (a['time'] or '')[:5], (b['time'] or '')[:5]
+    return bool(ta and tb and ta != tb)
+
+
+def _title_is_prefix(short: str, long_: str) -> bool:
+    return long_.startswith(short + ' ') and len(short.replace(' ', '')) >= 8
+
+
+def find_same_source_duplicates(rows) -> set:
+    """
+    Ids van rijen die dezelfde bron TWEEMAAL meldt voor één event (anders dan
+    find_cross_source_duplicates, dat alleen tussen bronnen ontdubbelt): zelfde bron, zelfde
+    datum, zelfde url, en de ene titel is het begin van de andere ('The Grand Pillow Society -'
+    die blijft staan nadat de site de ondertitel toevoegde, of 'Matt Nash' naast 'Matt Nash - +
+    Kefsky'): de kortste valt weg. Nooit bij twee bekende, VERSCHILLENDE tijden, twee
+    verschillende plaatsen of een algemene titel ('Kerstmarkt').
+
+    Bewust GEEN regel 'zelfde plaats + gedeeld zeldzaam woord': 'Kinderconcert' in twee titels
+    van één festival-dag zijn twee verschillende concerten. Liever een dubbele rij dan een
+    verloren event (2026-11-29).
+    """
+    by_key = collections.defaultdict(list)
+    for r in rows:
+        by_key[(r['source'], r['date'])].append(r)
+    gone = set()
+    for evs in by_key.values():
+        for a, b in itertools.combinations(evs, 2):
+            if a['id'] in gone or b['id'] in gone or _times_conflict(a, b):
+                continue
+            if not a['url'] or a['url'] != b['url']:
+                continue
+            ca, cb = (a['city'] or '').strip().lower(), (b['city'] or '').strip().lower()
+            if ca and cb and ca != cb:
+                continue
+            na, nb = _cross_dupe_norm(a['title']), _cross_dupe_norm(b['title'])
+            if not na or not nb:
+                continue
+            short, ns, nl = (a, na, nb) if len(na) <= len(nb) else (b, nb, na)
+            if _title_is_prefix(ns, nl) and not _is_generic_core(ns):
+                gone.add(short['id'])
+    return gone
+
+
 # ---------------------------------------------------------------------------
 # Exporteren naar JSON
 # ---------------------------------------------------------------------------
@@ -596,6 +645,10 @@ def export_json(json_path: str = None, min_date: str = None) -> int:
     dupe_ids = find_cross_source_duplicates(rows)
     if dupe_ids:
         print(f"  Cross-source dedup: {len(dupe_ids)} aggregator-events overgeslagen (al aanwezig via directe venue-bron)")
+    same_source_ids = find_same_source_duplicates(rows) - dupe_ids
+    if same_source_ids:
+        print(f"  Zelfde-bron dedup: {len(same_source_ids)} dubbele rijen van één bron overgeslagen")
+    dupe_ids |= same_source_ids
     rows = [r for r in rows if r['id'] not in dupe_ids]
 
     out = []

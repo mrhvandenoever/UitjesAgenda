@@ -53,6 +53,56 @@ def load_cache() -> dict:
         return {}
 
 
+PROVINCE_WORDS = {'friesland': 'Friesland', 'fryslân': 'Friesland', 'groningen provincie': 'Groningen',
+                  'drenthe': 'Drenthe', 'overijssel': 'Overijssel', 'heel friesland': 'Friesland',
+                  'heel drenthe': 'Drenthe', 'heel overijssel': 'Overijssel', 'nederland': None}
+_known_lower: dict | None = None
+
+
+def _known() -> dict:
+    global _known_lower
+    if _known_lower is None:
+        _known_lower = {k.lower(): k for k in load_cache()}
+    return _known_lower
+
+
+def clean_city(name: str):
+    """-> (plaats of None, provincie-aanwijzing of None).
+
+    Schoont vervuilde plaatsnamen van de scrapers op (2026-11-29, Michiel: 'plaatsnamen opruimen'):
+    een postcode ervoor ('7811 Ed Emmen'), een toelichting tussen haakjes ('Oudega (Small.)',
+    'Nes (Nef)'), voorloop-punten, 'Gemeente X' en een provincie- of regionaam als plaats ('Friesland',
+    'Heel Friesland': dan geen plaats, wel een provincie-aanwijzing). Een typefout ('Leeuwardend')
+    wordt alleen hersteld bij >= 8 tekens, zelf onbekend en (>= 0.9) bijna gelijk aan een bekende plaats."""
+    c = re.sub(r'\s+', ' ', (name or '')).strip(' .,;')
+    c = re.sub(r'^\d{4}\s?[A-Za-z]{2}\s+', '', c)                 # postcode ervoor
+    c = re.sub(r'\s*\([^)]*\)\s*$', '', c).strip()                # '(Small.)'
+    if not c:
+        return None, None
+    low = c.lower()
+    if low in PROVINCE_WORDS:
+        return None, PROVINCE_WORDS[low]
+    if low.startswith('gemeente '):
+        return None, None
+    known = _known()
+    if low not in known and len(c) >= 8:                          # korte namen niet: 'Haaren' is niet 'Haren'
+        close = [k for k in known if abs(len(k) - len(low)) <= 1 and _one_edit_apart(k, low)]
+        if len(close) == 1:
+            c = known[close[0]]
+    return c, None
+
+
+def _one_edit_apart(a: str, b: str) -> bool:
+    """Precies één teken ingevoegd, weggelaten of vervangen (een typfout; een andere schrijfwijze
+    als 'Sint-' tegenover 'St.-' is dat niet)."""
+    if a == b:
+        return False
+    if len(a) == len(b):
+        return sum(x != y for x, y in zip(a, b)) == 1
+    short, long_ = (a, b) if len(a) < len(b) else (b, a)
+    return any(long_[:i] + long_[i + 1:] == short for i in range(len(long_)))
+
+
 def city_names() -> list[str]:
     conn = sqlite3.connect(DB_PATH)
     rows = conn.execute("SELECT DISTINCT city FROM events WHERE city IS NOT NULL AND TRIM(city) != ''").fetchall()

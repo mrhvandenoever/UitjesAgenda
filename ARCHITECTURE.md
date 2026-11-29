@@ -1115,3 +1115,10 @@ Verplaatst naar `plan.md` (levend to-do-document, met datering per gevonden issu
 - `check_alarms.py` kent sinds 2026-11-29 ook `HERTEST:` — `blocked_sources.txt` wordt hooguit 1x per 28 dagen getest (`find_unblocked`, state `.blocked_state.json`); alleen melden, nooit omzeilen.
 
 - **Uit Drachten** (`scrape_uitdrachten.py`, 2026-11-29): aggregator-tier-1-bron (laatste in `AGGREGATOR_ORDER`), eigen in-bron-ontdubbeling. Cross-source ontdubbelen kent sinds 2026-11-29 ook: omgekeerde titelvolgorde (`_words_in`), gedeelde zaalwoorden weghalen (`_shared_venue_tokens`/`_drop_words`), verwante kernen niet dubbelzinnig (`_cores_related`) en `_province_conflict` (zie decisions.md). `find_cross_source_duplicates` krijgt in productie `sqlite3.Row`, in tests dicts: gebruik `_col()`. 24 tests in `test_dedupe.py`.
+
+### Starttijden, plaatsnamen en zelfde-bron-ontdubbeling (2026-11-29)
+- `enrich_times.py` draait nachtelijk vóór de export en vult alleen LEGE tijden aan uit de detailpagina (zie decisions.md voor de regels per bron); cache `detail_time_cache` in events.db. Een scraper die zelf een tijd levert wint altijd.
+- `build_plaatsen.clean_city()` wordt in `insert_event` toegepast; de plaatsentabel (`plaatsen.json`) is voor provincie, niet voor weergave.
+- `events_db.find_same_source_duplicates()` (naast `find_cross_source_duplicates`) wordt in `export_json` toegepast; beide krijgen in productie `sqlite3.Row` (gebruik `_col()` voor optionele kolommen).
+- Rangorde bij ontdubbelen: tier 0 direct, 1 aggregator (`AGGREGATOR_SOURCES`/`AGGREGATOR_ORDER`), 2 planning en `gem_*`; zie decisions.md 2026-11-29 voor de meting.
+- Tests: `test_dedupe.py` (28), `test_enrich_times.py` (15), `test_clean_city.py` (12). Draai alle drie na een wijziging in die onderdelen.

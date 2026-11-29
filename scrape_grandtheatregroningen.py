@@ -56,7 +56,8 @@ def clean_title(raw_html: str) -> str:
     text = re.sub(r'<br\s*/?>', ' - ', raw_html)
     text = re.sub(r'<[^>]+>', '', text)
     text = html_lib.unescape(text)
-    return re.sub(r'\s+', ' ', text).strip()
+    # Een lege ondertitel gaf 'The Grand Pillow Society -': die losse streep eraf (2026-11-29)
+    return re.sub(r'\s+', ' ', text).strip(' -–')
 
 
 def parse_date(day: int, month_str: str) -> str | None:

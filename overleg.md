@@ -24,7 +24,7 @@ archief, niet hernummerd of verwijderd.
 - **Bijgewerkt later op 2026-11-29**: Hardenberg had paginering (nu 68 events); maandelijkse hertest gebouwd (`blocked_sources.txt`); Playwright bewust niet (zou de challenge omzeilen, zie decisions.md).
 - **Open voor jou**: (a) 9 gemeenten (Assen, Borne, Coevorden, Dalfsen, Emmen, Enschede, Losser, Raalte, Zwolle) geven 403 aan een eerlijke bot — wij omzeilen dat niet; suggestie: maandelijks hertesten (zie plan.md) of de gemeente om een feed vragen. (b) Drenthe heeft met drenthe.nl al een goede aggregator; gemeentebronnen leveren daar weinig extra's op.
 
-### 29. EM2: feed-datum 'TOP2000 Band' klopt waarschijnlijk niet (nieuw 2026-11-28)
+### 29. EM2: feed-datum 'TOP2000 Band' — OPGELOST 2026-11-29 (detailpagina leest tijd en corrigeert de maand-typefout, zie decisions.md)
 - De EM2-agenda geeft 'TOP2000 Band' op 2026-11-30T00:00, terwijl de tekst op de site zegt 'Op 30 december beginnen wij vast met aftellen met de TOP2000 Band'. `scrape_em2groningen.py` slaat events met starttijd 00:00 daarom over (onzekere datum). Suggestie: EM2 een berichtje sturen, of laten staan; na een correctie door EM2 komt het event vanzelf mee.
 
 ### 28. Alarm-aflevering — OPGELOST 2026-11-29: GitHub-issue + mail werkt (testmail ontvangen, issue #1 gesloten)

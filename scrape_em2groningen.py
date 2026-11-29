@@ -22,6 +22,13 @@ Voorzichtigheid, 'geen datum verzinnen': de site zet bij onzekere datums
 aftellen" -- de feed-datum is daar vrijwel zeker fout. Events met een starttijd
 van exact 00:00 worden daarom overgeslagen i.p.v. met een mogelijk foute datum
 getoond (overleg.md punt 29: EM2 vragen/controleren).
+
+Opgelost 2026-11-29 (Michiel: 'em2, graag'): voor zo'n 00:00-event lezen we de detailpagina.
+Die heeft 'Datum 30/11/2026 ... Deur open 00:00' in de kop, maar in de tekst 'Deur open: 20:00
+Start programma: 21:00' en 'op 30 december'. Regel (`resolve_midnight`): de tijd komt uit
+'Start programma' (anders 'Deur open'); noemt de tekst eenduidig EEN datum met dezelfde dag
+maar een andere maand dan de kop, dan is de kop een typefout en gebruiken we de datum uit de
+tekst. Geen tijd te vinden -> het event blijft overgeslagen.
 """
 
 import argparse
@@ -72,6 +79,31 @@ def parse_items(page: str) -> list[dict]:
     return list(unique.values())
 
 
+MONTHS = {'januari': 1, 'februari': 2, 'maart': 3, 'april': 4, 'mei': 5, 'juni': 6, 'juli': 7,
+          'augustus': 8, 'september': 9, 'oktober': 10, 'november': 11, 'december': 12}
+DATE_IN_TEXT = re.compile(r'\b(\d{1,2})\s+(' + '|'.join(MONTHS) + r')\b', re.I)
+PROGRAM_TIME = re.compile(r'Start programma\s*:?\s*(\d{1,2})[:.](\d{2})', re.I)
+DOORS_TIME = re.compile(r'Deur open\s*:?\s*(\d{1,2})[:.](\d{2})', re.I)
+
+
+def resolve_midnight(detail_html: str, start: str):
+    """-> (datum 'YYYY-MM-DD', tijd 'HH:MM') voor een event dat in de feed 00:00 heeft, of None."""
+    body = re.sub(r'<script.*?</script>|<style.*?</style>', ' ', detail_html, flags=re.S | re.I)
+    text = htmllib.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', body)))
+    times = [t for t in (PROGRAM_TIME.findall(text) + DOORS_TIME.findall(text)) if (t[0], t[1]) != ('00', '00') and (int(t[0]), t[1]) != (0, '00')]
+    if not times:
+        return None
+    hh, mm = times[0]                      # 'Start programma' staat vóór 'Deur open' in de lijst
+    day = date.fromisoformat(start[:10])
+    mentioned = {(int(d), MONTHS[m.lower()]) for d, m in DATE_IN_TEXT.findall(text)}
+    if len(mentioned) == 1:
+        (d, mon), = mentioned
+        if d == day.day and mon != day.month:          # typefout in de kop: dezelfde dag, andere maand
+            year = day.year + (1 if mon < day.month else 0)
+            day = date(year, mon, d)
+    return day.isoformat(), f'{int(hh):02d}:{mm}'
+
+
 def build_events(items: list[dict]) -> list[dict]:
     events = []
     for it in items:
@@ -117,6 +149,16 @@ def scrape(dry_run: bool = False) -> tuple[int, int]:
             items += fresh
         if not items:
             raise RuntimeError('geen events in de JSON-LD ItemList (structuur gewijzigd?)')
+        for it in items:                   # 00:00 = onzeker: probeer de detailpagina (zie docstring)
+            if str(it.get('startDate', ''))[11:16] == '00:00' and it.get('url'):
+                try:
+                    fixed = resolve_midnight(fetch(it['url']), it['startDate'])
+                except Exception:
+                    fixed = None
+                if fixed:
+                    if fixed[0] != it['startDate'][:10]:
+                        print(f"  datum gecorrigeerd uit de tekst: {it.get('name')} {it['startDate'][:10]} -> {fixed[0]}")
+                    it['startDate'] = f"{fixed[0]}T{fixed[1]}:00+01:00"
         all_events = build_events(items)
     except Exception as e:
         print(f"  FOUT: {e}")

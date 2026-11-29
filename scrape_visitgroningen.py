@@ -38,6 +38,7 @@ WANTED_TAGS = {
     'theatervoorstelling', 'dans', 'dance',
     'sportevenement', 'sport',
     'feest', 'popfeest', 'evenement', 'film',
+    'musical',          # tag 'Musical of Show' (2026-11-29: 'Crazy Pianos' viel daardoor weg)
 }
 
 # Tags die we altijd overslaan (exact of substring)

@@ -258,6 +258,13 @@ def main():
             print(f"\n=== plaatsen.json: {total} plaatsen ({new} nieuw, {missing} niet gevonden) ===")
         except Exception as e:
             print(f"\n(plaatsen.json bijwerken mislukt, run gaat door: {e})")
+        # ontbrekende starttijden uit de detailpagina's (enrich_times.py); nooit fataal
+        try:
+            import enrich_times
+            print(f"\n=== enrich_times.py ===")
+            enrich_times.main()
+        except Exception as e:
+            print(f"\n(tijden aanvullen mislukt, run gaat door: {e})")
         print(f"\n=== events_db.py export ===")
         subprocess.run([PYTHON, 'events_db.py', 'export'], cwd=SCRIPT_DIR, env=env)
         print(f"\n=== gen_uitjes.py ===")
