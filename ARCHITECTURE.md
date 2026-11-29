@@ -1113,3 +1113,5 @@ Verplaatst naar `plan.md` (levend to-do-document, met datering per gevonden issu
 - Ontdubbelen (`find_cross_source_duplicates`): een titelkern die alleen uit algemene type-woorden bestaat (`_GENERIC_TITLE_WORDS`: kerstmarkt, winterfair, concert, ...) matcht alleen met bewijs van dezelfde plaats of starttijd (`_same_place_or_time`). 17 tests in `test_dedupe.py` (draaien na elke wijziging aan de ontdubbelregels).
 
 - `check_alarms.py` kent sinds 2026-11-29 ook `HERTEST:` — `blocked_sources.txt` wordt hooguit 1x per 28 dagen getest (`find_unblocked`, state `.blocked_state.json`); alleen melden, nooit omzeilen.
+
+- **Uit Drachten** (`scrape_uitdrachten.py`, 2026-11-29): aggregator-tier-1-bron (laatste in `AGGREGATOR_ORDER`), eigen in-bron-ontdubbeling. Cross-source ontdubbelen kent sinds 2026-11-29 ook: omgekeerde titelvolgorde (`_words_in`), gedeelde zaalwoorden weghalen (`_shared_venue_tokens`/`_drop_words`), verwante kernen niet dubbelzinnig (`_cores_related`) en `_province_conflict` (zie decisions.md). `find_cross_source_duplicates` krijgt in productie `sqlite3.Row`, in tests dicts: gebruik `_col()`. 24 tests in `test_dedupe.py`.

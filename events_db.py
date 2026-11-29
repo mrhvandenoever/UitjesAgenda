@@ -44,7 +44,7 @@ JSON_PATH  = os.path.join(SCRIPT_DIR, 'events_categorized.json')
 # Regionale agenda's die events herlisten die al rechtstreeks van de venue-site
 # gescraped zijn (vaak met net iets andere titel: support-act, subtitel, landcode).
 AGGREGATOR_SOURCES = {'visitgroningen', 'drenthe.nl', 'friesland.nl', 'kunstpuntgroningen', 'uitzinnig',
-                      'groningen_jaarplanning'}   # planning (verwachting), directe bronnen winnen
+                      'groningen_jaarplanning', 'uitdrachten'}   # planning (verwachting), directe bronnen winnen
 CROSS_DUPE_MIN_CORE_LEN = 10  # kortere titels zijn te generiek om veilig te matchen
 
 SCHEMA = """
@@ -322,7 +322,7 @@ def _cross_dupe_norm(title: str) -> str:
 # aggregators voor Posthuis/De Lawei/OntdekPoort); voorheen alleen aggregator
 # vs direct.
 SOURCE_TIER_OVERRIDE = {'groningen_jaarplanning': 2}
-AGGREGATOR_ORDER = ['visitgroningen', 'friesland.nl', 'drenthe.nl', 'kunstpuntgroningen', 'uitzinnig']
+AGGREGATOR_ORDER = ['visitgroningen', 'friesland.nl', 'drenthe.nl', 'kunstpuntgroningen', 'uitzinnig', 'uitdrachten']
 
 
 def _source_rank(src: str) -> tuple:
@@ -373,6 +373,7 @@ _GENERIC_TITLE_WORDS = {
     'festival', 'concert', 'optocht', 'intocht', 'sinterklaas', 'sinterklaasintocht', 'workshop',
     'wandeling', 'lichtjesavond', 'lichtjestocht', 'oudejaarsfeest', 'open', 'dag', 'show', 'live',
     'sint', 'maarten', 'martens', 'zomerfair', 'najaarsmarkt', 'voorjaarsmarkt', 'expositie',
+    'de', 'het', 'een', 'grote', 'groot', 'sinterklaasshow', 'kerstavond', 'kerstshow',
 }
 
 
@@ -399,6 +400,64 @@ def _strip_years(norm_title: str) -> str:
     return re.sub(r'\s+', ' ', re.sub(r'\b20\d{2}\b', '', norm_title)).strip()
 
 
+_LEAD_TRAIL_WORDS = {'in', 'de', 'het', 'bij', 'te', 'op', 'at'}
+
+
+def _shared_venue_tokens(a, b) -> set:
+    """Zaalwoorden (>= 4 tekens) die BEIDE rijen in hun venue hebben: dezelfde zaal."""
+    def toks(row):
+        return {t for t in _cross_dupe_norm(row['venue'] or '').split() if len(t) >= 4}
+    return toks(a) & toks(b)
+
+
+def _drop_words(norm: str, drop: set) -> str:
+    """Haal de gedeelde zaalnaam uit de titel ('Kerstdiner in De Lawei' en 'Kerstdiner - 5
+    gangen' in dezelfde zaal -> 'kerstdiner'). Alleen bij een GEDEELDE zaal: anders wordt
+    'Kerstavond in Het Concertgebouw' tot het algemene 'kerstavond' (valse matches)."""
+    toks = norm.split()
+    keep = [t for t in toks if t not in drop]
+    if not drop or len(keep) == len(toks):
+        return norm
+    while keep and keep[-1] in _LEAD_TRAIL_WORDS:
+        keep.pop()
+    while keep and keep[0] in _LEAD_TRAIL_WORDS:
+        keep.pop(0)
+    return ' '.join(keep) or norm
+
+
+def _words_in(short: str, long_: str) -> bool:
+    """Alle woorden van `short` staan (in willekeurige volgorde) in `long_`: 'Lisa Ostermann -
+    De Baas' = 'De Baas - Lisa Ostermann'. Alleen voor lange kernen met >= 2 woorden."""
+    sw = short.split()
+    return len(sw) >= 2 and set(sw) <= set(long_.split())
+
+
+# Aggregators met een vaste provincie (gen_uitjes.AGGREGATOR_PROVINCE): de rij zelf heeft die
+# provincie in de DB vaak niet. Alleen gebruikt als de ANDERE rij een expliciete provincie heeft.
+AGGREGATOR_HOME_PROVINCE = {'drenthe.nl': 'Drenthe', 'friesland.nl': 'Friesland',
+                            'visitgroningen': 'Groningen', 'kunstpuntgroningen': 'Groningen',
+                            'uitdrachten': 'Friesland'}
+
+
+def _col(row, key):
+    """sqlite3.Row (productie) en dict (tests) hebben geen gelijke .get(); ontbrekende kolom -> ''."""
+    try:
+        return (row[key] or '').strip()
+    except (KeyError, IndexError):
+        return ''
+
+
+def _province_conflict(a, b) -> bool:
+    """Eén rij heeft een expliciete provincie, de ander is een aggregator van een ANDERE
+    provincie: dan niet hetzelfde event ('Nieuwjaarsconcert NNO' in Hoogeveen (drenthe.nl) is
+    niet dat in de Oosterpoort Groningen, ook al is de titel bijna gelijk)."""
+    for x, y in ((a, b), (b, a)):
+        px, hy = _col(x, 'province'), AGGREGATOR_HOME_PROVINCE.get(y['source'])
+        if px and hy and not _col(y, 'province') and px != hy:
+            return True
+    return False
+
+
 def _cross_titles_match(a, b, strict: bool = False):
     """-> kernstring bij een match, anders None.
 
@@ -416,9 +475,14 @@ def _cross_titles_match(a, b, strict: bool = False):
     ca, cb = (a['city'] or '').strip().lower(), (b['city'] or '').strip().lower()
     if ca and cb and ca != cb:
         return None
+    if _province_conflict(a, b):
+        return None
     na, nb = _cross_dupe_norm(a['title']), _cross_dupe_norm(b['title'])
     if not na or not nb:
         return None
+    if not strict:
+        shared = _shared_venue_tokens(a, b)
+        na, nb = _drop_words(na, shared), _drop_words(nb, shared)
     if strict:
         ta, tb = (a['time'] or '')[:5], (b['time'] or '')[:5]
         if ta and tb and ta != tb:
@@ -430,12 +494,21 @@ def _cross_titles_match(a, b, strict: bool = False):
     if _is_generic_core(short) and not _same_place_or_time(a, b):
         return None
     if len(compact) >= CROSS_DUPE_MIN_CORE_LEN:
-        return short if (na == nb or _word_in(short, long_)) else None
+        return short if (na == nb or _word_in(short, long_) or _words_in(short, long_)) else None
     if len(compact) < 4:
         return None
     if _word_in(short, long_) and _short_core_evidence(a, b, short):
         return short
     return None
+
+
+def _cores_related(cores) -> bool:
+    """Alle kernen die één winnaar dekt zijn varianten van dezelfde titel (de woorden van de
+    ene zitten in de andere): dan is het één voorstelling die de verliezende bron onder
+    twee titelvarianten meldt ('De Notenkraker' en 'De Notenkraker - Staatsopera ...').
+    Echt verschillende kernen blijven dubbelzinnig."""
+    sets = [set(c.split()) for c in cores]
+    return all(x <= y or y <= x for i, x in enumerate(sets) for y in sets[i + 1:])
 
 
 def find_cross_source_duplicates(rows) -> set:
@@ -467,15 +540,25 @@ def find_cross_source_duplicates(rows) -> set:
             if core:
                 pairs.append((winner['id'], loser['id'], core))
 
-    loser_to_winners = collections.defaultdict(set)
-    for w, l, _ in pairs:
-        loser_to_winners[l].add(w)
-    ambiguous_loser = {l for l, ws in loser_to_winners.items() if len(ws) > 1}
+    by_id = {r['id']: r for r in rows}
+    loser_to_winners = collections.defaultdict(list)
+    for w, l, core in pairs:
+        loser_to_winners[l].append((w, core))
+    # Dubbelzinnig: de verliezer matcht winnaars uit VERSCHILLENDE bronnen, of winnaars met
+    # onverwante titels. Twee rijen van dezelfde bron met verwante titels (Spot meldt
+    # 'Nikola Meeuwsen' en 'Nikola Meeuwsen + support: ...' voor één show) tellen als één.
+    ambiguous_loser = set()
+    for l, ws in loser_to_winners.items():
+        if len({w for w, _ in ws}) < 2:
+            continue
+        one_source = len({by_id[w]['source'] for w, _ in ws}) == 1
+        if not (one_source and _cores_related({c for _, c in ws})):
+            ambiguous_loser.add(l)
 
     winner_to_cores = collections.defaultdict(set)
     for w, l, core in pairs:
         winner_to_cores[w].add(core)
-    ambiguous_winner = {w for w, cores in winner_to_cores.items() if len(cores) > 1}
+    ambiguous_winner = {w for w, cores in winner_to_cores.items() if not _cores_related(cores)}
 
     return {l for w, l, _ in pairs if l not in ambiguous_loser and w not in ambiguous_winner}
 

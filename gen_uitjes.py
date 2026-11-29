@@ -85,6 +85,7 @@ SRC = {
     'drenthe.nl':          ('Drenthe',         '🟢', '#2e7d32'),
     'visitgroningen':      ('Visitgroningen',  '🟣', '#6a1b9a'),
     'friesland.nl':        ('Friesland',       '🔵', '#0277bd'),
+    'uitdrachten':         ('Uit Drachten',    '🔵', '#0277bd'),
     'kielzog':             ('Kielzog',         '🎵', '#0277bd'),
     'forum.nl':            ('Forum',           '🟠', '#e65100'),
     'denieuwekolk.nl':     ('Nieuwe Kolk',     '🩵', '#00838f'),
@@ -184,6 +185,7 @@ SRC = {
 # Provincie-terugval voor aggregators waar het DB-veld `province` leeg is (31 exposities
 # stonden op 'Onbekend', 2026-11-28): de bron zegt zelf al welke provincie.
 AGGREGATOR_PROVINCE = {'drenthe.nl': 'Drenthe', 'friesland.nl': 'Friesland',
+                       'uitdrachten': 'Friesland',
                        'visitgroningen': 'Groningen', 'kunstpuntgroningen': 'Groningen',
                        'groningen_jaarplanning': 'Groningen'}
 
@@ -226,6 +228,7 @@ VENUE_LOC = {
     'drenthe.nl':           (52.9953, 6.5625, 'Drenthe'),
     'visitgroningen':       (53.2194, 6.5665, 'Groningen'),
     'friesland.nl':         (53.2012, 5.8036, 'Friesland'),
+    'uitdrachten':          (53.1054, 6.0964, 'Friesland'),
     'gem_achtkarspelen': (53.1745, 6.1608, 'Friesland'),
     'gem_veendam': (53.0977, 6.9027, 'Groningen'),
     'gem_hardenberg': (52.5755, 6.6192, 'Overijssel'),

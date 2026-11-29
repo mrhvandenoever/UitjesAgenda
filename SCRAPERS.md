@@ -20,7 +20,7 @@ Laatst samengesteld: 2026-08-13, bijgewerkt 2026-08-15.
 | ❌ Geblokkeerd | Bekend probleem (404, DNS-fout, site geeft geen data) — zie notitie in `scraping_recipes.json` |
 | ❓ Onbekend | Nog nooit geprobeerd |
 
-## ✅ Geautomatiseerd (91 bronnen)
+## ✅ Geautomatiseerd (92 bronnen)
 
 > **Stand 2026-11-28 (laat):** alle 81 scripts draaien (75 + jaarplanning, Summerstage, Van Beresteyn, EM2, De Lawei, OntdekPoort). 17 scripts waren eerder in quarantaine gezet (bijna steeds door eenmalige fouten) en zijn teruggezet; USVA, Simplon, Geke Hoogstins, Omnisport, Cambuur (+3 andere ESPN-clubs), Martiniplaza, Paradiso en Posthuis zijn herbouwd/gerepareerd (decisions.md 2026-11-28). **Bot-challenge, bewust niet omzeild:** `scrape_dedoelen.py`, `scrape_paard.py` geven 0 events (Michiel: laten staan, oplossing later); alarmen via `check_alarms.py`.
 
@@ -103,6 +103,7 @@ Laatst samengesteld: 2026-08-13, bijgewerkt 2026-08-15.
 | Groningen jaarplanning grote evenementen (gemeente) | `scrape_groningen_jaarplanning.py` (2026-11-28, tip Michiel — SRU-zoekdienst van lokaleregelgeving.overheid.nl (`x-connection=cvdr`, titel 'jaarplanning grote evenementen', maker 'Groningen') levert de besluiten; per besluit de maandtabellen lezen. Aggregator-bron; slaat events over die al via een andere bron bekend zijn (+-45 dagen). 21 events: ESNS, Meikermis, Noorderzon, Hullabaloo, 4daagse, Winterstad, ...) |
 | Summerstage (SPOT, Stadspark Groningen) | `scrape_summerstage.py` (2026-11-28, tip Michiel — `Event`-JSON-LD op de detailpagina's `/events/summerstage/programma/<act>/`; 4 acts 2027) |
 | Gemeentelijke evenementenkalenders (10) | `scrape_gem_achtkarspelen.py`, `_veendam`, `_hardenberg` (gepagineerd, volgt paginalinks; 68 events), `_leeuwarden`, `_heerenveen`, `_eemsdelta`, `_hethogeland`, `_tytsjerksteradiel`, `_defryskemarren`, `_waadhoeke` (2026-11-29 — HTML-kalenders van vergunde publieke evenementen, geen JS nodig; per site eigen parser; tier 2 in de ontdubbeling; ruisfilter voor privé/collecte. 9 gemeenten geblokkeerd door WAF, zie decisions.md 2026-11-29) |
+| Uit Drachten (aggregator: Iduna, De Lawei, lokale Drachten-events) | `scrape_uitdrachten.py` (2026-11-29, tip Michiel — HTML `/events/?pagina=N` (robots.txt staat toe; iCal/feed Disallow, niet gebruikt); kaarten met weekdag->jaar, ontdubbeling binnen de bron, dienstverlening gefilterd; 159 events) |
 | Theater vanBeresteyn (Veendam) | `scrape_vanberesteyn.py` (2026-11-28 — was eenmalig geladen, nooit ververst; JSON via `admin-ajax.php?action=bs_get_events&page=N`, 91 events) |
 | EM2 Groningen | `scrape_em2groningen.py` (2026-11-28 — was eenmalig geladen met kapotte tekens; JSON-LD `ItemList` van /agenda/, events met starttijd 00:00 overgeslagen (onzekere datum), 13 events) |
 | De Lawei (Drachten) | `scrape_lawei.py` (2026-11-28 — eigen site achter JS-challenge, niet omzeild; theater.nl-venuepagina, artiest uit `performer` voor de titel. **Beperking:** theater.nl mist veel events in de komende weken; 119 oude rijen blijven staan) |

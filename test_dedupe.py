@@ -109,6 +109,38 @@ a = row('gem_tytsjerksteradiel', 'Oliebollenloop', date='2026-12-31')
 d = row('friesland.nl', 'Oliebollenloop Burgum', date='2026-12-31', city='Burgum')
 check('Eigenaardige naam (niet algemeen) -> ontdubbeld ook zonder plaats', removed(a, d), {a['title']})
 
+# ---- omgekeerde titelvolgorde, zaalnaam in de titel, varianten van één voorstelling (2026-11-29) ----
+a = row('drenthe.nl', 'Liefdesbrieven - Anne Wil Blankers en Hans Croiset', date='2026-12-06')
+d = row('atlastheater', 'Anne Wil Blankers en Hans Croiset - Liefdesbrieven', date='2026-12-06', time='14:30')
+check("Omgekeerde titelvolgorde ('A - B' = 'B - A') -> ontdubbeld", removed(a, d), {a['title']})
+
+a = row('uitdrachten', 'Kerstdiner in De Lawei', date='2026-12-27', venue='De Lawei', city='Drachten')
+d = row('lawei', 'Kerstdiner - 5-gangen onbezorgd genieten', date='2026-12-27', venue='Schouwburg De Lawei', city='Drachten')
+check("Gedeelde zaalnaam in de titel ('... in De Lawei') telt niet mee -> ontdubbeld", removed(a, d), {a['title']})
+
+a = row('drenthe.nl', 'Kerstavond met Urker Gemengd Koor Immanuel', date='2026-12-24')
+d = row('concertgebouw', 'Kerstavond in Het Concertgebouw', date='2026-12-24', venue='Het Concertgebouw')
+check("Zaalnaam alleen bij de ene rij weghalen mag niet: 'Kerstavond' blijft algemeen -> blijven", removed(a, d), set())
+
+a = row('friesland.nl', 'De grote Sinterklaasshow', date='2026-11-29')
+d = row('kielzog', 'De Grote Full Minties Sinterklaasshow', date='2026-11-29')
+check("Niet-aaneengesloten woorden uit een algemene titel -> blijven allebei", removed(a, d), set())
+
+a1 = row('drenthe.nl', 'De Notenkraker', date='2026-12-08', city='Hoogeveen')
+a2 = row('drenthe.nl', 'De Notenkraker - Staatsopera van Stara Zagora', date='2026-12-08', city='Hoogeveen')
+d = row('detamboer', 'De Notenkraker Ballet van Staatsopera Stara Zagora', date='2026-12-08', time='19:30', venue='De Tamboer, Hoogeveen')
+check("Twee titelvarianten van dezelfde voorstelling uit één bron -> beide weg", removed(a1, a2, d), {a1['title'], a2['title']})
+
+a = row('visitgroningen', 'Nikola Meeuwsen - + support: Nikola Meeuwsen', date='2026-12-18')
+d1 = row('spotgroningen.nl', 'Nikola Meeuwsen', date='2026-12-18', venue='Spot Groningen')
+d2 = row('spotgroningen.nl', 'Nikola Meeuwsen + support: Liam Nassereddine', date='2026-12-18', venue='Oosterpoort, Groningen', time='19:45')
+check("Winnaar-bron meldt dezelfde show onder twee titels -> geen dubbelzinnigheid", removed(a, d1, d2), {a['title']})
+
+a = row('drenthe.nl', 'Nieuwjaarsconcert Noord Nederlands Orkest', date='2027-01-07', venue='Theater De Tamboer')
+d = row('spotgroningen.nl', 'Noord Nederlands Orkest Hanzevast Nieuwjaarsconcert', date='2027-01-07', time='20:15', venue='Oosterpoort, Groningen')
+d['province'] = 'Groningen'
+check("Aggregator van een andere provincie dan de directe bron (zelfde orkest, dezelfde dag) -> blijven allebei", removed(a, d), set())
+
 print()
 if FAILED:
     print(f'{len(FAILED)} test(s) mislukt: {FAILED}')
