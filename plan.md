@@ -22,7 +22,7 @@ Levend document. Vink af / verplaats naar "Later" zodra iets besproken of gedaan
 **Wacht op Michiel**
 - [ ] Kijk in de browser (desktop + mobiel) of de tijden, tooltips en de nieuwe tijd-vóór-plaats goed uitzien — overleg 25 (sinds 29 nov hebben veel meer events een tijd)
 - [ ] Na 1 dec: is de geplande Posthuis-ververs gelukt? Klik in de app bij de taak één keer op 'Run now' om toestemmingen vooraf goed te keuren (`posthuis-agenda-verversen`)
-- [ ] Beslissen: de 22 scrapers met een volledige Chrome/Safari-UA omzetten naar de eerlijke UA (lijst in mistakes.md 2026-11-29)? Mijn voorstel: ja, één voor één met een test; scrapers die dan 403 geven vallen terug of worden gemeld
+- [x] De 22 scrapers met een browser-UA blijven zoals ze zijn (beleid Michiel 2026-11-29: grijs gebied is uitlegbaar; zie decisions.md)
 - [ ] Optioneel: mail aan Posthuis Theater (info@posthuistheater.nl) en/of De Lawei met de vraag om een feed/ICS of allowlist voor onze bot — conceptmail kan ik schrijven
 **Ik kan oppakken**
 - [ ] Visit Groningen: '2x Film: Vier Minus Drei' staan alleen op de regiopagina (`/nl/plekken/<regio>/uitagenda-<regio>`), niet in de hoofdlijst `uitgaan`; onderzoeken of de regiopagina's een extra bron zijn voor films
