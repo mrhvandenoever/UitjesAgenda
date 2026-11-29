@@ -33,6 +33,7 @@ parsing nodig, 100% betrouwbaar gebleken over een steekproef van bijna
 import urllib.request
 import urllib.error
 import re
+import time
 import html as html_lib
 import argparse
 from datetime import date
@@ -106,9 +107,18 @@ def scrape(dry_run: bool = False, max_pages: int = 0) -> tuple[int, int]:
     # batches van 5, stop bij de eerste pagina zonder "load more"-knop.
     # Ruime veiligheidsgrens: 15 batches * 5 = 75 pagina's headroom.
     batch_cap = max_pages if max_pages else 75
-    fetched = fetch_batches(
-        1, lambda p: fetch(page_url(p)), should_stop, batch_size=5,
-        max_batches=(batch_cap // 5) + 1, stop_after_consecutive=1)
+
+    def fetch_all_pages():
+        return fetch_batches(
+            1, lambda p: fetch(page_url(p)), should_stop, batch_size=5,
+            max_batches=(batch_cap // 5) + 1, stop_after_consecutive=1)
+
+    fetched = fetch_all_pages()
+    # 2026-11-29 02:00: pagina 1 gaf eenmalig leeg/404 terug en dat telt hier als
+    # 'einde van de lijst' -> stil 0 events. Eén herpoging na een korte pauze.
+    if not any(h and 'agenda-list-item' in h for _, h, _ in fetched):
+        time.sleep(30)
+        fetched = fetch_all_pages()
 
     all_events = []
     seen = set()

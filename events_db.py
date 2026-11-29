@@ -328,6 +328,8 @@ AGGREGATOR_ORDER = ['visitgroningen', 'friesland.nl', 'drenthe.nl', 'kunstpuntgr
 def _source_rank(src: str) -> tuple:
     if src in SOURCE_TIER_OVERRIDE:
         tier = SOURCE_TIER_OVERRIDE[src]
+    elif src.startswith('gem_'):
+        tier = 2        # gemeentelijke evenementenkalenders (scrape_gem_*.py): laagste prioriteit
     elif src in AGGREGATOR_SOURCES:
         tier = 1
     else:
@@ -358,6 +360,33 @@ def _short_core_evidence(a, b, short_title: str) -> bool:
     shared = (_dupe_tokens(a['title'], a['venue'], a['location'])
               & _dupe_tokens(b['title'], b['venue'], b['location']))
     return bool(shared - cities - set(short_title.split()))
+
+
+# Algemene type-woorden: een titelkern die ALLEEN uit zulke woorden bestaat ('Kerstmarkt',
+# 'Winterfair') zegt niets over welk event het is. Een match vraagt dan bewijs van dezelfde
+# plek (zelfde plaats bij allebei) of dezelfde starttijd (bij allebei bekend). Aanleiding
+# (2026-11-28): 'Kerstmarkt Augustinusga' / 'Kerstmarkt Hoofdvaart-West' werden weggegooid
+# tegen de 'Kerstmarkt' in Siddeburen, 'Winterfair' in Garyp tegen een Winterfair in Drenthe.
+_GENERIC_TITLE_WORDS = {
+    'kerstmarkt', 'kerstmarkten', 'kerstfair', 'kerstmis', 'kerst', 'winterfair', 'wintermarkt', 'winter',
+    'markt', 'jaarmarkt', 'boerenmarkt', 'rommelmarkt', 'braderie', 'kermis', 'fair', 'feest', 'dorpsfeest',
+    'festival', 'concert', 'optocht', 'intocht', 'sinterklaas', 'sinterklaasintocht', 'workshop',
+    'wandeling', 'lichtjesavond', 'lichtjestocht', 'oudejaarsfeest', 'open', 'dag', 'show', 'live',
+    'sint', 'maarten', 'martens', 'zomerfair', 'najaarsmarkt', 'voorjaarsmarkt', 'expositie',
+}
+
+
+def _is_generic_core(short: str) -> bool:
+    toks = short.split()
+    return bool(toks) and all(t in _GENERIC_TITLE_WORDS for t in toks)
+
+
+def _same_place_or_time(a, b) -> bool:
+    ca, cb = (a['city'] or '').strip().lower(), (b['city'] or '').strip().lower()
+    if ca and cb and ca == cb:
+        return True
+    ta, tb = (a['time'] or '')[:5], (b['time'] or '')[:5]
+    return bool(ta and tb and ta == tb)
 
 
 def _word_in(short: str, long_: str) -> bool:
@@ -398,6 +427,8 @@ def _cross_titles_match(a, b, strict: bool = False):
         return sa if sa and sa == sb and len(sa.replace(' ', '')) >= 4 else None
     short, long_ = (na, nb) if len(na) <= len(nb) else (nb, na)
     compact = short.replace(' ', '')
+    if _is_generic_core(short) and not _same_place_or_time(a, b):
+        return None
     if len(compact) >= CROSS_DUPE_MIN_CORE_LEN:
         return short if (na == nb or _word_in(short, long_)) else None
     if len(compact) < 4:

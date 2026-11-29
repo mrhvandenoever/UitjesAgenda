@@ -93,6 +93,22 @@ d1 = row('vera', 'Library Card', date='2026-12-04')
 a = row('visitgroningen', 'Library Card (NL) + support', date='2026-12-05')
 check('Andere datum -> geen duplicaat', removed(d1, a), set())
 
+a = row('gem_achtkarspelen', 'Kerstmarkt Augustinusga', date='2026-12-11', time='09:00')
+d = row('rtvnoord_kerstmarkten', 'Kerstmarkt', date='2026-12-11', time='16:00', city='Siddeburen')
+check("Algemeen woord ('Kerstmarkt') zonder bewijs van dezelfde plek -> blijven allebei", removed(a, d), set())
+
+a = row('gem_tytsjerksteradiel', 'Winterfair', date='2026-12-19', city=None)
+d = row('drenthe.nl', 'Winterfair in de Hoolten Klinte Appelsch', date='2026-12-19', city='Appelscha')
+check("Algemeen woord ('Winterfair') in een andere plek -> blijven allebei", removed(a, d), set())
+
+a = row('gem_hethogeland', 'Kerstmarkt', date='2026-12-11', time='16:00', city='Leek')
+d = row('rtvnoord_kerstmarkten', 'Kerstmarkt Leek', date='2026-12-11', time='16:00', city='Leek')
+check('Algemeen woord MET zelfde plaats en tijd -> wel ontdubbeld (gemeente verliest)', removed(a, d), {a['title']})
+
+a = row('gem_tytsjerksteradiel', 'Oliebollenloop', date='2026-12-31')
+d = row('friesland.nl', 'Oliebollenloop Burgum', date='2026-12-31', city='Burgum')
+check('Eigenaardige naam (niet algemeen) -> ontdubbeld ook zonder plaats', removed(a, d), {a['title']})
+
 print()
 if FAILED:
     print(f'{len(FAILED)} test(s) mislukt: {FAILED}')

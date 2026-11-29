@@ -626,6 +626,21 @@
     ]
   },
   {
+    "title": "Fierder nei it Noarden",
+    "date": "2026-11-05",
+    "source": "gem_leeuwarden",
+    "genre": "overig",
+    "date_end": "2026-11-29",
+    "venue": "Leeuwarden, Coronaweg 2",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.leeuwarden.nl/document/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Leeuwarden",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "'The Power of Imagination'",
     "date": "2026-11-06",
     "source": "kunstpuntgroningen",
@@ -1097,6 +1112,20 @@
     "url": "https://forum.nl/nl/agenda/storyworld"
   },
   {
+    "title": "Strobaal FM",
+    "date": "2026-11-26",
+    "source": "gem_hardenberg",
+    "genre": "overig",
+    "date_end": "2026-11-29",
+    "venue": "Dedemsvaart",
+    "province": "Overijssel",
+    "url": "https://www.hardenberg.nl/evenementen/vergunning/overzicht-evenementen",
+    "subtitle": "Evenementenkalender gemeente Hardenberg",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "\"Sales Exhibition 2026\"",
     "date": "2026-11-27",
     "source": "kunstpuntgroningen",
@@ -1189,6 +1218,20 @@
     "date_end": "2026-11-30",
     "venue": "Forum Groningen",
     "url": "https://forum.nl/nl/agenda/expositie/zilveren-camera-2025-foto-expositie"
+  },
+  {
+    "title": "Glow",
+    "date": "2026-11-28",
+    "source": "gem_hardenberg",
+    "genre": "overig",
+    "date_end": "2026-11-29",
+    "venue": "Hardenberg",
+    "province": "Overijssel",
+    "url": "https://www.hardenberg.nl/evenementen/vergunning/overzicht-evenementen",
+    "subtitle": "Evenementenkalender gemeente Hardenberg",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Mummie Mysteries",
@@ -2337,6 +2380,14 @@
     "url": "https://www.concertgebouw.nl/concerten/37473497-spaanse-zondagochtend-thomas-beijer-speelt-falla"
   },
   {
+    "title": "Spruit Cinema",
+    "date": "2026-11-29",
+    "source": "forum.nl",
+    "genre": "overig",
+    "venue": "Forum Groningen",
+    "url": "https://forum.nl/nl/agenda/spruit-cinema?date=29-11-2026"
+  },
+  {
     "title": "Storyworld",
     "date": "2026-11-29",
     "source": "forum.nl",
@@ -2601,6 +2652,20 @@
     "lon": 6.567197,
     "cats": [
       "kerstmarkt"
+    ]
+  },
+  {
+    "title": "Zeldzaam Mooi Markt",
+    "date": "2026-11-29",
+    "source": "gem_leeuwarden",
+    "genre": "overig",
+    "venue": "Leeuwarden, Wilhelminaplein",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.leeuwarden.nl/document/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Leeuwarden",
+    "cats": [
+      "evenement"
     ]
   },
   {
@@ -3253,7 +3318,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155666&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155666&lang=nl"
   },
   {
     "title": "Samuel Hasselhorn en Ammiel Bushakevitz: Schubert",
@@ -3395,6 +3460,21 @@
     "time": "18:00",
     "venue": "Rotterdam Ahoy, Rotterdam",
     "url": "https://www.ticketmaster.nl/event/wielerzesdaagse-rotterdam-%7C-ticket-%7C-tuesday-december-1-evening--tickets/985470366?language=en-us"
+  },
+  {
+    "title": "Winterevenement / Boxingdays",
+    "date": "2026-12-01",
+    "source": "gem_defryskemarren",
+    "genre": "overig",
+    "date_end": "2026-12-31",
+    "venue": "De merk, Midstraat Joure",
+    "city": "Joure",
+    "province": "Friesland",
+    "url": "https://www.defryskemarren.nl/direct-regelen/vergunningen-toestemming/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente De Fryske Marren",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "horsegiirL",
@@ -3569,6 +3649,20 @@
     "time": "20:00",
     "venue": "013, Tilburg",
     "url": "https://www.013.nl/programma/153640/etana"
+  },
+  {
+    "title": "Eurojackpot KNVB Beker 2e ronde",
+    "date": "2026-12-02",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Abe Lenstra Stadion",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Feestelijk plezier met Peppa",
@@ -3977,6 +4071,21 @@
     "city": "Heerenveen",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2099990386/senior-cafe-heerenveen-schaatsverhalen-en-elfstedentochten-met-age-veldboom"
+  },
+  {
+    "title": "Sint indoor",
+    "date": "2026-12-02",
+    "source": "gem_hardenberg",
+    "genre": "overig",
+    "date_end": "2026-12-05",
+    "venue": "Balkbrug",
+    "city": "Balkbrug",
+    "province": "Overijssel",
+    "url": "https://www.hardenberg.nl/evenementen/vergunning/overzicht-evenementen",
+    "subtitle": "Evenementenkalender gemeente Hardenberg",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Sondre Lerche",
@@ -4909,7 +5018,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=153759&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=153759&lang=nl"
   },
   {
     "title": "Årabrot (NOR)",
@@ -4974,6 +5083,21 @@
     "genre": "overig",
     "venue": "Melkweg, Amsterdam",
     "url": "https://www.melkweg.nl/nl/agenda/80s-verantwoord-04-12-2026/"
+  },
+  {
+    "title": "Aankomst Sinterklaas op school",
+    "date": "2026-12-04",
+    "source": "gem_tytsjerksteradiel",
+    "genre": "overig",
+    "time": "08:00",
+    "venue": "Burgum, schoolplein Obs 't Partoer, Lauermanstraat 21a",
+    "city": "Burgum",
+    "province": "Friesland",
+    "url": "https://www.t-diel.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Tytsjerksteradiel",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Abdijconcert Dianto Reed Quintet DNA",
@@ -5193,7 +5317,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155360&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155360&lang=nl"
   },
   {
     "title": "Focus",
@@ -5287,6 +5411,20 @@
     "time": "19:30",
     "venue": "Paradiso, Amsterdam",
     "url": "https://www.paradiso.nl/programma/hohnen-ford/2931095"
+  },
+  {
+    "title": "ISU World Cup",
+    "date": "2026-12-04",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Thialf",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Iván Fischer leidt Stravinsky's Vuurvogel bij het Concertgebouworkest",
@@ -5449,7 +5587,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=153341&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=153341&lang=nl"
   },
   {
     "title": "Life in the Fast Lane - The Dutch Eagles",
@@ -5740,6 +5878,36 @@
     "url": "https://www.grandtheatregroningen.nl/nl/programma/archief/shelfish-archive-of-a-lonely-body-2026"
   },
   {
+    "title": "Sinterklaasfeest",
+    "date": "2026-12-04",
+    "source": "gem_tytsjerksteradiel",
+    "genre": "overig",
+    "time": "08:30",
+    "venue": "Gytsjerk - gymzaal aan Waling Dykstrastrjitte",
+    "city": "Gytsjerk",
+    "province": "Friesland",
+    "url": "https://www.t-diel.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Tytsjerksteradiel",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Sinterklaasintocht op school",
+    "date": "2026-12-04",
+    "source": "gem_tytsjerksteradiel",
+    "genre": "overig",
+    "time": "08:15",
+    "venue": "Tytsjerk - OS de Romte, Noarderein 1",
+    "city": "Tytsjerk",
+    "province": "Friesland",
+    "url": "https://www.t-diel.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Tytsjerksteradiel",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Spite House",
     "date": "2026-12-04",
     "source": "tivolivredenburg",
@@ -6004,6 +6172,20 @@
     "image": "https://www.rotown.nl/wp-content/uploads/2026/06/Belle-Sebastian_kl.jpg"
   },
   {
+    "title": "Boerenmarkt Vijzelstraat",
+    "date": "2026-12-05",
+    "source": "gem_leeuwarden",
+    "genre": "overig",
+    "venue": "Leeuwarden, Vijzelstraat",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.leeuwarden.nl/document/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Leeuwarden",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Boerenmarkt in de Vijzelstraat",
     "date": "2026-12-05",
     "source": "friesland.nl",
@@ -6159,6 +6341,20 @@
     "time": "22:00",
     "venue": "Neushoorn, Leeuwarden",
     "url": "https://neushoorn.nl/programma"
+  },
+  {
+    "title": "ISU World Cup",
+    "date": "2026-12-05",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Thialf",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Indruipen",
@@ -6404,6 +6600,19 @@
     "url": "https://www.rotown.nl/agenda/peach-club-queer-indie-party-1/"
   },
   {
+    "title": "Pepernotenrun in Franeker",
+    "date": "2026-12-05",
+    "source": "gem_waadhoeke",
+    "genre": "overig",
+    "city": "Franeker",
+    "province": "Friesland",
+    "url": "https://www.waadhoeke.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Waadhoeke",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Podcast: Klassieke Klets",
     "date": "2026-12-05",
     "source": "tivolivredenburg",
@@ -6481,7 +6690,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155775&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155775&lang=nl"
   },
   {
     "title": "Slow Crush + Support",
@@ -6514,6 +6723,33 @@
     "category": "concert",
     "cats": [
       "concert"
+    ]
+  },
+  {
+    "title": "VV Harkema Opeinde, muziek na de wedstrijd",
+    "date": "2026-12-05",
+    "source": "gem_achtkarspelen",
+    "genre": "overig",
+    "time": "16:00",
+    "venue": "De Bosk 20A, Harkema",
+    "city": "Harkema",
+    "province": "Friesland",
+    "url": "https://www.achtkarspelen.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Ven van Sinterklaas",
+    "date": "2026-12-05",
+    "source": "gem_veendam",
+    "genre": "overig",
+    "province": "Groningen",
+    "url": "https://www.veendam.nl/Onderwerpen/Recreatie_sport_en_evenementen/Activiteit_of_evenement_organiseren/Evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Veendam",
+    "cats": [
+      "evenement"
     ]
   },
   {
@@ -6848,6 +7084,20 @@
     "time": "15:00",
     "venue": "Koornbeurs, Franeker",
     "url": "https://www.theaterdekoornbeurs.nl/voorstelling/10048777/Titel/10372072"
+  },
+  {
+    "title": "ISU World Cup",
+    "date": "2026-12-06",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Thialf",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "KUNST IN DE SCHRANSKERK",
@@ -7287,6 +7537,35 @@
     ]
   },
   {
+    "title": "Ven van Uitzwaaien",
+    "date": "2026-12-06",
+    "source": "gem_veendam",
+    "genre": "overig",
+    "time": "14:00",
+    "venue": "Veenlustplein, centrum",
+    "province": "Groningen",
+    "url": "https://www.veendam.nl/Onderwerpen/Recreatie_sport_en_evenementen/Activiteit_of_evenement_organiseren/Evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Veendam",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Verkoopactie oliebollen, krentenbollen en appelbeignets",
+    "date": "2026-12-06",
+    "source": "gem_achtkarspelen",
+    "genre": "overig",
+    "date_end": "2026-12-31",
+    "venue": "Surhuisterveen",
+    "city": "Surhuisterveen",
+    "province": "Friesland",
+    "url": "https://www.achtkarspelen.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Victorian Christmas Fayre",
     "date": "2026-12-06",
     "source": "drenthe.nl",
@@ -7441,7 +7720,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=152566&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=152566&lang=nl"
   },
   {
     "title": "Gurriers (IRE) + Enola Gay (UK)",
@@ -7647,7 +7926,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155671&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155671&lang=nl"
   },
   {
     "title": "Alain Clark",
@@ -7906,6 +8185,21 @@
     "city": "Sneek",
     "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/10811/la-petite-derniere/"
+  },
+  {
+    "title": "Lichtjesavond 2026",
+    "date": "2026-12-08",
+    "source": "gem_achtkarspelen",
+    "genre": "overig",
+    "time": "19:00",
+    "venue": "Memento Mori, Surhuisterveen",
+    "city": "Surhuisterveen",
+    "province": "Friesland",
+    "url": "https://www.achtkarspelen.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "L’Inconnue",
@@ -8351,6 +8645,34 @@
     "url": "https://www.tivolivredenburg.nl/agenda/74977453/kerst-korenconcert-09-12-2026"
   },
   {
+    "title": "Kerstmarkt Balkbrug",
+    "date": "2026-12-09",
+    "source": "gem_hardenberg",
+    "genre": "overig",
+    "venue": "Balkbrug",
+    "city": "Balkbrug",
+    "province": "Overijssel",
+    "url": "https://www.hardenberg.nl/evenementen/vergunning/overzicht-evenementen",
+    "subtitle": "Evenementenkalender gemeente Hardenberg",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Kerstmarkt CTP Veldzicht",
+    "date": "2026-12-09",
+    "source": "gem_hardenberg",
+    "genre": "overig",
+    "venue": "Balkbrug",
+    "city": "Balkbrug",
+    "province": "Overijssel",
+    "url": "https://www.hardenberg.nl/evenementen/vergunning/overzicht-evenementen",
+    "subtitle": "Evenementenkalender gemeente Hardenberg",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Kerstmarkt Campus Winschoten",
     "date": "2026-12-09",
     "source": "rtvnoord_kerstmarkten",
@@ -8365,6 +8687,32 @@
     "lon": 7.039900794625283,
     "cats": [
       "kerstmarkt"
+    ]
+  },
+  {
+    "title": "Kerstmarkt Gramsbergen",
+    "date": "2026-12-09",
+    "source": "gem_hardenberg",
+    "genre": "overig",
+    "venue": "Gramsbergen",
+    "province": "Overijssel",
+    "url": "https://www.hardenberg.nl/evenementen/vergunning/overzicht-evenementen",
+    "subtitle": "Evenementenkalender gemeente Hardenberg",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Kerstmarkt Marienberg",
+    "date": "2026-12-09",
+    "source": "gem_hardenberg",
+    "genre": "overig",
+    "venue": "Mariënberg",
+    "province": "Overijssel",
+    "url": "https://www.hardenberg.nl/evenementen/vergunning/overzicht-evenementen",
+    "subtitle": "Evenementenkalender gemeente Hardenberg",
+    "cats": [
+      "evenement"
     ]
   },
   {
@@ -8581,6 +8929,19 @@
     "url": "https://www.detamboer.nl/programma"
   },
   {
+    "title": "Slipjacht Gramsbergen",
+    "date": "2026-12-09",
+    "source": "gem_hardenberg",
+    "genre": "overig",
+    "venue": "Gramsbergen",
+    "province": "Overijssel",
+    "url": "https://www.hardenberg.nl/evenementen/vergunning/overzicht-evenementen",
+    "subtitle": "Evenementenkalender gemeente Hardenberg",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Talent Break - in samenwerking met Codarts",
     "date": "2026-12-09",
     "source": "dedoelen",
@@ -8642,7 +9003,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154978&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154978&lang=nl"
   },
   {
     "title": "VOILÀ",
@@ -8727,7 +9088,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=153882&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=153882&lang=nl"
   },
   {
     "title": "Charl zingt Shaffy - Een ode aan Ramses Shaffy",
@@ -9299,6 +9660,21 @@
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
     "url": "https://www.doornroosje.nl/event/state-power/"
+  },
+  {
+    "title": "Stichting Districtshow Groningen",
+    "date": "2026-12-10",
+    "source": "gem_eemsdelta",
+    "genre": "overig",
+    "time": "20:00",
+    "venue": "Wagenborgen",
+    "city": "Wagenborgen",
+    "province": "Groningen",
+    "url": "https://www.eemsdelta.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Eemsdelta",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Stippenlift Kerstshow - donderdag 10 december - V11, Rotterdam",
@@ -9924,6 +10300,21 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1446218582/kerstconcert-brassband-hosannah-leeuwarden-1"
   },
   {
+    "title": "Kerstfair",
+    "date": "2026-12-11",
+    "source": "gem_leeuwarden",
+    "genre": "overig",
+    "date_end": "2026-12-13",
+    "venue": "Leeuwarden, Achlumerstraat",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.leeuwarden.nl/document/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Leeuwarden",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Kerstfair Dokkum",
     "date": "2026-12-11",
     "source": "friesland.nl",
@@ -9960,6 +10351,20 @@
     ]
   },
   {
+    "title": "Kerstmarkt Augustinusga",
+    "date": "2026-12-11",
+    "source": "gem_achtkarspelen",
+    "genre": "overig",
+    "time": "09:00",
+    "venue": "Abrahamsplein en Sylgong, Augustinusga",
+    "province": "Friesland",
+    "url": "https://www.achtkarspelen.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Kerstmarkt Bellingwolde",
     "date": "2026-12-11",
     "source": "rtvnoord_kerstmarkten",
@@ -9992,6 +10397,19 @@
     "lon": 6.92849533,
     "cats": [
       "kerstmarkt"
+    ]
+  },
+  {
+    "title": "Kerstmarkt Hoofdvaart-West",
+    "date": "2026-12-11",
+    "source": "gem_hardenberg",
+    "genre": "overig",
+    "venue": "Dedemsvaart",
+    "province": "Overijssel",
+    "url": "https://www.hardenberg.nl/evenementen/vergunning/overzicht-evenementen",
+    "subtitle": "Evenementenkalender gemeente Hardenberg",
+    "cats": [
+      "evenement"
     ]
   },
   {
@@ -10105,6 +10523,19 @@
     "url": "https://www.tivolivredenburg.nl/agenda/23895383/kreukelzone-de-zingende-dokters-11-12-2026"
   },
   {
+    "title": "Kryst yn Frjentsjer",
+    "date": "2026-12-11",
+    "source": "gem_waadhoeke",
+    "genre": "overig",
+    "date_end": "2026-12-20",
+    "province": "Friesland",
+    "url": "https://www.waadhoeke.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Waadhoeke",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Kryst yn Wâldsein",
     "date": "2026-12-11",
     "source": "friesland.nl",
@@ -10112,6 +10543,22 @@
     "city": "Woudsend",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/508274021/kryst-yn-waldsein"
+  },
+  {
+    "title": "Lichttentoonstelling BeingHere",
+    "date": "2026-12-11",
+    "source": "gem_tytsjerksteradiel",
+    "genre": "overig",
+    "date_end": "2026-12-23",
+    "time": "16:00",
+    "venue": "Tytsjerk, Park Vijversburg, Swarteweisein 2",
+    "city": "Tytsjerk",
+    "province": "Friesland",
+    "url": "https://www.t-diel.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Tytsjerksteradiel",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Lucinda Wessels | Timo Tembuyser | Nicole Beutler Projects FUTURE VOICES - Fluid Figures & Isle of Eros",
@@ -10549,7 +10996,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=151522&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=151522&lang=nl"
   },
   {
     "title": "Theatervoorstelling \"De Veilingmeester\"",
@@ -10718,6 +11165,22 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/4222013180/winterevent-joure-1"
   },
   {
+    "title": "Winterfair Openluchtmuseum De Spitkeet",
+    "date": "2026-12-11",
+    "source": "gem_achtkarspelen",
+    "genre": "overig",
+    "date_end": "2026-12-13",
+    "time": "10:00",
+    "venue": "De Dunen 3, Harkema",
+    "city": "Harkema",
+    "province": "Friesland",
+    "url": "https://www.achtkarspelen.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Winterfair Zuidhorn",
     "date": "2026-12-11",
     "source": "rtvnoord_kerstmarkten",
@@ -10760,6 +11223,21 @@
     "city": "Woudsend",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1142245715/woudsend-in-kerstsfeer-kryst-yn-waldsein"
+  },
+  {
+    "title": "Zendmarathon Stichting De Vrolijke Strijders",
+    "date": "2026-12-11",
+    "source": "gem_achtkarspelen",
+    "genre": "overig",
+    "date_end": "2026-12-24",
+    "venue": "De Buorren 12A, Drogeham",
+    "city": "Drogeham",
+    "province": "Friesland",
+    "url": "https://www.achtkarspelen.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Zuidlaarderkerst",
@@ -10836,7 +11314,7 @@
     "genre": "overig",
     "time": "23:00",
     "venue": "Rotown, Rotterdam",
-    "url": "https://www.rotown.nl/agenda/alternative-80s-90s-00s-6/"
+    "url": "https://www.rotown.nl/agenda/alternative-80s-90s-00s-6-1/"
   },
   {
     "title": "Amy Egbers en Muza Valiaddinzade",
@@ -10978,6 +11456,34 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/3491571816/boscross-trailrun-marathon-10-tot-42-km"
   },
   {
+    "title": "Burgum pakt uit!",
+    "date": "2026-12-12",
+    "source": "gem_tytsjerksteradiel",
+    "genre": "overig",
+    "time": "10:00",
+    "venue": "Burgum, winkelcentrum",
+    "city": "Burgum",
+    "province": "Friesland",
+    "url": "https://www.t-diel.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Tytsjerksteradiel",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Car Community Streetdevils",
+    "date": "2026-12-12",
+    "source": "gem_hardenberg",
+    "genre": "overig",
+    "venue": "Hardenberg",
+    "province": "Overijssel",
+    "url": "https://www.hardenberg.nl/evenementen/vergunning/overzicht-evenementen",
+    "subtitle": "Evenementenkalender gemeente Hardenberg",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Charkiv City Ballet",
     "date": "2026-12-12",
     "source": "ontdekpoort",
@@ -10989,6 +11495,21 @@
     "url": "https://ontdekpoort.nl/programma/3001/charkiv-city-ballet/",
     "cats": [
       "dans"
+    ]
+  },
+  {
+    "title": "Charles Dickens Kerstmarkt",
+    "date": "2026-12-12",
+    "source": "gem_achtkarspelen",
+    "genre": "overig",
+    "time": "14:00",
+    "venue": "Buitenpost",
+    "city": "Buitenpost",
+    "province": "Friesland",
+    "url": "https://www.achtkarspelen.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
+    "cats": [
+      "evenement"
     ]
   },
   {
@@ -11012,6 +11533,20 @@
     "subtitle": "Over-the-top kerstshow met een bijzondere mix van kerstklassiekers",
     "cats": [
       "pop"
+    ]
+  },
+  {
+    "title": "Concert in de Reestkerk december",
+    "date": "2026-12-12",
+    "source": "gem_hardenberg",
+    "genre": "overig",
+    "venue": "Balkbrug",
+    "city": "Balkbrug",
+    "province": "Overijssel",
+    "url": "https://www.hardenberg.nl/evenementen/vergunning/overzicht-evenementen",
+    "subtitle": "Evenementenkalender gemeente Hardenberg",
+    "cats": [
+      "evenement"
     ]
   },
   {
@@ -11383,7 +11918,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=153202&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=153202&lang=nl"
   },
   {
     "title": "Jumbo Flyers Heerenveen - Tilburg Trappers",
@@ -11496,6 +12031,20 @@
     ]
   },
   {
+    "title": "Kerstmarkt Camminghaburen",
+    "date": "2026-12-12",
+    "source": "gem_leeuwarden",
+    "genre": "overig",
+    "venue": "Leeuwarden, Lieuwenburgzoom",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.leeuwarden.nl/document/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Leeuwarden",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Kerstmarkt Delfzijl",
     "date": "2026-12-12",
     "source": "rtvnoord_kerstmarkten",
@@ -11564,6 +12113,19 @@
     ]
   },
   {
+    "title": "Kerstmarkt Het Kronkelhonk (vooraankondiging)",
+    "date": "2026-12-12",
+    "source": "gem_hardenberg",
+    "genre": "overig",
+    "venue": "Slagharen",
+    "province": "Overijssel",
+    "url": "https://www.hardenberg.nl/evenementen/vergunning/overzicht-evenementen",
+    "subtitle": "Evenementenkalender gemeente Hardenberg",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Kerstmarkt Lutjegast",
     "date": "2026-12-12",
     "source": "rtvnoord_kerstmarkten",
@@ -11605,6 +12167,32 @@
     "city": "Gorredijk",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/250673268/kerstmarkt-ontmoetingskerk-gorredijk"
+  },
+  {
+    "title": "Kerstmarkt Oudeschoot",
+    "date": "2026-12-12",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Schoterlandseweg 2 t/m 30 Oudeschoot",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Kerstmarkt Rheezerveen",
+    "date": "2026-12-12",
+    "source": "gem_hardenberg",
+    "genre": "overig",
+    "venue": "Rheezerveen",
+    "province": "Overijssel",
+    "url": "https://www.hardenberg.nl/evenementen/vergunning/overzicht-evenementen",
+    "subtitle": "Evenementenkalender gemeente Hardenberg",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Kerstmarkt Station Marrum",
@@ -11808,6 +12396,21 @@
     "url": "https://neushoorn.nl/programma"
   },
   {
+    "title": "Lemster Dickens Festijn",
+    "date": "2026-12-12",
+    "source": "gem_defryskemarren",
+    "genre": "overig",
+    "date_end": "2026-12-13",
+    "venue": "Centrum",
+    "city": "Lemmer",
+    "province": "Friesland",
+    "url": "https://www.defryskemarren.nl/direct-regelen/vergunningen-toestemming/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente De Fryske Marren",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Let's Get Physical",
     "date": "2026-12-12",
     "source": "tivolivredenburg",
@@ -12004,6 +12607,19 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1157831627/midnightwalk-franeker-1"
   },
   {
+    "title": "Midnightwalk in Franeker",
+    "date": "2026-12-12",
+    "source": "gem_waadhoeke",
+    "genre": "overig",
+    "city": "Franeker",
+    "province": "Friesland",
+    "url": "https://www.waadhoeke.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Waadhoeke",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Misker/E&O DS1 - Hypotheekvisie Eindhoven/PSV DS1",
     "date": "2026-12-12",
     "source": "eoemmen",
@@ -12131,6 +12747,20 @@
     "url": "https://neushoorn.nl/programma"
   },
   {
+    "title": "Open dag De Romein Group",
+    "date": "2026-12-12",
+    "source": "gem_veendam",
+    "genre": "overig",
+    "time": "09:00",
+    "venue": "Industrieweg 12 Veendam",
+    "province": "Groningen",
+    "url": "https://www.veendam.nl/Onderwerpen/Recreatie_sport_en_evenementen/Activiteit_of_evenement_organiseren/Evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Veendam",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Opvoeden, hoe dan...!?",
     "date": "2026-12-12",
     "source": "visitgroningen",
@@ -12245,7 +12875,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155787&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155787&lang=nl"
   },
   {
     "title": "Schizm (GRN)",
@@ -12445,6 +13075,18 @@
     "url": "https://www.melkweg.nl/nl/agenda/tonic-walter-12-12-2026/"
   },
   {
+    "title": "Trekker Ljochtjestocht Waadhoeke",
+    "date": "2026-12-12",
+    "source": "gem_waadhoeke",
+    "genre": "overig",
+    "province": "Friesland",
+    "url": "https://www.waadhoeke.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Waadhoeke",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Uitwaaien in de vogelrijke Warkumerwaard aan de IJsselmeerkust",
     "date": "2026-12-12",
     "source": "friesland.nl",
@@ -12496,6 +13138,20 @@
     "time": "20:00",
     "venue": "Martiniplaza, Groningen",
     "url": "https://www.theater.nl/evita-gouden-jubileum-musicalconcert?voorstelling=12-12-2026&editie=191065"
+  },
+  {
+    "title": "Ven van Kerst",
+    "date": "2026-12-12",
+    "source": "gem_veendam",
+    "genre": "overig",
+    "time": "11:00",
+    "venue": "Centrum Veendam",
+    "province": "Groningen",
+    "url": "https://www.veendam.nl/Onderwerpen/Recreatie_sport_en_evenementen/Activiteit_of_evenement_organiseren/Evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Veendam",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Vroeg Pieken",
@@ -13384,6 +14040,20 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/2509944686/kerstkadomarkt"
   },
   {
+    "title": "Kerstmarkt",
+    "date": "2026-12-13",
+    "source": "gem_veendam",
+    "genre": "overig",
+    "time": "15:00",
+    "venue": "Parkeerplaats De Stainkroeg",
+    "province": "Groningen",
+    "url": "https://www.veendam.nl/Onderwerpen/Recreatie_sport_en_evenementen/Activiteit_of_evenement_organiseren/Evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Veendam",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Kerstmarkt Assekolke",
     "date": "2026-12-13",
     "source": "drenthe.nl",
@@ -13395,11 +14065,16 @@
   {
     "title": "Kerstmarkt Blokhuispoort",
     "date": "2026-12-13",
-    "source": "friesland.nl",
+    "source": "gem_leeuwarden",
     "genre": "overig",
+    "venue": "Leeuwarden, Blokhuispoort",
     "city": "Leeuwarden",
     "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2254532307/kerstmarkt-blokhuispoort"
+    "url": "https://www.leeuwarden.nl/document/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Leeuwarden",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Kerstmarkt Noordbroek",
@@ -13416,6 +14091,19 @@
     "lon": 6.874977,
     "cats": [
       "kerstmarkt"
+    ]
+  },
+  {
+    "title": "Kerstmarkt de Krim",
+    "date": "2026-12-13",
+    "source": "gem_hardenberg",
+    "genre": "overig",
+    "venue": "De Krim",
+    "province": "Overijssel",
+    "url": "https://www.hardenberg.nl/evenementen/vergunning/overzicht-evenementen",
+    "subtitle": "Evenementenkalender gemeente Hardenberg",
+    "cats": [
+      "evenement"
     ]
   },
   {
@@ -13509,6 +14197,21 @@
     "city": "Lemmer",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1814050026/lemster-dickens-festijn-1"
+  },
+  {
+    "title": "Lichtjeswandeling",
+    "date": "2026-12-13",
+    "source": "gem_tytsjerksteradiel",
+    "genre": "overig",
+    "time": "19:00",
+    "venue": "Tytsjerk - Park Vijversburg, Swarteweisein 2",
+    "city": "Tytsjerk",
+    "province": "Friesland",
+    "url": "https://www.t-diel.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Tytsjerksteradiel",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Liefdesbrieven",
@@ -14632,7 +15335,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155673&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155673&lang=nl"
   },
   {
     "title": "Weihnachts-Oratorium",
@@ -14878,6 +15581,20 @@
     "genre": "overig",
     "venue": "Forum Groningen",
     "url": "https://forum.nl/nl/agenda/kleintje-koffie?date=16-12-2026"
+  },
+  {
+    "title": "Krystkuier",
+    "date": "2026-12-16",
+    "source": "gem_tytsjerksteradiel",
+    "genre": "overig",
+    "time": "18:00",
+    "venue": "Suwâld - vanuit BMS De Triangel, Dominee Oosterhuisstraat 33",
+    "province": "Friesland",
+    "url": "https://www.t-diel.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Tytsjerksteradiel",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Laatbloeier",
@@ -15247,7 +15964,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=153032&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=153032&lang=nl"
   },
   {
     "title": "Greenleaf (SWE) + 22ad (NL)",
@@ -15356,6 +16073,36 @@
     "lon": 6.79601063,
     "cats": [
       "kerstmarkt"
+    ]
+  },
+  {
+    "title": "Kerstwandeling voor de drie basisscholen",
+    "date": "2026-12-17",
+    "source": "gem_achtkarspelen",
+    "genre": "overig",
+    "time": "16:00",
+    "venue": "Surhuisterveen",
+    "city": "Surhuisterveen",
+    "province": "Friesland",
+    "url": "https://www.achtkarspelen.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Krystkuier",
+    "date": "2026-12-17",
+    "source": "gem_tytsjerksteradiel",
+    "genre": "overig",
+    "time": "17:00",
+    "venue": "Burgum - CBS De Arke, H.W. van Glinstrastraat 8",
+    "city": "Burgum",
+    "province": "Friesland",
+    "url": "https://www.t-diel.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Tytsjerksteradiel",
+    "cats": [
+      "evenement"
     ]
   },
   {
@@ -15732,6 +16479,20 @@
     "genre": "overig",
     "venue": "TivoliVredenburg, Utrecht",
     "url": "https://www.tivolivredenburg.nl/agenda/39029765/avrotros-kerstconcert-mozarts-kronungsmesse-18-12-2026"
+  },
+  {
+    "title": "Albert Christman lane",
+    "date": "2026-12-18",
+    "source": "gem_veendam",
+    "genre": "overig",
+    "time": "17:00",
+    "venue": "Straat en grasveld Albert Cuyplaan Veendam",
+    "province": "Groningen",
+    "url": "https://www.veendam.nl/Onderwerpen/Recreatie_sport_en_evenementen/Activiteit_of_evenement_organiseren/Evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Veendam",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Avengers: Doomsday",
@@ -16476,7 +17237,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155989&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155989&lang=nl"
   },
   {
     "title": "Noord Nederlands Orkest",
@@ -16670,7 +17431,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=152859&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=152859&lang=nl"
   },
   {
     "title": "Tramhaus (NL) + Tedje en de Flikkers (NL)",
@@ -16783,6 +17544,19 @@
     "city": "Bolsward",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/716499279/winter-in-bolsward-3"
+  },
+  {
+    "title": "Winteravond in Dedemsvaart",
+    "date": "2026-12-18",
+    "source": "gem_hardenberg",
+    "genre": "overig",
+    "venue": "Dedemsvaart",
+    "province": "Overijssel",
+    "url": "https://www.hardenberg.nl/evenementen/vergunning/overzicht-evenementen",
+    "subtitle": "Evenementenkalender gemeente Hardenberg",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "ZENFEZT'26 | Dag 2",
@@ -17089,6 +17863,19 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/866266543/fondue-avond"
   },
   {
+    "title": "Food en Fire winterfestival Hardenberg",
+    "date": "2026-12-19",
+    "source": "gem_hardenberg",
+    "genre": "overig",
+    "venue": "Hardenberg",
+    "province": "Overijssel",
+    "url": "https://www.hardenberg.nl/evenementen/vergunning/overzicht-evenementen",
+    "subtitle": "Evenementenkalender gemeente Hardenberg",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Freek Vonk Live",
     "date": "2026-12-19",
     "source": "afaslive",
@@ -17126,6 +17913,20 @@
     "city": "Franeker",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/832161450/girls-on-fire-3-opvliegers"
+  },
+  {
+    "title": "Gaasterlan run 2026",
+    "date": "2026-12-19",
+    "source": "gem_defryskemarren",
+    "genre": "overig",
+    "venue": "Westein 45",
+    "city": "Balk",
+    "province": "Friesland",
+    "url": "https://www.defryskemarren.nl/direct-regelen/vergunningen-toestemming/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente De Fryske Marren",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Gaasterlân Run",
@@ -17356,6 +18157,33 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/1208690461/kerstmarkt-havelte-dickens-brinkfestijn"
   },
   {
+    "title": "Kerstmarkt Kloosterhaar",
+    "date": "2026-12-19",
+    "source": "gem_hardenberg",
+    "genre": "overig",
+    "venue": "Kloosterhaar",
+    "province": "Overijssel",
+    "url": "https://www.hardenberg.nl/evenementen/vergunning/overzicht-evenementen",
+    "subtitle": "Evenementenkalender gemeente Hardenberg",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Kerstmarkt Stiens",
+    "date": "2026-12-19",
+    "source": "gem_leeuwarden",
+    "genre": "overig",
+    "venue": "Stiens, Langebuorren",
+    "city": "Stiens",
+    "province": "Friesland",
+    "url": "https://www.leeuwarden.nl/document/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Leeuwarden",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Kerstmarkt Uithuizen",
     "date": "2026-12-19",
     "source": "rtvnoord_kerstmarkten",
@@ -17466,7 +18294,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155995&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155995&lang=nl"
   },
   {
     "title": "Krimewave (GRN/ROFFA)",
@@ -17512,6 +18340,20 @@
     "city": "Borger",
     "province": "Drenthe",
     "url": "https://www.drenthe.nl/evenementen-activiteiten/1044571560/lichtjesavond-bij-het-grootste-hunebed-van-nederland"
+  },
+  {
+    "title": "Lichtjesoptocht",
+    "date": "2026-12-19",
+    "source": "gem_tytsjerksteradiel",
+    "genre": "overig",
+    "time": "17:00",
+    "venue": "Sumar - Knilles Wytseswei 15",
+    "province": "Friesland",
+    "url": "https://www.t-diel.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Tytsjerksteradiel",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Lucky Fonz III",
@@ -17669,6 +18511,20 @@
     "url": "https://www.melkweg.nl/nl/agenda/only-fire-19-12-2026/"
   },
   {
+    "title": "Optreden koor",
+    "date": "2026-12-19",
+    "source": "gem_tytsjerksteradiel",
+    "genre": "overig",
+    "time": "19:00",
+    "venue": "Noardburgum - dorpshuis De Balstien, Van Cronenburgweg 1",
+    "province": "Friesland",
+    "url": "https://www.t-diel.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Tytsjerksteradiel",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Opvliegers - GIRLS ON FIRE 3",
     "date": "2026-12-19",
     "source": "koornbeurs",
@@ -17757,6 +18613,21 @@
     "sport": "voetbal"
   },
   {
+    "title": "Salto’s Wintercircus – Circus Salto’s",
+    "date": "2026-12-19",
+    "source": "gem_leeuwarden",
+    "genre": "overig",
+    "date_end": "2027-01-03",
+    "venue": "Leeuwarden, Oldehoofsterkerkhof",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.leeuwarden.nl/document/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Leeuwarden",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Schaatsbaan met DJ",
     "date": "2026-12-19",
     "source": "friesland.nl",
@@ -17788,6 +18659,20 @@
     "time": "20:00",
     "venue": "Grote Zaal, Emmen",
     "url": "https://www.atlastheater.nl/voorstellingen/simone-kleinsma-brigitte-heitzer-ea-vlieg-met-me-mee-19-dec/"
+  },
+  {
+    "title": "Sint Thomas Kuiertocht",
+    "date": "2026-12-19",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "start en finish Nieuwehorne",
+    "city": "Nieuwehorne",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Smells Like Alternative",
@@ -17895,7 +18780,7 @@
     "source": "vera",
     "genre": "overig",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=152866&lang=en"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=152866&lang=nl"
   },
   {
     "title": "Tramhaus (NL) + All Male Videoshop (NL)",
@@ -17927,6 +18812,20 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3396138480/vaartocht-door-nationaal-park-de-alde-feanen-41"
   },
   {
+    "title": "Ven van winterkerstfair",
+    "date": "2026-12-19",
+    "source": "gem_veendam",
+    "genre": "overig",
+    "time": "12:00",
+    "venue": "Centrum",
+    "province": "Groningen",
+    "url": "https://www.veendam.nl/Onderwerpen/Recreatie_sport_en_evenementen/Activiteit_of_evenement_organiseren/Evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Veendam",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Vlieg Met Me Mee - Simone Kleinsma, Brigitte Heitzer e.a.",
     "date": "2026-12-19",
     "source": "drenthe.nl",
@@ -17954,6 +18853,20 @@
     "url": "https://www.rotown.nl/agenda/welcome-to-the-guilty-pleasure-dome-1/"
   },
   {
+    "title": "Winter marathon Leeuwarden",
+    "date": "2026-12-19",
+    "source": "gem_leeuwarden",
+    "genre": "overig",
+    "venue": "Leeuwarden, Harlingertrekweg",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.leeuwarden.nl/document/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Leeuwarden",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "WinterPANN",
     "date": "2026-12-19",
     "source": "tivolivredenburg",
@@ -17969,6 +18882,20 @@
     "city": "Beetsterzwaag",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2391874189/winterconcert-door-het-adam-quartet-strijkkwartet"
+  },
+  {
+    "title": "Winterfair",
+    "date": "2026-12-19",
+    "source": "gem_tytsjerksteradiel",
+    "genre": "overig",
+    "time": "16:00",
+    "venue": "Garyp, veld rondom zwembad it Baeijersplak, Greate Buorren 17a",
+    "province": "Friesland",
+    "url": "https://www.t-diel.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Tytsjerksteradiel",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Winterfair in de Hoolten Klinte Appelscha",
@@ -18030,6 +18957,20 @@
     "city": "Zuidwolde",
     "province": "Drenthe",
     "url": "https://www.drenthe.nl/evenementen-activiteiten/3695697515/winterse-traditiemiddag-drentse-tradities-verhalen-weetjes-met-abel-darwinkel"
+  },
+  {
+    "title": "Winterwelvaart",
+    "date": "2026-12-19",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "venue": "Zoutkamp, Havengebied",
+    "city": "Zoutkamp",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "XMAS Kerstkorenfestival",
@@ -18622,6 +19563,21 @@
     "cats": []
   },
   {
+    "title": "Lichtjestocht",
+    "date": "2026-12-20",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "time": "18:00",
+    "venue": "Winsum, Route door Winsum",
+    "city": "Winsum",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Lucky Fonz III",
     "date": "2026-12-20",
     "source": "rotown",
@@ -18857,6 +19813,20 @@
     "url": "https://www.atlastheater.nl/voorstellingen/simone-kleinsma-brigitte-heitzer-ea-vlieg-met-me-mee-20-dec/"
   },
   {
+    "title": "Sint Thomas Trailrun",
+    "date": "2026-12-20",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "start en finish Nieuwehorne",
+    "city": "Nieuwehorne",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "The Grand Pillow Society -",
     "date": "2026-12-20",
     "source": "grandtheatregroningen",
@@ -18927,6 +19897,20 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/3456760291/top2000-pubquiz"
   },
   {
+    "title": "Trekker Ljocht Tocht Achtkarspelen",
+    "date": "2026-12-20",
+    "source": "gem_achtkarspelen",
+    "genre": "overig",
+    "time": "17:30",
+    "venue": "Industrieterrein Kootstertille",
+    "province": "Friesland",
+    "url": "https://www.achtkarspelen.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "VERA Clubquiz - Jaaroverzicht 2026",
     "date": "2026-12-20",
     "source": "visitgroningen",
@@ -18935,6 +19919,20 @@
     "province": "Groningen",
     "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/3785048447/vera-clubquiz-jaaroverzicht-2026",
     "category": "Concert"
+  },
+  {
+    "title": "Ven van winterkerstfair",
+    "date": "2026-12-20",
+    "source": "gem_veendam",
+    "genre": "overig",
+    "time": "12:00",
+    "venue": "Centrum",
+    "province": "Groningen",
+    "url": "https://www.veendam.nl/Onderwerpen/Recreatie_sport_en_evenementen/Activiteit_of_evenement_organiseren/Evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Veendam",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Vlieg Met Me Mee - Simone Kleinsma, Brigitte Heitzer e.a.",
@@ -19606,6 +20604,20 @@
     "time": "11:00",
     "venue": "Koornbeurs, Franeker",
     "url": "https://www.theaterdekoornbeurs.nl/voorstelling/10051028/Titel/10391028"
+  },
+  {
+    "title": "Open dag de Boer Burgum",
+    "date": "2026-12-22",
+    "source": "gem_tytsjerksteradiel",
+    "genre": "overig",
+    "time": "12:00",
+    "venue": "Sumar, Solcamastraat 21b",
+    "province": "Friesland",
+    "url": "https://www.t-diel.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Tytsjerksteradiel",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Peuterconcert: Zes mooie ballen (en andere winterliedjes) (2+)",
@@ -20323,6 +21335,21 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2836439473/kerstnacht-praamvaren-2026"
   },
   {
+    "title": "Kerstnachtdienst",
+    "date": "2026-12-24",
+    "source": "gem_achtkarspelen",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Sporthal De Fûgelkamp, Harkema",
+    "city": "Harkema",
+    "province": "Friesland",
+    "url": "https://www.achtkarspelen.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Kerstnachtdienst 2026",
     "date": "2026-12-24",
     "source": "drenthe.nl",
@@ -20342,6 +21369,34 @@
     "category": "Jeugdtheater"
   },
   {
+    "title": "Krystkuier/Lichtjestocht",
+    "date": "2026-12-24",
+    "source": "gem_leeuwarden",
+    "genre": "overig",
+    "venue": "Koarnjum, door park van Landgoed Martenastate",
+    "city": "Koarnjum",
+    "province": "Friesland",
+    "url": "https://www.leeuwarden.nl/document/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Leeuwarden",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Krystnacht yn de Kapelle",
+    "date": "2026-12-24",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Kapellewei 6",
+    "city": "Haskerdijken",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Lang & Gelukkig",
     "date": "2026-12-24",
     "source": "kielzog",
@@ -20358,6 +21413,35 @@
     "city": "Langweer",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1452777417/levend-kerstspel"
+  },
+  {
+    "title": "Lichtjesavond begraafplaats",
+    "date": "2026-12-24",
+    "source": "gem_achtkarspelen",
+    "genre": "overig",
+    "time": "17:00",
+    "venue": "Jeltingalaan, Buitenpost",
+    "city": "Buitenpost",
+    "province": "Friesland",
+    "url": "https://www.achtkarspelen.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Livemuziek",
+    "date": "2026-12-24",
+    "source": "gem_tytsjerksteradiel",
+    "genre": "overig",
+    "time": "21:30",
+    "venue": "Hurdegaryp - café 't Trefpunt, Rijksstraatweg 102",
+    "province": "Friesland",
+    "url": "https://www.t-diel.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Tytsjerksteradiel",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Marcel Hensema - Mijn Vrede",
@@ -20424,6 +21508,21 @@
     ]
   },
   {
+    "title": "Christmasparty met DJ",
+    "date": "2026-12-25",
+    "source": "gem_tytsjerksteradiel",
+    "genre": "overig",
+    "time": "22:00",
+    "venue": "Burgum - 't Roodhert, Schoolstraat 3",
+    "city": "Burgum",
+    "province": "Friesland",
+    "url": "https://www.t-diel.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Tytsjerksteradiel",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Concertgebouworkest Kerstmatinee met Klaus Mäkelä",
     "date": "2026-12-25",
     "source": "concertgebouw",
@@ -20455,6 +21554,20 @@
     "city": "Makkum",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1150502151/kerstmorgenzang"
+  },
+  {
+    "title": "Livemuziek",
+    "date": "2026-12-25",
+    "source": "gem_tytsjerksteradiel",
+    "genre": "overig",
+    "time": "21:30",
+    "venue": "Hurdegaryp - café 't Trefpunt, Rijksstraatweg 102",
+    "province": "Friesland",
+    "url": "https://www.t-diel.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Tytsjerksteradiel",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Marcel Hensema - Mijn Vrede",
@@ -20735,6 +21848,21 @@
     "url": "https://www.theater.nl/the-illusionists-met-hans-klok-nederland?voorstelling=26-12-2026&editie=210557"
   },
   {
+    "title": "Snertkuier",
+    "date": "2026-12-26",
+    "source": "gem_achtkarspelen",
+    "genre": "overig",
+    "time": "10:00",
+    "venue": "Openluchtmuseum De Spitkeet, Harkema",
+    "city": "Harkema",
+    "province": "Friesland",
+    "url": "https://www.achtkarspelen.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "THE SCENE",
     "date": "2026-12-26",
     "source": "neushoorn",
@@ -20847,6 +21975,19 @@
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
     "url": "https://www.concertgebouw.nl/concerten/39937288-barok-op-zondagmiddag-koninklijke-muziek-van-bach-quantz-en-frederik-de-grote"
+  },
+  {
+    "title": "Barre Krystkuier Easterlittens",
+    "date": "2026-12-27",
+    "source": "gem_leeuwarden",
+    "genre": "overig",
+    "venue": "Easterlittens, (start/finish) bij de Jister",
+    "province": "Friesland",
+    "url": "https://www.leeuwarden.nl/document/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Leeuwarden",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Beth en Flo familievoorstelling",
@@ -21092,12 +22233,54 @@
     "subtitle": "Deze kerst: een sprookjesachtig spektakel door de makers van Scrooge."
   },
   {
+    "title": "Livemuziek festival",
+    "date": "2026-12-27",
+    "source": "gem_tytsjerksteradiel",
+    "genre": "overig",
+    "time": "16:00",
+    "venue": "Hurdegaryp - It Maskelyn, Easteromwei 5",
+    "province": "Friesland",
+    "url": "https://www.t-diel.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Tytsjerksteradiel",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Lunchconcert klassiek",
     "date": "2026-12-27",
     "source": "tivolivredenburg",
     "genre": "overig",
     "venue": "TivoliVredenburg, Utrecht",
     "url": "https://www.tivolivredenburg.nl/agenda/72223798/lunchconcert-klassiek-27-12-2026"
+  },
+  {
+    "title": "Midwintermarkt Katlijk",
+    "date": "2026-12-27",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Kerkelaan nr 3 tm 29",
+    "city": "Katlijk",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "NK Allround & Sprint",
+    "date": "2026-12-27",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Thialf",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Nikki Treurniet zingt liederen van Schumann, Brahms en Debussy",
@@ -21432,6 +22615,19 @@
     "subtitle": "Deze kerst: een sprookjesachtig spektakel door de makers van Scrooge."
   },
   {
+    "title": "Lichtroute Niezijl",
+    "date": "2026-12-28",
+    "source": "gem_achtkarspelen",
+    "genre": "overig",
+    "venue": "Deels door Achtkarspelen",
+    "province": "Friesland",
+    "url": "https://www.achtkarspelen.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Loek Peters, Barry Beijer - Boeing Boeing (2027)",
     "date": "2026-12-28",
     "source": "lawei",
@@ -21469,6 +22665,20 @@
     "category": "Muziekfestival"
   },
   {
+    "title": "Mient Beukema Classic",
+    "date": "2026-12-28",
+    "source": "gem_achtkarspelen",
+    "genre": "overig",
+    "time": "09:30",
+    "venue": "Omgeving Surhuizum",
+    "province": "Friesland",
+    "url": "https://www.achtkarspelen.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Morrissey",
     "date": "2026-12-28",
     "source": "013",
@@ -21484,6 +22694,20 @@
     "genre": "overig",
     "venue": "TivoliVredenburg, Utrecht",
     "url": "https://www.tivolivredenburg.nl/agenda/55021896/my-first-festival-2026-28-12-2026"
+  },
+  {
+    "title": "NK Allround & Sprint",
+    "date": "2026-12-28",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Thialf",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Roald Dahl Festival",
@@ -21735,6 +22959,21 @@
     "url": "https://www.concertgebouw.nl/concerten/45840311-familieconcert-de-wonderhoorn-5"
   },
   {
+    "title": "Finaleavond Tytsjerksteradiel Toernooi",
+    "date": "2026-12-29",
+    "source": "gem_tytsjerksteradiel",
+    "genre": "overig",
+    "time": "18:00",
+    "venue": "Burgum, kantine FC Burgum, Elingsloane 67",
+    "city": "Burgum",
+    "province": "Friesland",
+    "url": "https://www.t-diel.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Tytsjerksteradiel",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Grondtonen (9+) Het Houten Huis (try-out)",
     "date": "2026-12-29",
     "source": "spotgroningen.nl",
@@ -21860,6 +23099,20 @@
     "url": "https://www.spotgroningen.nl/programma/new-cool-collective-5/",
     "subtitle": "Een avond vol jazz, dance, latin, salsa en afrobeat",
     "cats": []
+  },
+  {
+    "title": "Olderaast",
+    "date": "2026-12-29",
+    "source": "gem_achtkarspelen",
+    "genre": "overig",
+    "date_end": "2026-12-31",
+    "venue": "Koartwâld 12, Surhuizum",
+    "province": "Friesland",
+    "url": "https://www.achtkarspelen.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Olifantje in het bos (3+)",
@@ -22139,6 +23392,21 @@
     "url": "https://www.tivolivredenburg.nl/agenda/64716353/fiesta-macumba-xl-30-12-2026"
   },
   {
+    "title": "Glazen huis de Gaast",
+    "date": "2026-12-30",
+    "source": "gem_defryskemarren",
+    "genre": "overig",
+    "date_end": "2026-12-31",
+    "venue": "Gaastweg 10",
+    "city": "Sint Nicolaasga",
+    "province": "Friesland",
+    "url": "https://www.defryskemarren.nl/direct-regelen/vergunningen-toestemming/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente De Fryske Marren",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Gratis Lunchconcert voor kinderen: Muziekschool Amsterdam Academie (6+)",
     "date": "2026-12-30",
     "source": "concertgebouw",
@@ -22414,13 +23682,74 @@
     "url": "https://www.013.nl/programma/161777/plandechampagne"
   },
   {
+    "title": "Ald en Nij Echtenerbrug",
+    "date": "2026-12-31",
+    "source": "gem_defryskemarren",
+    "genre": "overig",
+    "date_end": "2027-01-01",
+    "venue": "Echtenerbrug",
+    "province": "Friesland",
+    "url": "https://www.defryskemarren.nl/direct-regelen/vergunningen-toestemming/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente De Fryske Marren",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Ald en Nij feest",
+    "date": "2026-12-31",
+    "source": "gem_tytsjerksteradiel",
+    "genre": "overig",
+    "time": "12:00",
+    "venue": "Garyp - Unicumplein",
+    "province": "Friesland",
+    "url": "https://www.t-diel.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Tytsjerksteradiel",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Carbidfestival",
+    "date": "2026-12-31",
+    "source": "gem_tytsjerksteradiel",
+    "genre": "overig",
+    "time": "11:00",
+    "venue": "Suwâld - camperplaats, Monnikenweg 5",
+    "province": "Friesland",
+    "url": "https://www.t-diel.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Tytsjerksteradiel",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Carbidschieten",
     "date": "2026-12-31",
-    "source": "drenthe.nl",
+    "source": "gem_achtkarspelen",
     "genre": "overig",
-    "city": "Dwingeloo",
-    "province": "Drenthe",
-    "url": "https://www.drenthe.nl/evenementen-activiteiten/3594917826/carbidschieten"
+    "time": "08:00",
+    "venue": "It Skeanpaed 2, Twijzelerheide",
+    "province": "Friesland",
+    "url": "https://www.achtkarspelen.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Carbidschieten met live muziek",
+    "date": "2026-12-31",
+    "source": "gem_achtkarspelen",
+    "genre": "overig",
+    "time": "09:00",
+    "venue": "Uterwei 12, Surhuizum",
+    "province": "Friesland",
+    "url": "https://www.achtkarspelen.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Effenaar Oud & Nieuw 2026",
@@ -22464,6 +23793,19 @@
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
     "url": "https://www.doornroosje.nl/event/groeten-uit-zingelong-11/"
+  },
+  {
+    "title": "Hassiebassie Wandeltocht",
+    "date": "2026-12-31",
+    "source": "gem_leeuwarden",
+    "genre": "overig",
+    "venue": "Mantgum, Om ‘e Terp",
+    "province": "Friesland",
+    "url": "https://www.leeuwarden.nl/document/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Leeuwarden",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Hedon Nye 2026",
@@ -22557,6 +23899,19 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1418890530/oliebollenloop-burgum"
   },
   {
+    "title": "Oliebollenverkoop DTS",
+    "date": "2026-12-31",
+    "source": "gem_achtkarspelen",
+    "genre": "overig",
+    "venue": "Surhuizum",
+    "province": "Friesland",
+    "url": "https://www.achtkarspelen.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Ontdek Van Buren schapenvachtlooijerij met videotour",
     "date": "2026-12-31",
     "source": "friesland.nl",
@@ -22566,13 +23921,19 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2757601453/bezoek-nederlands-enige-schapenvachtlooierij-van-buren-bolsward-uit-1861"
   },
   {
-    "title": "Oud en Nieuw Feest",
+    "title": "Oud en nieuw feest",
     "date": "2026-12-31",
-    "source": "friesland.nl",
-    "genre": "Festival",
-    "city": "Bolsward",
-    "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3050177385/oud-en-nieuw-feest"
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "time": "23:00",
+    "venue": "Leens, Nabij Lemkesland",
+    "city": "Leens",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Oudejaarsconcert",
@@ -22603,6 +23964,51 @@
     "province": "Groningen",
     "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/524560687/oudejaarsconcert-lutherse-kerk",
     "category": "Klassieke muziek"
+  },
+  {
+    "title": "Oudejaarsfeest",
+    "date": "2026-12-31",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "time": "10:00",
+    "venue": "Uithuizen, Kruising Ommelandenweg/Bovenhuizen",
+    "city": "Uithuizen",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Oudejaarsfeest met muziek",
+    "date": "2026-12-31",
+    "source": "gem_tytsjerksteradiel",
+    "genre": "overig",
+    "time": "16:00",
+    "venue": "Oentsjerk - Kafee It Wapen fan Fryslân, Rengersweg 51",
+    "city": "Oentsjerk",
+    "province": "Friesland",
+    "url": "https://www.t-diel.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Tytsjerksteradiel",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Oudjaarsfeest",
+    "date": "2026-12-31",
+    "source": "gem_achtkarspelen",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "The Point, Buitenpost",
+    "city": "Buitenpost",
+    "province": "Friesland",
+    "url": "https://www.achtkarspelen.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Parasol NYE",
@@ -22649,6 +24055,35 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1159340626/silvesterloop-de-lege-geaen"
   },
   {
+    "title": "Spanbanfestival",
+    "date": "2026-12-31",
+    "source": "gem_tytsjerksteradiel",
+    "genre": "overig",
+    "time": "15:00",
+    "venue": "Eastermar - sportcomplex De Burgerkamp, 't Hôf 84",
+    "city": "Eastermar",
+    "province": "Friesland",
+    "url": "https://www.t-diel.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Tytsjerksteradiel",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Stichting Matija Buitenpost",
+    "date": "2026-12-31",
+    "source": "gem_achtkarspelen",
+    "genre": "overig",
+    "time": "13:00",
+    "venue": "Parkeerterrein VV Buitenpost",
+    "province": "Friesland",
+    "url": "https://www.achtkarspelen.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Teletech New Years",
     "date": "2026-12-31",
     "source": "afaslive",
@@ -22675,6 +24110,19 @@
     "city": "Delfstrahuizen",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1894592902/vier-samen-ald-en-nij"
+  },
+  {
+    "title": "Vuurwerkshow",
+    "date": "2026-12-31",
+    "source": "gem_tytsjerksteradiel",
+    "genre": "overig",
+    "venue": "Suwald - Monnikenweg",
+    "province": "Friesland",
+    "url": "https://www.t-diel.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Tytsjerksteradiel",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Nieuwjaarsconcert 2027 - Nederlands Blazers Ensemble",
@@ -22727,6 +24175,20 @@
     "city": "Hoogeveen",
     "province": "Drenthe",
     "url": "https://www.drenthe.nl/evenementen-activiteiten/2860680394/oliebollenbal-2027"
+  },
+  {
+    "title": "Oud en Nieuw feest",
+    "date": "2027-01-01",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "time": "00:00",
+    "venue": "Oosteinde, Parkeerplaats Spijksterweg",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "RUN & Dip - Kardinge",
@@ -22982,6 +24444,20 @@
     "city": "Assen",
     "province": "Drenthe",
     "url": "https://www.drenthe.nl/evenementen-activiteiten/2797346316/hntjong-dimphna-van-kempen-banger-dan-ik-7"
+  },
+  {
+    "title": "ICW Noord Wintercompetitie 2026-2027",
+    "date": "2027-01-03",
+    "source": "gem_veendam",
+    "genre": "overig",
+    "time": "10:00",
+    "venue": "MTB pad Borgerswold",
+    "province": "Groningen",
+    "url": "https://www.veendam.nl/Onderwerpen/Recreatie_sport_en_evenementen/Activiteit_of_evenement_organiseren/Evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Veendam",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "LiCHT (2+)",
@@ -23644,6 +25120,20 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/4051089461/hulde-jan-arendz-en-marijke-geertsma"
   },
   {
+    "title": "ISU EK Allround & Sprint",
+    "date": "2027-01-08",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Thialf",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Johnny & The Dinosaurs",
     "date": "2027-01-08",
     "source": "paradiso",
@@ -24168,6 +25658,20 @@
     "sport": "handbal"
   },
   {
+    "title": "ISU EK Allround & Sprint",
+    "date": "2027-01-09",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Thialf",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Irish Rebels & Rovers",
     "date": "2027-01-09",
     "source": "lawei",
@@ -24597,6 +26101,20 @@
     "time": "15:00",
     "venue": "DVHN Zaal, Emmen",
     "url": "https://www.atlastheater.nl/voorstellingen/het-kleine-theater-lady-en-de-vage-hond-4plus-10-jan/"
+  },
+  {
+    "title": "ISU EK Allround & Sprint",
+    "date": "2027-01-10",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Thialf",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Imminence",
@@ -25044,6 +26562,20 @@
     "date": "2027-01-14",
     "source": "ahoy",
     "genre": "overig"
+  },
+  {
+    "title": "Eurojackpot KNVB Beker achtste finale",
+    "date": "2027-01-14",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "nnb",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Eurosonic donderdag 2027",
@@ -25772,6 +27304,20 @@
     "url": "https://www.theaterdekoornbeurs.nl/voorstelling/10043296/shaffy/10337693"
   },
   {
+    "title": "Crazy bingoshow",
+    "date": "2027-01-16",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "time": "19:30",
+    "venue": "Adorp, Torenweg 29",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "DOS '46/VDK Groep 1 - TOP (S) 1",
     "date": "2027-01-16",
     "source": "dos46",
@@ -25839,6 +27385,20 @@
     "url": "https://ontdekpoort.nl/programma/3047/drukwerk-dj-rene-cd-2/",
     "cats": [
       "pop"
+    ]
+  },
+  {
+    "title": "FC Surhústerfean, Darttoernooi",
+    "date": "2027-01-16",
+    "source": "gem_achtkarspelen",
+    "genre": "overig",
+    "time": "16:00",
+    "venue": "De Ketting 3, 9231 AK Surhuisterveen",
+    "province": "Friesland",
+    "url": "https://www.achtkarspelen.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
+    "cats": [
+      "evenement"
     ]
   },
   {
@@ -27909,6 +29469,20 @@
     "url": "https://www.tivolivredenburg.nl/agenda/60679833/markus-stenz-dirigeert-schilderijententoonstelling-22-01-2027"
   },
   {
+    "title": "NK Afstanden",
+    "date": "2027-01-22",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Thialf",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Nationale Voorleesdagen: Inkipinki Poppentheater",
     "date": "2027-01-22",
     "source": "friesland.nl",
@@ -28134,6 +29708,14 @@
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
     "url": "https://www.doornroosje.nl/event/yong-yello/"
+  },
+  {
+    "title": "Zer00's Heroes",
+    "date": "2027-01-22",
+    "source": "tivolivredenburg",
+    "genre": "overig",
+    "venue": "TivoliVredenburg, Utrecht",
+    "url": "https://www.tivolivredenburg.nl/agenda/17895412/zer00s-heroes-22-01-2027"
   },
   {
     "title": "only tears",
@@ -28499,6 +30081,20 @@
     "city": "Leeuwarden",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/107323470/nits-1"
+  },
+  {
+    "title": "NK Afstanden",
+    "date": "2027-01-23",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Thialf",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Noord Nederlands Orkest - Sjostakovitsj Celloconcert 1 met Truls Mørk",
@@ -29059,6 +30655,20 @@
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
     "url": "https://www.concertgebouw.nl/concerten/37899494-moesorgskis-schilderijententoonstelling-met-markus-stenz"
+  },
+  {
+    "title": "NK Afstanden",
+    "date": "2027-01-24",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Thialf",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Nationaal Jeugdorkest Wintertournee met Liza Ferschtman",
@@ -31164,6 +32774,20 @@
     "url": "https://neushoorn.nl/programma"
   },
   {
+    "title": "SC Heerenveen - Ajax",
+    "date": "2027-01-30",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Abe Lenstra Stadion",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "START OVER | Van overleven naar zien",
     "date": "2027-01-30",
     "source": "drenthe.nl",
@@ -31429,6 +33053,14 @@
     ]
   },
   {
+    "title": "Bloom & Huda – Pulsor: Phase One – A Deep Listening Session",
+    "date": "2027-01-31",
+    "source": "paradiso",
+    "genre": "overig",
+    "venue": "Paradiso, Amsterdam",
+    "url": "https://www.paradiso.nl/programma/bloom-huda---pulsor-phase-one---a-deep-listening-session/2954657"
+  },
+  {
     "title": "Brekken Winterfair Lemmer met grootste Dickensville 11-stedentocht",
     "date": "2027-01-31",
     "source": "friesland.nl",
@@ -31643,6 +33275,15 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/735515384/matinee-in-t-cafe-met-blueslines"
   },
   {
+    "title": "MorMor",
+    "date": "2027-01-31",
+    "source": "paradiso",
+    "genre": "overig",
+    "time": "19:30",
+    "venue": "Paradiso, Amsterdam",
+    "url": "https://www.paradiso.nl/programma/mormor/2944399"
+  },
+  {
     "title": "Nationaal Theaterweekend - De Lawei",
     "date": "2027-01-31",
     "source": "lawei",
@@ -31724,6 +33365,15 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/3250909735/pim-pom-theaterweekend"
   },
   {
+    "title": "Radie Peat",
+    "date": "2027-01-31",
+    "source": "paradiso",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Paradiso, Amsterdam",
+    "url": "https://www.paradiso.nl/programma/radie-peat/2910945"
+  },
+  {
     "title": "Rayen Panday Grip",
     "date": "2027-01-31",
     "source": "spotgroningen.nl",
@@ -31777,6 +33427,20 @@
     "category": "familie",
     "cats": [
       "familie"
+    ]
+  },
+  {
+    "title": "Snuffelmarkt",
+    "date": "2027-01-31",
+    "source": "gem_veendam",
+    "genre": "overig",
+    "time": "10:00",
+    "venue": "Sorghvliethal, Jan Salwaplein Veendam",
+    "province": "Groningen",
+    "url": "https://www.veendam.nl/Onderwerpen/Recreatie_sport_en_evenementen/Activiteit_of_evenement_organiseren/Evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Veendam",
+    "cats": [
+      "evenement"
     ]
   },
   {
@@ -31977,6 +33641,15 @@
     "url": "https://www.013.nl/programma/135188/spite-emmure"
   },
   {
+    "title": "Sylvan Esso",
+    "date": "2027-02-01",
+    "source": "paradiso",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Paradiso, Amsterdam",
+    "url": "https://www.paradiso.nl/programma/sylvan-esso/2944597"
+  },
+  {
     "title": "25 jaar huwelijk Willem-Alexander en Máxima: Misa criolla en Adiós nonino met Carel Kraayenhof",
     "date": "2027-02-02",
     "source": "concertgebouw",
@@ -32014,6 +33687,20 @@
     "genre": "overig",
     "venue": "Concertgebouw, Amsterdam",
     "url": "https://www.concertgebouw.nl/concerten/38886334-ben-folds"
+  },
+  {
+    "title": "Benefiet diner Bedumer Winterloop",
+    "date": "2027-02-02",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "venue": "Bedum",
+    "city": "Bedum",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Christel de Laat - Kende da!?",
@@ -32553,6 +34240,20 @@
     "url": "https://theaterroden.nl/hardleers"
   },
   {
+    "title": "Klaverjastoernooi",
+    "date": "2027-02-04",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "venue": "Bedum",
+    "city": "Bedum",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Lavinia Meijer & Reyer Zwart - PHILIP GLASS 90",
     "date": "2027-02-04",
     "source": "drenthe.nl",
@@ -32776,6 +34477,20 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/4123902922/back-to-the-country-part-16-1"
   },
   {
+    "title": "Benefiet Concert",
+    "date": "2027-02-05",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "venue": "Bedum",
+    "city": "Bedum",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Bettie Serveert",
     "date": "2027-02-05",
     "source": "tivolivredenburg",
@@ -32839,6 +34554,20 @@
     "city": "Leeuwarden",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1658686603/cabaret-cafe-10"
+  },
+  {
+    "title": "Carnaval",
+    "date": "2027-02-05",
+    "source": "gem_veendam",
+    "genre": "overig",
+    "time": "20:00",
+    "venue": "De Stainkroeg, Ommelanderwijk",
+    "province": "Groningen",
+    "url": "https://www.veendam.nl/Onderwerpen/Recreatie_sport_en_evenementen/Activiteit_of_evenement_organiseren/Evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Veendam",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Charly Luske - The Story of George Michael",
@@ -33113,6 +34842,20 @@
     ]
   },
   {
+    "title": "Ophalen prins carnaval",
+    "date": "2027-02-05",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "venue": "Kloosterburen",
+    "city": "Kloosterburen",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Part 16 - Back to the Country",
     "date": "2027-02-05",
     "source": "atlastheater",
@@ -33340,6 +35083,20 @@
     "url": "https://www.theater.nl/beach-boys-best-legendary-albums-live?voorstelling=06-02-2027&editie=200745"
   },
   {
+    "title": "Bedumer winterloop",
+    "date": "2027-02-06",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "venue": "Bedum",
+    "city": "Bedum",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Bierfestival Wintereditie",
     "date": "2027-02-06",
     "source": "neushoorn",
@@ -33365,6 +35122,20 @@
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
     "url": "https://www.concertgebouw.nl/concerten/37899498-busch-trio-maria-milstein-miguel-da-silva-dvorak"
+  },
+  {
+    "title": "Carnaval",
+    "date": "2027-02-06",
+    "source": "gem_veendam",
+    "genre": "overig",
+    "time": "20:00",
+    "venue": "De Stainkroeg, Ommelanderwijk",
+    "province": "Groningen",
+    "url": "https://www.veendam.nl/Onderwerpen/Recreatie_sport_en_evenementen/Activiteit_of_evenement_organiseren/Evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Veendam",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Carnavalsoptocht",
@@ -35749,6 +37520,19 @@
     "genre": "overig",
     "venue": "Simplon, Groningen",
     "url": "https://simplon.nl/events/yong-yello/"
+  },
+  {
+    "title": "16:00 - 24:00 uur",
+    "date": "2027-02-13",
+    "source": "gem_achtkarspelen",
+    "genre": "overig",
+    "venue": "Gemeente Achtkarspelen",
+    "province": "Friesland",
+    "url": "https://www.achtkarspelen.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "90'S Now",
@@ -43697,6 +45481,20 @@
     "url": "https://simplon.nl/events/systematic/"
   },
   {
+    "title": "Scoutinggroep Buitenpost De Brimzen, verkoop van potgrond",
+    "date": "2027-03-06",
+    "source": "gem_achtkarspelen",
+    "genre": "overig",
+    "venue": "Buitenpost",
+    "city": "Buitenpost",
+    "province": "Friesland",
+    "url": "https://www.achtkarspelen.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Sterke Koffie",
     "date": "2027-03-06",
     "source": "hedon",
@@ -48303,6 +50101,21 @@
     "url": "https://www.concertgebouw.nl/concerten/43425441-meesters-op-de-gitaar-petrit-ceku-speelt-barber-paganini-en-rodrigo"
   },
   {
+    "title": "Mega Après-ski Kolkzicht",
+    "date": "2027-03-20",
+    "source": "gem_achtkarspelen",
+    "genre": "overig",
+    "time": "21:00",
+    "venue": "De Kolk 23, Surhuisterveen",
+    "city": "Surhuisterveen",
+    "province": "Friesland",
+    "url": "https://www.achtkarspelen.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Misker/E&O DS1 - Cabooter Fortes Venlo DS1",
     "date": "2027-03-20",
     "source": "eoemmen",
@@ -50065,6 +51878,20 @@
     "url": "https://www.doornroosje.nl/event/absynthe-minded-2/"
   },
   {
+    "title": "Ainrommer Oavend Eenrum",
+    "date": "2027-03-27",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "venue": "Eenrum",
+    "city": "Eenrum",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Anneke van Giersbergen The Irish Road Trip",
     "date": "2027-03-27",
     "source": "spotgroningen.nl",
@@ -50718,6 +52545,20 @@
     "genre": "overig",
     "venue": "TivoliVredenburg, Utrecht",
     "url": "https://www.tivolivredenburg.nl/agenda/58584046/vogelkind-en-mammoetboom-8-28-03-2027"
+  },
+  {
+    "title": "Waddenmarkt",
+    "date": "2027-03-28",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "time": "11:00",
+    "venue": "Pieterburen, Hoofdstraat 93",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Wintervaren met schipper",
@@ -51872,6 +53713,18 @@
     "city": "Drachten",
     "province": "Friesland",
     "url": "https://www.theater.nl/weg-ermee-wirwar-producties?voorstelling=02-04-2027&editie=200738"
+  },
+  {
+    "title": "18e RaitdaipRun",
+    "date": "2027-04-03",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "80's Anders",
@@ -53258,6 +55111,19 @@
     "url": "https://www.theater.nl/frankenstein-veenfabriek?voorstelling=07-04-2027&editie=199899"
   },
   {
+    "title": "Kermis",
+    "date": "2027-04-07",
+    "source": "gem_veendam",
+    "genre": "overig",
+    "venue": "Museumplein",
+    "province": "Groningen",
+    "url": "https://www.veendam.nl/Onderwerpen/Recreatie_sport_en_evenementen/Activiteit_of_evenement_organiseren/Evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Veendam",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Lisa Schol, Brigitte Heitzer - Vlieg Met Me Mee",
     "date": "2027-04-07",
     "source": "lawei",
@@ -53508,6 +55374,19 @@
     "category": "uitje",
     "cats": [
       "uitje"
+    ]
+  },
+  {
+    "title": "Kermis",
+    "date": "2027-04-08",
+    "source": "gem_veendam",
+    "genre": "overig",
+    "venue": "Museumplein",
+    "province": "Groningen",
+    "url": "https://www.veendam.nl/Onderwerpen/Recreatie_sport_en_evenementen/Activiteit_of_evenement_organiseren/Evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Veendam",
+    "cats": [
+      "evenement"
     ]
   },
   {
@@ -53865,6 +55744,19 @@
     "province": "Groningen",
     "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/1433586171/jeroens-clan-3",
     "category": "Cabaret"
+  },
+  {
+    "title": "Kermis",
+    "date": "2027-04-09",
+    "source": "gem_veendam",
+    "genre": "overig",
+    "venue": "Museumplein",
+    "province": "Groningen",
+    "url": "https://www.veendam.nl/Onderwerpen/Recreatie_sport_en_evenementen/Activiteit_of_evenement_organiseren/Evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Veendam",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Kraak & Smaak (LIVE)",
@@ -54376,6 +56268,19 @@
     "category": "Muziek overig"
   },
   {
+    "title": "Kermis",
+    "date": "2027-04-10",
+    "source": "gem_veendam",
+    "genre": "overig",
+    "venue": "Museumplein",
+    "province": "Groningen",
+    "url": "https://www.veendam.nl/Onderwerpen/Recreatie_sport_en_evenementen/Activiteit_of_evenement_organiseren/Evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Veendam",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "KleuterSinfonietta: StuiterStokken (4 en 5 jaar)",
     "date": "2027-04-10",
     "source": "concertgebouw",
@@ -54863,6 +56768,19 @@
     "url": "https://www.tivolivredenburg.nl/agenda/31878229/johnathan-blake-my-life-matters-11-04-2027"
   },
   {
+    "title": "Kermis",
+    "date": "2027-04-11",
+    "source": "gem_veendam",
+    "genre": "overig",
+    "venue": "Museumplein",
+    "province": "Groningen",
+    "url": "https://www.veendam.nl/Onderwerpen/Recreatie_sport_en_evenementen/Activiteit_of_evenement_organiseren/Evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Veendam",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Kim Wilde",
     "date": "2027-04-11",
     "source": "tivolivredenburg",
@@ -55334,6 +57252,20 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2185902339/kees-prins"
   },
   {
+    "title": "Kidsrun",
+    "date": "2027-04-14",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Abe Lenstra Stadion",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Kim Wilde",
     "date": "2027-04-14",
     "source": "spotgroningen.nl",
@@ -55360,6 +57292,21 @@
     "genre": "overig",
     "venue": "TivoliVredenburg, Utrecht",
     "url": "https://www.tivolivredenburg.nl/agenda/97496918/orgelwoensdag-concert-jan-hogendoorn-14-04-2027"
+  },
+  {
+    "title": "Schoolvoetbaltoernooi Achtkarspelen",
+    "date": "2027-04-14",
+    "source": "gem_achtkarspelen",
+    "genre": "overig",
+    "date_end": "2027-04-21",
+    "time": "08:15",
+    "venue": "De Bosk 20, 9281 NR Harkema",
+    "province": "Friesland",
+    "url": "https://www.achtkarspelen.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Thijs van de Meeberg - Baby Reindeer",
@@ -56227,6 +58174,20 @@
     "city": "Franeker",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2861856223/best-of-clapton-ocobar"
+  },
+  {
+    "title": "Badeendenrace",
+    "date": "2027-04-17",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Lindegracht Heerenveen",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Barokopera Amsterdam The Indian Queen",
@@ -59068,6 +61029,20 @@
     "url": "https://www.tivolivredenburg.nl/agenda/93699406/tyreek-mcdole-25-04-2027"
   },
   {
+    "title": "Waddenmarkt",
+    "date": "2027-04-25",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "time": "11:00",
+    "venue": "Pieterburen, Hoofdstraat 93",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Wishbone Ash",
     "date": "2027-04-25",
     "source": "ontdekpoort",
@@ -59124,6 +61099,18 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/257517945/autismeweek-activiteiten-friesland"
   },
   {
+    "title": "Eagle Kingsday",
+    "date": "2027-04-27",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Engelse Tuin Feest",
     "date": "2027-04-27",
     "source": "friesland.nl",
@@ -59142,6 +61129,35 @@
     "province": "Groningen",
     "url": "https://lokaleregelgeving.overheid.nl/CVDR762465",
     "subtitle": "Jaarplanning grote evenementen gemeente Groningen (organisatie: Kingsland Festival BV; verwacht 30.000 bezoekers)",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Koningsdag",
+    "date": "2027-04-27",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "time": "09:00",
+    "venue": "Zuidwolde, Pastorielaan (plantsoen)",
+    "city": "Zuidwolde",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Koningsdag 2027",
+    "date": "2027-04-27",
+    "source": "gem_achtkarspelen",
+    "genre": "overig",
+    "time": "08:00",
+    "venue": "Vaart 12, 9285 VE Buitenpost",
+    "province": "Friesland",
+    "url": "https://www.achtkarspelen.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
     "cats": [
       "evenement"
     ]
@@ -59798,6 +61814,21 @@
     "city": "Emmen",
     "province": "Drenthe",
     "url": "https://www.drenthe.nl/evenementen-activiteiten/1412333934/pippi-en-de-piraten-6-theater-terra-1"
+  },
+  {
+    "title": "SC Heerenveen -FC Utrecht",
+    "date": "2027-04-30",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "date_end": "2027-05-02",
+    "venue": "Abe Lenstra Stadion",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Simple Minds - V Tour 2027",
@@ -60537,6 +62568,18 @@
     ]
   },
   {
+    "title": "Braderie Usquert",
+    "date": "2027-05-05",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Charlotte Cardin",
     "date": "2027-05-05",
     "source": "melkweg",
@@ -60561,6 +62604,18 @@
     "city": "Leeuwarden",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3218340491/de-vijf-mei-rede-door-filosoof-daan-roovers-m-m-v-het-trio-hexapode"
+  },
+  {
+    "title": "Eenrum",
+    "date": "2027-05-05",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Patrick Sweany",
@@ -61455,6 +63510,19 @@
     ]
   },
   {
+    "title": "Vaaierhoester schuurfeest",
+    "date": "2027-05-08",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "venue": "Vierhuizen",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Valley",
     "date": "2027-05-08",
     "source": "melkweg",
@@ -61826,6 +63894,20 @@
     "url": "https://www.afaslive.nl/agenda/angele"
   },
   {
+    "title": "Culturele bijeenkomst Oudeschoot",
+    "date": "2027-05-11",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "P6 of P8",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Dinsdagochtend Concert: Duo Manena",
     "date": "2027-05-11",
     "source": "tivolivredenburg",
@@ -61850,6 +63932,20 @@
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
     "url": "https://www.concertgebouw.nl/concerten/43931247-dutch-jazz-heritage-surinaamse-jazz-kid-dynamite"
+  },
+  {
+    "title": "Feestwike Stynsgea",
+    "date": "2027-05-11",
+    "source": "gem_achtkarspelen",
+    "genre": "overig",
+    "date_end": "2027-05-16",
+    "venue": "Feestterrein aan de WB van der Kooiwei, Augustinusga",
+    "province": "Friesland",
+    "url": "https://www.achtkarspelen.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Friese Literatuur",
@@ -61934,6 +64030,20 @@
     "url": "https://www.afaslive.nl/agenda/craig-david"
   },
   {
+    "title": "Culturele bijeenkomst Oudeschoot",
+    "date": "2027-05-12",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "P6 of P8",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Gesualdo Six",
     "date": "2027-05-12",
     "source": "tivolivredenburg",
@@ -62012,6 +64122,20 @@
     "genre": "overig",
     "venue": "TivoliVredenburg, Utrecht",
     "url": "https://www.tivolivredenburg.nl/agenda/70888344/orgelwoensdag-concert-hilda-huang-12-05-2027"
+  },
+  {
+    "title": "Pinksterkermis",
+    "date": "2027-05-12",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "P3 terrein",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Prentenboekjesfestival De Gruffalo (2+)",
@@ -62120,6 +64244,20 @@
     "subtitle": "Trakteer jezelf op koffie en muziek van aanstormend talent op de donderdagochtend",
     "cats": [
       "klassiek"
+    ]
+  },
+  {
+    "title": "Culturele bijeenkomst Oudeschoot",
+    "date": "2027-05-13",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "P6 of P8",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
     ]
   },
   {
@@ -62236,6 +64374,19 @@
     "subtitle": "Bach en Britten: tijdloze cellosuites vol diepgang, spanning en muzikale schoonheid",
     "cats": [
       "klassiek"
+    ]
+  },
+  {
+    "title": "Pinksterkermis",
+    "date": "2027-05-13",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
     ]
   },
   {
@@ -62374,6 +64525,20 @@
     "province": "Groningen",
     "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/3129385590/codeine-usa-support",
     "category": "Concert"
+  },
+  {
+    "title": "Culturele bijeenkomst Oudeschoot",
+    "date": "2027-05-14",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "P6 of P8",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Daphnis et Chloé van Ravel",
@@ -62560,6 +64725,47 @@
     "city": "Emmen",
     "province": "Drenthe",
     "url": "https://www.drenthe.nl/evenementen-activiteiten/136616574/pink-project-the-band-the-story-of-floyd-later-works"
+  },
+  {
+    "title": "Pinksterfeesten en Vlaggetjesdag",
+    "date": "2027-05-14",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "date_end": "2027-05-17",
+    "venue": "Zoutkamp",
+    "city": "Zoutkamp",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Pinksterkamp scouting",
+    "date": "2027-05-14",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "date_end": "2027-05-18",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Pinksterkermis",
+    "date": "2027-05-14",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Quicksand",
@@ -62756,6 +64962,20 @@
     "url": "https://www.theater.nl/nachtwacht-nite?voorstelling=15-05-2027&editie=202075"
   },
   {
+    "title": "Culturele bijeenkomst Oudeschoot",
+    "date": "2027-05-15",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "P6 of P8",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "De Kast en het Noord Nederlands Orkest",
     "date": "2027-05-15",
     "source": "friesland.nl",
@@ -62786,6 +65006,48 @@
     "province": "Groningen",
     "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/2410942788/fabian-franciscus-1",
     "category": "Cabaret"
+  },
+  {
+    "title": "Foodfestival",
+    "date": "2027-05-15",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "venue": "Winsum",
+    "city": "Winsum",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Heerenveen Live",
+    "date": "2027-05-15",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "P6 Terrein",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "IFKD (danswedstrijd) (opbouw 14 en afbouw 16)",
+    "date": "2027-05-15",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Jubbega",
+    "city": "Jubbega",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "James Marriott",
@@ -62919,6 +65181,19 @@
     "url": "https://theaterroden.nl/creating-space"
   },
   {
+    "title": "Pinksterkermis",
+    "date": "2027-05-15",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Prentenboekjesfestival met Meneer Monster — Over een kleine mol... (2+)",
     "date": "2027-05-15",
     "source": "lawei",
@@ -63022,6 +65297,20 @@
     "url": "https://www.concertgebouw.nl/concerten/45913191-authentieke-uitvoering-van-mozarts-requiem"
   },
   {
+    "title": "Culturele bijeenkomst Oudeschoot",
+    "date": "2027-05-16",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "P6 of P8",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Dolly Dots de Musical",
     "date": "2027-05-16",
     "source": "atlastheater",
@@ -63081,6 +65370,20 @@
     "url": "https://www.espn.nl/voetbal/wedstrijd/_/gameId/401875781",
     "gender": "heren",
     "sport": "voetbal"
+  },
+  {
+    "title": "Heaven Open Air",
+    "date": "2027-05-16",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "P6 Terrein",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "James Marriott",
@@ -63154,6 +65457,19 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/2202832363/pinkster-fair-op-park-drentheland"
   },
   {
+    "title": "Pinksterkermis",
+    "date": "2027-05-16",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Ravels meesterlijke balletmuziek Daphnis et Chloé",
     "date": "2027-05-16",
     "source": "concertgebouw",
@@ -63198,6 +65514,20 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2192618848/step-elfstedentocht"
   },
   {
+    "title": "Waddenmarkt",
+    "date": "2027-05-16",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "time": "11:00",
+    "venue": "Pieterburen, Hoofdstraat 93",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Yuri Honing Acoustic Quartet - This Is Not David Bowie",
     "date": "2027-05-16",
     "source": "concertgebouw",
@@ -63212,6 +65542,20 @@
     "genre": "overig",
     "venue": "Melkweg, Amsterdam",
     "url": "https://www.melkweg.nl/nl/agenda/allie-sherlock-17-05-2027/"
+  },
+  {
+    "title": "Culturele bijeenkomst Oudeschoot",
+    "date": "2027-05-17",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "P6 of P8",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Dolly Dots de Musical",
@@ -63254,6 +65598,19 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1355235447/motor-elfstedentocht"
   },
   {
+    "title": "Pinksterkermis",
+    "date": "2027-05-17",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Poppentheater La Profesora",
     "date": "2027-05-17",
     "source": "friesland.nl",
@@ -63261,6 +65618,19 @@
     "city": "Beetsterzwaag",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2205991600/poppentheater-la-profesora"
+  },
+  {
+    "title": "Skoattermerke",
+    "date": "2027-05-17",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Marktweg",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Svaneborg Kardyb",
@@ -63309,6 +65679,20 @@
     "province": "Groningen",
     "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/2443964853/conor-mclain",
     "category": "Muziek overig"
+  },
+  {
+    "title": "Culturele bijeenkomst Oudeschoot",
+    "date": "2027-05-18",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "P6 of P8",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Dragged Into Sunlight - + Mizmor + This Gift Is A Curse",
@@ -63429,6 +65813,21 @@
     "genre": "overig",
     "venue": "TivoliVredenburg, Utrecht",
     "url": "https://www.tivolivredenburg.nl/agenda/30473182/grayson-capps-corky-hughes-19-05-2027"
+  },
+  {
+    "title": "Kermis",
+    "date": "2027-05-19",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "date_end": "2027-05-22",
+    "venue": "Uithuizermeeden, Johan van Veenplein",
+    "city": "Uithuizermeeden",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Nabil - Daar is hij weer!",
@@ -63939,6 +66338,20 @@
     "category": "Muziek overig"
   },
   {
+    "title": "Super bingo",
+    "date": "2027-05-21",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "venue": "Baflo",
+    "city": "Baflo",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Syrène Saxofoonkwartet",
     "date": "2027-05-21",
     "source": "tivolivredenburg",
@@ -64103,6 +66516,18 @@
     "url": "https://www.ticketmaster.nl/event/het-dikste-cafe-aan-de-haven-%7C-vip-deck-tickets/964869693?language=en-us"
   },
   {
+    "title": "Hollands Tentfeest",
+    "date": "2027-05-22",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Jeangu Macrooy",
     "date": "2027-05-22",
     "source": "melkweg",
@@ -64231,6 +66656,20 @@
     "genre": "overig",
     "venue": "TivoliVredenburg, Utrecht",
     "url": "https://www.tivolivredenburg.nl/agenda/12141921/siiga-22-05-2027"
+  },
+  {
+    "title": "Schuurfeest KPJ De Marne",
+    "date": "2027-05-22",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "venue": "Hornhuizen, Ommelanderweg 12",
+    "city": "Hornhuizen",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "The Bentleys - CELEBRATING THE 50’S & 60’S",
@@ -64464,6 +66903,20 @@
     "sport": "voetbal"
   },
   {
+    "title": "Avondvierdaagse",
+    "date": "2027-05-24",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Abe Lenstra Stadion",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Colin Blunstone - support: Jesse Lynn Madera",
     "date": "2027-05-24",
     "source": "visitgroningen",
@@ -64481,6 +66934,20 @@
     "time": "20:00",
     "venue": "Ziggo Dome, Amsterdam",
     "url": "https://www.ticketmaster.nl/event/greta-van-fleet-into-the-beginning-tickets/978458311?language=en-us"
+  },
+  {
+    "title": "Avondvierdaagse",
+    "date": "2027-05-25",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Abe Lenstra Stadion",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Culture (ft Kenyatta Hill) & Cedric Myton",
@@ -64538,6 +67005,20 @@
     "url": "https://www.ticketmaster.nl/event/10-years-of-jorja-smith-tickets/1964120289?language=en-us"
   },
   {
+    "title": "Avondvierdaagse",
+    "date": "2027-05-26",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Abe Lenstra Stadion",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Bachs Goldberg-variaties door Abel Hox",
     "date": "2027-05-26",
     "source": "concertgebouw",
@@ -64573,6 +67054,18 @@
     "subtitle": "Voor een kleine prijs genieten van topjazzmuzikanten",
     "cats": [
       "jazz"
+    ]
+  },
+  {
+    "title": "Kinderdisco",
+    "date": "2027-05-26",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
     ]
   },
   {
@@ -64632,6 +67125,20 @@
     "province": "Groningen",
     "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/538996381/arie-silvester-1",
     "category": "Cabaret"
+  },
+  {
+    "title": "Avondvierdaagse",
+    "date": "2027-05-27",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Abe Lenstra Stadion",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "BARREL Food Truck Fest 2027",
@@ -64823,6 +67330,20 @@
     ]
   },
   {
+    "title": "Oranjewoud Festival",
+    "date": "2027-05-27",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Overtuin en omstreken",
+    "city": "Oranjewoud",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Pieces of Tomorrow - Tchaikovsky 5",
     "date": "2027-05-27",
     "source": "tivolivredenburg",
@@ -64934,6 +67455,20 @@
     "url": "https://www.theater.nl/from-waterloo-to-dancing-queen?voorstelling=28-05-2027&editie=200714"
   },
   {
+    "title": "GrasPubQuiz",
+    "date": "2027-05-28",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "venue": "Baflo",
+    "city": "Baflo",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Is het leven al begonnen?",
     "date": "2027-05-28",
     "source": "posthuistheater",
@@ -64977,6 +67512,20 @@
     "genre": "overig",
     "venue": "Simplon, Groningen",
     "url": "https://simplon.nl/events/mood-bored-2027/"
+  },
+  {
+    "title": "Oranjewoud Festival",
+    "date": "2027-05-28",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Overtuin en omstreken",
+    "city": "Oranjewoud",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "RATATATATA! -  Lachen, schieten, brullen.",
@@ -65194,6 +67743,35 @@
     "url": "https://www.tivolivredenburg.nl/agenda/31127158/goran-bregovic-his-wedding-and-funeral-band-29-05-2027"
   },
   {
+    "title": "Graspop 2027",
+    "date": "2027-05-29",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "venue": "Baflo",
+    "city": "Baflo",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Hallimalli Kolkzicht",
+    "date": "2027-05-29",
+    "source": "gem_achtkarspelen",
+    "genre": "overig",
+    "time": "21:00",
+    "venue": "De Kolk 23, Surhuisterveen",
+    "city": "Surhuisterveen",
+    "province": "Friesland",
+    "url": "https://www.achtkarspelen.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Kunstwark in 't Park",
     "date": "2027-05-29",
     "source": "drenthe.nl",
@@ -65258,6 +67836,34 @@
     "genre": "overig",
     "venue": "TivoliVredenburg, Utrecht",
     "url": "https://www.tivolivredenburg.nl/agenda/79047156/nieuw-amsterdams-peil-29-05-2027"
+  },
+  {
+    "title": "Oranjewoud Festival",
+    "date": "2027-05-29",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Overtuin en omstreken",
+    "city": "Oranjewoud",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Outletmarkt",
+    "date": "2027-05-29",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Centrum Heerenveen",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Paul Haenen - 50 jaar Margreet Dolman",
@@ -65434,6 +68040,20 @@
     "venue": "Kielzog, Winschoten",
     "url": "https://www.kielzog.nl/evenementen/lustrum-culturenfeesten?instance=yesplan-4153289473-1778240637",
     "subtitle": "Feest vieren kan op allerlei manieren."
+  },
+  {
+    "title": "Oranjewoud Festival",
+    "date": "2027-05-30",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Overtuin en omstreken",
+    "city": "Oranjewoud",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Schubert Octet",
@@ -65676,6 +68296,32 @@
     ]
   },
   {
+    "title": "Oskerder Kermis",
+    "date": "2027-06-03",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "date_end": "2027-06-06",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Survivalrun De Knipe",
+    "date": "2027-06-03",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "DS Veenweg 22",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Valentina Tóth - Revue Revanche",
     "date": "2027-06-03",
     "source": "lawei",
@@ -65836,6 +68482,19 @@
     "url": "https://www.atlastheater.nl/voorstellingen/rocky-mountain-high-a-tribute-to-john-denver-04-jun/"
   },
   {
+    "title": "Survivalrun De Knipe",
+    "date": "2027-06-04",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "DS Veenweg 22",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "The Kik Hertaalt The Beatles (1962-1966)",
     "date": "2027-06-04",
     "source": "spotgroningen.nl",
@@ -65901,6 +68560,19 @@
     "city": "Emmen",
     "province": "Drenthe",
     "url": "https://www.drenthe.nl/evenementen-activiteiten/1410267435/nhung-dam-legende-van-de-witte-slang-2"
+  },
+  {
+    "title": "Survivalrun De Knipe",
+    "date": "2027-06-05",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "DS Veenweg 22",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "The Kik",
@@ -66070,6 +68742,19 @@
     "url": "https://www.concertgebouw.nl/concerten/45744921-stabat-mater-nisi-dominus-altus-alexander-chance-sopraan-silvia-frigato"
   },
   {
+    "title": "Survivalrun De Knipe",
+    "date": "2027-06-06",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "DS Veenweg 22",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "The Musical Box",
     "date": "2027-06-06",
     "source": "tivolivredenburg",
@@ -66094,6 +68779,20 @@
     "city": "Nieuw Amsterdam",
     "province": "Drenthe",
     "url": "https://www.drenthe.nl/evenementen-activiteiten/2730340276/tuinconcert-met-jazzuzzy"
+  },
+  {
+    "title": "Waddenmarkt",
+    "date": "2027-06-06",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "time": "11:00",
+    "venue": "Pieterburen, Hoofdstraat 93",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Leon Bridges",
@@ -66269,6 +68968,20 @@
     "category": "Muziek overig"
   },
   {
+    "title": "Twee halve finales UEFA Nations League",
+    "date": "2027-06-09",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Abe Lenstra Stadion",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Viggo Waas & Eddie B Wahr - Eigenlijk",
     "date": "2027-06-09",
     "source": "lawei",
@@ -66278,6 +68991,20 @@
     "city": "Drachten",
     "province": "Friesland",
     "url": "https://www.theater.nl/viggo-waas-eddie-b-wahr-eigenlijk?voorstelling=09-06-2027&editie=200737"
+  },
+  {
+    "title": "80 jarig bestaan Buurtvereniging Flora",
+    "date": "2027-06-10",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Grasveldje buurtvereniging",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Chanson 2 - Route du Soleil",
@@ -66331,6 +69058,20 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/1854170175/the-next-streetboys"
   },
   {
+    "title": "Twee halve finales UEFA Nations League",
+    "date": "2027-06-10",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Abe Lenstra Stadion",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Viggo Waas, Eddie B. Wahr & Kees van der Vooren Eigenlijk",
     "date": "2027-06-10",
     "source": "spotgroningen.nl",
@@ -66352,6 +69093,20 @@
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
     "url": "https://www.concertgebouw.nl/concerten/37473506-vivaldis-de-vier-jaargetijden"
+  },
+  {
+    "title": "80 jarig bestaan Buurtvereniging Flora",
+    "date": "2027-06-11",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Grasveldje buurtvereniging",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Ashton Brothers - BROTHERS",
@@ -66463,6 +69218,20 @@
     "url": "https://www.atlastheater.nl/voorstellingen/vallicht-romijn-conen-11-jun/"
   },
   {
+    "title": "80 jarig bestaan Buurtvereniging Flora",
+    "date": "2027-06-12",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Grasveldje buurtvereniging",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Bettie Serveert",
     "date": "2027-06-12",
     "source": "hedon",
@@ -66561,6 +69330,20 @@
     "url": "https://www.atlastheater.nl/voorstellingen/tunnelvisie-jay-francis-12-jun/"
   },
   {
+    "title": "Voorjaarsmarkt",
+    "date": "2027-06-12",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "venue": "Uithuizen",
+    "city": "Uithuizen",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Basement Sessions: Abigail Lapell",
     "date": "2027-06-13",
     "source": "concertgebouw",
@@ -66578,6 +69361,21 @@
     "url": "https://www.concertgebouw.nl/concerten/43931248-composer-in-residence-carlos-simon-en-zijn-gardner-suite"
   },
   {
+    "title": "Feestweek Sinoan Harkema",
+    "date": "2027-06-13",
+    "source": "gem_achtkarspelen",
+    "genre": "overig",
+    "date_end": "2027-06-19",
+    "venue": "Harkema",
+    "city": "Harkema",
+    "province": "Friesland",
+    "url": "https://www.achtkarspelen.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Irina Lankova speelt Schubert en Rachmaninoff",
     "date": "2027-06-13",
     "source": "concertgebouw",
@@ -66593,6 +69391,20 @@
     "city": "Leeuwarden",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2286761633/musica-gloria-2"
+  },
+  {
+    "title": "Troostfinale UEFA Nations League",
+    "date": "2027-06-13",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Abe Lenstra Stadion",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Muzikale Herinneringen",
@@ -66733,6 +69545,20 @@
     "url": "https://www.tivolivredenburg.nl/agenda/87185752/sandrine-17-06-2027"
   },
   {
+    "title": "Simmerskyn Festival",
+    "date": "2027-06-17",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Camping Boarnshiem",
+    "city": "Aldeboarn",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Veldhuis & Kemper - Nieuwe voorstelling",
     "date": "2027-06-17",
     "source": "posthuistheater",
@@ -66774,6 +69600,20 @@
     "city": "Heerenveen",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2426253886/rapalje-easy-free"
+  },
+  {
+    "title": "Simmerskyn Festival",
+    "date": "2027-06-18",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Camping Boarnshiem",
+    "city": "Aldeboarn",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Zeilelfstedentocht",
@@ -66827,6 +69667,18 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/449011224/grrr-ik-ben-een-boze-dino"
   },
   {
+    "title": "Hogelandsternacht 2027",
+    "date": "2027-06-19",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Lieve Marianne - Peter Heerschop",
     "date": "2027-06-19",
     "source": "atlastheater",
@@ -66843,6 +69695,20 @@
     "city": "Emmen",
     "province": "Drenthe",
     "url": "https://www.drenthe.nl/evenementen-activiteiten/610536868/peter-heerschop-lieve-marianne"
+  },
+  {
+    "title": "Simmerskyn Festival",
+    "date": "2027-06-19",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Camping Boarnshiem",
+    "city": "Aldeboarn",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Simply Red - Summer Funk '27",
@@ -66914,6 +69780,20 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/1399012658/de-gruffalo-3-prentenboekjesfestival"
   },
   {
+    "title": "Feestweek Kootstertille",
+    "date": "2027-06-20",
+    "source": "gem_achtkarspelen",
+    "genre": "overig",
+    "date_end": "2027-06-26",
+    "venue": "Kootstertille",
+    "province": "Friesland",
+    "url": "https://www.achtkarspelen.nl/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Grote Pianisten: Hélène Grimaud speelt Beethoven en Schubert",
     "date": "2027-06-20",
     "source": "concertgebouw",
@@ -66976,6 +69856,20 @@
     "url": "https://www.ticketmaster.nl/event/scorpions-tickets/693865262?language=en-us"
   },
   {
+    "title": "Simmerskyn Festival",
+    "date": "2027-06-20",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Camping Boarnshiem",
+    "city": "Aldeboarn",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Simply Red - Summer Funk '27",
     "date": "2027-06-20",
     "source": "ziggodome",
@@ -66983,6 +69877,20 @@
     "time": "20:00",
     "venue": "Ziggo Dome, Amsterdam",
     "url": "https://www.ticketmaster.nl/event/simply-red-summer-funk-27-tickets/1382474657?language=en-us"
+  },
+  {
+    "title": "Waddenmarkt",
+    "date": "2027-06-20",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "time": "11:00",
+    "venue": "Pieterburen, Hoofdstraat 93",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Kansas",
@@ -67045,6 +69953,19 @@
     "category": "Theater overig"
   },
   {
+    "title": "Merke Akkrum",
+    "date": "2027-06-23",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "city": "Akkrum",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Dorpsfeest Anjum 🥳",
     "date": "2027-06-24",
     "source": "friesland.nl",
@@ -67072,6 +69993,19 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2930842279/kinderkunstlab"
   },
   {
+    "title": "Merke Akkrum",
+    "date": "2027-06-24",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "city": "Akkrum",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Anton de Kom, mijn vader",
     "date": "2027-06-25",
     "source": "friesland.nl",
@@ -67095,6 +70029,33 @@
     "genre": "overig",
     "venue": "TivoliVredenburg, Utrecht",
     "url": "https://www.tivolivredenburg.nl/agenda/33618618/lunchconcert-klassiek-25-06-2027"
+  },
+  {
+    "title": "Merke Akkrum",
+    "date": "2027-06-25",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "city": "Akkrum",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Night of the Koemarkt",
+    "date": "2027-06-25",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Crackplein + Oude Koemarkt",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "TRAITRS + Cold Union",
@@ -67122,6 +70083,33 @@
     "url": "https://www.concertgebouw.nl/concerten/46320158-harry-potter-and-the-philosophers-stone-in-concert"
   },
   {
+    "title": "Merke Akkrum",
+    "date": "2027-06-26",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "city": "Akkrum",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Night of the Koemarkt",
+    "date": "2027-06-26",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Crackplein + Oude Koemarkt",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "OrgelPLUS (fiets)tocht “op é klaai” langs Wierum-Hantumhuizen-Holwerd",
     "date": "2027-06-26",
     "source": "friesland.nl",
@@ -67145,6 +70133,18 @@
     "genre": "overig",
     "venue": "TivoliVredenburg, Utrecht",
     "url": "https://www.tivolivredenburg.nl/agenda/61338998/stef-bos-26-06-2027"
+  },
+  {
+    "title": "WinSUMMERfest",
+    "date": "2027-06-26",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Dorpsfeest Anjum 🥳",
@@ -67192,6 +70192,19 @@
     "url": "https://www.ticketmaster.nl/event/jack-johnson-surfilmusic-tour-2027-tickets/1406304223?language=en-us"
   },
   {
+    "title": "Merke Akkrum",
+    "date": "2027-06-27",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "city": "Akkrum",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Midzomer Yin & Adem",
     "date": "2027-06-27",
     "source": "friesland.nl",
@@ -67234,6 +70247,32 @@
     "genre": "overig",
     "venue": "AFAS Live, Amsterdam",
     "url": "https://www.afaslive.nl/agenda/take-that"
+  },
+  {
+    "title": "Merke Akkrum",
+    "date": "2027-06-28",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "city": "Akkrum",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Bedrijvenvoetbal Bedum",
+    "date": "2027-07-01",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "date_end": "2027-07-03",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Noah Kahan",
@@ -67344,6 +70383,18 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1620908847/tsjerkepaad-250-friese-kerken-open-op-zaterdagmiddag"
   },
   {
+    "title": "Zitmaaierrace Baflo",
+    "date": "2027-07-03",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Huiskamerconcert | De Broers Roo",
     "date": "2027-07-04",
     "source": "drenthe.nl",
@@ -67370,6 +70421,20 @@
     "venue": "AFAS Live, Amsterdam",
     "url": "https://www.afaslive.nl/agenda/luna-sabella",
     "image": "https://www.afaslive.nl/files/Agenda/2027/07.-Juli/_1200x630_crop_center-center_none/Luna-Sabella.jpg"
+  },
+  {
+    "title": "Waddenmarkt",
+    "date": "2027-07-04",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "time": "11:00",
+    "venue": "Pieterburen, Hoofdstraat 93",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Jamiroquai",
@@ -67432,6 +70497,20 @@
     "url": "https://www.013.nl/programma/163299/tommy-tilburg"
   },
   {
+    "title": "Molenwijk Live",
+    "date": "2027-07-10",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Gedempte molenwijk",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Robbie Williams",
     "date": "2027-07-10",
     "source": "summerstage",
@@ -67464,6 +70543,20 @@
     "url": "https://www.tivolivredenburg.nl/agenda/72156896/the-revival-tour-11-07-2027"
   },
   {
+    "title": "Waddenmarkt",
+    "date": "2027-07-11",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "time": "11:00",
+    "venue": "Pieterburen, Hoofdstraat 93",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "De Jukebox",
     "date": "2027-07-14",
     "source": "doornroosje",
@@ -67479,6 +70572,20 @@
     "city": "Woudsend",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/586204796/boerenmarkt-woudsend"
+  },
+  {
+    "title": "Waddenmarkt",
+    "date": "2027-07-18",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "time": "11:00",
+    "venue": "Pieterburen, Hoofdstraat 93",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Red Bull District Ride",
@@ -67527,6 +70634,20 @@
     "city": "Harlingen",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2396967505/wad-expeditie"
+  },
+  {
+    "title": "Waddenmarkt",
+    "date": "2027-07-25",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "time": "11:00",
+    "venue": "Pieterburen, Hoofdstraat 93",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Festival Hongerige Wolf",
@@ -67634,6 +70755,20 @@
     "url": "https://www.eventim.nl/noapp/eventseries/4284765?affiliate=3LA"
   },
   {
+    "title": "Waddenmarkt",
+    "date": "2027-08-01",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "time": "11:00",
+    "venue": "Pieterburen, Hoofdstraat 93",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Groningse 4daagse",
     "date": "2027-08-02",
     "source": "groningen_jaarplanning",
@@ -67710,6 +70845,20 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/3691827977/rik-hoogendoorn-en-anke-piersma-met-eerbetoon"
   },
   {
+    "title": "Waddenmarkt",
+    "date": "2027-08-08",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "time": "11:00",
+    "venue": "Pieterburen, Hoofdstraat 93",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Zomerfair op Park Drentheland",
     "date": "2027-08-11",
     "source": "drenthe.nl",
@@ -67717,6 +70866,20 @@
     "city": "Zorgvlied",
     "province": "Drenthe",
     "url": "https://www.drenthe.nl/evenementen-activiteiten/2492216472/zomerfair"
+  },
+  {
+    "title": "Waddenmarkt",
+    "date": "2027-08-15",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "time": "11:00",
+    "venue": "Pieterburen, Hoofdstraat 93",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "CONNECTING THREADS – Composing fragments with tenderness",
@@ -67758,12 +70921,66 @@
     ]
   },
   {
+    "title": "Waddenmarkt",
+    "date": "2027-08-22",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "time": "11:00",
+    "venue": "Pieterburen, Hoofdstraat 93",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Neurosis",
     "date": "2027-08-23",
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
     "url": "https://www.doornroosje.nl/event/neurosis-2/"
+  },
+  {
+    "title": "Gondelvaart Aldeboarn",
+    "date": "2027-08-26",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "city": "Aldeboarn",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Frysk Kampioenskip Ielrikjen",
+    "date": "2027-08-27",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Weiland achter Pastoriesingel 42A",
+    "city": "Tjalleberd",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Gondelvaart Aldeboarn",
+    "date": "2027-08-27",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "city": "Aldeboarn",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "IFKS Skûtsjesilen",
@@ -67844,6 +71061,19 @@
     ]
   },
   {
+    "title": "Gondelvaart Aldeboarn",
+    "date": "2027-08-28",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "city": "Aldeboarn",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Skeeler Elfstedentocht",
     "date": "2027-08-28",
     "source": "friesland.nl",
@@ -67862,6 +71092,19 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3643014125/veiligheidsdag"
   },
   {
+    "title": "Gondelvaart Aldeboarn",
+    "date": "2027-08-29",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "city": "Aldeboarn",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Koffie?",
     "date": "2027-08-29",
     "source": "friesland.nl",
@@ -67878,6 +71121,20 @@
     "time": "13:30",
     "venue": "Neushoorn, Leeuwarden",
     "url": "https://neushoorn.nl/programma"
+  },
+  {
+    "title": "Waddenmarkt",
+    "date": "2027-08-29",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "time": "11:00",
+    "venue": "Pieterburen, Hoofdstraat 93",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Vliegende Hollander | Operaspektakel IJsselmeer",
@@ -67957,6 +71214,20 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2195491924/fantasticus"
   },
   {
+    "title": "Waddenmarkt",
+    "date": "2027-09-05",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "time": "11:00",
+    "venue": "Pieterburen, Hoofdstraat 93",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Ziggy Alberts",
     "date": "2027-09-05",
     "source": "visitgroningen",
@@ -68031,6 +71302,19 @@
     "time": "19:30",
     "venue": "Ziggo Dome, Amsterdam",
     "url": "https://www.ticketmaster.nl/event/kpop-demon-hunters-golden-world-tour-tickets/1911030514?language=en-us"
+  },
+  {
+    "title": "Kermis Bedum",
+    "date": "2027-09-08",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "date_end": "2027-09-12",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Xanadu",
@@ -68161,6 +71445,18 @@
     "url": "https://www.dorpshuisannen.nl/voorstellingen"
   },
   {
+    "title": "Autocross",
+    "date": "2027-09-11",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Hardcore Vrijdag",
     "date": "2027-09-11",
     "source": "neushoorn",
@@ -68284,6 +71580,20 @@
     "url": "https://neushoorn.nl/programma"
   },
   {
+    "title": "Mosselfeest en shantykoren",
+    "date": "2027-09-12",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "time": "11:00",
+    "venue": "Pieterburen, Hoofdstraat 93",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Open Monumentendag",
     "date": "2027-09-12",
     "source": "podiumzuidhaege",
@@ -68382,6 +71692,20 @@
     "url": "https://neushoorn.nl/programma"
   },
   {
+    "title": "UIT festival",
+    "date": "2027-09-17",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Overkluizing Heerenveen",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Van der Laan & Woe Dinsdagmiddag",
     "date": "2027-09-17",
     "source": "spotgroningen.nl",
@@ -68427,6 +71751,20 @@
     "url": "https://www.tivolivredenburg.nl/agenda/69991742/gilbert-osullivan-18-09-2027"
   },
   {
+    "title": "Jaarmarkt",
+    "date": "2027-09-18",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "venue": "Uithuizen",
+    "city": "Uithuizen",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Sivert Høyem",
     "date": "2027-09-18",
     "source": "013",
@@ -68443,6 +71781,34 @@
     "city": "Britsum",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3667586453/tsjerkepaad-42"
+  },
+  {
+    "title": "Turfstekersmarkt",
+    "date": "2027-09-18",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Centrum Heerenveen",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "UIT festival",
+    "date": "2027-09-18",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Overkluizing Heerenveen",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Bluefinger Festival 2027",
@@ -68495,6 +71861,32 @@
     "url": "https://shop.tickets.cm.com/?productid=730d8c22-e526-a142-45fc-b5c793438c5c"
   },
   {
+    "title": "Flaeijelfeesten",
+    "date": "2027-09-23",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Weiland tussen Buitenweg 4 en 7",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Flaeijelfeesten",
+    "date": "2027-09-24",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Weiland tussen Buitenweg 4 en 7",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "The Bruceband Plays Best Of Springsteen & The E-Street Band",
     "date": "2027-09-24",
     "source": "hedon",
@@ -68523,6 +71915,19 @@
     "url": "https://www.tivolivredenburg.nl/agenda/11289488/dotan-25-09-2027"
   },
   {
+    "title": "Flaeijelfeesten",
+    "date": "2027-09-25",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Weiland tussen Buitenweg 4 en 7",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Museumnacht FRL",
     "date": "2027-09-25",
     "source": "friesland.nl",
@@ -68538,6 +71943,19 @@
     "genre": "overig",
     "venue": "Vera, Groningen",
     "url": "https://www.vera-groningen.nl/?post_type=events&p=153673&lang=nl"
+  },
+  {
+    "title": "Flaeijelfeesten",
+    "date": "2027-09-26",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Weiland tussen Buitenweg 4 en 7",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Gewoon Aans, een energieke, eigenzinnige toneelgroep met 'Wat 'n",
@@ -68856,6 +72274,20 @@
     "url": "https://neushoorn.nl/programma"
   },
   {
+    "title": "Feanrun",
+    "date": "2027-10-03",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Centrum",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Groningen Marktendag",
     "date": "2027-10-03",
     "source": "groningen_jaarplanning",
@@ -68930,6 +72362,18 @@
     "url": "https://www.paradiso.nl/nl/programma/tommy-lyon/2914291"
   },
   {
+    "title": "Kermis",
+    "date": "2027-10-06",
+    "source": "gem_veendam",
+    "genre": "overig",
+    "province": "Groningen",
+    "url": "https://www.veendam.nl/Onderwerpen/Recreatie_sport_en_evenementen/Activiteit_of_evenement_organiseren/Evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Veendam",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "The Dublin Legends",
     "date": "2027-10-06",
     "source": "tivolivredenburg",
@@ -68955,6 +72399,18 @@
     "url": "https://www.013.nl/programma/162012/frank-turner-the-sleeping-souls"
   },
   {
+    "title": "Kermis",
+    "date": "2027-10-07",
+    "source": "gem_veendam",
+    "genre": "overig",
+    "province": "Groningen",
+    "url": "https://www.veendam.nl/Onderwerpen/Recreatie_sport_en_evenementen/Activiteit_of_evenement_organiseren/Evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Veendam",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Ross Noble",
     "date": "2027-10-07",
     "source": "tivolivredenburg",
@@ -68969,6 +72425,18 @@
     "genre": "overig",
     "venue": "TivoliVredenburg, Utrecht",
     "url": "https://www.tivolivredenburg.nl/agenda/64440256/dekker-08-10-2027"
+  },
+  {
+    "title": "Kermis",
+    "date": "2027-10-08",
+    "source": "gem_veendam",
+    "genre": "overig",
+    "province": "Groningen",
+    "url": "https://www.veendam.nl/Onderwerpen/Recreatie_sport_en_evenementen/Activiteit_of_evenement_organiseren/Evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Veendam",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "MonkeyJam",
@@ -69036,6 +72504,18 @@
     "province": "Groningen",
     "url": "https://lokaleregelgeving.overheid.nl/CVDR762465",
     "subtitle": "Jaarplanning grote evenementen gemeente Groningen (organisatie: Golazo Athletics; verwacht 30.000 bezoekers)",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
+    "title": "Kermis",
+    "date": "2027-10-09",
+    "source": "gem_veendam",
+    "genre": "overig",
+    "province": "Groningen",
+    "url": "https://www.veendam.nl/Onderwerpen/Recreatie_sport_en_evenementen/Activiteit_of_evenement_organiseren/Evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Veendam",
     "cats": [
       "evenement"
     ]
@@ -69127,6 +72607,18 @@
     "genre": "overig",
     "venue": "Paradiso, Amsterdam",
     "url": "https://www.paradiso.nl/nl/programma/jack-savoretti/2791593"
+  },
+  {
+    "title": "Kermis",
+    "date": "2027-10-10",
+    "source": "gem_veendam",
+    "genre": "overig",
+    "province": "Groningen",
+    "url": "https://www.veendam.nl/Onderwerpen/Recreatie_sport_en_evenementen/Activiteit_of_evenement_organiseren/Evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Veendam",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Popronde bij Podium Zuidhaege",
@@ -69591,6 +73083,20 @@
     "genre": "overig",
     "venue": "Vera, Groningen",
     "url": "https://www.vera-groningen.nl/?post_type=events&p=154647&lang=nl"
+  },
+  {
+    "title": "Herfstfair",
+    "date": "2027-10-24",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "time": "11:00",
+    "venue": "Pieterburen, Hoofdstraat 93",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Het ALTO KWARTET, een verrassende bewerking van Ede Staal’s rijke erfenis",
@@ -70267,6 +73773,20 @@
     "province": "Groningen",
     "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/3063254218/rockit",
     "category": "Muziek overig"
+  },
+  {
+    "title": "Sinterklaasintocht",
+    "date": "2027-11-13",
+    "source": "gem_heerenveen",
+    "genre": "overig",
+    "venue": "Centrum",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.heerenveen.nl/vergunningen/evenementenkalender/",
+    "subtitle": "Evenementenkalender gemeente Heerenveen",
+    "cats": [
+      "evenement"
+    ]
   },
   {
     "title": "Sinterklaasintocht Sneek",
