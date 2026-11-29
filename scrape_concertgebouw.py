@@ -73,7 +73,8 @@ def parse_date(day: int, month_str: str) -> str | None:
         d = date(today.year, month, day)
     except ValueError:
         return None
-    if d < today:
+    # Een evenement dat net voorbij is, blijft een paar dagen op de lijst staan: dat hoort bij dit jaar (export toont alleen toekomst), niet bij volgend jaar
+    if (today - d).days > 30:
         try:
             d = date(today.year + 1, month, day)
         except ValueError:

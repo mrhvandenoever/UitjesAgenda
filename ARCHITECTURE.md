@@ -1169,3 +1169,5 @@ na een regelwijziging. Meerdere tijden op één dag, 00:00 of niets = geen tijd.
 ### Tests (draai ze na een wijziging in het betreffende onderdeel)
 `test_dedupe.py` (28), `test_enrich_times.py` (24), `test_clean_city.py` (12),
 `test_classify.py` (14; laadt `classify()` via `ast`, want `gen_uitjes.py` draait bij import).
+
+**Jaar bij dag+maand-bronnen (2026-11-29):** een scraper die het jaar zelf afleidt, schuift een datum pas naar volgend jaar als die **meer dan 30 dagen** voorbij is (een net voorbij evenement staat nog even op de lijst en blijft dit jaar). `test_year_rollover.py` bewaakt dit op de broncode van alle scrapers. Beter blijft: het jaar uit de bron halen (maandkop, JSON-LD) of de weekdag controleren (dos46, ldodk, OntdekPoort, Uit Drachten).

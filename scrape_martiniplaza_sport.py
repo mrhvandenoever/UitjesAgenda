@@ -74,7 +74,8 @@ def make_date(day: int, month_n: int) -> str | None:
         d = date(year, month_n, day)
     except ValueError:
         return None
-    if d.isoformat() < TODAY:
+    # Een evenement dat net voorbij is, blijft een paar dagen op de lijst staan: dat hoort bij dit jaar (export toont alleen toekomst), niet bij volgend jaar
+    if (date.fromisoformat(TODAY) - d).days > 30:
         try:
             d = date(year + 1, month_n, day)
         except ValueError:

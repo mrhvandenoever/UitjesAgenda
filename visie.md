@@ -69,6 +69,27 @@ Ze bouwen op elkaar: M1 is de schaal, M2 de kwaliteit, M3 het product.
 
 **Succes**: ≥ 7 van de 10 bronnen met recall ≥ 90% en precisie ≥ 95%, elk binnen 15 minuten en < € 1; ≥ 3 van de 5 reparaties correct. **Falen** betekent dat M1 eerst gestructureerde bronnen vraagt (M2-kant) of zich beperkt tot bronnen met JSON-LD/API.
 
+**Uitkomst blind nabouwen (2026-11-29, 10 agenten, elk alleen een URL + regels; niets in productie of `events.db` aangeraakt):**
+
+| bron | productie | agent | recall | precisie | oordeel |
+|---|---|---|---|---|---|
+| gem_hardenberg | 66 | 66 | 100% | 100% | slaagt |
+| OntdekPoort | 181 | 189 | 98% | 100% | slaagt (1 verzoek: `Programma_Items` in de pagina) |
+| Kielzog | 162 | 156 | 93% | 100% | slaagt (3 geannuleerd weggelaten) |
+| Simplon | 55 | 53 | 96% | 98% | slaagt |
+| Doornroosje | 208 | 178 | 98% | 98% | slaagt; agent had het jaar **beter** dan productie (zie hieronder) |
+| Vera | 118 | 58 | 49% | 100% | referentie bevatte 61 spookrijen (zie hieronder); tegen de site: 58/58 |
+| Hunebedcentrum | 3 | 19 | 100% | 15% | productie mist 16 (laadt maar 12 voorkomens); agent compleet |
+| Rotown | 83 | 102 | 97% | 71% | 3 steekproeven van de 'extra' bestaan echt; productie heeft vervuilde titels |
+| De Nieuwe Kolk | 84 | 351 | 98% | 23% | extra's zijn echt, maar scope (theater + film + bieb) is groter dan productie |
+| Uit Drachten | 128 | 227 | 99% | 79% | extra's zijn echt, maar deels geen uitjes (spreekuren, taalcafé): scope, geen fout |
+
+- **Streng gemeten** (de criteria hierboven, productie als maatstaf): **5 van 10** halen recall >= 90% en precisie >= 95%. **Criterium niet gehaald.** De andere vijf falen allemaal doordat de *referentie* (productie) onvolledig, vervuild of smaller is, niet doordat de agent iets miste; dat is mijn lezing en ik heb er per bron een steekproef van 3 op gedaan (rotown, denieuwekolk, uitdrachten: alle 9 bestaan), niet alles nagekeken.
+- **Totaal recall** over alle bronnen: 1005/1088 (92%), inclusief de 61 Vera-spoken in de noemer.
+- **Kosten/tijd:** 80 tot 113 duizend tokens per bron, 1 tot 8 minuten. Een bedrag in euro's heb ik niet gemeten, dus het criterium '< 1 euro' is **niet getoetst**.
+- **Reparatietest (stap 4) is nog niet gedaan.**
+- **Belangrijkste bijvangst: het experiment vond een echte productiefout.** Zie `decisions.md` 2026-11-29 'Spookrijen'.
+
 **Twee gratis nulmetingen ernaast (30 minuten elk)** zonder welke de BHAG een gok blijft:
 - **Volledigheidssteekproef**: neem 30 events van één weekend uit lokale krant en affiches van één regio en tel hoeveel er in de agenda staan. Dat is het eerste echte getal voor doel 1.
 - **Telling aanzetten** (Cloudflare Web Analytics, geen cookies) en twee weken laten lopen: wordt de site gebruikt, en welke filters?

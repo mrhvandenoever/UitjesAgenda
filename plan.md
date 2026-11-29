@@ -16,7 +16,10 @@ Oldambt uitgezocht, beleid scrapen/Chrome/Playwright/AI vastgelegd. Details: `de
 - [ ] Na 1 dec: is de geplande Posthuis-ververs gelukt? Klik in de app bij de taak (`posthuis-agenda-verversen`) één keer op 'Run now' om toestemmingen vooraf goed te keuren
 - [ ] Kiezen welk museum in Drenthe/Friesland als eerste een scraper krijgt (overleg 13)
 - [ ] Telling bekijken: Cloudflare-dashboard -> Workers & Pages -> uitjesagenda -> Metrics -> Web Analytics (aan sinds 2026-11-29; data na de eerstvolgende deployment). Je eigen bezoeken tellen mee
-- [ ] Mag het blind-nabouwen-experiment (M1, visie.md §4) als volgende stap? (overleg 35)
+- [ ] **Betere routes uit het blind-experiment overnemen in productie** (elk een eigen kleine scraper, bewezen door de agent-uitvoer in de scratchpad): Hunebedcentrum (POST `mec_list_load_more`, nu maar 3 van 19), Rotown (volledige lijst + titels schoonmaken + Crawl-delay 10 naleven), De Nieuwe Kolk (hele maandketen i.p.v. 84 van 351; eerst kiezen of film/bieb meetellen), OntdekPoort (één verzoek `Programma_Items`), Uit Drachten (`/wp-json/tribe/events/v1/events`; spreekuren/taalcafé buiten de agenda houden), Vera (GET `admin-ajax.php?action=renderProgramme` zonder Playwright), Doornroosje (jaar uit de maandkop)
+- [ ] Jaar bij evenementen > 12 maanden vooruit: scrapers met alleen dag+maand geven het verkeerde jaar (Doornroosje december 2027). Jaar uit de maandkop of JSON-LD halen waar de bron dat geeft
+- [ ] Reparatietest van het blind-experiment (visie.md §4 stap 4) nog niet gedaan; kosten in euro's nog niet gemeten. Keuze voor Michiel in overleg 35
+- [ ] Alarm voor spookrijen overwegen: een bron met >= 5 rijen die op D+1 zijn aangemaakt met datum D+365 (nu alleen afgedekt door `test_year_rollover.py` op de broncode)
 - [ ] Eigen logboek van vier weken (n=1): per weekend noteren wat je koos en deed, en of het via de agenda kwam (visie.md §6)
 
 **Ik kan oppakken**

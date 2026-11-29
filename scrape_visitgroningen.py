@@ -92,7 +92,8 @@ def parse_date(date_str: str) -> tuple[str, str | None] | None:
             d = date(year, int(month_n), day)
         except ValueError:
             return None
-        if roll_year and not year_m and d.isoformat() < TODAY:
+        # Een evenement dat net voorbij is, blijft een paar dagen op de lijst staan: dat hoort bij dit jaar (export toont alleen toekomst), niet bij volgend jaar
+        if roll_year and not year_m and (date.fromisoformat(TODAY) - d).days > 30:
             try:
                 d = date(year + 1, int(month_n), day)
             except ValueError:
