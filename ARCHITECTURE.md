@@ -1122,3 +1122,5 @@ Verplaatst naar `plan.md` (levend to-do-document, met datering per gevonden issu
 - `events_db.find_same_source_duplicates()` (naast `find_cross_source_duplicates`) wordt in `export_json` toegepast; beide krijgen in productie `sqlite3.Row` (gebruik `_col()` voor optionele kolommen).
 - Rangorde bij ontdubbelen: tier 0 direct, 1 aggregator (`AGGREGATOR_SOURCES`/`AGGREGATOR_ORDER`), 2 planning en `gem_*`; zie decisions.md 2026-11-29 voor de meting.
 - Tests: `test_dedupe.py` (28), `test_enrich_times.py` (15), `test_clean_city.py` (12). Draai alle drie na een wijziging in die onderdelen.
+
+- Indeling (`gen_uitjes.classify`): `test_classify.py` (14 tests) laadt de functie met ast (gen_uitjes.py draait bij import). Klassieke zalen: `CLASSICAL_VENUES`; koorwoorden: `_KLASSIEK_KOOR_PAT`. Zie decisions.md 2026-11-29.

@@ -339,6 +339,16 @@ _kinderen_pat = _re.compile(
     r'basisschool|juf roos|juf braaksel|woezel|'
     r'mees kees|vos & haas|\(\d\+\)', _re.I)
 
+# Koor-/oratorium-woorden die zeker klassiek zijn (2026-11-29, Michiel: ANÚNA stond als Pop / Rock).
+# Met woordgrenzen: 'Hardkoor' (een punkband) mag niet raken. 'ensemble'/'quartet' blijven bewust
+# buiten deze lijst (genre-ambigu, zie de jazz-opmerking in classify).
+_KLASSIEK_KOOR_PAT = _re.compile(
+    r"\bkoor\b|\bkoren\b|kamerkoor|kerstkoor|\bchoir\b|zangvereniging|oratorium|\bmessiah\b|requiem|"
+    r"\bbarok\b|liederen|cantate|cappella|\borgel|organist|\banúna\b|\banuna\b")
+# Zalen waar de terugval 'klassiek' is i.p.v. 'pop' (het Concertgebouw Amsterdam is een klassieke zaal)
+CLASSICAL_VENUES = {'concertgebouw'}
+
+
 def classify(title, cats, source=''):
     t = title.lower()
     if _kinderen_pat.search(t): return 'kinderen'
@@ -388,9 +398,17 @@ def classify(title, cats, source=''):
     # jazz eerst: 'quartet'/'trio'/'ensemble' zijn genre-ambigu en horen niet
     # exclusief bij klassiek (bv. 'Peter Bernstein Quartet' is jazz, geen klassiek)
     if any(w in t for w in ['jazz','blues','soul','swing','funk','bossa','reggae']): return 'jazz'
+    if _KLASSIEK_KOOR_PAT.search(t): return 'klassiek'
     if any(w in t for w in ['orkest','symfon','opera','klassiek',
                              'piano','viool','cello','strijk','filharmonisch','dirigent',
                              'recital']): return 'klassiek'
+    # Klassieke zaal: vóór de brede trefwoorden hieronder ('concert' = pop zou 'Koorconcert' en
+    # 'Lunchconcert' anders pop maken).
+    if source in CLASSICAL_VENUES:
+        # vaste Concertgebouw-reeksen die niet klassiek zijn (2026-11-29)
+        if _re.search(r'scherpdenkers|spraakmakers', t): return 'overig'          # praatprogramma's
+        if _re.search(r'basement sessions|the music of|legend lives on|hommage', t): return 'pop'
+        return 'klassiek'
     if any(w in t for w in ['expositie','tentoonstelling','galerie','biënnale','biennale',
                              'storyworld','stripverhaal','stripmuseum','stripkunst','marilyn']): return 'expo'
     if any(w in t for w in [' theater',' toneel','toneelstuk','voorstelling']): return 'theater'
