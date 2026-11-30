@@ -4,10 +4,8 @@ Levend document, **alleen wat nog open staat** (aangescherpt 2026-11-29, Michiel
 (en waar nodig `ARCHITECTURE.md` / `SCRAPERS.md`) en **verdwijnt het hier**. Keuzes waar Michiel iets over moet beslissen staan in `overleg.md`.
 De volledige oude tekst (sessiesecties 2026-08 t/m 2026-11-28, ~170 afgevinkte punten) staat in git: `git show bf885a3:plan.md`.
 
-## Laatste sessie: 2026-11-29
-Gemeentelijke evenementenkalenders (10 gemeenten), Uit Drachten, ontdubbelen uitgebreid, enrich_times (69% -> 16% zonder tijd), Posthuis elke 2 weken, Supabase hervat + alarm, Cloudflare-telling,
-`visie.md` (BHAG, moonshots), **blind-nabouwexperiment** (5/10 streng, rest door onvolledige referentie), **reparatietest 5/5**, **fout gevonden en opgelost: 248 spookrijen een jaar vooruit** (`test_year_rollover.py`),
-Vera/Doornroosje/OntdekPoort/Hunebedcentrum/De Nieuwe Kolk herbouwd. Details: `decisions.md` 2026-11-29. Stand: 93/93 scrapers OK, geen alarmen, 6 testbestanden groen.
+## Laatste sessie: 2026-11-29 / 2026-11-30
+Spookrijen (jaar+1) gevonden en opgelost, alarmen SPOOK/DIP, status per event (uitverkocht-badge), `delete_stale` (hernoemde events opruimen), 17+ scrapers zonder Playwright herbouwd (o.a. Paradiso 404 events, Concertgebouw, GelreDome, Effenaar, Princessehof), Expo Hal Assen, De Bonte Wever, 33 museumscrapers, alternatief voor De Doelen (Rotterdams Philharmonisch Orkest), jaar via weekdag bij aggregators, reparatietest 5/5. Details: `decisions.md` 2026-11-29 en 2026-11-30. Stand: 128 scrapers (127/128 in de laatste volledige run; Paradiso kwam in quarantaine door de 600 s-limiet en is hersteld met een tijdbudget), 9 testbestanden groen.
 
 ## Open
 
@@ -20,6 +18,8 @@ Vera/Doornroosje/OntdekPoort/Hunebedcentrum/De Nieuwe Kolk herbouwd. Details: `d
 - [ ] Musea die nog niet gescrapet zijn: heropening afwachten en dan bouwen (Museum aan de A, Veenpark, Museum Borg Verhildersum, Musea Heiligerlee, Kollumer Museum, Visserijmuseum Zoutkamp, Museum de Wemme); niet onderzocht: Arkmuseum Franeker, Museum De Tiid Bolsward, Tresoar, Kazemattenmuseum, Waddeneilanden-musea, Het Behouden Blik, Legio Museum (SSL-fout), Orvelte, Museum Collectie Brands, Smalspoormuseum
 - [ ] Museumscrapers hebben geen unittests (testniveau 'ran'); de alarmen SPOOK/DIP/NUL vangen sitewijzigingen
 - [ ] `delete_stale` ook voor de andere bronnen met een volledige lijst (nu 9): bij aggregators met meerdere scripts (drenthe.nl, friesland.nl, visitgroningen) eerst per script een eigen sleutel bedenken, en kijken hoeveel verouderde rijen er nog in de database staan (verhuisde of hernoemde evenementen)
+- [ ] Paradiso: nog ~185 sitemap-id's te controleren (ongeveer 3 nachten, tijdbudget 400 s); daarna kijken of Luxtura (14 jan 2027, door RA genoemd) erin staat en of de run binnen de 600 s blijft
+- [ ] Rotterdams Philharmonisch Orkest dekt alleen de eigen concerten in De Doelen; de rest van De Doelen blijft geblokkeerd (hertest maandelijks)
 - [ ] Tivoli gaf 2 nachten op rij 403 om 02:00 (overdag wel 200) en Princessehof gaf 1 nacht 0: morgenochtend controleren; herhaalt het zich, dan een late herpoging voor bronnen die 's nachts 0 geven overwegen (planningswijziging: eerst vragen)
 - [ ] **Bioscopen als bron** (Michiel 2026-11-29: 'mooie toevoeging, goede categorie bij de uitjes'; een bioscoop is iets anders dan een eenmalige film in een dorpshuis): de categorie `film` bestaat nu (Film / Bioscoop, filterknop 🎬). Zoeken welke bioscopen in Groningen/Drenthe/Friesland/Overijssel scrapebaar zijn (bv. Pathé, Euroscoop/Kinepolis, Slieker Film, Cinema Winschoten via Visit Groningen); ontwerpvraag: één rij per film per dag met meerdere tijden i.p.v. elke voorstelling apart
 - [ ] Bioscoop-overzicht bouwen (Michiel 2026-11-29: 'later'): eigen weergave voor het gewone filmprogramma van bioscopen, los van de uitjes; hoort bij 'Bioscopen als bron' hierboven. De Nieuwe Kolk neemt nu alleen eenmalige films mee
