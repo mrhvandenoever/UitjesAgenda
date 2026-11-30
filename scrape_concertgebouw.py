@@ -1,165 +1,170 @@
 """
-scrape_concertgebouw.py — Het Concertgebouw (Amsterdam) via headless
-browser (Playwright)
+scrape_concertgebouw.py — Het Concertgebouw (Amsterdam) via de server-gerenderde agenda, zonder browser
 
 Gebruik:
     python scrape_concertgebouw.py              # scrape, sla op in DB
     python scrape_concertgebouw.py --dry-run    # toon events zonder op te slaan
 
-Stond als "AI/Chrome nodig" — eerdere check keek op de homepage (geen
-agenda-link zichtbaar, nav is client-side). De juiste URL is
-/concerten-en-tickets (tip Michiel). Vue.js-app, events gegroepeerd per
-dag (`c-event-overview-list-item-day`-blokken, elk met een `<h3>`-datumkop
-zonder jaartal + één of meer event-`<article>`s). Tiende Playwright-
-scraper. Paginering via `?page=N` — Michiel wees erop dat er ~39 pagina's
-zijn (~700 concerten/jaar), dus we lopen door tot een lege pagina.
+HERBOUWD 2026-11-29 na het tweede blind-experiment: de agenda `/concerten-en-tickets` is server-gerenderd (Nuxt SSR), Playwright was
+niet nodig. Paginering via `?page=N` (15 kaarten per pagina, ~30 pagina's; de eerste is de URL zonder parameter), 1 verzoek per
+seconde, tot de eerste pagina zonder kaarten. De site meldt zelf 'N concerten gevonden': een afwijkend aantal kaarten wordt gemeld.
+(Een eerste inschatting dat deze lijst 24 concerten miste was onjuist: dat waren verouderde rijen in onze database van concerten die
+de site inmiddels een andere titel gaf; zie decisions.md 2026-11-30. Daarom ruimt `delete_stale` nu verouderde rijen op.)
+
+Jaar: elke kaart heeft een label met het jaar ('wo 2 dec 2026', bij een reeks 'wo 2 dec 2026 t/m ...'); de weekdag wordt gecontroleerd.
+Dat vervangt de raadregel (jaar uit dag+maand) die evenementen meer dan 12 maanden vooruit in het verkeerde jaar zette.
+Status staat in de voettekst van de kaart: geannuleerd, vervallen en verplaatst worden overgeslagen (een verplaatst concert staat op zijn
+nieuwe datum als eigen kaart), uitverkocht komt als '(UITVERKOCHT)' achter de titel zodat de export er een badge van maakt.
+
+Genre-signaal (2026-11-29, overleg 32): de kaart toont voor klassieke concerten een lijst componisten/werken (`c-content-list-item`,
+'met onder andere ...'); popconcerten, jazz, hommages en babyconcerten hebben die niet. Dat wordt `cats` klassiek / niet-klassiek.
 """
 
-import re
-import html as html_lib
 import argparse
+import html as html_lib
+import re
+import time
+import urllib.request
 from datetime import date
-from playwright.sync_api import sync_playwright
-from events_db import insert_event, log_scrape, init_db
+
+from events_db import delete_stale, insert_event, log_scrape, init_db
 from page_cache import unchanged
+from ssl_fix import create_context
+
+SSL_CTX = create_context()
 
 SOURCE   = 'concertgebouw'
 BASE_URL = 'https://www.concertgebouw.nl'
 LIST_URL = f'{BASE_URL}/concerten-en-tickets'
 VENUE    = 'Concertgebouw, Amsterdam'
+UA       = 'uitjesagenda/1.0 (hobbyproject regionale uitjes-agenda)'
+TODAY    = date.today().isoformat()
+MAX_PAGES = 80
+PAUSE_S  = 1.05
 
-NL_MONTHS = {
-    'jan': 1, 'feb': 2, 'mrt': 3, 'apr': 4, 'mei': 5, 'jun': 6,
-    'jul': 7, 'aug': 8, 'sep': 9, 'okt': 10, 'nov': 11, 'dec': 12,
-}
-DAY_TITLE_PATTERN = re.compile(r'c-event-overview-list-item-day__title"[^>]*>([^<]+)</h3>')
-ITEM_PATTERN = re.compile(
-    r'href="(/concerten/[^"]+)"[^>]*>.*?c-content__title[^"]*"[^>]*>\s*([^<]+?)\s*</h3>',
-    re.S,
-)
-MAX_PAGES = 60  # veiligheidslimiet, ruim boven de ~39 die Michiel zag
-
-
-def fetch_all_pages() -> list[str]:
-    """Eén browser-instance voor alle pagina's (i.p.v. per pagina een nieuwe
-    Chromium starten — dat zou bij ~39 pagina's onnodig traag zijn)."""
-    pages_html = []
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        page = browser.new_page(user_agent=(
-            'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
-            '(KHTML, like Gecko) Chrome/120.0 Safari/537.36'
-        ))
-        page_num = 0
-        while page_num < MAX_PAGES:
-            url = LIST_URL + (f'?page={page_num}' if page_num else '')
-            page.goto(url, timeout=30000, wait_until='load')
-            page.wait_for_timeout(1500)
-            html = page.content()
-            if not extract_events(html):
-                break
-            pages_html.append(html)
-            page_num += 1
-        browser.close()
-    return pages_html
+MONTHS = {'jan': 1, 'feb': 2, 'mrt': 3, 'apr': 4, 'mei': 5, 'jun': 6, 'jul': 7, 'aug': 8,
+          'sep': 9, 'okt': 10, 'nov': 11, 'dec': 12}
+WEEKDAYS = ['ma', 'di', 'wo', 'do', 'vr', 'za', 'zo']
+LABEL_PAT = re.compile(r'\b(ma|di|wo|do|vr|za|zo)\s+(\d{1,2})\s+([a-z]{3})\w*\s+(\d{4})')
+TOTAL_PAT = re.compile(r'(\d+)\s+concerten\s+gevonden', re.I)
 
 
-def parse_date(day: int, month_str: str) -> str | None:
-    month = NL_MONTHS.get(month_str.lower())
-    if not month:
-        return None
-    today = date.today()
-    try:
-        d = date(today.year, month, day)
-    except ValueError:
-        return None
-    # Een evenement dat net voorbij is, blijft een paar dagen op de lijst staan: dat hoort bij dit jaar (export toont alleen toekomst), niet bij volgend jaar
-    if (today - d).days > 30:
-        try:
-            d = date(today.year + 1, month, day)
-        except ValueError:
-            return None
-    return d.isoformat()
+def fetch(url: str) -> str:
+    req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept-Language': 'nl-NL,nl;q=0.9'})
+    with urllib.request.urlopen(req, timeout=30, context=SSL_CTX) as r:
+        return r.read().decode('utf-8', errors='replace')
 
 
-def extract_events(html_text: str) -> list[tuple[str, str, str, bool]]:
-    """-> lijst van (rel_url, titel, datumtekst-zonder-jaartal, heeft_werkenlijst).
+def text_of(fragment: str) -> str:
+    return re.sub(r'\s+', ' ', html_lib.unescape(re.sub(r'<[^>]+>', ' ', fragment))).strip()
 
-    `heeft_werkenlijst`: de kaart toont een lijst componisten/werken (`c-content-list-item`, 'met
-    onder andere Ponce ...'). Dat is het genre-signaal van de bron zelf (2026-11-29, overleg 32):
-    klassieke concerten hebben die lijst, popconcerten, jazz, hommages en babyconcerten niet."""
-    results = []
-    for block in html_text.split('class="c-event-overview-list-item-day"')[1:]:
-        day_m = DAY_TITLE_PATTERN.search(block)
-        if not day_m:
+
+def parse_cards(page: str) -> list[dict]:
+    cards = []
+    for m in re.finditer(r'<article[^>]*data-component="CardEventAndSeries"[^>]*>(.*?)</article>', page, re.S):
+        c = m.group(1)
+        href = re.search(r'<a href="(/concerten/[^"]+)"', c)
+        title = re.search(r'<h3 class="c-content__title[^>]*>(.*?)</h3>', c, re.S)
+        label = re.search(r'rounded-br-3xl[^>]*>([^<]*)</span>', c)          # 'wo 2 dec 2026'
+        time_el = re.search(r'<time[^>]*>(.*?)</time>', c, re.S)
+        footer = re.search(r'<footer.*?</footer>', c, re.S)
+        status = ' | '.join(text_of(p) for p in re.findall(r'<p class="pt-2 pb-1[^>]*>(.*?)</p>', footer.group(0), re.S)) if footer else ''
+        if not (href and title):
             continue
-        date_text = day_m.group(1).strip()
-        for article in re.findall(r'<article.*?</article>', block, re.S):
-            for rel_url, title in ITEM_PATTERN.findall(article):
-                results.append((rel_url, title, date_text, 'c-content-list-item' in article))
-    return results
+        cards.append({'href': href.group(1), 'title': text_of(title.group(1)), 'label': label.group(1).strip() if label else '',
+                      'time_text': text_of(time_el.group(1)) if time_el else '', 'status': status.lower(),
+                      'has_works': 'c-content-list-item' in c})
+    return cards
+
+
+def parse_label(label: str) -> list[date]:
+    """'wo 2 dec 2026' of 'wo 2 dec 2026 t/m do 3 dec 2026' -> datums; het jaar komt uit de bron, de weekdag wordt gecontroleerd."""
+    days = []
+    for weekday, day, month, year in LABEL_PAT.findall(label):
+        try:
+            d = date(int(year), MONTHS[month], int(day))
+        except (KeyError, ValueError):
+            return []
+        if WEEKDAYS[d.weekday()] != weekday:
+            return []
+        days.append(d)
+    return days
+
+
+def fetch_cards() -> tuple[list[dict], int | None]:
+    cards, total = [], None
+    for n in range(MAX_PAGES):
+        if n:
+            time.sleep(PAUSE_S)
+        page = fetch(LIST_URL if n == 0 else f'{LIST_URL}?page={n + 1}')
+        if total is None:
+            m = TOTAL_PAT.search(text_of(page))
+            total = int(m.group(1)) if m else None
+        batch = parse_cards(page)
+        if not batch:
+            break
+        cards += batch
+    return cards, total
+
+
+def build_events(cards: list[dict]) -> list[dict]:
+    # Veiligheid: zijn er (bijna) geen kaarten met een werkenlijst, dan is de opmaak vermoedelijk gewijzigd;
+    # markeer dan niets als 'niet-klassiek' (classify valt terug op klassiek voor deze zaal).
+    works_detection_ok = bool(cards) and sum(1 for c in cards if c['has_works']) / len(cards) >= 0.2
+    if not works_detection_ok:
+        print("  LET OP: bijna geen kaarten met een werkenlijst gevonden; genre-signaal uitgeschakeld")
+    events = []
+    for c in cards:
+        days = parse_label(c['label'])
+        if not days or any(w in c['status'] for w in ('geannuleerd', 'vervallen', 'verplaatst')):
+            continue
+        start, end = days[0], days[-1]
+        if end.isoformat() < TODAY:
+            continue
+        tm = re.search(r'(\d{1,2}):(\d{2})', c['time_text'])
+        title = c['title'] + (' (UITVERKOCHT)' if 'uitverkocht' in c['status'] else '')
+        ev = {'title': title, 'date': start.isoformat(), 'time': f'{int(tm.group(1)):02d}:{tm.group(2)}' if tm else None,
+              'venue': VENUE, 'url': BASE_URL + c['href'], 'source': SOURCE}
+        if end != start:
+            ev['date_end'] = end.isoformat()
+        if c['has_works']:
+            ev['cats'] = ['klassiek']
+        elif works_detection_ok:
+            ev['cats'] = ['niet-klassiek']       # geen werkenlijst: classify() beslist (jazz/kinderen/pop)
+        events.append(ev)
+    return events
 
 
 def scrape(dry_run: bool = False) -> tuple[int, int]:
     init_db()
-
     try:
-        pages_html = fetch_all_pages()
+        cards, total = fetch_cards()
+        if not cards:
+            raise RuntimeError('geen kaarten gevonden (site-structuur gewijzigd?)')
+        all_events = build_events(cards)
     except Exception as e:
         print(f"  FOUT: {e}")
         return 0, 0
+    print(f"  {len(cards)} kaarten (de site meldt {total}), {len(all_events)} events na filteren")
+    if total is not None and total != len(cards):
+        print(f"  LET OP: de site meldt {total} concerten maar er zijn {len(cards)} kaarten gelezen")
 
-    all_items = []
-    for html_text in pages_html:
-        all_items.extend(extract_events(html_text))
-
-    print(f"  {len(all_items)} events over {len(pages_html)} pagina's")
-    # Veiligheid: zijn er (bijna) geen kaarten met een werkenlijst, dan is de opmaak vermoedelijk gewijzigd;
-    # markeer dan niets als 'niet-klassiek' (classify valt terug op klassiek voor deze zaal).
-    works_detection_ok = bool(all_items) and sum(1 for it in all_items if it[3]) / len(all_items) >= 0.2
-    if not works_detection_ok:
-        print("  LET OP: bijna geen kaarten met een werkenlijst gevonden; genre-signaal uitgeschakeld")
-
-    found = added = 0
-    all_events = []
-    for rel_url, title, date_text, has_works in all_items:
-        m = re.match(r'\w+ (\d{1,2}) (\w+)', date_text)
-        if not m:
-            continue
-        iso_date = parse_date(int(m.group(1)), m.group(2))
-        title = html_lib.unescape(title).strip()
-        if not iso_date or not title:
-            continue
-        found += 1
-        ev = {
-            'title':  title,
-            'date':   iso_date,
-            'venue':  VENUE,
-            'url':    f'{BASE_URL}{rel_url}',
-            'source': SOURCE,
-        }
-        if has_works:
-            ev['cats'] = ['klassiek']
-        elif works_detection_ok:
-            ev['cats'] = ['niet-klassiek']       # geen werkenlijst: classify() beslist (jazz/kinderen/pop)
-        if dry_run:
-            print(f"    [{ev['date']}] {ev['title']}")
-        else:
-            all_events.append(ev)
-
-    if not dry_run:
-        if unchanged(SOURCE, all_events):
-            log_scrape(SOURCE, found, 0, notes='ongewijzigd sinds vorige run, geskipt')
-            print(f"✓ Klaar: {found} gevonden, geen wijzigingen sinds vorige run (geskipt)")
-            return found, 0
+    found = len(all_events)
+    if dry_run:
         for ev in all_events:
-            if insert_event(ev):
-                added += 1
-        log_scrape(SOURCE, found, added)
-        print(f"✓ Klaar: {found} gevonden, {added} nieuw in DB")
-    else:
+            print(f"    [{ev['date']} {ev['time'] or '?'}] {ev['title']}  {ev.get('cats', '')}")
         print(f"\nDry-run: {found} events gevonden (niets opgeslagen)")
+        return found, 0
 
+    delete_stale(SOURCE, all_events)
+    if unchanged(SOURCE, all_events):
+        log_scrape(SOURCE, found, 0, notes='ongewijzigd sinds vorige run, geskipt')
+        print(f"✓ Klaar: {found} gevonden, geen wijzigingen sinds vorige run (geskipt)")
+        return found, 0
+
+    added = sum(1 for ev in all_events if insert_event(ev))
+    log_scrape(SOURCE, found, added)
+    print(f"✓ Klaar: {found} gevonden, {added} nieuw in DB")
     return found, added
 
 
@@ -168,5 +173,5 @@ if __name__ == '__main__':
     parser.add_argument('--dry-run', action='store_true')
     args = parser.parse_args()
 
-    print(f"Scraping Concertgebouw (Playwright, headless) [{'dry-run' if args.dry_run else 'live'}]...")
+    print(f"Scraping Concertgebouw (plain urllib) [{'dry-run' if args.dry_run else 'live'}]...")
     scrape(dry_run=args.dry_run)

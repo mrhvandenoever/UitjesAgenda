@@ -633,6 +633,42 @@ def split_status(title: str) -> tuple[str, str | None]:
     return title, None
 
 
+def delete_stale(source: str, events: list[dict], today: str | None = None, conn=None, quiet: bool = False) -> int:
+    """Verwijder toekomstige rijen van `source` die de bron in de LAATSTE VOLLEDIGE lijst niet meer meldt.
+    Aanleiding (2026-11-30): een insert is een upsert op (genormaliseerde titel, datum); verandert een bron de titel van een concert
+    ('Feestconcert door het Nederlands Philharmonisch' -> 'Feestconcert met Lorenzo Viotti'), dan blijft de oude rij voor altijd
+    staan naast de nieuwe (Concertgebouw: 31 verouderde rijen). Alleen gebruiken voor bronnen waarvan de lijst het HELE komende
+    programma is, niet voor aggregators met meerdere scripts onder één bronnaam of lijsten die per nacht gedeeltelijk zijn.
+    Veiligheid: niets verwijderen als de nieuwe lijst minder dan 80% van het aantal bestaande toekomstige rijen heeft (gedeeltelijke
+    run) of als er meer dan 10 en meer dan 25% van de rijen tegelijk verdwijnt (waarschijnlijk een kapotte bron). Elke verwijderde
+    rij wordt gemeld. Geeft het aantal verwijderde rijen terug."""
+    today = today or datetime.now().strftime('%Y-%m-%d')
+    own = conn is None
+    conn = conn or get_conn()
+    rows = conn.execute("SELECT id, title, date FROM events WHERE source=? AND (date>=? OR (date_end IS NOT NULL AND date_end>=?))",
+                        (source, today, today)).fetchall()
+    keep = {(normalize_title(split_status(e['title'])[0]), e['date']) for e in events}
+    stale = [r for r in rows if (normalize_title(split_status(r['title'])[0]), r['date']) not in keep]
+    deleted = 0
+    if rows and stale:
+        if len(events) < 0.8 * len(rows):
+            if not quiet:
+                print(f"  delete_stale: lijst ({len(events)}) kleiner dan 80% van de {len(rows)} rijen; niets verwijderd")
+        elif len(stale) > 10 and len(stale) > 0.25 * len(rows):
+            if not quiet:
+                print(f"  WAARSCHUWING: {len(stale)} van {len(rows)} rijen verdwenen tegelijk; niets verwijderd (bron kapot of gewijzigd?)")
+        else:
+            for r in stale:
+                if not quiet:
+                    print(f"  verdwenen uit de bron, verwijderd: {r['date']} {r['title']}")
+            conn.executemany('DELETE FROM events WHERE id=?', [(r['id'],) for r in stale])
+            conn.commit()
+            deleted = len(stale)
+    if own:
+        conn.close()
+    return deleted
+
+
 def export_json(json_path: str = None, min_date: str = None) -> int:
     """
     Exporteer events naar events_categorized.json (compatibel met gen_uitjes.py).

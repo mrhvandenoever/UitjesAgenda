@@ -1,113 +1,105 @@
 """
-scrape_effenaar.py — Effenaar (Eindhoven) via headless browser (Playwright)
+scrape_effenaar.py — Effenaar (Eindhoven) via de server-gerenderde agenda, zonder browser
 
 Gebruik:
     python scrape_effenaar.py              # scrape, sla op in DB
     python scrape_effenaar.py --dry-run    # toon events zonder op te slaan
 
-Stond als "AI/Chrome nodig" in SCRAPERS.md. Eerdere pogingen gebruikten de
-verkeerde URL (`/programma`, geeft een 404 die zelf weer CMS-content-block-
-metadata bevat — vandaar de eerdere conclusie "150 datum-strings maar bleek
-CMS-metadata, geen events"). De juiste URL is `/agenda`; daar rendert
-Playwright een gewoon `agenda-card`-grid met titel, subtitel, datum (mét
-jaartal, dus geen jaartal-inferentie nodig) en zaal. Vierde Playwright-
-scraper.
+HERBOUWD 2026-11-30 na het derde blind-experiment. `https://www.effenaar.nl/agenda` is een Next.js-pagina: de server-gerenderde HTML bevat in
+`<script id="__NEXT_DATA__">` de volledige lijst (Algolia-serverState, `hitsPerPage` 1000, dus geen paginering) met datum-timestamp (12:00 UTC op
+de dag zelf: het jaar komt dus uit de bron), titel, zaal, slug en status ('sold_out', 'cancelled'). Eén verzoek per run, eerlijke UA, geen
+API-sleutel. Playwright was niet nodig.
+
+Status: geannuleerd en niet-gepubliceerd worden overgeslagen, uitverkocht komt als '(UITVERKOCHT)' achter de titel. Events bij een andere zaal
+dan de eigen zalen (Altstadt, Café Wilhelmina, POPEI, Café The Jack) krijgen die zaal als venue.
+De aanvangstijd staat alleen op de detailpagina (1,8 MB per pagina, 70+ stuks); die halen we hier bewust NIET op: `enrich_times.py` vult de
+tijden aan (max 400 pagina's per nacht, met cache). De blinde versie haalde ze zelf op met een eigen cache en 74 verzoeken per koude run.
+De lijst wordt gecontroleerd op volledigheid: `nbHits` moet het aantal ontvangen hits zijn en er mag maar één pagina zijn.
 """
 
-import re
 import argparse
-from datetime import date
-from playwright.sync_api import sync_playwright
-from events_db import insert_event, log_scrape, init_db
+import json
+import re
+import urllib.request
+from datetime import date, datetime, timezone
+
+from events_db import delete_stale, init_db, insert_event, log_scrape
 from page_cache import unchanged
+from ssl_fix import create_context
+
+SSL_CTX = create_context()
 
 SOURCE   = 'effenaar'
 BASE_URL = 'https://www.effenaar.nl'
 URL      = f'{BASE_URL}/agenda'
 VENUE    = 'Effenaar, Eindhoven'
-
-NL_MONTHS = {
-    'jan': 1, 'feb': 2, 'mrt': 3, 'apr': 4, 'mei': 5, 'jun': 6,
-    'jul': 7, 'aug': 8, 'sep': 9, 'okt': 10, 'nov': 11, 'dec': 12,
-}
-ITEM_PATTERN = re.compile(
-    r'agenda-card" href="(/agenda/[^"]+)">.*?'
-    r'card-title">([^<]+)</h3>.*?'
-    r'card-info-date">\w+ (\d{1,2}) (\w+) (\d{4})</div>'
-    r'(?:<div class="card-info-location">.*?>([^<]+)</div>)?',
-    re.S,
-)
+UA       = 'uitjesagenda/1.0 (hobbyproject regionale uitjes-agenda)'
+TODAY    = date.today()
+OWN_HALLS = {'Grote zaal', 'Kleine Zaal', 'Restaurant', 'Meerdere locaties'}
 
 
-def fetch_rendered_html() -> str:
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        page = browser.new_page(user_agent=(
-            'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
-            '(KHTML, like Gecko) Chrome/120.0 Safari/537.36'
-        ))
-        page.goto(URL, timeout=45000, wait_until='networkidle')
-        page.wait_for_timeout(2500)
-        html = page.content()
-        browser.close()
-        return html
+def fetch(url: str) -> str:
+    req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept-Language': 'nl-NL,nl;q=0.9'})
+    with urllib.request.urlopen(req, timeout=40, context=SSL_CTX) as r:
+        return r.read().decode('utf-8', errors='replace')
 
 
-def parse_date(day: int, month_str: str, year: int) -> str | None:
-    month = NL_MONTHS.get(month_str.lower())
-    if not month:
-        return None
-    try:
-        return date(year, month, day).isoformat()
-    except ValueError:
-        return None
+def parse_hits(page: str) -> list[dict]:
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', page, re.S)
+    if not m:
+        raise RuntimeError('geen __NEXT_DATA__ in de pagina (bot-controle of gewijzigde site); gestopt, niet omzeild')
+    queries = json.loads(m.group(1))['props']['pageProps']['dehydrated']['queries']
+    collection = next(q for q in queries if q['queryKey'] == 'events-collection-nl')
+    result = collection['state']['data']['pageData']['algolia']['serverState']['initialResults']['production_events']['results'][0]
+    hits = result['hits']
+    if result['nbPages'] != 1 or result['nbHits'] != len(hits):
+        raise RuntimeError(f"lijst onvolledig: nbHits={result['nbHits']} hits={len(hits)} nbPages={result['nbPages']}")
+    return hits
+
+
+def build_events(hits: list[dict]) -> list[dict]:
+    events = []
+    for h in hits:
+        if not h.get('published', True) or h.get('state') == 'cancelled':
+            continue
+        day = datetime.fromtimestamp(h['date'], timezone.utc).date()
+        if day < TODAY:
+            continue
+        halls = [loc['title'] for loc in h.get('locations', [])]
+        venue = VENUE if not halls or all(x in OWN_HALLS for x in halls) else f'{halls[0].strip()}, Eindhoven'
+        events.append({
+            'title': h['title'].strip() + (' (UITVERKOCHT)' if h.get('state') == 'sold_out' else ''),
+            'date': day.isoformat(), 'venue': venue, 'url': BASE_URL + h['slug'], 'source': SOURCE,
+        })
+    return events
 
 
 def scrape(dry_run: bool = False) -> tuple[int, int]:
     init_db()
     try:
-        html = fetch_rendered_html()
+        all_events = build_events(parse_hits(fetch(URL)))
+        if not all_events:
+            raise RuntimeError('geen events gevonden (site-structuur gewijzigd?)')
     except Exception as e:
         print(f"  FOUT: {e}")
         return 0, 0
 
-    matches = ITEM_PATTERN.findall(html)
-    print(f"  {len(matches)} events op de gerenderde agenda-pagina")
-
-    found = added = 0
-    all_events = []
-    for rel_url, title, day, month_str, year, location in matches:
-        iso_date = parse_date(int(day), month_str, int(year))
-        title = title.strip()
-        if not iso_date or not title:
-            continue
-        found += 1
-        venue = f'{location.strip()}, Eindhoven (Effenaar)' if location and location.strip() else VENUE
-        ev = {
-            'title':  title,
-            'date':   iso_date,
-            'venue':  venue,
-            'url':    f'{BASE_URL}{rel_url}',
-            'source': SOURCE,
-        }
-        if dry_run:
-            print(f"    [{ev['date']}] {ev['title']} @ {ev['venue']}")
-        else:
-            all_events.append(ev)
-
-    if not dry_run:
-        if unchanged(SOURCE, all_events):
-            log_scrape(SOURCE, found, 0, notes='ongewijzigd sinds vorige run, geskipt')
-            print(f"✓ Klaar: {found} gevonden, geen wijzigingen sinds vorige run (geskipt)")
-            return found, 0
+    found = len(all_events)
+    if dry_run:
         for ev in all_events:
-            if insert_event(ev):
-                added += 1
-        log_scrape(SOURCE, found, added)
-        print(f"✓ Klaar: {found} gevonden, {added} nieuw in DB")
-    else:
+            print(f"    [{ev['date']}] {ev['title']} @ {ev['venue']}")
         print(f"\nDry-run: {found} events gevonden (niets opgeslagen)")
+        return found, 0
 
+    delete_stale(SOURCE, all_events)
+    if unchanged(SOURCE, all_events):
+        log_scrape(SOURCE, found, 0, notes='ongewijzigd sinds vorige run, geskipt')
+        print(f"✓ Klaar: {found} gevonden, geen wijzigingen sinds vorige run (geskipt)")
+        return found, 0
+
+    added = sum(1 for ev in all_events if insert_event(ev))
+    log_scrape(SOURCE, found, added)
+    print(f"✓ Klaar: {found} gevonden, {added} nieuw in DB")
     return found, added
 
 
@@ -116,5 +108,5 @@ if __name__ == '__main__':
     parser.add_argument('--dry-run', action='store_true')
     args = parser.parse_args()
 
-    print(f"Scraping Effenaar (Playwright, headless) [{'dry-run' if args.dry_run else 'live'}]...")
+    print(f"Scraping Effenaar (plain urllib) [{'dry-run' if args.dry_run else 'live'}]...")
     scrape(dry_run=args.dry_run)

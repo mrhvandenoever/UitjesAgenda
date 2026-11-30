@@ -29,7 +29,7 @@ import urllib.parse
 import urllib.request
 from datetime import date, timedelta
 
-from events_db import insert_event, log_scrape, init_db
+from events_db import delete_stale, init_db, insert_event, log_scrape
 from page_cache import unchanged
 from ssl_fix import create_context
 
@@ -156,6 +156,8 @@ def scrape(dry_run: bool = False) -> tuple[int, int]:
             print(f"    [{ev['date']}{end_txt} {ev['time'] or '?'}] {ev['title']}  {ev.get('cats', '')}")
         print(f"\nDry-run: {found} events gevonden (niets opgeslagen)")
         return found, 0
+
+    delete_stale(SOURCE, all_events)
 
     if unchanged(SOURCE, all_events):
         log_scrape(SOURCE, found, 0, notes='ongewijzigd sinds vorige run, geskipt')

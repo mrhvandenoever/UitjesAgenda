@@ -24,7 +24,7 @@ import html as html_lib
 import argparse
 import urllib.request
 from datetime import date
-from events_db import insert_event, log_scrape, init_db
+from events_db import delete_stale, init_db, insert_event, log_scrape
 from page_cache import unchanged
 from ssl_fix import create_context
 
@@ -148,6 +148,7 @@ def scrape(dry_run: bool = False) -> tuple[int, int]:
             all_events.append(ev)
 
     if not dry_run:
+        delete_stale(SOURCE, all_events)
         if unchanged(SOURCE, all_events):
             log_scrape(SOURCE, found, 0, notes='ongewijzigd sinds vorige run, geskipt')
             print(f"✓ Klaar: {found} gevonden, geen wijzigingen sinds vorige run (geskipt)")
