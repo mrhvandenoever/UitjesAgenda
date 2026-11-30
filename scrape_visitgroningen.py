@@ -15,7 +15,7 @@ import urllib.request
 import ssl
 import re
 import argparse
-from datetime import datetime, date
+from datetime import datetime, date, timedelta
 from events_db import insert_event, log_scrape, init_db
 from page_cache import unchanged
 from ssl_fix import create_context
@@ -80,6 +80,7 @@ def parse_date(date_str: str) -> tuple[str, str | None] | None:
     een date_end op. "t/m N maand" zonder zichtbare startdag blijft bewust
     ongewijzigd (ambigu, zie overleg.md)."""
     s = date_str.strip().lower()
+    weekday = next((i for i, dag in enumerate(('maandag', 'dinsdag', 'woensdag', 'donderdag', 'vrijdag', 'zaterdag', 'zondag')) if dag in s), None)
     for dag in ('maandag', 'dinsdag', 'woensdag', 'donderdag',
                 'vrijdag', 'zaterdag', 'zondag'):
         s = s.replace(dag, '').strip()
@@ -98,6 +99,18 @@ def parse_date(date_str: str) -> tuple[str, str | None] | None:
                 d = date(year + 1, int(month_n), day)
             except ValueError:
                 return None
+        # Geen jaartal in de bron: het jaar waarin de weekdag uit de tekst klopt (eerste jaar vanaf 30 dagen geleden); zo krijgt een
+        # evenement meer dan 12 maanden vooruit niet het verkeerde jaar. Klopt de weekdag in geen enkel jaar, dan blijft de oude schatting.
+        if roll_year and not year_m and weekday is not None:
+            floor = date.fromisoformat(TODAY) - timedelta(days=30)
+            for candidate_year in (year, year + 1, year + 2):
+                try:
+                    cand = date(candidate_year, int(month_n), day)
+                except ValueError:
+                    continue
+                if cand >= floor and cand.weekday() == weekday:
+                    return cand
+
         return d
 
     m_range = re.search(

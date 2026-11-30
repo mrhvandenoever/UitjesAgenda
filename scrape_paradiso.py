@@ -41,6 +41,8 @@ VENUE    = 'Paradiso, Amsterdam'
 UA       = 'uitjesagenda/1.0 (hobbyproject regionale uitjes-agenda)'
 PAUSE_S  = 1.1
 MAX_DETAILS = 120
+TIME_BUDGET_S = 400    # de runner stopt een scraper na 600 s (quarantaine); 2026-11-30 gebeurde dat met 120 detailpagina's van enkele seconden elk
+START    = time.time()
 MIN_ID   = 2780000
 TODAY    = datetime.date.today()
 
@@ -187,6 +189,8 @@ def collect_events(http: Http, cache: dict, conn, save_cache: bool) -> tuple[lis
     todo = sorted((i for i in sitemap_ids if i not in events and i not in cache and int(i) >= MIN_ID), key=int, reverse=True)
     fetched = 0
     for event_id in todo[:MAX_DETAILS]:
+        if time.time() - START > TIME_BUDGET_S:
+            break
         detail = parse_detail(http.get(sitemap_ids[event_id]))
         cache[event_id] = detail
         if save_cache:

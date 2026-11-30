@@ -221,7 +221,7 @@
     ]
   },
   {
-    "title": "Van Achterberghprijs 2026: StudioZAND",
+    "title": "Van Achterberghprijs: studioZAND",
     "date": "2026-07-04",
     "source": "princessehof",
     "genre": "overig",
@@ -229,7 +229,7 @@
     "venue": "Keramiekmuseum Princessehof, Leeuwarden",
     "city": "Leeuwarden",
     "province": "Friesland",
-    "url": "https://princessehof.nl/te-zien-en-te-doen/tentoonstellingen/van-achterberghprijs-2026-studiozand",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/tentoonstellingen/van-achterberghprijs-2026-studiozand",
     "cats": [
       "expositie"
     ]
@@ -341,6 +341,20 @@
     "city": "Leeuwarden",
     "province": "Friesland",
     "url": "https://www.friesmuseum.nl/te-zien-en-te-doen/tentoonstellingen/redbad",
+    "cats": [
+      "expositie"
+    ]
+  },
+  {
+    "title": "Sacha de Boer - SILA",
+    "date": "2026-09-12",
+    "source": "friesscheepvaartmuseum",
+    "genre": "overig",
+    "date_end": "2027-02-28",
+    "venue": "Fries Scheepvaart Museum, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://www.friesscheepvaartmuseum.nl/exposities",
     "cats": [
       "expositie"
     ]
@@ -623,7 +637,7 @@
     "venue": "Keramiekmuseum Princessehof, Leeuwarden",
     "city": "Leeuwarden",
     "province": "Friesland",
-    "url": "https://princessehof.nl/te-zien-en-te-doen/tentoonstellingen/koffie",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/tentoonstellingen/koffie",
     "cats": [
       "expositie"
     ]
@@ -697,6 +711,20 @@
     "url": "https://www.kunstpuntgroningen.nl/en/agenda/de-kunsthof-present-an-duo-exhibition-of-jochem-hamstra-and-dolf-verlinden/",
     "lat": 53.320829,
     "lon": 6.856055,
+    "cats": [
+      "expositie"
+    ]
+  },
+  {
+    "title": "Menonitas – Een wereld buiten onze tijd",
+    "date": "2026-10-17",
+    "source": "museummartena",
+    "genre": "overig",
+    "date_end": "2026-12-06",
+    "venue": "Museum Martena, Franeker",
+    "city": "Franeker",
+    "province": "Friesland",
+    "url": "https://www.museummartena.nl/tentoonstellingen/nu-te-zien",
     "cats": [
       "expositie"
     ]
@@ -929,6 +957,17 @@
     ]
   },
   {
+    "title": "Sinterklaashuis",
+    "date": "2026-11-15",
+    "source": "friesscheepvaartmuseum",
+    "genre": "overig",
+    "date_end": "2026-12-04",
+    "venue": "Fries Scheepvaart Museum, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://www.friesscheepvaartmuseum.nl/actueel/sinterklaashuis"
+  },
+  {
     "title": "Tussentijds ('In Between')",
     "date": "2026-11-15",
     "source": "kunstpuntgroningen",
@@ -1061,7 +1100,7 @@
     "venue": "Keramiekmuseum Princessehof, Leeuwarden",
     "city": "Leeuwarden",
     "province": "Friesland",
-    "url": "https://princessehof.nl/te-zien-en-te-doen/tentoonstellingen/mangano-van-rooy-sound-ceramics-communities​",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/tentoonstellingen/mangano-van-rooy-sound-ceramics-communities",
     "cats": [
       "expositie"
     ]
@@ -1081,7 +1120,7 @@
     ]
   },
   {
-    "title": "Sound, Ceramics & Communities",
+    "title": "Things Fall Apart",
     "date": "2026-11-21",
     "source": "princessehof",
     "genre": "overig",
@@ -1089,21 +1128,7 @@
     "venue": "Keramiekmuseum Princessehof, Leeuwarden",
     "city": "Leeuwarden",
     "province": "Friesland",
-    "url": "https://princessehof.nl/te-zien-en-te-doen/tentoonstellingen/sound-ceramics-communities​",
-    "cats": [
-      "expositie"
-    ]
-  },
-  {
-    "title": "sound sculptures",
-    "date": "2026-11-21",
-    "source": "princessehof",
-    "genre": "overig",
-    "date_end": "2027-10-31",
-    "venue": "Keramiekmuseum Princessehof, Leeuwarden",
-    "city": "Leeuwarden",
-    "province": "Friesland",
-    "url": "https://princessehof.nl/te-zien-en-te-doen/tentoonstellingen/sound-ceramics-communities​",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/tentoonstellingen/things-fall-apart",
     "cats": [
       "expositie"
     ]
@@ -1761,6 +1786,15 @@
     "subtitle": "Een masterclass in spanningsopbouw over een gevierde maar grensoverschrijdende filmmaker."
   },
   {
+    "title": "Theatrale rondleiding - Ode aan de Fantasie",
+    "date": "2026-11-30",
+    "source": "atlastheater",
+    "genre": "overig",
+    "time": "12:30",
+    "venue": "ATLAS Theater, Emmen",
+    "url": "https://www.atlastheater.nl/voorstellingen/voorstelling?perfId=305328"
+  },
+  {
     "title": "Tori Kelly",
     "date": "2026-11-30",
     "source": "tivolivredenburg",
@@ -1775,12 +1809,12 @@
     "source": "rtvnoord_kerstmarkten",
     "genre": "overig",
     "date_end": "2026-12-29",
-    "time": "10:00",
+    "time": "11:00",
     "venue": "Grote Markt 1",
     "city": "Groningen",
     "province": "Groningen",
     "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/1725469147/winterstad-groningen-1",
-    "subtitle": "10:00–00:00 uur",
+    "subtitle": "11:00–00:00 uur",
     "lat": 53.21857,
     "lon": 6.567197,
     "cats": [
@@ -2068,7 +2102,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155666&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155666&lang=en"
   },
   {
     "title": "Samuel Hasselhorn en Ammiel Bushakevitz: Schubert",
@@ -2730,6 +2764,18 @@
     "time": "12:30",
     "venue": "Grote Zaal, Rotterdam",
     "url": "https://www.dedoelen.nl/nl/agenda/openbare-repetitie-n5xz"
+  },
+  {
+    "title": "Openbare repetitie met Olha Dondyk",
+    "date": "2026-12-02",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "12:30",
+    "venue": "De Doelen (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/openbare-repetities",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Orgelwoensdag Concert: Aleksandra Gawrońska-Kozieł",
@@ -3862,7 +3908,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=153759&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=153759&lang=en"
   },
   {
     "title": "110% INDIE",
@@ -4198,7 +4244,7 @@
     "genre": "overig",
     "time": "23:01",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155360&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155360&lang=en"
   },
   {
     "title": "Focus",
@@ -4479,7 +4525,7 @@
     "genre": "overig",
     "time": "20:00",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=153341&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=153341&lang=en"
   },
   {
     "title": "Life in the Fast Lane - The Dutch Eagles",
@@ -4652,6 +4698,18 @@
     "time": "19:15",
     "venue": "TivoliVredenburg, Utrecht",
     "url": "https://www.tivolivredenburg.nl/agenda/95982664/nathan-surquin-ambre-04-12-2026"
+  },
+  {
+    "title": "Nikola Meeuwsen speelt Rachmaninoff",
+    "date": "2026-12-04",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "20:15",
+    "venue": "de Doelen (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/nikola-meeuwsen-speelt-rachmaninoff",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Nikola Meeuwsen speelt Rachmaninoff - Rotterdams Philharmonisch Orkest",
@@ -5717,7 +5775,7 @@
     "genre": "overig",
     "time": "23:00",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155775&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155775&lang=en"
   },
   {
     "title": "Slow Crush + Support",
@@ -6485,6 +6543,22 @@
     ]
   },
   {
+    "title": "Seizoenswandeling Hondsrug",
+    "date": "2026-12-06",
+    "source": "staatsbosbeheer",
+    "genre": "overig",
+    "time": "13:30",
+    "venue": "Hondsrug",
+    "province": "Drenthe",
+    "url": "https://www.staatsbosbeheer.nl/activiteiten/hondsrug/seizoenswandeling-hondsrug",
+    "subtitle": "Ontdek de natuur van de Hondsrug tijdens een seizoenswandeling met gids van Staatsbosbeheer. Een mooie excursie vanuit het buitencentrum Boomkroonpad in Drenthe.",
+    "lat": 52.949836,
+    "lon": 6.745159,
+    "cats": [
+      "actief"
+    ]
+  },
+  {
     "title": "Singer-songwriter Dayna Kurtz",
     "date": "2026-12-06",
     "source": "friesland.nl",
@@ -6820,7 +6894,7 @@
     "genre": "overig",
     "time": "20:00",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=152566&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=152566&lang=en"
   },
   {
     "title": "Het Clubhuis",
@@ -7030,7 +7104,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155671&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155671&lang=en"
   },
   {
     "title": "Alain Clark",
@@ -8270,7 +8344,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154978&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154978&lang=en"
   },
   {
     "title": "VOILÀ",
@@ -8330,6 +8404,18 @@
     "category": "Wereldmuziek"
   },
   {
+    "title": "Beethoven met Martha Argerich",
+    "date": "2026-12-10",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "20:15",
+    "venue": "Grote Zaal, de Doelen",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/beethoven-met-martha-argerich",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Beethoven met Martha Argerich - Rotterdams Philharmonisch Orkest",
     "date": "2026-12-10",
     "source": "dedoelen",
@@ -8360,7 +8446,7 @@
     "genre": "overig",
     "time": "20:00",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=153882&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=153882&lang=en"
   },
   {
     "title": "CLOSECALL Invites PASSION DEEZ & Friends || DIP",
@@ -9062,7 +9148,7 @@
     "url": "https://www.paradiso.nl/programma/zing-nederlands-met-me/2943255"
   },
   {
-    "title": "frytz - + Sir Smitje",
+    "title": "frytz - + Smitje",
     "date": "2026-12-10",
     "source": "doornroosje",
     "genre": "overig",
@@ -9158,6 +9244,18 @@
     "url": "https://www.tivolivredenburg.nl/agenda/16666794/bachs-magnificat-11-12-2026"
   },
   {
+    "title": "Beethoven met Martha Argerich",
+    "date": "2026-12-11",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "20:15",
+    "venue": "Grote Zaal, de Doelen",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/beethoven-met-martha-argerich",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Big Fun in the Big Town (1986)",
     "date": "2026-12-11",
     "source": "melkweg",
@@ -9185,6 +9283,26 @@
     "city": "Leeuwarden",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/808216556/cabaret-cafe-12"
+  },
+  {
+    "title": "Candlelight: Coldplay & Imagine Dragons",
+    "date": "2026-12-11",
+    "source": "natuurmuseumfryslan",
+    "genre": "overig",
+    "venue": "Natuurmuseum Fryslân, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://natuurmuseumfryslan.nl/programma/candlelightconcerten/"
+  },
+  {
+    "title": "Candlelight: Tribute aan ABBA & More",
+    "date": "2026-12-11",
+    "source": "natuurmuseumfryslan",
+    "genre": "overig",
+    "venue": "Natuurmuseum Fryslân, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://natuurmuseumfryslan.nl/programma/candlelightconcerten/"
   },
   {
     "title": "Ciao Lucifer",
@@ -9778,6 +9896,23 @@
     ]
   },
   {
+    "title": "Kerstmarkt Gereformeerde Kerk Onstwedde",
+    "date": "2026-12-11",
+    "source": "rtvnoord_kerstmarkten",
+    "genre": "overig",
+    "time": "15:30",
+    "venue": "Dorpstraat 5",
+    "city": "Onstwedde",
+    "province": "Groningen",
+    "url": "https://kaarten.rtvnoord.nl/kerstmarkten",
+    "subtitle": "Kerststukken, decoraties, rad van avontuur, eten en drinken, kinderclown · 15:30–20:00 uur",
+    "lat": 53.05814405570909,
+    "lon": 6.979064881379587,
+    "cats": [
+      "kerstmarkt"
+    ]
+  },
+  {
     "title": "Kerstmarkt Hoofdvaart-West",
     "date": "2026-12-11",
     "source": "gem_hardenberg",
@@ -10092,6 +10227,22 @@
     "province": "Groningen",
     "url": "https://fraeylemaborg.nl/agenda/mirakel/",
     "subtitle": "Lichtkunstfestival over het landgoed en door het historische park"
+  },
+  {
+    "title": "Moonlight Shopping Stadskanaal",
+    "date": "2026-12-11",
+    "source": "rtvnoord_kerstmarkten",
+    "genre": "overig",
+    "time": "18:00",
+    "city": "Stadskanaal",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/1251389620/moonlight-shoppping-stadskanaal",
+    "subtitle": "18:00–23:00 uur",
+    "lat": 52.985194,
+    "lon": 6.959016,
+    "cats": [
+      "kerstmarkt"
+    ]
   },
   {
     "title": "Moonlight Shopping en X-MAS SHOPPING",
@@ -10440,7 +10591,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=151522&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=151522&lang=en"
   },
   {
     "title": "Theatervoorstelling \"De Veilingmeester\"",
@@ -10915,6 +11066,26 @@
     "cats": [
       "evenement"
     ]
+  },
+  {
+    "title": "Candlelight: Christmas Classics",
+    "date": "2026-12-12",
+    "source": "natuurmuseumfryslan",
+    "genre": "overig",
+    "venue": "Natuurmuseum Fryslân, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://natuurmuseumfryslan.nl/programma/candlelightconcerten/"
+  },
+  {
+    "title": "Candlelight: The Best of Hans Zimmer",
+    "date": "2026-12-12",
+    "source": "natuurmuseumfryslan",
+    "genre": "overig",
+    "venue": "Natuurmuseum Fryslân, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://natuurmuseumfryslan.nl/programma/candlelightconcerten/"
   },
   {
     "title": "Car Community Streetdevils",
@@ -11419,7 +11590,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=153202&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=153202&lang=en"
   },
   {
     "title": "Jumbo Flyers Heerenveen - Tilburg Trappers",
@@ -11531,6 +11702,23 @@
     "subtitle": "19:30–23:00 uur",
     "lat": 53.16926563,
     "lon": 6.39359805,
+    "cats": [
+      "kerstmarkt"
+    ]
+  },
+  {
+    "title": "Kerstmarkt Bedum",
+    "date": "2026-12-12",
+    "source": "rtvnoord_kerstmarkten",
+    "genre": "overig",
+    "time": "16:00",
+    "venue": "Verbindingsweg",
+    "city": "Bedum",
+    "province": "Groningen",
+    "url": "https://m.facebook.com/kerstinbedum",
+    "subtitle": "Kerstmarkt met kraampjes en een springkussen de kinderen · 16:00–22:00 uur",
+    "lat": 53.2924617077197,
+    "lon": 6.59572005271913,
     "cats": [
       "kerstmarkt"
     ]
@@ -11701,6 +11889,23 @@
     ]
   },
   {
+    "title": "Kerstmarkt St. Vituskerk Winschoten",
+    "date": "2026-12-12",
+    "source": "rtvnoord_kerstmarkten",
+    "genre": "overig",
+    "time": "10:00",
+    "venue": "Langestraat 75",
+    "city": "Winschoten",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/590483364/kerstmarkt-bij-st-vituskerk-viert-twintigste-editie",
+    "subtitle": "10:00 uur",
+    "lat": 53.145191,
+    "lon": 7.035459,
+    "cats": [
+      "kerstmarkt"
+    ]
+  },
+  {
     "title": "Kerstmarkt Station Marrum",
     "date": "2026-12-12",
     "source": "friesland.nl",
@@ -11790,6 +11995,23 @@
     ]
   },
   {
+    "title": "Kerstmarkt in Onderdendam",
+    "date": "2026-12-12",
+    "source": "rtvnoord_kerstmarkten",
+    "genre": "overig",
+    "time": "14:00",
+    "venue": "Dorpshuis Zijlvesterhoek, Achterweg 1",
+    "city": "Onderdendam",
+    "province": "Groningen",
+    "url": "https://www.facebook.com/share/19rU9kqFAf/?mibextid=wwXIfr",
+    "subtitle": "Diverse kraampjes met onder andere kerstspulletjes, sieraden en woondecoratie. Verder is er snert, glühwein en chocolademelk met slagroom. · 14:00–17:30 uur",
+    "lat": 53.335297983410655,
+    "lon": 6.587719917297364,
+    "cats": [
+      "kerstmarkt"
+    ]
+  },
+  {
     "title": "Kerstmarkt in de Sint Martinuskerk",
     "date": "2026-12-12",
     "source": "friesland.nl",
@@ -11873,6 +12095,24 @@
     "subtitle": "za 12 dec 11:00–21:00 · zo 13 dec 11:00–18:00",
     "lat": 53.009192,
     "lon": 7.187367,
+    "cats": [
+      "kerstmarkt"
+    ]
+  },
+  {
+    "title": "Kerstroute",
+    "date": "2026-12-12",
+    "source": "rtvnoord_kerstmarkten",
+    "genre": "overig",
+    "date_end": "2026-12-13",
+    "time": "11:00",
+    "venue": "Dorpstraat",
+    "city": "Kiel-Windeweer",
+    "province": "Groningen",
+    "url": "https://kaarten.rtvnoord.nl/kerstmarkten",
+    "subtitle": "Pop-up winkels aan huis · 11:00–17:30 uur",
+    "lat": 53.12370179884573,
+    "lon": 6.738739013671875,
     "cats": [
       "kerstmarkt"
     ]
@@ -11982,6 +12222,16 @@
     "url": "https://neushoorn.nl/events/lucky-fonz-iii",
     "category": "pop",
     "cats": []
+  },
+  {
+    "title": "MOVE",
+    "date": "2026-12-12",
+    "source": "museumdrachten",
+    "genre": "overig",
+    "venue": "Goddelijke Verlosserkerk (Museum Dr8888), Drachten",
+    "city": "Drachten",
+    "province": "Friesland",
+    "url": "https://museumdrachten.nl/tentoonstelling/groenewoud-buij/"
   },
   {
     "title": "Magische Kerstmarkt Piccardthof",
@@ -12156,17 +12406,6 @@
     "url": "https://handbal.nl/competitie-vereniging/?club=ZQ052JF",
     "gender": "dames",
     "sport": "handbal"
-  },
-  {
-    "title": "Move",
-    "date": "2026-12-12",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Museum Dr8888",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/move-2/",
-    "subtitle": "Uit Drachten"
   },
   {
     "title": "Moving Pictures – Rush Tribute",
@@ -12364,6 +12603,16 @@
     "subtitle": "Uit Drachten"
   },
   {
+    "title": "Pubquiz",
+    "date": "2026-12-12",
+    "source": "drenthe.nl",
+    "genre": "overig",
+    "time": "20:00",
+    "city": "Assen",
+    "province": "Drenthe",
+    "url": "https://www.drenthe.nl/evenementen-activiteiten/511190503/pubquiz-4"
+  },
+  {
     "title": "Randprogramma Puin Hoop: Sebastiaan Vos",
     "date": "2026-12-12",
     "source": "gridgroningen",
@@ -12458,7 +12707,7 @@
     "genre": "overig",
     "time": "23:00",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155787&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155787&lang=en"
   },
   {
     "title": "Sfeervol Diever",
@@ -12693,6 +12942,16 @@
     ]
   },
   {
+    "title": "Verlichte kijkdozen met maritieme scenes",
+    "date": "2026-12-12",
+    "source": "friesscheepvaartmuseum",
+    "genre": "overig",
+    "venue": "Fries Scheepvaart Museum, Sneek",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://www.friesscheepvaartmuseum.nl/actueel"
+  },
+  {
     "title": "Vlammen met DJ FIREKING!",
     "date": "2026-12-12",
     "source": "uitdrachten",
@@ -12767,6 +13026,20 @@
     "city": "Leeuwarden",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/228246979/winterbeleving"
+  },
+  {
+    "title": "Winterfair De Woldbrink",
+    "date": "2026-12-12",
+    "source": "rtvnoord_kerstmarkten",
+    "genre": "overig",
+    "city": "Onstwedde",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/868158091/winterfair-op-de-woldbrink",
+    "lat": 53.034966,
+    "lon": 7.042513,
+    "cats": [
+      "kerstmarkt"
+    ]
   },
   {
     "title": "Winterfair markt",
@@ -13663,20 +13936,6 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/2509944686/kerstkadomarkt"
   },
   {
-    "title": "Kerstmarkt",
-    "date": "2026-12-13",
-    "source": "gem_veendam",
-    "genre": "overig",
-    "time": "15:00",
-    "venue": "Parkeerplaats De Stainkroeg",
-    "province": "Groningen",
-    "url": "https://www.veendam.nl/Onderwerpen/Recreatie_sport_en_evenementen/Activiteit_of_evenement_organiseren/Evenementenkalender",
-    "subtitle": "Evenementenkalender gemeente Veendam",
-    "cats": [
-      "evenement"
-    ]
-  },
-  {
     "title": "Kerstmarkt Assekolke",
     "date": "2026-12-13",
     "source": "drenthe.nl",
@@ -13701,6 +13960,23 @@
     ]
   },
   {
+    "title": "Kerstmarkt MFC De Binding",
+    "date": "2026-12-13",
+    "source": "rtvnoord_kerstmarkten",
+    "genre": "overig",
+    "time": "10:00",
+    "venue": "Sportlaan 4",
+    "city": "Oude Pekela",
+    "province": "Groningen",
+    "url": "https://kaarten.rtvnoord.nl/kerstmarkten",
+    "subtitle": "Kerstmarkt met zo'n 35 kraampjes · 10:00–16:00 uur",
+    "lat": 53.10309442749721,
+    "lon": 7.012023925781251,
+    "cats": [
+      "kerstmarkt"
+    ]
+  },
+  {
     "title": "Kerstmarkt Noordbroek",
     "date": "2026-12-13",
     "source": "rtvnoord_kerstmarkten",
@@ -13713,6 +13989,23 @@
     "subtitle": "10:00–17:00 uur",
     "lat": 53.196977,
     "lon": 6.874977,
+    "cats": [
+      "kerstmarkt"
+    ]
+  },
+  {
+    "title": "Kerstmarkt Ommelanderwijk/Zuidwending",
+    "date": "2026-12-13",
+    "source": "rtvnoord_kerstmarkten",
+    "genre": "overig",
+    "time": "15:00",
+    "venue": "Ommelanderwijk 51A",
+    "city": "Veendam",
+    "province": "Groningen",
+    "url": "https://kaarten.rtvnoord.nl/kerstmarkten",
+    "subtitle": "Kerstmarkt met diverse gezellige kraampjes en een hapje en een drankje · 15:00–19:00 uur",
+    "lat": 53.09458295609126,
+    "lon": 6.896509230136872,
     "cats": [
       "kerstmarkt"
     ]
@@ -14177,6 +14470,17 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/4191959211/rondje-cultuur-2"
   },
   {
+    "title": "Rondleidingen Koffie?",
+    "date": "2026-12-13",
+    "source": "princessehof",
+    "genre": "overig",
+    "time": "12:30",
+    "venue": "Keramiekmuseum Princessehof, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/activiteiten/rondleiding-koffie"
+  },
+  {
     "title": "Seizoenswandeling Hondsrug",
     "date": "2026-12-13",
     "source": "staatsbosbeheer",
@@ -14346,6 +14650,23 @@
     "time": "20:00",
     "venue": "013, Tilburg",
     "url": "https://www.013.nl/programma/128421/widowspeak"
+  },
+  {
+    "title": "Winterfair Finsterwolde",
+    "date": "2026-12-13",
+    "source": "rtvnoord_kerstmarkten",
+    "genre": "overig",
+    "time": "14:00",
+    "venue": "MFC de Hardenberg",
+    "city": "Finsterwolde",
+    "province": "Groningen",
+    "url": "https://marktenmeer.nl/markt/winterfair-13-december-2026/",
+    "subtitle": "14:00–19:00 uur",
+    "lat": 53.1853137,
+    "lon": 7.0832858,
+    "cats": [
+      "kerstmarkt"
+    ]
   },
   {
     "title": "Winterfair in Finsterwolde",
@@ -15020,7 +15341,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155673&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155673&lang=en"
   },
   {
     "title": "Weihnachts-Oratorium",
@@ -15758,7 +16079,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=153032&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=153032&lang=en"
   },
   {
     "title": "Greenleaf (SWE) + 22ad (NL)",
@@ -16348,6 +16669,18 @@
     "category": "Muziek overig"
   },
   {
+    "title": "Beethovens Negende",
+    "date": "2026-12-18",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "20:15",
+    "venue": "Grote Zaal, de Doelen",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/beethovens-negende",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Beethovens Negende - Rotterdams Philharmonisch Orkest",
     "date": "2026-12-18",
     "source": "dedoelen",
@@ -16856,6 +17189,23 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1505541951/kerstmarkt-joure"
   },
   {
+    "title": "Kerstmarkt Winsum",
+    "date": "2026-12-18",
+    "source": "rtvnoord_kerstmarkten",
+    "genre": "overig",
+    "time": "15:00",
+    "venue": "Dorpsplein",
+    "city": "Winsum",
+    "province": "Groningen",
+    "url": "https://kaarten.rtvnoord.nl/kerstmarkten",
+    "subtitle": "Kerstmagie in het centrum van Winsum. Er is een aangekleed dorpsplein met een grote kerstboom. Ook zijn er tientallen kraampjes op het plein achter de… · 15:00–21:00 uur",
+    "lat": 53.33188662805087,
+    "lon": 6.513785824111605,
+    "cats": [
+      "kerstmarkt"
+    ]
+  },
+  {
     "title": "Kerstmuziek 3-daagse",
     "date": "2026-12-18",
     "source": "kielzog",
@@ -17064,7 +17414,7 @@
     "genre": "overig",
     "time": "23:00",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155989&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155989&lang=en"
   },
   {
     "title": "Noord Nederlands Orkest",
@@ -17292,7 +17642,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=152859&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=152859&lang=en"
   },
   {
     "title": "Trekkerslep Assen",
@@ -17572,7 +17922,7 @@
     "genre": "overig",
     "time": "23:01",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=156014&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=156014&lang=en"
   },
   {
     "title": "Club Vera: TheRalfenatorX // DJ Antipanda",
@@ -18020,7 +18370,7 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/3642599761/kerstmarkt-kerstlichtjesroute"
   },
   {
-    "title": "Kerstmarkt Aan 't wotter",
+    "title": "Kerstmarkt Aan 't Wotter",
     "date": "2026-12-19",
     "source": "rtvnoord_kerstmarkten",
     "genre": "overig",
@@ -18029,7 +18379,7 @@
     "city": "Zuidbroek",
     "province": "Groningen",
     "url": "https://onszuidbroek.nl/",
-    "subtitle": "Kraampjes, muziekvereniging Oosterbroek, Sinus Schuiling zingt, schminken, op de foto met de kerstmarkt in de arreslee · 16:00–20:00 uur",
+    "subtitle": "Kraampjes, muziekvereniging Oosterbroek, Sinus Schuiling zingt, schminken, op de foto met de kerstman, in de arreslee · 16:00–20:00 uur",
     "lat": 53.16565827267333,
     "lon": 6.857158541679383,
     "cats": [
@@ -18075,6 +18425,24 @@
     "subtitle": "Evenementenkalender gemeente Hardenberg",
     "cats": [
       "evenement"
+    ]
+  },
+  {
+    "title": "Kerstmarkt Scheemda",
+    "date": "2026-12-19",
+    "source": "rtvnoord_kerstmarkten",
+    "genre": "overig",
+    "date_end": "2026-12-20",
+    "time": "10:00",
+    "venue": "Toekomstkade 1",
+    "city": "Scheemda",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/3498248906/kerstmarkt-winterfestival",
+    "subtitle": "10:00–18:00 uur",
+    "lat": 53.167022,
+    "lon": 6.994923,
+    "cats": [
+      "kerstmarkt"
     ]
   },
   {
@@ -18153,7 +18521,7 @@
     "city": "Bourtange",
     "province": "Groningen",
     "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/2399329366/kerstmarkten-bourtange",
-    "subtitle": "11:00–18:00 uur",
+    "subtitle": "za 19 dec 11:00–21:00 · zo 20 dec 11:00–18:00",
     "lat": 53.009192,
     "lon": 7.187367,
     "cats": [
@@ -18222,7 +18590,7 @@
     "genre": "overig",
     "time": "23:00",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155995&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155995&lang=en"
   },
   {
     "title": "Kromow",
@@ -18761,7 +19129,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=152866&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=152866&lang=en"
   },
   {
     "title": "Vaartocht door Nationaal Park De Alde Feanen",
@@ -19008,6 +19376,18 @@
     "url": "https://www.theater.nl/het-avontuur-van-pieter-konijn-trend-media?voorstelling=20-12-2026&editie=197102"
   },
   {
+    "title": "Beethovens Negende",
+    "date": "2026-12-20",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "14:15",
+    "venue": "Grote Zaal, de Doelen",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/beethovens-negende",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Bente - avondshow",
     "date": "2026-12-20",
     "source": "paradiso",
@@ -19191,7 +19571,7 @@
     "genre": "overig",
     "time": "15:00",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154857&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154857&lang=en"
   },
   {
     "title": "Dirk Scheele - Winterpret",
@@ -20535,6 +20915,21 @@
     ]
   },
   {
+    "title": "Gratis kerstvakantieworkshop",
+    "date": "2026-12-22",
+    "source": "princessehof",
+    "genre": "overig",
+    "date_end": "2027-01-03",
+    "time": "13:00",
+    "venue": "Keramiekmuseum Princessehof, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/activiteiten/gratis-vakantieworkshop-kerstversiering-maken",
+    "cats": [
+      "expositie"
+    ]
+  },
+  {
     "title": "Gratis workshop in de kerstvakantie",
     "date": "2026-12-22",
     "source": "friesmuseum",
@@ -21093,6 +21488,18 @@
     "genre": "overig"
   },
   {
+    "title": "Het zwanenmeer",
+    "date": "2026-12-23",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "15:15",
+    "venue": "Grote Zaal, de Doelen",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/het-zwanenmeer",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Het zwanenmeer - Rotterdams Philharmonisch Orkest",
     "date": "2026-12-23",
     "source": "dedoelen",
@@ -21391,6 +21798,18 @@
     "date": "2026-12-24",
     "source": "ahoy",
     "genre": "overig"
+  },
+  {
+    "title": "Het zwanenmeer",
+    "date": "2026-12-24",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "15:15",
+    "venue": "Grote Zaal, de Doelen",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/het-zwanenmeer",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Kerst Samenzang Eelde",
@@ -21802,6 +22221,17 @@
     "url": "https://www.debontewever.nl/nl/events/springfestijn"
   },
   {
+    "title": "Wijck Live: Kerstmuziek op 1e Kerstdag",
+    "date": "2026-12-25",
+    "source": "visitgroningen",
+    "genre": "Muziek",
+    "time": "14:00",
+    "city": "Groningen",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/3685052919/wijck-live-kerstmuziek-op-1e-kerstdag",
+    "category": "Jazz"
+  },
+  {
     "title": "X-Mass Party met Hooked on Red",
     "date": "2026-12-25",
     "source": "visitgroningen",
@@ -22138,6 +22568,17 @@
     "time": "10:30",
     "venue": "Grote Zaal, Rotterdam",
     "url": "https://www.dedoelen.nl/nl/agenda/van-verwondering-stil-596k"
+  },
+  {
+    "title": "Wijck Live: Kerst Nootgeval Pianoshow",
+    "date": "2026-12-26",
+    "source": "visitgroningen",
+    "genre": "Muziek",
+    "time": "16:00",
+    "city": "Groningen",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/2896314721/wijck-live-kerst-nootgeval-pianoshow",
+    "category": "Concert"
   },
   {
     "title": "X-Mass Party met de Euros",
@@ -22561,6 +23002,17 @@
     ]
   },
   {
+    "title": "MuseumMetgezel",
+    "date": "2026-12-27",
+    "source": "princessehof",
+    "genre": "overig",
+    "time": "14:00",
+    "venue": "Keramiekmuseum Princessehof, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/activiteiten/museummetgezel"
+  },
+  {
     "title": "NK Allround & Sprint",
     "date": "2026-12-27",
     "source": "gem_heerenveen",
@@ -22636,6 +23088,17 @@
     "cats": [
       "klassiek"
     ]
+  },
+  {
+    "title": "Rondleidingen Koffie?",
+    "date": "2026-12-27",
+    "source": "princessehof",
+    "genre": "overig",
+    "time": "12:30",
+    "venue": "Keramiekmuseum Princessehof, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/activiteiten/rondleiding-koffie"
   },
   {
     "title": "Samar en de bange koning (8+) GEORGE TOBAL PRODUCTIES & DE KRAKELING",
@@ -24496,6 +24959,17 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/4001997861/pubquiz-bolsward-bruist"
   },
   {
+    "title": "Roodkopje NYE | Oud & Nieuw in Wijck",
+    "date": "2026-12-31",
+    "source": "visitgroningen",
+    "genre": "Muziek",
+    "time": "23:59",
+    "city": "Groningen",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/900403419/roodkopje-nye-oud-nieuw-in-wijck",
+    "category": "R&B en Soul"
+  },
+  {
     "title": "Silvesterloop De Lege Geaën",
     "date": "2026-12-31",
     "source": "friesland.nl",
@@ -25434,24 +25908,24 @@
     "url": "https://www.tivolivredenburg.nl/agenda/11622645/martin-fondse-ft-femi-dawkins-woodcraft-wild-card-07-01-2027"
   },
   {
+    "title": "Nieuwjaarsconcert",
+    "date": "2027-01-07",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "20:15",
+    "venue": "Grote Zaal, de Doelen",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/nieuwjaarsconcert",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Nieuwjaarsconcert - Rotterdams Philharmonisch Orkest",
     "date": "2027-01-07",
     "source": "dedoelen",
     "genre": "overig",
     "venue": "Grote Zaal, Rotterdam",
     "url": "https://www.dedoelen.nl/nl/agenda/nieuwjaarsconcert-zh7q"
-  },
-  {
-    "title": "Nieuwjaarsconcert Noord Nederlands Orkest",
-    "date": "2027-01-07",
-    "source": "drenthe.nl",
-    "genre": "overig",
-    "venue": "Theater De Tamboer",
-    "url": "https://www.drenthe.nl/evenementen-activiteiten/3747019846/nieuwjaarsconcert-noord-nederlands-orkest",
-    "category": "uitje",
-    "cats": [
-      "uitje"
-    ]
   },
   {
     "title": "Noord Nederlands Orkest Hanzevast Nieuwjaarsconcert",
@@ -25541,7 +26015,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155982&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155982&lang=en"
   },
   {
     "title": "Voor Haar - De Frans Halsema Musical",
@@ -25618,6 +26092,26 @@
     "province": "Groningen",
     "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/3660070458/brucified",
     "category": "Concert"
+  },
+  {
+    "title": "Candlelight: Tribute aan ABBA & More",
+    "date": "2027-01-08",
+    "source": "natuurmuseumfryslan",
+    "genre": "overig",
+    "venue": "Natuurmuseum Fryslân, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://natuurmuseumfryslan.nl/programma/candlelightconcerten/"
+  },
+  {
+    "title": "Candlelight: Vivaldi’s Vier Jaargetijden",
+    "date": "2027-01-08",
+    "source": "natuurmuseumfryslan",
+    "genre": "overig",
+    "venue": "Natuurmuseum Fryslân, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://natuurmuseumfryslan.nl/programma/candlelightconcerten/"
   },
   {
     "title": "Concert door accordeoniste Erica Roozendaal",
@@ -25865,6 +26359,18 @@
     ]
   },
   {
+    "title": "Proms: Happy New Year",
+    "date": "2027-01-08",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Grote Zaal, de Doelen",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/proms-happy-new-year",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Rhapsody of Fire + Serious Black",
     "date": "2027-01-08",
     "source": "013",
@@ -25935,7 +26441,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=156015&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=156015&lang=en"
   },
   {
     "title": "The 70's Unplugged",
@@ -26190,7 +26696,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154372&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154372&lang=en"
   },
   {
     "title": "Harm Edens - DE TOESTAND IN DE WERELD VOLGENS HARM EDENS",
@@ -26406,6 +26912,18 @@
     "url": "https://simplon.nl/events/no-barrier-januari-2027/"
   },
   {
+    "title": "Nieuwjaarsconcert",
+    "date": "2027-01-09",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "20:00",
+    "venue": "Philharmonie, Haarlem",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/nieuwjaarsconcert",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Noord Nederlands Orkest",
     "date": "2027-01-09",
     "source": "denieuwekolk.nl",
@@ -26413,6 +26931,16 @@
     "time": "20:00",
     "venue": "De Nieuwe Kolk, Assen",
     "url": "https://denieuwekolk.nl/theater/agenda/noord-nederlands-orkest-nieuwjaarsconcert"
+  },
+  {
+    "title": "Noord Nederlands Orkest - Nieuwjaarsconcert met Lucie Leguay (dirigent), Annemarie Kremer (sopraan)",
+    "date": "2027-01-09",
+    "source": "drenthe.nl",
+    "genre": "Muziek",
+    "time": "20:00",
+    "city": "Assen",
+    "province": "Drenthe",
+    "url": "https://www.drenthe.nl/evenementen-activiteiten/953715631/noord-nederlands-orkest-nieuwjaarsconcert-met-lucie-leguay-dirigent-annemarie-kremer-sopraan"
   },
   {
     "title": "Ossefest",
@@ -26879,12 +27407,14 @@
   {
     "title": "Nieuwjaarsconcert",
     "date": "2027-01-10",
-    "source": "drenthe.nl",
-    "genre": "Muziek",
-    "time": "14:30",
-    "city": "Hoogeveen",
-    "province": "Drenthe",
-    "url": "https://www.drenthe.nl/evenementen-activiteiten/1549444978/nieuwjaarsconcert-1"
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "14:15",
+    "venue": "Grote Zaal, de Doelen",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/nieuwjaarsconcert",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Nieuwjaarsconcert 2027",
@@ -26897,16 +27427,6 @@
     "province": "Friesland",
     "url": "https://www.museumbelvedere.nl/nl/activiteiten/agenda/",
     "subtitle": "Nieuwjaarsconcert"
-  },
-  {
-    "title": "Nieuwjaarsconcert Klets en gasten",
-    "date": "2027-01-10",
-    "source": "drenthe.nl",
-    "genre": "Muziek",
-    "time": "14:00",
-    "city": "Linde",
-    "province": "Drenthe",
-    "url": "https://www.drenthe.nl/evenementen-activiteiten/696419592/nieuwjaarsconcert-klets-en-gasten"
   },
   {
     "title": "Philip Kroonenberg & Aad van Pijlen",
@@ -26932,6 +27452,17 @@
       "kinderen",
       "klassiek"
     ]
+  },
+  {
+    "title": "Rondleidingen Koffie?",
+    "date": "2027-01-10",
+    "source": "princessehof",
+    "genre": "overig",
+    "time": "12:30",
+    "venue": "Keramiekmuseum Princessehof, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/activiteiten/rondleiding-koffie"
   },
   {
     "title": "Sneek Skittert!",
@@ -27658,6 +28189,26 @@
     "cats": [
       "cabaret"
     ]
+  },
+  {
+    "title": "Candlelight: Coldplay & Imagine Dragons",
+    "date": "2027-01-15",
+    "source": "natuurmuseumfryslan",
+    "genre": "overig",
+    "venue": "Natuurmuseum Fryslân, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://natuurmuseumfryslan.nl/programma/candlelightconcerten/"
+  },
+  {
+    "title": "Candlelight: The Best of Hans Zimmer",
+    "date": "2027-01-15",
+    "source": "natuurmuseumfryslan",
+    "genre": "overig",
+    "venue": "Natuurmuseum Fryslân, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://natuurmuseumfryslan.nl/programma/candlelightconcerten/"
   },
   {
     "title": "Concert door ‘The Three Sisters’ in de serie 'Vrijdagmiddag-concerten’",
@@ -29213,6 +29764,18 @@
     "url": "https://www.effenaar.nl/agenda/mike-masse"
   },
   {
+    "title": "Music for Breakfast #2",
+    "date": "2027-01-17",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "10:30",
+    "venue": "Trattoria Sophia, Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/music-for-breakfast-no-2-2027",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Muziekkamer Assen | Nieuwjaarsconcert",
     "date": "2027-01-17",
     "source": "denieuwekolk.nl",
@@ -30042,7 +30605,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=153040&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=153040&lang=en"
   },
   {
     "title": "JGrrey",
@@ -30307,6 +30870,18 @@
     "time": "20:15",
     "venue": "Koornbeurs, Franeker",
     "url": "https://www.theaterdekoornbeurs.nl/voorstelling/10047616/breken-de-tent-af/10362805"
+  },
+  {
+    "title": "Beethoven en Strauss",
+    "date": "2027-01-22",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "20:15",
+    "venue": "de Doelen (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/beethoven-en-strauss",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Boeing Boeing",
@@ -30768,7 +31343,7 @@
     "genre": "overig",
     "time": "20:45",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154613&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154613&lang=en"
   },
   {
     "title": "THE Dirty Daddies",
@@ -31672,6 +32247,18 @@
     "url": "https://www.tivolivredenburg.nl/agenda/15252797/baas-met-het-guy-salamon-jazztrio-6-24-01-2027"
   },
   {
+    "title": "Beethoven en Strauss",
+    "date": "2027-01-24",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "14:15",
+    "venue": "de Doelen (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/beethoven-en-strauss",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Beth & Flo  Zoveel Meer",
     "date": "2027-01-24",
     "source": "drenthe.nl",
@@ -32046,6 +32633,17 @@
     "url": "https://www.tivolivredenburg.nl/agenda/63962979/rembrandt-trio-24-01-2027"
   },
   {
+    "title": "Rondleidingen Koffie?",
+    "date": "2027-01-24",
+    "source": "princessehof",
+    "genre": "overig",
+    "time": "12:30",
+    "venue": "Keramiekmuseum Princessehof, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/activiteiten/rondleiding-koffie"
+  },
+  {
     "title": "SC Heerenveen - PEC Zwolle",
     "date": "2027-01-24",
     "source": "heerenveen",
@@ -32101,7 +32699,7 @@
     "genre": "overig",
     "time": "20:00",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154765&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154765&lang=en"
   },
   {
     "title": "Theatergroep Waark",
@@ -32519,7 +33117,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154380&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154380&lang=en"
   },
   {
     "title": "Caravana 2027",
@@ -33463,6 +34061,18 @@
     "url": "https://www.melkweg.nl/nl/agenda/mico-29-01-2027/"
   },
   {
+    "title": "Mahler en Manoury",
+    "date": "2027-01-29",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "20:15",
+    "venue": "Grote Zaal, de Doelen",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/mahler-en-manoury",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Martijn Koning - OVERPRIKKELD",
     "date": "2027-01-29",
     "source": "koornbeurs",
@@ -33609,7 +34219,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=153203&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=153203&lang=en"
   },
   {
     "title": "Syb van der Ploeg - Wereldzangers",
@@ -34774,6 +35384,18 @@
     "sport": "volleybal"
   },
   {
+    "title": "Mahler en Manoury",
+    "date": "2027-01-31",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "14:15",
+    "venue": "Grote Zaal, de Doelen",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/mahler-en-manoury",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Matheu Hinzen, Judith van der Wijst - De NOG Grotere Slijmmusical (6+)",
     "date": "2027-01-31",
     "source": "martiniplaza",
@@ -35928,6 +36550,18 @@
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
     "url": "https://www.concertgebouw.nl/concerten/43931227-scherpdenkers-ruben-mersch",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
+    "title": "Schilderijententoonstelling",
+    "date": "2027-02-04",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "20:15",
+    "venue": "de Doelen (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/schilderijententoonstelling",
     "cats": [
       "klassiek"
     ]
@@ -37769,7 +38403,7 @@
     "genre": "overig",
     "time": "20:00",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=152860&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=152860&lang=en"
   },
   {
     "title": "NAFT (BEL) + support",
@@ -37861,6 +38495,17 @@
     "time": "14:00",
     "venue": "Rotown, Rotterdam",
     "url": "https://www.rotown.nl/agenda/rock-n-rommel-4/"
+  },
+  {
+    "title": "Rondleidingen Koffie?",
+    "date": "2027-02-07",
+    "source": "princessehof",
+    "genre": "overig",
+    "time": "12:30",
+    "venue": "Keramiekmuseum Princessehof, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/activiteiten/rondleiding-koffie"
   },
   {
     "title": "SC Heerenveen - PSV",
@@ -38636,7 +39281,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155062&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155062&lang=en"
   },
   {
     "title": "Mart Hillen - The big six",
@@ -39221,7 +39866,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=152264&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=152264&lang=en"
   },
   {
     "title": "Rapalje",
@@ -40311,6 +40956,18 @@
     "url": "https://www.effenaar.nl/agenda/growth-dance-competition-voorronde-2"
   },
   {
+    "title": "Heel hart!",
+    "date": "2027-02-14",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "15:15",
+    "venue": "de Doelen (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/heel-hart",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Hero & Kato bij De Drentse Koe!",
     "date": "2027-02-14",
     "source": "drenthe.nl",
@@ -40753,7 +41410,7 @@
     "genre": "overig",
     "time": "20:00",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154849&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154849&lang=en"
   },
   {
     "title": "Quadeca",
@@ -41239,6 +41896,18 @@
     "url": "https://www.paradiso.nl/programma/omasta/2944653"
   },
   {
+    "title": "Openbare repetitie met Jukka-Pekka Saraste",
+    "date": "2027-02-17",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "12:30",
+    "venue": "De Doelen (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/openbare-repetities",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Patrick Laureij",
     "date": "2027-02-17",
     "source": "friesland.nl",
@@ -41436,6 +42105,18 @@
     "category": "theater",
     "cats": [
       "theater"
+    ]
+  },
+  {
+    "title": "Grieg en Debussy",
+    "date": "2027-02-18",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "20:15",
+    "venue": "de Doelen (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/grieg-en-debussy",
+    "cats": [
+      "klassiek"
     ]
   },
   {
@@ -42521,7 +43202,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154379&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154379&lang=en"
   },
   {
     "title": "Hurry-Up DS1 - Bouwbedrijf Gebr. Meijer/Wijhe'92 DS1",
@@ -42966,6 +43647,16 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/915435126/vivaldi-s-vier-jaargetijden-a-candlelight-experience"
   },
   {
+    "title": "Workshop: koffiekopje draaien",
+    "date": "2027-02-20",
+    "source": "princessehof",
+    "genre": "overig",
+    "venue": "Keramiekmuseum Princessehof, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/activiteiten/workshop-koffiekopje-draaien"
+  },
+  {
     "title": "Zjon Smaal, Pleuni van der Meijden - Voor haar, de Frans Halsema musical",
     "date": "2027-02-20",
     "source": "martiniplaza",
@@ -43394,6 +44085,17 @@
     "time": "19:30",
     "venue": "Hedon - Grote Zaal, Zwolle",
     "url": "https://shop.tickets.cm.com/b4ed5b62-1d2e-6a31-87ed-3415474ca7f9"
+  },
+  {
+    "title": "Rondleidingen Koffie?",
+    "date": "2027-02-21",
+    "source": "princessehof",
+    "genre": "overig",
+    "time": "12:30",
+    "venue": "Keramiekmuseum Princessehof, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/activiteiten/rondleiding-koffie"
   },
   {
     "title": "Ruth Jacott",
@@ -44661,7 +45363,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155074&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155074&lang=en"
   },
   {
     "title": "YIN YIN",
@@ -44756,7 +45458,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154026&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154026&lang=en"
   },
   {
     "title": "Dana Winner",
@@ -45187,7 +45889,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154502&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154502&lang=en"
   },
   {
     "title": "Aukje Nauta",
@@ -46463,7 +47165,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154770&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154770&lang=en"
   },
   {
     "title": "BODEGA (USA) + support",
@@ -46616,6 +47318,18 @@
     "cats": [
       "theater",
       "dans"
+    ]
+  },
+  {
+    "title": "Openbare repetitie met Tarmo Peltokoski",
+    "date": "2027-03-03",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "12:30",
+    "venue": "De Doelen (Grand Hall), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/openbare-repetities",
+    "cats": [
+      "klassiek"
     ]
   },
   {
@@ -47303,6 +48017,18 @@
     "url": "https://simplon.nl/events/kans/"
   },
   {
+    "title": "Kopatchinskaja speelt Prokofjev",
+    "date": "2027-03-05",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "20:15",
+    "venue": "de Doelen (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/kopatchinskaja-speelt-prokofjev",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "LDODK/Rinsma Modeplein 1 - Unitas/Perspectief 1",
     "date": "2027-03-05",
     "source": "ldodk",
@@ -47465,7 +48191,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=153946&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=153946&lang=en"
   },
   {
     "title": "Roosbeef (NL) + Sandy Good (BEL)",
@@ -48063,6 +48789,18 @@
     "url": "https://www.espn.nl/voetbal/wedstrijd/_/gameId/401875678",
     "gender": "heren",
     "sport": "voetbal"
+  },
+  {
+    "title": "Peltokoski & Meeuwsen met Prokofjev",
+    "date": "2027-03-06",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "14:15",
+    "venue": "Concertgebouw, Amsterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/peltokoski-meeuwsen-met-prokofjev",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Peltokoski & Meeuwsen met Prokofjevs Pianoconcert nr. 2",
@@ -48744,6 +49482,17 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/3512059715/pinokkio-7-1"
   },
   {
+    "title": "Rondleidingen Koffie?",
+    "date": "2027-03-07",
+    "source": "princessehof",
+    "genre": "overig",
+    "time": "12:30",
+    "venue": "Keramiekmuseum Princessehof, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/activiteiten/rondleiding-koffie"
+  },
+  {
     "title": "Saint Etienne",
     "date": "2027-03-07",
     "source": "paradiso",
@@ -49383,7 +50132,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155294&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155294&lang=en"
   },
   {
     "title": "Smote (UK) + support",
@@ -49491,7 +50240,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155287&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155287&lang=en"
   },
   {
     "title": "Basht. (IRE) + support",
@@ -50221,6 +50970,18 @@
     ]
   },
   {
+    "title": "NieR:Orchestra Concert",
+    "date": "2027-03-12",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "20:00",
+    "venue": "de Doelen (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/nierorchestra-concert-12026-yorha",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Nikola Meeuwsen",
     "date": "2027-03-12",
     "source": "friesland.nl",
@@ -50820,6 +51581,18 @@
     "subtitle": "Uit Drachten"
   },
   {
+    "title": "NieR:Orchestra Concert",
+    "date": "2027-03-13",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "20:00",
+    "venue": "de Doelen (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/nierorchestra-concert-12026-yorha",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Noord Nederlands Orkest",
     "date": "2027-03-13",
     "source": "ontdekpoort",
@@ -51346,6 +52119,18 @@
     "province": "Groningen",
     "url": "https://www.spotgroningen.nl/programma/nederlandse-bachvereniging-20/",
     "subtitle": "Een van de indrukwekkendste verhalen ooit, verteld met ontroerende muziek en zang",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
+    "title": "Olli begint een orkest",
+    "date": "2027-03-14",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "13:15",
+    "venue": "de Doelen (Eduard Flipse Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/olli-begint-een-orkest",
     "cats": [
       "klassiek"
     ]
@@ -52463,6 +53248,18 @@
     "city": "Heerenveen",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/466851320/francis-van-broekhuizen-magical-opera"
+  },
+  {
+    "title": "Gershwin en Stravinsky",
+    "date": "2027-03-19",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "20:15",
+    "venue": "de Doelen (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/gershwin-en-stravinsky",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Girls on Fire 3",
@@ -53679,6 +54476,18 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1534455443/gerard-dou-live-niet-publiceren-beeldmateriaal-gemaild"
   },
   {
+    "title": "Gershwin en Stravinsky",
+    "date": "2027-03-21",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "14:15",
+    "venue": "de Doelen (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/gershwin-en-stravinsky",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Herinneringen Top 50 Concert 2027",
     "date": "2027-03-21",
     "source": "ziggodome",
@@ -53857,6 +54666,17 @@
     "city": "Woudsend",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1067122559/reizger"
+  },
+  {
+    "title": "Rondleidingen Koffie?",
+    "date": "2027-03-21",
+    "source": "princessehof",
+    "genre": "overig",
+    "time": "12:30",
+    "venue": "Keramiekmuseum Princessehof, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/activiteiten/rondleiding-koffie"
   },
   {
     "title": "Rosanne Alderliefste - SOLO",
@@ -54634,6 +55454,18 @@
     "url": "https://www.paradiso.nl/programma/karel/2955226"
   },
   {
+    "title": "Matthäus-Passion",
+    "date": "2027-03-25",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "19:30",
+    "venue": "de Doelen (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/matthaus-passion-2027",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Nabil",
     "date": "2027-03-25",
     "source": "drenthe.nl",
@@ -55006,6 +55838,18 @@
     "genre": "overig",
     "venue": "TivoliVredenburg, Utrecht",
     "url": "https://www.tivolivredenburg.nl/agenda/32659552/lunchconcert-klassiek-26-03-2027"
+  },
+  {
+    "title": "Matthäus-Passion",
+    "date": "2027-03-26",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "19:30",
+    "venue": "de Doelen (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/matthaus-passion-2027",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Matthäus-Passion met passie",
@@ -55519,6 +56363,18 @@
     "city": "Drachten",
     "province": "Friesland",
     "url": "https://www.theater.nl/eindspel-marie-koet?voorstelling=27-03-2027&editie=199851"
+  },
+  {
+    "title": "Matthäus-Passion",
+    "date": "2027-03-27",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "19:30",
+    "venue": "de Doelen (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/matthaus-passion-2027",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Matthäus-Passion met passie",
@@ -58301,6 +59157,17 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2567180719/preek-van-de-leek-13"
   },
   {
+    "title": "Rondleidingen Koffie?",
+    "date": "2027-04-04",
+    "source": "princessehof",
+    "genre": "overig",
+    "time": "12:30",
+    "venue": "Keramiekmuseum Princessehof, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/activiteiten/rondleiding-koffie"
+  },
+  {
     "title": "Rêve",
     "date": "2027-04-04",
     "source": "friesland.nl",
@@ -60401,6 +61268,18 @@
     "url": "https://simplon.nl/events/ao/"
   },
   {
+    "title": "Academy 2027 Rhoon",
+    "date": "2027-04-11",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "11:30",
+    "venue": "Kasteel van Rhoon, Rhoon",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/academy",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Adri de Boer, Jaap Louwes & Jankobus Seunnenga",
     "date": "2027-04-11",
     "source": "ontdekpoort",
@@ -60731,6 +61610,18 @@
     "category": "uitje",
     "cats": [
       "uitje"
+    ]
+  },
+  {
+    "title": "Peter en de Wolf",
+    "date": "2027-04-11",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "15:15",
+    "venue": "de Doelen (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/peter-en-de-wolf-het-ware-verhaal",
+    "cats": [
+      "klassiek"
     ]
   },
   {
@@ -61764,6 +62655,18 @@
     "city": "Bolsward",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3044773823/inez-timmer-carrousel"
+  },
+  {
+    "title": "Iolanta",
+    "date": "2027-04-16",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "20:00",
+    "venue": "Nationale Opera & Ballet (Grote Zaal), Amsterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/iolanta",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Jake Bugg",
@@ -63070,6 +63973,18 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/1652801013/micheline-van-hautem-lokaal-orkest-malle-babbe-rob-de-nijs-brass"
   },
   {
+    "title": "Music for Breakfast #3",
+    "date": "2027-04-18",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "10:30",
+    "venue": "Trattoria Sophia, Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/music-for-breakfast-no-3-2027",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Muziekband Glûd",
     "date": "2027-04-18",
     "source": "friesland.nl",
@@ -63115,6 +64030,17 @@
     "time": "14:00",
     "venue": "013, Tilburg",
     "url": "https://www.013.nl/programma/136089/roadburn-2027"
+  },
+  {
+    "title": "Rondleidingen Koffie?",
+    "date": "2027-04-18",
+    "source": "princessehof",
+    "genre": "overig",
+    "time": "12:30",
+    "venue": "Keramiekmuseum Princessehof, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/activiteiten/rondleiding-koffie"
   },
   {
     "title": "Salsa - dansmiddag",
@@ -63330,6 +64256,18 @@
     "time": "20:00",
     "venue": "Het Paard, Den Haag",
     "url": "https://denhaag.com/nl/agenda/high-fade-1"
+  },
+  {
+    "title": "Iolanta",
+    "date": "2027-04-20",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "20:00",
+    "venue": "Nationale Opera & Ballet (Grote Zaal), Amsterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/iolanta",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Mariza",
@@ -63864,6 +64802,18 @@
     "time": "20:00",
     "venue": "De Nieuwe Kolk, Assen",
     "url": "https://denieuwekolk.nl/theater/agenda/huisgenoten"
+  },
+  {
+    "title": "Iolanta",
+    "date": "2027-04-22",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "20:00",
+    "venue": "Nationale Opera & Ballet (Grote Zaal), Amsterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/iolanta",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Jay Francis (Tisjeboy Jay) - Tunnelvisie",
@@ -64849,6 +65799,18 @@
     "url": "https://www.doornroosje.nl/event/politie-warnsveld-5/"
   },
   {
+    "title": "Proms: The Four Seasons",
+    "date": "2027-04-24",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "de Doelen (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/proms-the-four-seasons",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Respighi & Moussa met Denève & Lamsma",
     "date": "2027-04-24",
     "source": "concertgebouw",
@@ -64990,6 +65952,29 @@
     "url": "https://simplon.nl/events/volviers/"
   },
   {
+    "title": "Workshop: klei een koffielekkernij",
+    "date": "2027-04-24",
+    "source": "princessehof",
+    "genre": "overig",
+    "time": "12:30",
+    "venue": "Keramiekmuseum Princessehof, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/activiteiten/koffielekkernijen-kleien"
+  },
+  {
+    "title": "Academy 2027 Van Cappellenhuis",
+    "date": "2027-04-25",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "14:30",
+    "venue": "Van Cappellenhuis, Capelle aan den IJssel",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/academy",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Alexander Melnikov met Pianoconcert nr. 2 van Sjostakovitsj",
     "date": "2027-04-25",
     "source": "concertgebouw",
@@ -65069,6 +66054,18 @@
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
     "url": "https://www.doornroosje.nl/event/ghostkid-1/"
+  },
+  {
+    "title": "Iolanta",
+    "date": "2027-04-25",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "14:00",
+    "venue": "Nationale Opera & Ballet (Grote Zaal), Amsterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/iolanta",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Isak Danielson",
@@ -65664,6 +66661,18 @@
     "time": "20:00",
     "venue": "Grote Zaal, Emmen",
     "url": "https://www.atlastheater.nl/voorstellingen/imperfect-klaas-van-der-eerden-29-apr/"
+  },
+  {
+    "title": "Iolanta",
+    "date": "2027-04-29",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "20:00",
+    "venue": "Nationale Opera & Ballet (Grote Zaal), Amsterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/iolanta",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Josua Peter",
@@ -66613,6 +67622,18 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1518113527/heb-je-mijn-zusje-gezien"
   },
   {
+    "title": "Iolanta",
+    "date": "2027-05-02",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "14:00",
+    "venue": "Nationale Opera & Ballet (Grote Zaal), Amsterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/iolanta",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Isabèl Usher",
     "date": "2027-05-02",
     "source": "paradiso",
@@ -66718,6 +67739,17 @@
     "city": "Hoogeveen",
     "province": "Drenthe",
     "url": "https://www.drenthe.nl/evenementen-activiteiten/3289201480/pippi-en-de-piraten-6-theater-terra"
+  },
+  {
+    "title": "Rondleidingen Koffie?",
+    "date": "2027-05-02",
+    "source": "princessehof",
+    "genre": "overig",
+    "time": "12:30",
+    "venue": "Keramiekmuseum Princessehof, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/activiteiten/rondleiding-koffie"
   },
   {
     "title": "The Best of The Nerves by The Paul Collins Beat + The Flyin' Spiderz",
@@ -68666,6 +69698,18 @@
     ]
   },
   {
+    "title": "Openbare repetitie met Andrew Manze",
+    "date": "2027-05-12",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "12:30",
+    "venue": "De Doelen (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/openbare-repetities",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Orgelwoensdag Concert: Hilda Huang",
     "date": "2027-05-12",
     "source": "tivolivredenburg",
@@ -69071,6 +70115,18 @@
     "time": "20:15",
     "venue": "Neushoorn, Leeuwarden",
     "url": "https://neushoorn.nl/events/80s-new-wave-night"
+  },
+  {
+    "title": "Beethoven 5: Herdenkingsconcert",
+    "date": "2027-05-14",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "20:15",
+    "venue": "de Doelen (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/beethoven-5-herdenkingsconcert",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Bob Marley Tribute door Rootsriders ft Mo Ali",
@@ -69512,6 +70568,18 @@
     ]
   },
   {
+    "title": "Beethoven 5: Herdenkingsconcert",
+    "date": "2027-05-15",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "20:15",
+    "venue": "Musis Sacrum (Parkzaal), Arnhem",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/beethoven-5-herdenkingsconcert",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Bente",
     "date": "2027-05-15",
     "source": "tivolivredenburg",
@@ -69919,6 +70987,17 @@
     "category": "Concert"
   },
   {
+    "title": "Workshop: Koffie to-go-bekers maken",
+    "date": "2027-05-15",
+    "source": "princessehof",
+    "genre": "overig",
+    "time": "12:30",
+    "venue": "Keramiekmuseum Princessehof, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/activiteiten/to-go-beker-maken"
+  },
+  {
     "title": "Authentieke uitvoering van Mozarts Requiem",
     "date": "2027-05-16",
     "source": "concertgebouw",
@@ -70120,6 +71199,17 @@
     "cats": [
       "klassiek"
     ]
+  },
+  {
+    "title": "Rondleidingen Koffie?",
+    "date": "2027-05-16",
+    "source": "princessehof",
+    "genre": "overig",
+    "time": "12:30",
+    "venue": "Keramiekmuseum Princessehof, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/activiteiten/rondleiding-koffie"
   },
   {
     "title": "Saga - 50Th Anniversary",
@@ -70672,6 +71762,18 @@
     "url": "https://www.atlastheater.nl/voorstellingen/boney-m-1976-2026-daddy-cool-turns-50-20-mei/"
   },
   {
+    "title": "Carmina Burana",
+    "date": "2027-05-20",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "20:15",
+    "venue": "de Doelen (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/carmina-burana",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Conor Mclain",
     "date": "2027-05-20",
     "source": "hedon",
@@ -70881,6 +71983,18 @@
     "category": "concert",
     "cats": [
       "concert"
+    ]
+  },
+  {
+    "title": "Carmina Burana",
+    "date": "2027-05-21",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "20:15",
+    "venue": "de Doelen (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/carmina-burana",
+    "cats": [
+      "klassiek"
     ]
   },
   {
@@ -71161,6 +72275,18 @@
     "category": "concert",
     "cats": [
       "concert"
+    ]
+  },
+  {
+    "title": "Carmina Burana",
+    "date": "2027-05-22",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "20:15",
+    "venue": "Muziekgebouw Eindhoven, Eindhoven",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/carmina-burana",
+    "cats": [
+      "klassiek"
     ]
   },
   {
@@ -71459,6 +72585,18 @@
     "time": "16:30",
     "venue": "Rotterdam Ahoy, Rotterdam",
     "url": "https://www.ticketmaster.nl/event/beste-zangers-live-tickets/1461490588?language=en-us"
+  },
+  {
+    "title": "Carmina Burana",
+    "date": "2027-05-23",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "14:15",
+    "venue": "de Doelen (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/carmina-burana",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Creatieve Ierse folk met Luuk Lenders",
@@ -72135,6 +73273,18 @@
     "url": "https://www.tivolivredenburg.nl/agenda/45671553/pieces-of-tomorrow-tchaikovsky-5-27-05-2027"
   },
   {
+    "title": "Rufus Wainwright",
+    "date": "2027-05-27",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "20:15",
+    "venue": "de Doelen (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/rufus-wainwright-2027",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Sanguijuelas del Guadiana",
     "date": "2027-05-27",
     "source": "melkweg",
@@ -72327,6 +73477,18 @@
     "time": "20:00",
     "venue": "Ziggo Dome, Amsterdam",
     "url": "https://www.ticketmaster.nl/event/rod-stewart-the-final-encore-tickets/608491455?language=en-us"
+  },
+  {
+    "title": "Rufus Wainwright",
+    "date": "2027-05-28",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "20:15",
+    "venue": "de Doelen (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/rufus-wainwright-2027",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Shreya Ghoshal – The Unstoppable Tour",
@@ -72880,6 +74042,18 @@
     "subtitle": "Feest vieren kan op allerlei manieren."
   },
   {
+    "title": "Music for Breakfast #4",
+    "date": "2027-05-30",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "10:30",
+    "venue": "Trattoria Sophia, Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/music-for-breakfast-no-4-2027",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Muziek in de tuin Balkbrug (vooraankondiging)",
     "date": "2027-05-30",
     "source": "gem_hardenberg",
@@ -72906,6 +74080,17 @@
     "cats": [
       "evenement"
     ]
+  },
+  {
+    "title": "Rondleidingen Koffie?",
+    "date": "2027-05-30",
+    "source": "princessehof",
+    "genre": "overig",
+    "time": "12:30",
+    "venue": "Keramiekmuseum Princessehof, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/activiteiten/rondleiding-koffie"
   },
   {
     "title": "Schubert Octet",
@@ -74333,6 +75518,17 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2286761633/musica-gloria-2"
   },
   {
+    "title": "Rondleidingen Koffie?",
+    "date": "2027-06-13",
+    "source": "princessehof",
+    "genre": "overig",
+    "time": "12:30",
+    "venue": "Keramiekmuseum Princessehof, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/activiteiten/rondleiding-koffie"
+  },
+  {
     "title": "The Grogans",
     "date": "2027-06-13",
     "source": "paradiso",
@@ -74713,6 +75909,18 @@
     "genre": "overig",
     "venue": "GelreDome, Arnhem",
     "url": "https://www.gelredome.nl/evenement/qmusic-foute-party-the-big-one"
+  },
+  {
+    "title": "Roffa Sounds",
+    "date": "2027-06-19",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "19:30",
+    "venue": "Theater Zuidplein (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/roffa-sounds",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "Simmerskyn Festival",
@@ -75169,6 +76377,17 @@
     "url": "https://www.melkweg.nl/nl/agenda/raving-charlie-26-06-2027/"
   },
   {
+    "title": "Stadstour: Bitter Spoor",
+    "date": "2027-06-26",
+    "source": "princessehof",
+    "genre": "overig",
+    "time": "14:00",
+    "venue": "Keramiekmuseum Princessehof, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/activiteiten/bitter-spoor-stadsrondleiding-over-koffie"
+  },
+  {
     "title": "Stef Bos",
     "date": "2027-06-26",
     "source": "tivolivredenburg",
@@ -75285,6 +76504,17 @@
     "city": "Wommels",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1671872129/pickleball-clinic"
+  },
+  {
+    "title": "Rondleidingen Koffie?",
+    "date": "2027-06-27",
+    "source": "princessehof",
+    "genre": "overig",
+    "time": "12:30",
+    "venue": "Keramiekmuseum Princessehof, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/activiteiten/rondleiding-koffie"
   },
   {
     "title": "Take That",
@@ -75663,6 +76893,17 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1314872566/6-daagse-zeiltocht-aan-boord-van-de-vertrouwen-adult-women-only-vanuit-harlingen"
   },
   {
+    "title": "Rondleidingen Koffie?",
+    "date": "2027-07-11",
+    "source": "princessehof",
+    "genre": "overig",
+    "time": "12:30",
+    "venue": "Keramiekmuseum Princessehof, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/activiteiten/rondleiding-koffie"
+  },
+  {
     "title": "The Revival Tour",
     "date": "2027-07-11",
     "source": "tivolivredenburg",
@@ -75800,6 +77041,17 @@
     "city": "Harlingen",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2396967505/wad-expeditie"
+  },
+  {
+    "title": "Rondleidingen Koffie?",
+    "date": "2027-07-25",
+    "source": "princessehof",
+    "genre": "overig",
+    "time": "12:30",
+    "venue": "Keramiekmuseum Princessehof, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/activiteiten/rondleiding-koffie"
   },
   {
     "title": "Waddenmarkt",
@@ -76058,6 +77310,17 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/3691827977/rik-hoogendoorn-en-anke-piersma-met-eerbetoon"
   },
   {
+    "title": "Rondleidingen Koffie?",
+    "date": "2027-08-08",
+    "source": "princessehof",
+    "genre": "overig",
+    "time": "12:30",
+    "venue": "Keramiekmuseum Princessehof, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/activiteiten/rondleiding-koffie"
+  },
+  {
     "title": "Waddenmarkt",
     "date": "2027-08-08",
     "source": "gem_hethogeland",
@@ -76174,6 +77437,17 @@
     "cats": [
       "evenement"
     ]
+  },
+  {
+    "title": "Rondleidingen Koffie?",
+    "date": "2027-08-22",
+    "source": "princessehof",
+    "genre": "overig",
+    "time": "12:30",
+    "venue": "Keramiekmuseum Princessehof, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/activiteiten/rondleiding-koffie"
   },
   {
     "title": "Waddenmarkt",
@@ -76393,6 +77667,17 @@
     "city": "Leeuwarden",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2436000549/koffie"
+  },
+  {
+    "title": "Rondleidingen Koffie?",
+    "date": "2027-08-29",
+    "source": "princessehof",
+    "genre": "overig",
+    "time": "12:30",
+    "venue": "Keramiekmuseum Princessehof, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/activiteiten/rondleiding-koffie"
   },
   {
     "title": "Waddenmarkt",
@@ -77471,6 +78756,20 @@
     ]
   },
   {
+    "title": "Josiah Wedgwood",
+    "date": "2027-10-09",
+    "source": "princessehof",
+    "genre": "overig",
+    "date_end": "2028-08-06",
+    "venue": "Keramiekmuseum Princessehof, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/tentoonstellingen/josiah-wedgwood",
+    "cats": [
+      "expositie"
+    ]
+  },
+  {
     "title": "Kermis",
     "date": "2027-10-09",
     "source": "gem_veendam",
@@ -77801,6 +79100,18 @@
     ]
   },
   {
+    "title": "Harry Potter and the Prisoner of Azkaban™ in Concert",
+    "date": "2027-10-27",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "19:30",
+    "venue": "de Doelen (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/harry-potter-and-the-prisoner-of-azkabantm-in-concert",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Muziekweekend Diever",
     "date": "2027-10-27",
     "source": "drenthe.nl",
@@ -77828,6 +79139,30 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1118161281/week-van-ons-eten-friesland"
   },
   {
+    "title": "Harry Potter and the Prisoner of Azkaban™ in Concert",
+    "date": "2027-10-28",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "19:30",
+    "venue": "de Doelen (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/harry-potter-and-the-prisoner-of-azkabantm-in-concert",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
+    "title": "Harry Potter and the Prisoner of Azkaban™ in Concert",
+    "date": "2027-10-29",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "19:30",
+    "venue": "de Doelen (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/harry-potter-and-the-prisoner-of-azkabantm-in-concert",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Tröckener Kecks",
     "date": "2027-10-29",
     "source": "tivolivredenburg",
@@ -77845,12 +79180,36 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1039276236/bike-tour-leeuwarden"
   },
   {
+    "title": "Harry Potter and the Prisoner of Azkaban™ in Concert",
+    "date": "2027-10-30",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "19:30",
+    "venue": "de Doelen (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/harry-potter-and-the-prisoner-of-azkabantm-in-concert",
+    "cats": [
+      "klassiek"
+    ]
+  },
+  {
     "title": "Nacht van de nacht: Friesland",
     "date": "2027-10-30",
     "source": "friesland.nl",
     "genre": "overig",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/322818184/nacht-van-de-nacht-friesland"
+  },
+  {
+    "title": "Harry Potter and the Prisoner of Azkaban™ in Concert",
+    "date": "2027-10-31",
+    "source": "rotterdamsphilharmonisch",
+    "genre": "overig",
+    "time": "13:30",
+    "venue": "de Doelen (Grote Zaal), Rotterdam",
+    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/harry-potter-and-the-prisoner-of-azkabantm-in-concert",
+    "cats": [
+      "klassiek"
+    ]
   },
   {
     "title": "K3",
