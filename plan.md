@@ -13,17 +13,17 @@ Vera/Doornroosje/OntdekPoort/Hunebedcentrum/De Nieuwe Kolk herbouwd. Details: `d
 
 **Wacht op Michiel**
 - [ ] Na 1 dec: is de geplande Posthuis-ververs gelukt? Klik in de app bij de taak (`posthuis-agenda-verversen`) één keer op 'Run now' om toestemmingen vooraf goed te keuren
-- [ ] Kiezen welk museum in Drenthe/Friesland als eerste een scraper krijgt (overleg 13)
 - [ ] Telling bekijken: Cloudflare-dashboard -> Workers & Pages -> uitjesagenda -> Metrics -> Web Analytics (aan sinds 2026-11-29; data na de eerstvolgende deployment). Je eigen bezoeken tellen mee
 - [ ] Eigen logboek van vier weken (n=1): per weekend noteren wat je koos en deed, en of het via de agenda kwam (visie.md §6)
 
 **Ik kan oppakken**
+- [ ] Princessehof overnemen uit de blinde versie (31 items i.p.v. 6; `window.__NUXT__`-parser, scratchpad `blind3/princessehof/scraper.py`, 412 regels); De Doelen blijft geblokkeerd (Bunny Shield)
+- [ ] Musea die nog niet gescrapet zijn: heropening afwachten en dan bouwen (Museum aan de A, Veenpark, Museum Borg Verhildersum, Musea Heiligerlee, Kollumer Museum, Visserijmuseum Zoutkamp, Museum de Wemme); niet onderzocht: Arkmuseum Franeker, Museum De Tiid Bolsward, Tresoar, Kazemattenmuseum, Waddeneilanden-musea, Het Behouden Blik, Legio Museum (SSL-fout), Orvelte, Museum Collectie Brands, Smalspoormuseum
+- [ ] Museumscrapers hebben geen unittests (testniveau 'ran'); de alarmen SPOOK/DIP/NUL vangen sitewijzigingen
 - [ ] Jaar bij dag+maand-bronnen die het jaar nog raden: Paradiso, Concertgebouw, Grand Theatre, Visit Groningen, Drenthe/Friesland (een evenement > 12 maanden vooruit krijgt daar het verkeerde jaar). Neushoorn, Koornbeurs, Vera, Doornroosje, OntdekPoort zijn omgebouwd
 - [ ] `delete_stale` ook voor de andere bronnen met een volledige lijst (nu 9): bij aggregators met meerdere scripts (drenthe.nl, friesland.nl, visitgroningen) eerst per script een eigen sleutel bedenken, en kijken hoeveel verouderde rijen er nog in de database staan (verhuisde of hernoemde evenementen)
-- [ ] Derde blind-experiment op de resterende Playwright-scrapers (Effenaar, GelreDome, Princessehof, De Doelen, In Natura); dit keer altijd de verschillen met productie per stuk nalopen
 - [ ] Tivoli gaf 2 nachten op rij 403 om 02:00 (overdag wel 200) en Princessehof gaf 1 nacht 0: morgenochtend controleren; herhaalt het zich, dan een late herpoging voor bronnen die 's nachts 0 geven overwegen (planningswijziging: eerst vragen)
 - [ ] **Bioscopen als bron** (Michiel 2026-11-29: 'mooie toevoeging, goede categorie bij de uitjes'; een bioscoop is iets anders dan een eenmalige film in een dorpshuis): de categorie `film` bestaat nu (Film / Bioscoop, filterknop 🎬). Zoeken welke bioscopen in Groningen/Drenthe/Friesland/Overijssel scrapebaar zijn (bv. Pathé, Euroscoop/Kinepolis, Slieker Film, Cinema Winschoten via Visit Groningen); ontwerpvraag: één rij per film per dag met meerdere tijden i.p.v. elke voorstelling apart
-- [ ] **Musea Drenthe/Friesland** (overleg 13): scrapers voor Museum Belvédère (Oranjewoud; datumbereiken staan in de tekst, bv. '9 October 2026 – 17 January 2027', paginas `/en/current/<zaal>/`), Drents Museum (pagina van 600 KB zonder JSON-LD of datum-patroon: waarschijnlijk Playwright/JSON-endpoint zoeken; zelfde Craft CMS als het Groninger Museum), Fries Museum, Museum Havezate Mensinge (Roden, 'Pronken met Porselein' t/m 2 mei 2027), Keramisch Museum Goedewaagen (Nieuw-Buinen), Museum Indruk (Meppel), Fries Scheepvaartmuseum (Sneek), Natuurmuseum Fryslân (Leeuwarden). `museum.nl` is geen bron (geen einddata)
 - [ ] Bioscoop-overzicht bouwen (Michiel 2026-11-29: 'later'): eigen weergave voor het gewone filmprogramma van bioscopen, los van de uitjes; hoort bij 'Bioscopen als bron' hierboven. De Nieuwe Kolk neemt nu alleen eenmalige films mee
 - [ ] Uit Drachten: John Corabi staat op 2 én 3 dec (de bron meldt beide; niet geraden); 'Evil Invaders' op 14, 20 en 27 feb en 5 mrt: tourdata van andere zalen onder Iduna? nagaan
 - [ ] Resterende events zonder tijd (15% van de komende 60 dagen; onderzocht, zie decisions.md 2026-11-29 autonoom): nog te doen is Ahoy (scraper laat de tijd weg, geen url) en per bron nagaan of de lijstpagina een tijd heeft
@@ -44,6 +44,13 @@ Vera/Doornroosje/OntdekPoort/Hunebedcentrum/De Nieuwe Kolk herbouwd. Details: `d
 | Museum Belvédère (Oranjewoud) | open; uitbreiding 'De Voltooiing' gepland | bouw vanaf begin/midden 2027 (afhankelijk van financiering), openingstentoonstelling najaar 2027; zomer 2027 een Friese-kunstshow in Museum Heerenveen | museumbelvedere.nl, Volkskrant apr 2026; 2026-11-29 |
 | Drents Museum (Assen) | open; collecties Archeologie, Geschiedenis van Drenthe en Hedendaags Realisme tijdelijk niet te zien | nieuwe presentatie 'Geschiedenis van Drenthe' in voorbereiding, geen datum | drentsmuseum.nl, 2026-11-29 (let op: de zoekresultaten waren gedeeltelijk van agenda-sites; datum nog bevestigen bij het museum) |
 | GRID Grafisch Museum (Groningen) | (tijdelijk?) gesloten | onbekend | 2026-08-21 |
+| GRID Grafisch Museum (Groningen) | heeft sinds 2023 geen eigen gebouw; toont in andere musea (nu 'Puin Hoop' in het Universiteitsmuseum t/m 31-1-2027) | n.v.t. | 2026-11-30 |
+| Nederlands Stripmuseum (Groningen) | definitief gesloten sinds 2019 | geen; Storyworld (Forum) is de opvolger | 2026-11-30 |
+| Veenpark (Barger-Compascuum) | dicht voor renovatie | medio 2027 | 2026-11-30 |
+| Museum Borg Verhildersum (Leens) | seizoensmuseum, dicht | 1 april 2027 ('programma 2027 volgt') | 2026-11-30 |
+| Musea Heiligerlee (Klokkengieterij, Slag bij Heiligerlee) | dicht; website had een verlopen certificaat | 1 april 2027 | 2026-11-30 |
+| Kollumer Museum | dicht sinds 1 november 2026 | medio 2027, met een nieuwe expositie | 2026-11-30 |
+| Museum De Sukerei (Friesland) | website heeft een certificaatprobleem; events alleen via friesland.nl | onbekend | 2026-11-30 |
 
 **Ideeën / groter** (geen haast; keuzes in overleg.md; Michiel 2026-11-29: later)
 - [ ] Admin-scherm (overleg 11), landelijke uitbreiding (overleg 6), accountsysteem breder (overleg 20)

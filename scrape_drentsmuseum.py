@@ -205,7 +205,6 @@ def build_activities(agenda: dict) -> list[dict]:
 
 
 def scrape(dry_run: bool = False) -> tuple[int, int]:
-    init_db()
     window_start = TODAY - timedelta(days=LOOKBACK_DAYS)
     try:
         listing = fetch_exhibition_list()
@@ -225,6 +224,7 @@ def scrape(dry_run: bool = False) -> tuple[int, int]:
         print(f"\nDry-run: {found} events gevonden (niets opgeslagen)")
         return found, 0
 
+    init_db()
     if unchanged(SOURCE, all_events):
         log_scrape(SOURCE, found, 0, notes='ongewijzigd sinds vorige run, geskipt')
         print(f"✓ Klaar: {found} gevonden, geen wijzigingen sinds vorige run (geskipt)")
