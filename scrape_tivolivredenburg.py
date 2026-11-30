@@ -113,6 +113,23 @@ def scrape(dry_run: bool = False, max_pages: int = 0) -> tuple[int, int]:
             1, lambda p: fetch(page_url(p)), should_stop, batch_size=5,
             max_batches=(batch_cap // 5) + 1, stop_after_consecutive=1)
 
+    # 2026-11-29 en 2026-11-30 02:00: ELKE pagina gaf 403 (overdag werkt dezelfde aanvraag wel). Dan geen 80 verzoeken tegen een
+    # blokkade aan: één proefverzoek, één herpoging na 30 s, en dan stoppen. Niet omzeilen (decisions.md 2026-11-29, Beleid).
+    for attempt in range(2):
+        try:
+            fetch(page_url(1))
+            break
+        except urllib.error.HTTPError as e:
+            if e.code != 403:
+                break                                   # andere fouten volgen de gewone weg hieronder
+            if attempt == 0:
+                time.sleep(30)
+                continue
+            print("  GEBLOKKEERD (HTTP 403) op pagina 1, ook na een herpoging: niet doorgezet en niet omzeild")
+            return 0, 0
+        except Exception:
+            break
+
     fetched = fetch_all_pages()
     # 2026-11-29 02:00: pagina 1 gaf eenmalig leeg/404 terug en dat telt hier als
     # 'einde van de lijst' -> stil 0 events. Eén herpoging na een korte pauze.
