@@ -469,6 +469,14 @@
    "provincie": "Friesland"
   }
  ],
+ "Dronryp": [
+  {
+   "gemeente": "Waadhoeke",
+   "lat": 53.18634,
+   "lon": 5.64662,
+   "provincie": "Friesland"
+  }
+ ],
  "Drouwen": [
   {
    "gemeente": "Borger-Odoorn",
@@ -1389,6 +1397,14 @@
    "provincie": "Groningen"
   }
  ],
+ "Menaam": [
+  {
+   "gemeente": "Waadhoeke",
+   "lat": 53.21565,
+   "lon": 5.66647,
+   "provincie": "Friesland"
+  }
+ ],
  "Meppel": [
   {
    "gemeente": "Meppel",
@@ -1776,6 +1792,14 @@
    "gemeente": "Westerkwartier",
    "lat": 53.20341,
    "lon": 6.44065,
+   "provincie": "Groningen"
+  }
+ ],
+ "Opende": [
+  {
+   "gemeente": "Westerkwartier",
+   "lat": 53.16807,
+   "lon": 6.20494,
    "provincie": "Groningen"
   }
  ],
