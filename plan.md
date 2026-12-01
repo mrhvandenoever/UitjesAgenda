@@ -16,6 +16,7 @@ Spookrijen (jaar+1) gevonden en opgelost, alarmen SPOOK/DIP, status per event (u
 
 **Ik kan oppakken**
 - [ ] Musea die nog niet gescrapet zijn: heropening afwachten en dan bouwen (Museum aan de A, Veenpark, Museum Borg Verhildersum, Musea Heiligerlee, Kollumer Museum, Visserijmuseum Zoutkamp, Museum de Wemme); niet onderzocht: Arkmuseum Franeker, Museum De Tiid Bolsward, Tresoar, Kazemattenmuseum, Waddeneilanden-musea, Het Behouden Blik, Legio Museum (SSL-fout), Orvelte, Museum Collectie Brands, Smalspoormuseum
+- [ ] **Museumgids (overleg 37):** vaste collectie ('wat is er te zien') en openingstijden ('zijn ze open'), ook voor musea zonder agenda of tijdelijk gesloten; wacht op Michiels keuzes (scope, modus, optie A-D voor openingstijden, collectietekst). De knop 🏛️ Musea is al klaar.
 - [ ] Museumscrapers hebben geen unittests (testniveau 'ran'); de alarmen SPOOK/DIP/NUL vangen sitewijzigingen
 - [ ] `delete_stale` ook voor de andere bronnen met een volledige lijst (nu 9): bij aggregators met meerdere scripts (drenthe.nl, friesland.nl, visitgroningen) eerst per script een eigen sleutel bedenken, en kijken hoeveel verouderde rijen er nog in de database staan (verhuisde of hernoemde evenementen)
 - [ ] Paradiso: nog ~185 sitemap-id's te controleren (ongeveer 3 nachten, tijdbudget 400 s); daarna kijken of Luxtura (14 jan 2027, door RA genoemd) erin staat en of de run binnen de 600 s blijft
