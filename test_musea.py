@@ -1,8 +1,8 @@
-"""test_museums.py — museums.py en de scrapers lopen niet uit elkaar  (python test_museums.py)"""
+"""test_musea.py — musea.py en de scrapers lopen niet uit elkaar  (python test_musea.py)"""
 import os
 import sys
 
-from museums import MUSEUMS
+from musea import MUSEUMS
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FAILED = []
@@ -17,7 +17,7 @@ def check(name, got, expected):
 
 files = {f[len('scrape_'):-3] for f in os.listdir(HERE) if f.startswith('scrape_') and f.endswith('.py')}
 check('elke museumsleutel heeft een scrape_<sleutel>.py', sorted(k for k in MUSEUMS if k not in files), [])
-check('elke scrape_*museum*.py staat in museums.py', sorted(k for k in files if 'museum' in k and k not in MUSEUMS), [])
+check('elke scrape_*museum*.py staat in musea.py', sorted(k for k in files if 'museum' in k and k not in MUSEUMS), [])
 check('provincie is Groningen, Drenthe of Friesland', sorted({p for _, p in MUSEUMS.values()}), ['Drenthe', 'Friesland', 'Groningen'])
 
 if FAILED:

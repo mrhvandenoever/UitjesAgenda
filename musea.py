@@ -1,9 +1,9 @@
 """
-museums.py — welke bronnen een museum (of museale galerie) zijn.
+musea.py — welke bronnen een museum (of museale galerie) zijn.
 
 Eén bron van waarheid voor de 'Musea'-knop in de site (gen_uitjes.py) en voor de labels in de bronlijst.
 Sleutel = de `source` van de scraper; waarde = (label, provincie). Een nieuw museumscript komt hier bij,
-anders krijgt het geen 🏛️-filter (test_museums.py laat falen als een scrape_*museum*.py hier ontbreekt).
+anders krijgt het geen 🏛️-filter (test_musea.py laat falen als een scrape_*museum*.py hier ontbreekt).
 Aggregators (kunstpuntgroningen, uitzinnig, visitgroningen, drenthe.nl, friesland.nl) horen er niet in:
 die mengen musea met andere uitjes.
 """

@@ -182,8 +182,8 @@ SRC = {
     'martiniplaza_sport':   ('Martiniplaza', '🏟️', '#558b2f'),
 }
 
-# Musea (museums.py): labels voor de bronlijst en de set voor de 'Musea'-knop
-from museums import MUSEUMS
+# Musea (musea.py): labels voor de bronlijst en de set voor de 'Musea'-knop
+from musea import MUSEUMS
 for _key, (_label, _prov) in MUSEUMS.items():
     SRC.setdefault(_key, (_label, '🏛️', '#8d6e63'))
 MUSEUM_SRCS = frozenset(MUSEUMS)

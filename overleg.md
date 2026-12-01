@@ -21,7 +21,7 @@ van de punten 1-31) staat in git: `git show bf885a3:overleg.md`.
 ### 37. Museumgids: 'vandaag naar een museum — welke zijn er in de buurt, wat is er te zien, zijn ze open?' (nieuw 2026-12-01)
 **Aanleiding.** Michiel: 'als ik denk "ik wil wel naar een museum vandaag", hoe vind ik dat dan makkelijk terug?' en 'het is ook fijn als je kan zien waar de vaste collectie uit bestaat; soms zit dat in de naam (Scheepvaartmuseum), soms niet'. Drie vragen dus: (1) welke musea zijn er in de buurt, (2) wat is er te zien, (3) zijn ze open.
 
-**Wat er al is (gebouwd 2026-12-01, zie decisions.md).** Een knop 🏛️ Musea in de toolbar van Uitjes en Exposities (`museums.py`, 37 bronnen, 173 items). Hij lost alleen het *terugvinden* van events op. Hij beantwoordt de drie vragen **niet**, om drie redenen:
+**Wat er al is (gebouwd 2026-12-01, zie decisions.md).** Een knop 🏛️ Musea in de toolbar van Uitjes en Exposities (`musea.py`, 37 bronnen, 173 items). Hij lost alleen het *terugvinden* van events op. Hij beantwoordt de drie vragen **niet**, om drie redenen:
 - De site toont alleen *events* (exposities, activiteiten). Een museum zonder lopende expositie of activiteit staat er niet op, ook al is het vandaag open.
 - Er staan geen openingstijden en geen beschrijving van de vaste collectie in onze data.
 - De museumlijst volgt de scrapers, niet de werkelijkheid: musea zonder agenda (Eise Eisinga Planetarium, Fries Verzetsmuseum, Woudagemaal, Museum Hoogeveen, MOCTA, Museum de Proefkolonie, Speelgoedmuseum Roden, Stedelijk Museum Coevorden) en tijdelijk gesloten musea (Museum aan de A, Veenpark, Borg Verhildersum, Musea Heiligerlee, Kollumer Museum, Museum de Wemme) ontbreken volledig, terwijl een gids ze juist zou moeten tonen (met 'gesloten tot ...').
@@ -29,7 +29,7 @@ van de punten 1-31) staat in git: `git show bf885a3:overleg.md`.
 **Voorstel: een aparte museumgids als eigen gegevensbestand, los van de events.** Eén rij per museum, handmatig/eenmalig samengesteld en onderhouden, met:
 | veld | inhoud | bron |
 |---|---|---|
-| naam, plaats, provincie, lat/lon, website | basis | museums.py + geocoding |
+| naam, plaats, provincie, lat/lon, website | basis | musea.py + geocoding |
 | `collectie` | 2-3 zinnen: waar bestaat de vaste collectie uit ('keramiek uit Azië en Europa, Escher-werk; de Friese zilverschat'), plus thema-tags (kunst, geschiedenis, natuur, schepen, kinderen, oorlog, streekcultuur) | één keer per museum uit de eigen 'collectie'-pagina samengevat (eenmalig AI-gebruik, past bij decisions.md), door Michiel na te lopen |
 | `open` | wekelijkse openingstijden (maandag t/m zondag), uitzonderingen (feestdagen, seizoen, 'gesloten van x tot y') | zie opties hieronder |
 | `tags` | museumkaart ja/nee, kindvriendelijk, toegankelijkheid, binnen/buiten | museumsite |
