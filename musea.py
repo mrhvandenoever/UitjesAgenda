@@ -8,7 +8,7 @@ Aggregators (kunstpuntgroningen, uitzinnig, visitgroningen, drenthe.nl, frieslan
 die mengen musea met andere uitjes.
 """
 
-MUSEUMS = {
+MUSEA = {
     # Groningen
     'groningermuseum': ('Groninger Museum', 'Groningen'),
     'universiteitsmuseum': ('Universiteitsmuseum', 'Groningen'),

@@ -2,7 +2,7 @@
 import os
 import sys
 
-from musea import MUSEUMS
+from musea import MUSEA
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FAILED = []
@@ -16,9 +16,9 @@ def check(name, got, expected):
 
 
 files = {f[len('scrape_'):-3] for f in os.listdir(HERE) if f.startswith('scrape_') and f.endswith('.py')}
-check('elke museumsleutel heeft een scrape_<sleutel>.py', sorted(k for k in MUSEUMS if k not in files), [])
-check('elke scrape_*museum*.py staat in musea.py', sorted(k for k in files if 'museum' in k and k not in MUSEUMS), [])
-check('provincie is Groningen, Drenthe of Friesland', sorted({p for _, p in MUSEUMS.values()}), ['Drenthe', 'Friesland', 'Groningen'])
+check('elke museumsleutel heeft een scrape_<sleutel>.py', sorted(k for k in MUSEA if k not in files), [])
+check('elke scrape_*museum*.py staat in musea.py', sorted(k for k in files if 'museum' in k and k not in MUSEA), [])
+check('provincie is Groningen, Drenthe of Friesland', sorted({p for _, p in MUSEA.values()}), ['Drenthe', 'Friesland', 'Groningen'])
 
 if FAILED:
     print(f"\n{len(FAILED)} mislukt")

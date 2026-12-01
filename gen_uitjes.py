@@ -183,13 +183,13 @@ SRC = {
 }
 
 # Musea (musea.py): labels voor de bronlijst en de set voor de 'Musea'-knop
-from musea import MUSEUMS
-for _key, (_label, _prov) in MUSEUMS.items():
+from musea import MUSEA
+for _key, (_label, _prov) in MUSEA.items():
     SRC.setdefault(_key, (_label, '🏛️', '#8d6e63'))
-MUSEUM_SRCS = frozenset(MUSEUMS)
+MUSEA_SRCS = frozenset(MUSEA)
 
 def museum_attr(src):
-    return ' data-museum="1"' if src in MUSEUM_SRCS else ''
+    return ' data-museum="1"' if src in MUSEA_SRCS else ''
 
 # Provincie-terugval voor aggregators waar het DB-veld `province` leeg is (31 exposities
 # stonden op 'Onbekend', 2026-11-28): de bron zegt zelf al welke provincie.
@@ -576,7 +576,7 @@ def src_group(key):
     if key in LANDELIJK: return 'Landelijk'
     loc = VENUE_LOC.get(key)
     if loc: return loc[2]
-    return MUSEUMS[key][1] if key in MUSEUMS else 'Overig'
+    return MUSEA[key][1] if key in MUSEA else 'Overig'
 
 src_buttons = '<button class="btn active" data-src="all">Alle bronnen</button>\n'
 src_buttons += '  <button class="btn" data-src-group="landelijk" style="border-color:#c62828;color:#c62828;">🗺️ Landelijk (alle 8)</button>\n'
