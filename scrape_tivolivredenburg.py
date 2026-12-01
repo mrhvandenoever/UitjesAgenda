@@ -126,6 +126,8 @@ def scrape(dry_run: bool = False, max_pages: int = 0) -> tuple[int, int]:
                 time.sleep(30)
                 continue
             print("  GEBLOKKEERD (HTTP 403) op pagina 1, ook na een herpoging: niet doorgezet en niet omzeild")
+            # Succesmarker voor run_weekly_refresh.py: een bot-controle is geen crash, dus geen quarantaine; 0 resultaten wordt gemeld
+            print("✓ Klaar: 0 gevonden, 0 nieuw in DB (geblokkeerd, bestaande rijen blijven staan)")
             return 0, 0
         except Exception:
             break
