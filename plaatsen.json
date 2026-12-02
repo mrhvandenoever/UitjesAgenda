@@ -389,6 +389,14 @@
    "provincie": "Drenthe"
   }
  ],
+ "De Westereen": [
+  {
+   "gemeente": "Dantumadiel",
+   "lat": 53.261,
+   "lon": 6.03558,
+   "provincie": "Friesland"
+  }
+ ],
  "De Wijk": [
   {
    "gemeente": "De Wolden",
@@ -1061,6 +1069,14 @@
    "provincie": "Friesland"
   }
  ],
+ "Hollum": [
+  {
+   "gemeente": "Ameland",
+   "lat": 53.41964,
+   "lon": 5.62852,
+   "provincie": "Friesland"
+  }
+ ],
  "Holwert": [
   {
    "gemeente": "Noardeast-Fryslân",
@@ -1275,6 +1291,14 @@
    "lat": 52.91829,
    "lon": 5.45599,
    "provincie": "Friesland"
+  }
+ ],
+ "Kropswolde": [
+  {
+   "gemeente": "Midden-Groningen",
+   "lat": 53.14137,
+   "lon": 6.7136,
+   "provincie": "Groningen"
   }
  ],
  "Langweer": [
@@ -1691,6 +1715,14 @@
    "lat": 53.07388,
    "lon": 6.46144,
    "provincie": "Drenthe"
+  }
+ ],
+ "Nuis": [
+  {
+   "gemeente": "Westerkwartier",
+   "lat": 53.15314,
+   "lon": 6.30058,
+   "provincie": "Groningen"
   }
  ],
  "Odoorn": [
