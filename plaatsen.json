@@ -381,6 +381,14 @@
    "provincie": "Drenthe"
   }
  ],
+ "De Knipe": [
+  {
+   "gemeente": "Heerenveen",
+   "lat": 52.96369,
+   "lon": 5.98929,
+   "provincie": "Friesland"
+  }
+ ],
  "De Schiphorst": [
   {
    "gemeente": "Meppel",
@@ -1301,6 +1309,14 @@
    "provincie": "Groningen"
   }
  ],
+ "Langedijke": [
+  {
+   "gemeente": "Ooststellingwerf",
+   "lat": 52.96291,
+   "lon": 6.27596,
+   "provincie": "Friesland"
+  }
+ ],
  "Langweer": [
   {
    "gemeente": "De Fryske Marren",
@@ -1978,6 +1994,14 @@
    "gemeente": "Súdwest-Fryslân",
    "lat": 53.07775,
    "lon": 5.75508,
+   "provincie": "Friesland"
+  }
+ ],
+ "Raerd": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 53.09808,
+   "lon": 5.75699,
    "provincie": "Friesland"
   }
  ],
