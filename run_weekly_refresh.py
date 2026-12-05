@@ -18,6 +18,8 @@ Zelf-herstellend gedrag:
     bestand matcht niet meer met scrape_*.py, dus wordt bij de volgende run
     vanzelf overgeslagen — "tijdelijk uit de roulatie" totdat iemand het
     repareert en terugzet naar scrape_<naam>.py.
+  - Pas na QUARANTAINE_AFTER_NIGHTS (quarantine.py, nu 2) nachten achter elkaar met een harde fout wordt hernoemd;
+    de eerste nacht alleen een regel in het log (overleg.md 38). Een geslaagde run wist de teller.
   - Timeout staat op 600s (10 min), niet 300s: bij de eerste echte run
     (2026-08-14) werd scrape_friesland.py onterecht gequarantained — die
     haalt ~69 pagina's op à ~3s, wat bij netwerkdrukte over de toenmalige
@@ -70,6 +72,9 @@ import subprocess
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import date
+
+from quarantine import QUARANTINE_AFTER_NIGHTS, load_streaks, save_streaks, should_quarantine, update_streak
 
 # Zelfde reden als events_db.py: dit script draait zelf ook vaak via een
 # pipe (weekly_refresh.ps1's "2>&1 | Tee-Object"), en print de al-
@@ -211,7 +216,10 @@ def main():
 
     ok_count = 0
     renamed = []
+    pending = []
     zero_results = []
+    streaks = load_streaks()
+    run_day = date.today().isoformat()
 
     with ThreadPoolExecutor(max_workers=max(1, args.max_plain)) as plain_pool, \
          ThreadPoolExecutor(max_workers=max(1, args.max_playwright)) as pw_pool:
@@ -227,10 +235,16 @@ def main():
             print(f"=== {script} ===")
             print(output.rstrip())
 
-            if not ok:
+            nights = update_streak(streaks, script, ok, run_day)
+            if not ok and not should_quarantine(nights):
+                # overleg.md 38: één slechte nacht (404, time-out, 403) is geen reden om de bron uit de roulatie te halen
+                pending.append((script, nights))
+                print(f"  >> HARDE FOUT, nacht {nights} van {QUARANTINE_AFTER_NIGHTS}: nog niet hernoemd")
+            elif not ok:
                 new_name = 'fix_' + script[len('scrape_'):]
                 os.rename(os.path.join(SCRIPT_DIR, script), os.path.join(SCRIPT_DIR, new_name))
                 renamed.append((script, new_name))
+                streaks.pop(script, None)
                 print(f"  >> HARDE FOUT — hernoemd naar {new_name} (wordt overgeslagen tot reparatie)")
             else:
                 ok_count += 1
@@ -240,6 +254,11 @@ def main():
 
     print(f"\n{'=' * 60}")
     print(f"Klaar: {ok_count}/{len(scrapers)} scrapers OK")
+    save_streaks(streaks)
+    if pending:
+        print(f"\n{len(pending)} met een harde fout, nog niet hernoemd (hernoemen na {QUARANTINE_AFTER_NIGHTS} nachten):")
+        for script, nights in pending:
+            print(f"  {script} (nacht {nights})")
     if renamed:
         print(f"\n{len(renamed)} hernoemd naar fix_*.py (harde fout, handmatig repareren):")
         for old, new in renamed:

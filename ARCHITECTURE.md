@@ -1174,3 +1174,6 @@ na een regelwijziging. Meerdere tijden op één dag, 00:00 of niets = geen tijd.
 
 ## Museumknop (sinds 2026-12-01)
 `musea.py` is de enige lijst van museumbronnen (sleutel -> (label, provincie)). `gen_uitjes.py` importeert hem, zet `data-museum="1"` op kaarten van die bronnen (zowel uitjes als expositie-items) en bouwt de schakelknop `#tb-museum` (JS: `selMuseum`, `syncMuseumBtn()`, filter in `apply()`, URL-parameter `musea=1`). Een nieuwe museumscraper hoort in `musea.py`; `test_musea.py` bewaakt dat.
+
+## Quarantaine na twee nachten (sinds 2026-12-06)
+`run_weekly_refresh.py` hernoemt een scraper pas naar `fix_<naam>.py` na twee runs op verschillende dagen achter elkaar met een harde fout; de teller staat in `hard_fail_streak.json` (lokaal, `quarantine.py`: `update_streak`, `should_quarantine`, drempel `QUARANTINE_AFTER_NIGHTS`). Een geslaagde run wist de teller. Test: `test_quarantine.py`.

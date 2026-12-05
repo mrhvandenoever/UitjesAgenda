@@ -25,3 +25,4 @@ refresh_log.oud.txt
 alarm.txt
 .alarm_state.json
 .blocked_state.json
+hard_fail_streak.json
