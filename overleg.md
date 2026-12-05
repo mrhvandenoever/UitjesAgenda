@@ -55,6 +55,12 @@ van de punten 1-31) staat in git: `git show bf885a3:overleg.md`.
 
 **Wat ik zonder jouw antwoord niet doe:** bouwen van het gegevensbestand, het scrapen van openingstijden, of een nieuwe modus. De knop 🏛️ Musea staat er al en is los daarvan bruikbaar.
 
+### 38. Quarantaine na één slechte nacht is te streng (nieuw 2026-12-06)
+- **Wat er gebeurde (nachtlog 2-5 december):** `scrape_kampwesterbork.py` kreeg 2 december 03:08 tweemaal HTTP 404 en werd hernoemd; `scrape_machinefabriek.py` kreeg 5 december tweemaal een time-out (podiuminfo.nl) en werd hernoemd; Tivoli geeft elke nacht (1, 3, 4, 5 december) een 403 terwijl dezelfde aanvraag overdag werkt. Beide hernoemde scrapers werkten bij een dry-run overdag zonder fouten en zijn teruggezet. Eén tijdelijke fout laat een bron dus dagenlang uit de agenda vallen (Kamp Westerbork vier nachten) en geeft een alarmmail.
+- **Voorstel:** een scraper pas hernoemen na **twee opeenvolgende nachten** met een harde fout; de eerste nacht alleen een alarm 'FOUT (1e nacht)' zonder rename. Onderhoud: een klein bestand met de datum van de laatste harde fout per scraper. Dit verandert de afspraak uit overleg 24 (herkansing na 20 s binnen dezelfde nacht blijft).
+- **Tivoli 403 's nachts:** sinds 2026-12-06 print de scraper bij een 403 een diagnoseregel (server, cf-ray, body-begin, tijdstip), zodat het nachtlog laat zien wat blokkeert. Niets wordt omzeild. Is het een bot-controle of tijdslot aan hun kant, dan is een latere starttijd voor alleen deze scraper het eerlijke alternatief (taakplanner-wijziging: alleen op jouw verzoek).
+- **Vraag:** akkoord met 'twee nachten'? En mag ik de diagnose van Tivoli een paar nachten laten lopen voordat we iets aan de starttijd doen?
+
 ## Status
 
 Laatste sessie: 2026-11-29. Samenvatting en de actuele open lijst: `plan.md`. Sessie-voor-sessie-geschiedenis: `decisions.md` (op datum) en git.

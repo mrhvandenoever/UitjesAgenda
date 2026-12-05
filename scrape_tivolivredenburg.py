@@ -126,6 +126,10 @@ def scrape(dry_run: bool = False, max_pages: int = 0) -> tuple[int, int]:
                 time.sleep(30)
                 continue
             print("  GEBLOKKEERD (HTTP 403) op pagina 1, ook na een herpoging: niet doorgezet en niet omzeild")
+            # Alleen lezen wat de server meldt, zodat we ZIEN wat blokkeert (CDN, bot-controle, tijdslot); niets omzeilen
+            hdrs = {k: e.headers.get(k) for k in ('server', 'cf-ray', 'cf-mitigated', 'x-datadome', 'retry-after') if e.headers.get(k)}
+            body = ' '.join(e.read(300).decode('utf-8', errors='replace').split())
+            print(f"  diagnose: tijd={time.strftime('%H:%M')} headers={hdrs} body={body[:160]!r}")
             # Succesmarker voor run_weekly_refresh.py: een bot-controle is geen crash, dus geen quarantaine; 0 resultaten wordt gemeld
             print("✓ Klaar: 0 gevonden, 0 nieuw in DB (geblokkeerd, bestaande rijen blijven staan)")
             return 0, 0
