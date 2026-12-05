@@ -4,8 +4,8 @@ Levend document, **alleen wat nog open staat** (aangescherpt 2026-11-29, Michiel
 (en waar nodig `ARCHITECTURE.md` / `SCRAPERS.md`) en **verdwijnt het hier**. Keuzes waar Michiel iets over moet beslissen staan in `overleg.md`.
 De volledige oude tekst (sessiesecties 2026-08 t/m 2026-11-28, ~170 afgevinkte punten) staat in git: `git show bf885a3:plan.md`.
 
-## Laatste sessie: 2026-11-29 / 2026-11-30
-Spookrijen (jaar+1) gevonden en opgelost, alarmen SPOOK/DIP, status per event (uitverkocht-badge), `delete_stale` (hernoemde events opruimen), 17+ scrapers zonder Playwright herbouwd (o.a. Paradiso 404 events, Concertgebouw, GelreDome, Effenaar, Princessehof), Expo Hal Assen, De Bonte Wever, 33 museumscrapers, alternatief voor De Doelen (Rotterdams Philharmonisch Orkest), jaar via weekdag bij aggregators, reparatietest 5/5. Details: `decisions.md` 2026-11-29 en 2026-11-30. Stand: 128 scrapers (127/128 in de laatste volledige run; Paradiso kwam in quarantaine door de 600 s-limiet en is hersteld met een tijdbudget), 9 testbestanden groen.
+## Laatste sessie: 2026-12-01 t/m 2026-12-06
+Knop 🏛️ Musea (`musea.py`, `test_musea.py`), museumgids uitgewerkt in overleg 37, Tivoli-scraper stopt netjes bij een 403 (nu ook met diagnoseregel), quarantaine pas na twee nachten achter elkaar (`quarantine.py`, overleg 38 besloten), Kamp Westerbork en Machinefabriek teruggezet. Daarvoor (2026-11-29/30): spookrijen opgelost, alarmen SPOOK/DIP, `delete_stale`, 17+ scrapers zonder Playwright, Paradiso 404 events, Expo Hal Assen, De Bonte Wever, 33 museumscrapers, Rotterdams Philharmonisch Orkest als alternatief voor De Doelen. Details: `decisions.md`.
 
 ## Open
 
@@ -20,9 +20,8 @@ Spookrijen (jaar+1) gevonden en opgelost, alarmen SPOOK/DIP, status per event (u
 - [ ] **Museumgids (overleg 37):** vaste collectie ('wat is er te zien') en openingstijden ('zijn ze open'), ook voor musea zonder agenda of tijdelijk gesloten; wacht op Michiels keuzes (scope, modus, optie A-D voor openingstijden, collectietekst). De knop 🏛️ Musea is al klaar.
 - [ ] Museumscrapers hebben geen unittests (testniveau 'ran'); de alarmen SPOOK/DIP/NUL vangen sitewijzigingen
 - [ ] `delete_stale` ook voor de andere bronnen met een volledige lijst (nu 9): bij aggregators met meerdere scripts (drenthe.nl, friesland.nl, visitgroningen) eerst per script een eigen sleutel bedenken, en kijken hoeveel verouderde rijen er nog in de database staan (verhuisde of hernoemde evenementen)
-- [ ] Paradiso: nog ~185 sitemap-id's te controleren (ongeveer 3 nachten, tijdbudget 400 s); daarna kijken of Luxtura (14 jan 2027, door RA genoemd) erin staat en of de run binnen de 600 s blijft
+- [ ] Paradiso: de sitemap is sinds 2026-12-05 helemaal gecontroleerd (0 id's over, ~414 events, run binnen de tijd). Luxtura (14 jan 2027, door RA genoemd) staat er niet in: op 14 jan staat alleen 'Qlas'. Waarschijnlijk geen publieke route voor dat event; laten liggen tenzij Michiel het mist
 - [ ] Rotterdams Philharmonisch Orkest dekt alleen de eigen concerten in De Doelen; de rest van De Doelen blijft geblokkeerd (hertest maandelijks)
-- [ ] Tivoli gaf 2 nachten op rij 403 om 02:00 (overdag wel 200) en Princessehof gaf 1 nacht 0: morgenochtend controleren; herhaalt het zich, dan een late herpoging voor bronnen die 's nachts 0 geven overwegen (planningswijziging: eerst vragen)
 - [ ] **Bioscopen als bron** (Michiel 2026-11-29: 'mooie toevoeging, goede categorie bij de uitjes'; een bioscoop is iets anders dan een eenmalige film in een dorpshuis): de categorie `film` bestaat nu (Film / Bioscoop, filterknop 🎬). Zoeken welke bioscopen in Groningen/Drenthe/Friesland/Overijssel scrapebaar zijn (bv. Pathé, Euroscoop/Kinepolis, Slieker Film, Cinema Winschoten via Visit Groningen); ontwerpvraag: één rij per film per dag met meerdere tijden i.p.v. elke voorstelling apart
 - [ ] Bioscoop-overzicht bouwen (Michiel 2026-11-29: 'later'): eigen weergave voor het gewone filmprogramma van bioscopen, los van de uitjes; hoort bij 'Bioscopen als bron' hierboven. De Nieuwe Kolk neemt nu alleen eenmalige films mee
 - [ ] Uit Drachten: John Corabi staat op 2 én 3 dec (de bron meldt beide; niet geraden); 'Evil Invaders' op 14, 20 en 27 feb en 5 mrt: tourdata van andere zalen onder Iduna? nagaan
@@ -43,7 +42,6 @@ Spookrijen (jaar+1) gevonden en opgelost, alarmen SPOOK/DIP, status per event (u
 | Museum aan de A (Groningen, voorheen Noordelijk Scheepvaartmuseum) | dicht voor verbouwing | heropent medio 2027 | museumaandea.nl, 2026-08-17 |
 | Museum Belvédère (Oranjewoud) | open; uitbreiding 'De Voltooiing' gepland | bouw vanaf begin/midden 2027 (afhankelijk van financiering), openingstentoonstelling najaar 2027; zomer 2027 een Friese-kunstshow in Museum Heerenveen | museumbelvedere.nl, Volkskrant apr 2026; 2026-11-29 |
 | Drents Museum (Assen) | open; collecties Archeologie, Geschiedenis van Drenthe en Hedendaags Realisme tijdelijk niet te zien | nieuwe presentatie 'Geschiedenis van Drenthe' in voorbereiding, geen datum | drentsmuseum.nl, 2026-11-29 (let op: de zoekresultaten waren gedeeltelijk van agenda-sites; datum nog bevestigen bij het museum) |
-| GRID Grafisch Museum (Groningen) | (tijdelijk?) gesloten | onbekend | 2026-08-21 |
 | GRID Grafisch Museum (Groningen) | heeft sinds 2023 geen eigen gebouw; toont in andere musea (nu 'Puin Hoop' in het Universiteitsmuseum t/m 31-1-2027) | n.v.t. | 2026-11-30 |
 | Nederlands Stripmuseum (Groningen) | definitief gesloten sinds 2019 | geen; Storyworld (Forum) is de opvolger | 2026-11-30 |
 | Veenpark (Barger-Compascuum) | dicht voor renovatie | medio 2027 | 2026-11-30 |
