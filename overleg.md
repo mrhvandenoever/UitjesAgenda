@@ -32,4 +32,4 @@ De modus Bioscopen haalt het programma elke nacht bij BiosAgenda.nl (17 paginave
 
 ## Status
 
-Laatste sessie: 2026-11-29. Samenvatting en de actuele open lijst: `plan.md`. Sessie-voor-sessie-geschiedenis: `decisions.md` (op datum) en git.
+Laatste sessie: 2026-12-07. Samenvatting en de actuele open lijst: `plan.md`. Sessie-voor-sessie-geschiedenis: `decisions.md` (op datum) en git.

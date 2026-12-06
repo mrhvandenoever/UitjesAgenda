@@ -4,13 +4,8 @@ Levend document, **alleen wat nog open staat** (aangescherpt 2026-11-29, Michiel
 (en waar nodig `ARCHITECTURE.md` / `SCRAPERS.md`) en **verdwijnt het hier**. Keuzes waar Michiel iets over moet beslissen staan in `overleg.md`.
 De volledige oude tekst (sessiesecties 2026-08 t/m 2026-11-28, ~170 afgevinkte punten) staat in git: `git show bf885a3:plan.md`.
 
-## Laatste sessie: 2026-12-01 t/m 2026-12-06
-Knop 🏛️ Musea (`musea.py`, `test_musea.py`), museumgids uitgewerkt in overleg 37, Tivoli-scraper stopt netjes bij een 403 (nu ook met diagnoseregel), quarantaine pas na twee nachten achter elkaar (`quarantine.py`, overleg 38 besloten), Kamp Westerbork en Machinefabriek teruggezet. Daarvoor (2026-11-29/30): spookrijen opgelost, alarmen SPOOK/DIP, `delete_stale`, 17+ scrapers zonder Playwright, Paradiso 404 events, Expo Hal Assen, De Bonte Wever, 33 museumscrapers, Rotterdams Philharmonisch Orkest als alternatief voor De Doelen. Details: `decisions.md`.
-
-## Voortgang nacht 6-7 december (Michiel slaapt; hervat-taak 07-12 04:35 `uitjesagenda-nachtwerk-hervatten`)
-Opdracht Michiel: (1) nieuwe modus **Musea** tussen Exposities en Wandelingen/tochten: statische lijst uit `musea.py` (Museum-dataclass met beschrijving, link, coördinaten, **openingstijden**), filter op afstand/provincie, sorteren op afstand/naam, filter **Nu open** (op de dag zelf); de oude toolbar-knop 🏛️ Musea (data-museum) komt te vervallen. (2) daarna **Bioscopen**: knop na Wandelingen/tochten, vóór Favorieten (Favorieten altijd laatst); in kaart brengen welke bioscopen er zijn en welke films er draaien.
-- **Musea-modus is af** (zie decisions.md 2026-12-07, getest en gecommit). Verder met Bioscopen.
-- **Bioscopen-modus is af** (zie decisions.md 2026-12-07, getest en gecommit). De hervat-taak hoeft niets meer te doen.
+## Laatste sessie: 2026-12-01 t/m 2026-12-07
+Modus Musea (49 musea met beschrijving, afstand, sorteren en Nu open; `musea.py`, `test_musea.py`) en modus Bioscopen (25 bioscopen, programma per dag uit BiosAgenda.nl; `bioscopen.py`, `scrape_biosagenda.py`, `test_bioscopen.py`), beide in decisions.md 2026-12-07, Tivoli-scraper stopt netjes bij een 403 (nu ook met diagnoseregel), quarantaine pas na twee nachten achter elkaar (`quarantine.py`, overleg 38 besloten), Kamp Westerbork en Machinefabriek teruggezet. Daarvoor (2026-11-29/30): spookrijen opgelost, alarmen SPOOK/DIP, `delete_stale`, 17+ scrapers zonder Playwright, Paradiso 404 events, Expo Hal Assen, De Bonte Wever, 33 museumscrapers, Rotterdams Philharmonisch Orkest als alternatief voor De Doelen. Details: `decisions.md`.
 
 ## Open
 
