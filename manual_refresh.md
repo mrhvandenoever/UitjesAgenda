@@ -22,7 +22,8 @@ bot-challenge (`blocked_sources.txt`).
      seizoen (dec = huidig jaar, jan-jun = volgend jaar). `time` leeg bij "Speeldata".
    - Locatie op de site -> `venue`: Theaterzaal of geen locatie = `Posthuis Theater, Heerenveen`; Jachtweide =
      `Posthuis Theater (Jachtweide), Heerenveen`; Sociëteitszaal = `Posthuis Theater (Sociëteitszaal), Heerenveen`;
-     Terbandster Tsjerke = `Terbandster Tsjerke, Terband`; Parkhotel Tjaarda = `Parkhotel Tjaarda, Oranjewoud`.
+     Terbandster Tsjerke = `Terbandster Tsjerke, Terband`; Parkhotel Tjaarda = `Parkhotel Tjaarda, Oranjewoud`;
+     Parochie Kerk = `Parochie Kerk, Heerenveen` (Michiel 2026-12-07, via Shazam/Bandsintown: kerk in het centrum van Heerenveen; precieze naam en adres onbekend).
    - SLAAF OVER: events met zaal "... Lawei" (Dans/Klassiek in de Lawei: die horen bij De Lawei), events met
      status "geannuleerd".
    - Prijs als `€ 28,00` (bereik: `€ 10,00–15,00`); geen prijs = weglaten.

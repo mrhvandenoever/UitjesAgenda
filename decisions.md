@@ -3287,6 +3287,17 @@ Michiel: 'arkmuseum vaart rond, is ook wel eens in Franeker geweest. Nu in Rotte
 - **Arkmuseum:** niet toegevoegd; het is een varend schip zonder vaste plek en de vaardata zijn onbekend.
 - Telling: 60 musea, 46 met tijden. Status: tests (test_musea.py groen), ran (index.html herbouwd); niet in de browser bekeken.
 
+## 2026-12-06 — Posthuis Theater: tweewekelijkse ververs via geplande taak (1 toegevoegd)
+Eerste automatische run van de geplande taak `posthuis-agenda-verversen` (manual_refresh.md). 17 pagina's gelezen via
+Claude-in-Chrome (`get_page_text`, geen screenshots), 112 events overgenomen (Lawei- en geannuleerde events overgeslagen
+per de regels in manual_refresh.md). 111 stonden al in de database (via de theater.nl-terugval); 1 nieuw: "Als het ijs
+roept... — Een avond over de Tocht der Tochten" (9 dec, Theaterzaal). `events_db.py export` en `gen_uitjes.py` gedraaid;
+niet gecommit (de nachtelijke run doet dat). Eén locatie niet herkend: "Parochie Kerk" (ANÚNA, 21 dec) — niet toegevoegd,
+vraag staat in overleg.md punt 40. Status: ran (script-output gecontroleerd, site herbouwd); niet in de browser bekeken.
+
 ## 2026-12-07 — kop: tellingen per modus naast 'events'
 Michiel: 'misschien daar nog bij hoeveel musea, hoeveel bioscopen, hoeveel films, etc?' De regel onder de titel toont nu ook het aantal musea, wandelingen/tochten, bioscopen (met programma) en films (verschillende films met een voorstelling vanaf vandaag), berekend in `gen_uitjes.py` (`TOTAL_MUSEA`, `TOTAL_ROUTES`, `TOTAL_BIOS`, `TOTAL_FILMS`). Nu: 60 musea, 159 wandelingen/tochten, 25 bioscopen, 104 films. Status: tests (alle test_*.py groen), ran (index.html herbouwd, preview op mobiel: regel slaat om op 3 regels).
+
+## 2026-12-07 — Posthuis: locatie 'Parochie Kerk' (overleg 40 afgehandeld)
+Michiel stuurde een Shazam-pagina: ANÚNA (ma 21 dec 2026, 20:15) speelt in de 'Parochie Kerk' in Heerenveen (pin in het centrum). Het event stond al in de database via `friesland.nl` (id 7049, 20:15, zonder locatie en prijs), dus er is niets toegevoegd (`add_manual_events.py --dry-run`: 1 al aanwezig). `manual_refresh.md` kent de locatie nu als `Parochie Kerk, Heerenveen`; de exacte kerk en het adres zijn onbekend en niet geraden. Dat het event in de lijst nog geen locatie en prijs heeft, laten we zo: het zit in de bron `friesland.nl`.
 
