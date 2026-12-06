@@ -867,6 +867,8 @@ def bios_card_html(b, films):
 bios_html = ''.join(bios_card_html(b, bios_data.get('programma', {}).get(b.key, []))
                     for b in sorted(BIOSCOPEN.values(), key=lambda b: fold_diacritics(b.naam.lower())))
 TOTAL_BIOS = bios_html.count('class="bios-card"')
+TOTAL_FILMS = len({f['id'] for _v in bios_data.get('programma', {}).values() for f in _v
+                    if any(_iso[:10] >= _BIOS_VANDAAG for _iso, _l in f['shows'])})
 
 # Locale-onafhankelijk (was strftime('%B') — Engelse maandnaam op deze Windows-
 # server-locale, zie decisions.md 2026-08-17, Claude Design-review).
@@ -2340,7 +2342,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{{outline:2px solid #156
       <button class="mode-btn" id="btn-favorieten" onclick="setMode('favorieten')">⭐ Favorieten</button>
     </div>
   </div>
-  <div class="meta">Bijgewerkt: {today_str} &nbsp;·&nbsp; {total} events &nbsp;·&nbsp; {expo_total} exposities &nbsp;·&nbsp; {len(active_sources)} bronnen</div>
+  <div class="meta">Bijgewerkt: {today_str} &nbsp;·&nbsp; {total} events &nbsp;·&nbsp; {expo_total} exposities &nbsp;·&nbsp; {len(active_sources)} bronnen &nbsp;·&nbsp; {TOTAL_MUSEA} musea &nbsp;·&nbsp; {TOTAL_ROUTES} wandelingen/tochten &nbsp;·&nbsp; {TOTAL_BIOS} bioscopen &nbsp;·&nbsp; {TOTAL_FILMS} films</div>
   <div class="toolbar" id="toolbar">
     <input type="search" id="search-input" placeholder="🔍 Zoek op titel of locatie…" aria-label="Zoek op titel of locatie">
     <div class="toolbar-buttons" id="toolbar-buttons">

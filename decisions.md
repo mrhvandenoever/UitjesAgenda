@@ -3287,3 +3287,6 @@ Michiel: 'arkmuseum vaart rond, is ook wel eens in Franeker geweest. Nu in Rotte
 - **Arkmuseum:** niet toegevoegd; het is een varend schip zonder vaste plek en de vaardata zijn onbekend.
 - Telling: 60 musea, 46 met tijden. Status: tests (test_musea.py groen), ran (index.html herbouwd); niet in de browser bekeken.
 
+## 2026-12-07 — kop: tellingen per modus naast 'events'
+Michiel: 'misschien daar nog bij hoeveel musea, hoeveel bioscopen, hoeveel films, etc?' De regel onder de titel toont nu ook het aantal musea, wandelingen/tochten, bioscopen (met programma) en films (verschillende films met een voorstelling vanaf vandaag), berekend in `gen_uitjes.py` (`TOTAL_MUSEA`, `TOTAL_ROUTES`, `TOTAL_BIOS`, `TOTAL_FILMS`). Nu: 60 musea, 159 wandelingen/tochten, 25 bioscopen, 104 films. Status: tests (alle test_*.py groen), ran (index.html herbouwd, preview op mobiel: regel slaat om op 3 regels).
+
