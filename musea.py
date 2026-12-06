@@ -236,6 +236,10 @@ _LIJST = [
        'Verhalen van het veen: openluchtmuseum bij Emmen over het leven en werken in het veen.',
        gesloten='Gesloten tot medio 2027 (onderhoud en vernieuwing)', gecontroleerd=NU),
 
+    _m('smalspoormuseum', 'Industrieel Smalspoor Museum', 'Erica', 'Drenthe', 'https://nl.wikipedia.org/wiki/Industrieel_Smalspoor_Museum', 52.67793, 6.94904,
+       'Smalspoormuseum op het terrein van een oude turfstrooiselfabriek (rijksmonument) in Amsterdamscheveld bij Erica, met veldspoorlocomotieven en rondritten op smalspoor.',
+       gesloten='Tijdelijk gesloten', gecontroleerd=NU),
+
     _m('collectiebrands', 'Museum Collectie Brands', 'Nieuw-Dordrecht', 'Drenthe', 'https://collectie-brands.nl', 52.75022, 6.97027,
        'Museum rond de verzameling van Jans Brands, die in zijn boerderij in Nieuw-Dordrecht werkelijk alles bewaarde ("De wereld van Jans"), '
        'met Drentse geschiedenis en wisselende grote exposities (nu Iedereen Verzamelt, t/m 17 januari 2027).',

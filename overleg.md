@@ -20,9 +20,9 @@ van de punten 1-31) staat in git: `git show bf885a3:overleg.md`.
 
 ### 37. Museumgids: extra musea (gebouwd 2026-12-07)
 De modus Musea staat er (decisions.md 2026-12-07). Wat nog van jou nodig is:
-1. ~~**Beschrijvingen lezen**~~ (goedgekeurd door Michiel 2026-12-07) (`musea.py`, veld `beschrijving`, 59 stuks; de 10 nieuwe van 2026-12-07 zijn nog niet gelezen): het zijn feitelijke claims over een museum, geschreven uit de site-teksten en algemene kennis. Klopt iets niet of mis je iets, zeg het dan.
+1. ~~**Beschrijvingen lezen**~~ (goedgekeurd door Michiel 2026-12-07) (`musea.py`, veld `beschrijving`, 60 stuks; de 10 nieuwe van 2026-12-07 zijn nog niet gelezen): het zijn feitelijke claims over een museum, geschreven uit de site-teksten en algemene kennis. Klopt iets niet of mis je iets, zeg het dan.
 2. **Ontbrekende tijden:** 6 musea zijn op 2026-12-07 ingevuld uit hun eigen site, GRID staat als gesloten en 8 zijn dicht tot heropening (zie decisions.md). Nog één zonder tijden: Museum Hoogeveen (alleen op afspraak, dus dat blijft zo). De Buitenplaats is gecorrigeerd (verkeerde site, Michiel gaf de juiste).
-3. **Meer musea?** Nu 59. Nog niet in de gids: Musea Heiligerlee, Museum De Wemme (gesloten), de overige Amelander Musea, Schiermonnikoog en andere Wadden-musea, en het Industrieel Smalspoor Museum in Erica (geen eigen site gevonden). Zeg welke je erbij wilt.
+3. **Meer musea?** Nu 60. Nog niet in de gids: Musea Heiligerlee, Museum De Wemme (gesloten), de overige Amelander Musea, Schiermonnikoog en andere Wadden-musea. Het Arkmuseum is bewust weggelaten (varend schip, geen vaste plek; nu Rotterdam, vaardata onbekend).
 
 ### 39. BiosAgenda.nl als bron voor de bioscoopmodus (nieuw 2026-12-07)
 De modus Bioscopen haalt het programma elke nacht bij BiosAgenda.nl (17 paginaverzoeken, eerlijke UA, 2 s pauze). Hun `robots.txt` staat dat toe (`Allow: /`), en hun Content-Signal zegt `search=yes, ai-train=no`; wij tonen alleen titel en tijd met een link terug. Het blijft een bron van een derde die dit niet voor ons doet. Keuzes:

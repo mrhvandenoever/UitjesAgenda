@@ -3281,3 +3281,9 @@ Michiel: 'voeg eerst nog even de niet onderzochte musea toe.' Bron per museum: d
 - **Bewust niet toegevoegd:** Arkmuseum (arkmuseum.eu blijkt in Rotterdam te staan, niet in Franeker: buiten Noord-Nederland), Smalspoormuseum (smalspoormuseum.nl is het Zuid-Hollandse Valkenburg; de Industrieel Smalspoor Museum in Erica heeft geen eigen site gevonden), Schiermonnikoog en de andere Wadden-musea (alleen de hoofdmusea van Terschelling, Vlieland en Ameland zijn onderzocht; Ameland heeft 7 musea, alleen Sorgdrager is opgenomen), Musea Heiligerlee en Museum De Wemme (gesloten, in plan.md).
 - **Eerlijk gelabeld:** tests (`test_musea.py` groen: 59 sleutels uniek, coördinaten in Noord-Nederland, beschrijvingslengte), ran (`index.html` herbouwd, de nieuwe kaarten staan erin). De beschrijvingen van deze 10 zijn nieuw en niet door Michiel gelezen. Niet in de browser bekeken.
 
+## 2026-12-07 — musea: Industrieel Smalspoor Museum toegevoegd (60 in de gids), Arkmuseum bewust niet
+Michiel: 'arkmuseum vaart rond, is ook wel eens in Franeker geweest. Nu in Rotterdam, vaardata onbekend. Smalspoormuseum staat op tijdelijk gesloten' (met de Wikipedia-link).
+- **Industrieel Smalspoor Museum (Erica):** toegevoegd als gesloten ('Tijdelijk gesloten', door Michiel gemeld; niet zelf bij het museum gecontroleerd). Beschrijving en coördinaten uit de Wikipedia-pagina. De eigen site is `smalspoorcentrum.nl`, maar Avast blokkeerde die op 2026-12-06 als gevaarlijk (URL:Blacklist; Michiel). Die site is niet bezocht en niet gelinkt: de kaart verwijst naar de Wikipedia-pagina. Opnieuw nakijken voor we de eigen site gebruiken.
+- **Arkmuseum:** niet toegevoegd; het is een varend schip zonder vaste plek en de vaardata zijn onbekend.
+- Telling: 60 musea, 46 met tijden. Status: tests (test_musea.py groen), ran (index.html herbouwd); niet in de browser bekeken.
+
