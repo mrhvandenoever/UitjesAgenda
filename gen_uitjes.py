@@ -1587,6 +1587,19 @@ async function refreshFavoritesList(){{
   data.forEach(fav=>list.appendChild(renderFavoriteRow(fav)));
 }}
 
+const FAV_DAG=['zo','ma','di','wo','do','vr','za'], FAV_MAAND=['jan','feb','mrt','apr','mei','jun','jul','aug','sep','okt','nov','dec'];
+function favDateText(iso){{
+  const p=iso.split('-').map(Number);
+  return FAV_DAG[new Date(p[0],p[1]-1,p[2]).getDay()]+' '+p[2]+' '+FAV_MAAND[p[1]-1]+' '+p[0];
+}}
+// De kaarten in de gewone lijst staan onder een datumkop; een kopie in Favorieten heeft die kop niet, dus de datum erbij.
+// Exposities en routes tonen hun eigen datum al op de kaart.
+function favDateLabel(el){{
+  if(el.classList.contains('expo-item')||el.classList.contains('route-card')||!el.dataset.date) return '';
+  const a=el.dataset.date, b=el.dataset.dateend;
+  return (b&&b!==a&&b<'9999')?favDateText(a)+' – '+favDateText(b):favDateText(a);
+}}
+
 function renderFavoriteRow(fav){{
   const row=document.createElement('div');
   row.className='favorite-row';
@@ -1612,7 +1625,16 @@ function renderFavoriteRow(fav){{
   header.appendChild(editBtn); header.appendChild(delBtn);
   const body=document.createElement('div');
   body.className='favorite-body';
-  matches.forEach(el=>{{ const clone=el.cloneNode(true); clone.classList.remove('hidden'); body.appendChild(clone); }});
+  matches.forEach(el=>{{
+    const clone=el.cloneNode(true); clone.classList.remove('hidden');
+    const label=favDateLabel(el);
+    if(label){{
+      const host=clone.querySelector('.event-main')||clone;
+      const stamp=document.createElement('div'); stamp.className='fav-hit-date'; stamp.textContent=label;
+      host.insertBefore(stamp,host.firstChild);
+    }}
+    body.appendChild(clone);
+  }});
   if(!matches.length){{ body.innerHTML='<p class="fav-empty">Nog geen huidige treffers voor deze term.</p>'; }}
   header.addEventListener('click',()=>{{
     row.classList.toggle('expanded');
@@ -2248,6 +2270,7 @@ main{{padding:0 16px 32px;max-width:1000px;margin:0 auto;}}
 .favorite-row{{background:var(--card);border-left:3px solid #f9a825;border-radius:4px;padding:8px 10px;margin-bottom:6px;}}
 .favorite-header{{display:flex;align-items:center;gap:8px;cursor:pointer;min-height:44px;}}
 .fav-date{{font-size:0.72rem;color:var(--muted);white-space:nowrap;}}
+.fav-hit-date{{font-size:0.75rem;font-weight:600;color:var(--muted);margin-bottom:2px;}}
 .fav-term{{flex:1;font-weight:600;}}
 .fav-count{{font-size:0.75rem;color:var(--muted);white-space:nowrap;}}
 .fav-chevron{{color:var(--muted);}}

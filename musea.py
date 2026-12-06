@@ -289,7 +289,7 @@ _LIJST = [
     _m('museumhindeloopen', 'Museum Hindeloopen', 'Hindeloopen', 'Friesland', 'https://www.museumhindeloopen.nl', 52.94332, 5.39867,
        'Museum over de geschiedenis en cultuur van Hindeloopen en omgeving.',
        gesloten='Winterstop: in december alleen op enkele dagen open',
-       uren_opmerking='Seizoen 1 april t/m 5 december. December: za 19 dec 11:00-20:00, zo 20 en 27 dec 12:00-17:00, ma 21 t/m do 24 dec 11:00-17:00.',
+       uren_opmerking='Seizoen 1 april t/m 1 december. December: za 12 dec 13:00-16:00, za 19 dec 11:00-20:00, zo 20 en 27 dec 12:00-17:00, ma 21 t/m do 24 dec 11:00-17:00.',
        gecontroleerd=NU),
     _m('museummartena', 'Museum Martena', 'Franeker', 'Friesland', 'https://www.museummartena.nl', 53.18642, 5.5422,
        'Historisch stadsmuseum in Franeker: een slow museum vol verhalen en portretten, met pronkkeuken, bel-etage en schilderijenzaal.',
