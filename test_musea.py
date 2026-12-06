@@ -37,7 +37,8 @@ for bad in ('xx 10:00-17:00', 'di 17:00-10:00', 'di 10-17', 'di'):
 check('sleutels zijn uniek en gelijk aan de dictsleutel', sorted(k for k, m in MUSEA.items() if m.key != k), [])
 check('provincie is Groningen, Drenthe of Friesland', sorted({m.provincie for m in MUSEA.values()}), ['Drenthe', 'Friesland', 'Groningen'])
 check('coördinaten liggen in Noord-Nederland', sorted(k for k, m in MUSEA.items() if not (52.6 <= m.lat <= 53.6 and 5.0 <= m.lon <= 7.3)), [])
-check('elke link is https', sorted(k for k, m in MUSEA.items() if not m.url.startswith('https://')), [])
+HTTP_ONLY = {'legiomuseum'}  # https van deze site geeft een certificaatfout (hostnaam komt niet overeen), gecontroleerd 2026-12-06
+check('elke link is https', sorted(k for k, m in MUSEA.items() if not m.url.startswith('https://') and k not in HTTP_ONLY), [])
 check('elk museum heeft een beschrijving van 20-320 tekens', sorted(k for k, m in MUSEA.items() if not 20 <= len(m.beschrijving) <= 320), [])
 check('uren is leeg of een week van 7 dagen', sorted(k for k, m in MUSEA.items() if m.uren is not None and len(m.uren) != 7), [])
 check('een museum met geldigheidsdatum heeft uren', sorted(k for k, m in MUSEA.items() if m.uren_geldig_tot and not m.uren), [])

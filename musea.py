@@ -165,6 +165,15 @@ _LIJST = [
        'Museum over de visserij en het vissersdorp Zoutkamp aan de Lauwersmeer.',
        gesloten='Winterstop (weer open vanaf het voorjaar van 2027)', gecontroleerd=NU),
 
+    _m('legiomuseum', 'LEGiO Museum', 'Grootegast', 'Groningen', 'http://legiomuseum.nl', 53.21302, 6.26781,
+       'Museum over de geschiedenis en wereld van LEGO in het voormalige pand van LEGO Nederland (1963-1998): sets, diorama\'s en vitrines, '
+       'en veel LEGO om zelf mee te bouwen en te spelen. Eén toegangsbewijs geldt ook voor het Victory Museum (WOII) en het Vintage Motor Museum.',
+       'wo 13:00-17:00; vr 13:00-17:00; za-zo 10:00-17:00', gecontroleerd=NU,
+       uren_opmerking='Afwijkende openingstijden staan op de site.', uren_url='http://legiomuseum.nl'),
+    _m('hetbehoudenblik', 'Het Behouden Blik', 'Uithuizermeeden', 'Groningen', 'https://www.hetbehoudenblik.nl', 53.41410, 6.72413,
+       'Klein museum met een grote verzameling Nederlandse decoratieve verpakkingsblikken uit 1880-1980 van merken als Douwe Egberts, '
+       'Van Houten en Verkade, die laten zien hoe de samenleving is veranderd.',
+       'do 10:00-17:00', gecontroleerd=NU, uren_opmerking='Andere dagen alleen op afspraak.'),
     # ---------------- Drenthe ----------------
     _m('drentsmuseum', 'Drents Museum', 'Assen', 'Drenthe', 'https://drentsmuseum.nl', 52.9929, 6.56426,
        'Archeologie (met het Meisje van Yde), Drentse geschiedenis, kunst rond 1900 en hedendaags realisme, plus grote '
@@ -227,6 +236,16 @@ _LIJST = [
        'Verhalen van het veen: openluchtmuseum bij Emmen over het leven en werken in het veen.',
        gesloten='Gesloten tot medio 2027 (onderhoud en vernieuwing)', gecontroleerd=NU),
 
+    _m('collectiebrands', 'Museum Collectie Brands', 'Nieuw-Dordrecht', 'Drenthe', 'https://collectie-brands.nl', 52.75022, 6.97027,
+       'Museum rond de verzameling van Jans Brands, die in zijn boerderij in Nieuw-Dordrecht werkelijk alles bewaarde ("De wereld van Jans"), '
+       'met Drentse geschiedenis en wisselende grote exposities (nu Iedereen Verzamelt, t/m 17 januari 2027).',
+       'di-vr 11:00-17:00; za-zo 13:00-17:00', dicht_op=('2026-12-25', '2026-12-31', '2027-01-01'), gecontroleerd=NU,
+       uren_opmerking='Feestdagen 13:00-17:00; op 24 december open tot 16:00.', uren_url='https://collectie-brands.nl/openingstijden/'),
+    _m('orvelte', 'Museumdorp Orvelte', 'Orvelte', 'Drenthe', 'https://orvelte.nl', 52.84296, 6.65895,
+       'Drents dorp met oude erven, rietgedekte boerderijen en klinkerstraatjes, met musea, winkels en horeca en wandel- en fietsroutes '
+       'door het dorp en het omliggende landschap.',
+       uren_opmerking='Het dorp is altijd te bezoeken; musea, winkels en horeca hebben eigen tijden (oktober t/m maart: woensdag, weekend en schoolvakanties).',
+       uren_url='https://orvelte.nl/praktische-informatie/openingstijden/'),
     # ---------------- Friesland ----------------
     _m('princessehof', 'Keramiekmuseum Princessehof', 'Leeuwarden', 'Friesland', 'https://www.princessehof.nl', 53.20315, 5.7921,
        'Rijksmuseum voor keramiek in een 18e-eeuws stadspaleis, geboortehuis van M.C. Escher, met wisselende tentoonstellingen.',
@@ -300,6 +319,34 @@ _LIJST = [
     _m('kollumermuseum', 'Kollumer Museum Mr. Andreae', 'Kollum', 'Friesland', 'https://www.kollumermuseum.nl', 53.27916, 6.15064,
        'De geschiedenis van Kollum en omgeving in een historisch gebouw, met onder meer het Kollumer Oproer en een archeologisch steunpunt.',
        gesloten='Winterstop: open van april/mei t/m oktober (wo-za 14:00-17:00)', gecontroleerd=NU),
+    _m('kazemattenmuseum', 'Kazemattenmuseum', 'Kornwerderzand', 'Friesland', 'https://www.kazemattenmuseum.nl', 53.07338, 5.33386,
+       'De kazematten van de Stelling Kornwerderzand op de Afsluitdijk, waar in mei 1940 de Duitse opmars vastliep: het verhaal van de '
+       'verdediging en van het dorp dat verdween.',
+       uren_opmerking='Seizoensmuseum: in november alleen vr-za 10:00-16:00 en zo 11:00-16:00; de tijden voor de rest van de winter staan op de site.',
+       uren_url='https://www.kazemattenmuseum.nl/bezoekersinformatie/'),
+    _m('detiid', 'Museum De Tiid', 'Bolsward', 'Friesland', 'https://www.detiid.nl', 53.06202, 5.52319,
+       'Huis van Verhalen in het hart van Bolsward: museum en gemeentearchief onder één dak, over de geschiedenis van Bolsward en omgeving.',
+       'ma-za 10:00-17:00; zo 12:00-17:00', dicht_op=('2026-12-25', '2026-12-26', '2026-12-27', '2027-01-01'), gecontroleerd=NU,
+       uren_opmerking='Kerstavond en Oudejaarsdag open tot 16:00; dinsdag 12 januari vanaf 13:00.', uren_url='https://www.detiid.nl/openingstijden-en-prijzen'),
+    _m('tresoar', 'Tresoar', 'Leeuwarden', 'Friesland', 'https://www.tresoar.nl', 53.20364, 5.78972,
+       'Fries historisch en letterkundig centrum met archief, bibliotheek en kleine tentoonstellingen over de Friese geschiedenis en taal.',
+       'ma 13:00-17:00; di-do 10:00-22:00; vr 10:00-17:00; za-zo 11:00-17:00', gecontroleerd=NU,
+       uren_opmerking='Tijden uit museumlijsten (de eigen site laadt alleen met JavaScript); feestdagen en juli/augustus kunnen afwijken.'),
+    _m('behoudenhuys', "Museum 't Behouden Huys", 'West-Terschelling', 'Friesland', 'https://www.behouden-huys.nl', 53.35767, 5.21440,
+       'Cultuurhistorisch museum over Terschelling: boeren, vissers, koopvaarders en jutters, de ondergang van de Lutine in 1799 en '
+       'Willem Barentsz, met projecties en animaties.',
+       uren_opmerking='Seizoensmuseum: volgens museumlijsten van 1 april t/m 1 november; de site geeft de tijden.'),
+    _m('trompshuys', "Museum Tromp's Huys", 'Vlieland', 'Friesland', 'https://trompshuys.nl', 53.29538, 5.06745,
+       'Het oudste woonhuis van Vlieland (1575), ooit het huis van de Noorse zeeschilderes Betzy Akersloot-Berg: haar werk, oude zeekaarten, '
+       'scheepsmodellen, herinneringen aan dichter J.J. Slauerhoff en wisselende exposities.',
+       'di-do 14:00-17:00; vr 10:00-13:00; za 14:00-17:00', dicht_op=('2026-12-25', '2027-01-01'), gecontroleerd=NU,
+       uren_opmerking='Buiten de schoolvakanties. Kerstvakantie (19 december t/m 2 januari): di-vr 10:00-13:00 en 14:00-17:00, za 14:00-17:00, zo 13:00-16:00; tweede kerstdag 13:00-16:00.',
+       uren_url='https://trompshuys.nl/openingstijden/'),
+    _m('sorgdrager', 'Cultuurhistorisch Museum Sorgdrager', 'Hollum', 'Friesland', 'https://www.amelandermusea.nl', 53.43798, 5.64120,
+       'Museum over de cultuur, geschiedenis en gebruiken van Ameland, in Hollum (onderdeel van de Amelander Musea).',
+       'wo 13:00-17:00; za-zo 13:00-17:00', uren_geldig_tot='2026-12-20', gecontroleerd=NU,
+       uren_opmerking='Kerstvakantie t/m 3 januari: ma-vr 11:00-17:00, za-zo 13:00-17:00; 25 en 26 december en 1 januari gesloten.',
+       uren_url='https://www.amelandermusea.nl/openingstijden/'),
 ]
 
 MUSEA = {m.key: m for m in _LIJST}
