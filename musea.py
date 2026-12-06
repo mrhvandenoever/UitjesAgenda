@@ -334,8 +334,11 @@ _LIJST = [
        uren_opmerking='Kerstavond en Oudejaarsdag open tot 16:00; dinsdag 12 januari vanaf 13:00.', uren_url='https://www.detiid.nl/openingstijden-en-prijzen'),
     _m('tresoar', 'Tresoar', 'Leeuwarden', 'Friesland', 'https://www.tresoar.nl', 53.20364, 5.78972,
        'Fries historisch en letterkundig centrum met archief, bibliotheek en kleine tentoonstellingen over de Friese geschiedenis en taal.',
-       'ma 13:00-17:00; di-do 10:00-22:00; vr 10:00-17:00; za-zo 11:00-17:00', gecontroleerd=NU,
-       uren_opmerking='Tijden uit museumlijsten (de eigen site laadt alleen met JavaScript); feestdagen en juli/augustus kunnen afwijken.'),
+       'ma 13:00-17:00; di-do 10:00-22:00; vr 10:00-17:00; za-zo 11:00-17:00',
+       dicht_op=('2026-12-25', '2026-12-26', '2026-12-27', '2027-01-01'), gecontroleerd=NU,
+       uren_opmerking="In juli en augustus 's avonds gesloten, in de weekenden dan wel open. Ook dicht op 5 december (vanaf 17:00), "
+                      '24 december (vanaf 17:00) en 31 december (vanaf 13:00).',
+       uren_url='https://www.tresoar.nl/bezoeken/openingstijden'),
     _m('behoudenhuys', "Museum 't Behouden Huys", 'West-Terschelling', 'Friesland', 'https://www.behouden-huys.nl', 53.35767, 5.21440,
        'Cultuurhistorisch museum over Terschelling: boeren, vissers, koopvaarders en jutters, de ondergang van de Lutine in 1799 en '
        'Willem Barentsz, met projecties en animaties.',
