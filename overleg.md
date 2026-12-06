@@ -28,7 +28,7 @@ De modus Musea staat er (decisions.md 2026-12-07). Wat nog van jou nodig is:
 De modus Bioscopen haalt het programma elke nacht bij BiosAgenda.nl (17 paginaverzoeken, eerlijke UA, 2 s pauze). Hun `robots.txt` staat dat toe (`Allow: /`), en hun Content-Signal zegt `search=yes, ai-train=no`; wij tonen alleen titel en tijd met een link terug. Het blijft een bron van een derde die dit niet voor ons doet. Keuzes:
 1. **Zo laten** (mijn voorstel voor een hobbyproject), of een bericht aan BiosAgenda sturen om het te melden?
 2. **Eigen scrapers per bioscoop** (Pathé, Kinepolis, Vue, Luxor, enz.) als je niet van BiosAgenda wilt afhangen: 25 sites, meer onderhoud.
-3. **Ontbrekende zalen** (Cine Sneek, Franeker, Stiens, Buinen, Schiermonnikoog): wil je die als eigen scraper?
+3. **Ontbrekende zalen:** Cine Sneek is gesloten (31 mei 2026). Wel mogelijk: Filmhuis Sneek (elke dinsdag, eigen site) en Filmhuis Stiens (tweewekelijks). Wil je die erbij? Dan komen ze via een eigen scraper in de bioscopenmodus (ontwerp: twee bronnen in `bioscopen.json`). Franeker, Buinen en Schiermonnikoog: geen bioscoop of filmhuis gevonden.
 
 ## Status
 
