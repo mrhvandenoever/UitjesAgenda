@@ -183,13 +183,9 @@ SRC = {
 }
 
 # Musea (musea.py): labels voor de bronlijst en de set voor de 'Musea'-knop
-from musea import MUSEA
-for _key, (_label, _prov) in MUSEA.items():
-    SRC.setdefault(_key, (_label, '🏛️', '#8d6e63'))
-MUSEA_SRCS = frozenset(MUSEA)
-
-def museum_attr(src):
-    return ' data-museum="1"' if src in MUSEA_SRCS else ''
+from musea import MUSEA, format_uren
+for _m in MUSEA.values():
+    SRC.setdefault(_m.key, (_m.naam, '🏛️', '#8d6e63'))
 
 # Provincie-terugval voor aggregators waar het DB-veld `province` leeg is (31 exposities
 # stonden op 'Onbekend', 2026-11-28): de bron zegt zelf al welke provincie.
@@ -576,7 +572,7 @@ def src_group(key):
     if key in LANDELIJK: return 'Landelijk'
     loc = VENUE_LOC.get(key)
     if loc: return loc[2]
-    return MUSEA[key][1] if key in MUSEA else 'Overig'
+    return MUSEA[key].provincie if key in MUSEA else 'Overig'
 
 src_buttons = '<button class="btn active" data-src="all">Alle bronnen</button>\n'
 src_buttons += '  <button class="btn" data-src-group="landelijk" style="border-color:#c62828;color:#c62828;">🗺️ Landelijk (alle 8)</button>\n'
@@ -685,7 +681,7 @@ def event_html(e):
     subtitle = ' '.join(str(e.get('subtitle') or '').split())
     tooltip_attr = f' title="{esc(subtitle[:300])}"' if subtitle else ''
     status_html = f' <span class="badge badge-status">{esc(str(e["status"]).capitalize())}</span>' if e.get('status') else ''
-    return (f'<div class="event {sk}" data-src="{src}"{museum_attr(src)} data-genre="{genre}" '
+    return (f'<div class="event {sk}" data-src="{src}" data-genre="{genre}" '
             f'data-prov="{prov}" data-latlon="{lat_lon}" data-gender="{gender}" '
             f'data-date="{esc(d_start)}" data-dateend="{esc(d_end or d_start)}" '
             f'data-search="{search_txt}">'
@@ -748,7 +744,7 @@ def expo_card_html(e):
     else:
         date_txt = f"vanaf {fmt_date_long(d_start)} &middot; einddatum onbekend"
     search_txt = esc(fold_diacritics((e.get('title','') + ' ' + venue_display(e, src)).lower()))
-    return (f'<div class="event expo-item {sk}" data-src="{src}"{museum_attr(src)} data-genre="expo" '
+    return (f'<div class="event expo-item {sk}" data-src="{src}" data-genre="expo" '
             f'data-prov="{prov}" data-latlon="{lat_lon}" '
             f'data-date="{esc(d_start)}" data-dateend="{esc(d_end or "9999-99-99")}" '
             f'data-titlekey="{esc(e.get("title","").lower())}" data-search="{search_txt}">'
@@ -805,6 +801,30 @@ def route_card_html(r):
 routes_html = ''.join(route_card_html(r) for r in sorted(routes, key=lambda r: r.get('title','')))
 TOTAL_ROUTES = len(routes)
 
+
+def museum_card_html(m):
+    """Kaart voor de modus Musea: uit musea.py, los van de events (zie decisions.md 2026-12-07)."""
+    uren_json = esc(json.dumps(m.uren)) if m.uren else ''
+    rows = ''.join(f'<tr><td>{esc(d)}</td><td>{esc(t)}</td></tr>' for d, t in format_uren(m.uren)) if m.uren else ''
+    hours_html = (f'<table class="museum-hours-table">{rows}</table>' if rows else '<div>Openingstijden: zie de website.</div>')
+    note = ' '.join(x for x in (m.uren_opmerking, f'Gecontroleerd op {fmt_date_long(m.gecontroleerd)}.' if m.gecontroleerd else '') if x)
+    hours_link = m.uren_url or m.url
+    search_txt = esc(fold_diacritics(f'{m.naam} {m.plaats} {m.provincie} {m.beschrijving}'.lower()))
+    return (f'<div class="museum-card" data-latlon="{m.lat},{m.lon}" data-prov="{esc(m.provincie)}" data-search="{search_txt}" '
+            f'data-uren="{uren_json}" data-geldig="{esc(m.uren_geldig_tot)}" data-gesloten="{esc(m.gesloten)}" data-dichtop="{esc(','.join(m.dicht_op))}">'
+            f'<div class="event-main"><div class="event-title"><a href="{esc(m.url)}" target="_blank" rel="noopener">{esc(m.naam)}</a></div>'
+            f'<div class="event-venue">{esc(m.plaats)}, {esc(m.provincie)} <span class="dist-badge"></span> '
+            f'<span class="museum-status"></span></div>'
+            f'<div class="museum-desc">{esc(m.beschrijving)}</div>'
+            f'<details class="museum-hours"><summary>Openingstijden</summary>{hours_html}'
+            f'<div class="museum-hours-note">{esc(note)} Op feestdagen kunnen andere tijden gelden. '
+            f'<a href="{esc(hours_link)}" target="_blank" rel="noopener">Actuele tijden op de museumsite</a></div></details>'
+            f'</div></div>')
+
+
+musea_html = ''.join(museum_card_html(m) for m in sorted(MUSEA.values(), key=lambda m: fold_diacritics(m.naam.lower())))
+TOTAL_MUSEA = len(MUSEA)
+
 # Locale-onafhankelijk (was strftime('%B') — Engelse maandnaam op deze Windows-
 # server-locale, zie decisions.md 2026-08-17, Claude Design-review).
 # Gebruikt NOW (NL-lokale tijd, zie _netherlands_now() hierboven) i.p.v.
@@ -857,9 +877,9 @@ landelijk_json = _json.dumps(sorted(LANDELIJK))
 
 js = f'''
 const TOTAL={total+expo_total};
-const TOTAL_UITJES={total_uitjes}, TOTAL_SPORT={total_sport}, TOTAL_EXPO={expo_total}, TOTAL_ROUTES={TOTAL_ROUTES};
-let selSrc=new Set(), selGenre=new Set(), selProv=new Set(), maxDist=9999, selMuseum=false;
-function syncMuseumBtn(){{const b=document.getElementById('tb-museum'); if(!b)return; b.classList.toggle('active',selMuseum); b.setAttribute('aria-pressed',selMuseum?'true':'false');}}
+const TOTAL_UITJES={total_uitjes}, TOTAL_SPORT={total_sport}, TOTAL_EXPO={expo_total}, TOTAL_ROUTES={TOTAL_ROUTES}, TOTAL_MUSEA={TOTAL_MUSEA};
+let selSrc=new Set(), selGenre=new Set(), selProv=new Set(), maxDist=9999, selNuOpen=false;
+function syncNuOpenBtn(){{const b=document.getElementById('tb-nuopen'); if(!b)return; b.classList.toggle('active',selNuOpen); b.setAttribute('aria-pressed',selNuOpen?'true':'false');}}
 let selRouteType=new Set(), selRouteLen=new Set(), selRouteProps=new Set();
 let currentMode='uitjes', selSport=new Set(), selClub=new Set(), selGender='all';
 let searchQuery='', selWhenFrom=null, selWhenTo=null;
@@ -901,7 +921,7 @@ function haversine(lat1,lon1,lat2,lon2){{
 // zie decisions.md 2026-08-17 (Claude Design-review).
 const eventDist=new Map();
 function updateDistances(){{
-  document.querySelectorAll('.event[data-latlon],.route-card[data-latlon]').forEach(ev=>{{
+  document.querySelectorAll('.event[data-latlon],.route-card[data-latlon],.museum-card[data-latlon]').forEach(ev=>{{
     const ll=ev.dataset.latlon;
     if(!ll)return;
     const [lat,lon]=ll.split(',').map(Number);
@@ -910,6 +930,7 @@ function updateDistances(){{
     const b=ev.querySelector('.dist-badge');
     if(b)b.textContent='~'+d+'km';
   }});
+  if(currentMode==='musea') sortMusea();
   filterSrcList();
 }}
 
@@ -929,7 +950,7 @@ function renderActiveFilters(){{
   else if(!whenBtn&&(selWhenFrom||selWhenTo)) tokens.push(['Periode: '+(selWhenFrom||'…')+' t/m '+(selWhenTo||'…'), ()=>{{whenFromInput.value='';whenToInput.value='';onCustomWhenChange();}}]);
   selProv.forEach(p=>{{const b=document.querySelector('.btn[data-prov="'+p+'"]'); if(b)tokens.push([p, ()=>b.click()]);}});
   if(maxDist<9999) tokens.push(['≤ '+maxDist+' km', ()=>{{document.querySelector('.dist-btn[data-dist="9999"]').click();}}]);
-  if(selMuseum&&(currentMode==='uitjes'||currentMode==='exposities')) tokens.push(['🏛️ Musea', ()=>{{selMuseum=false;syncMuseumBtn();apply();}}]);
+  if(selNuOpen&&currentMode==='musea') tokens.push(['🟢 Nu open', ()=>{{selNuOpen=false;syncNuOpenBtn();apply();}}]);
   if(currentMode==='uitjes'){{
     selGenre.forEach(g=>{{const b=document.querySelector('.btn[data-genre="'+g+'"]'); if(b)tokens.push([b.textContent, ()=>b.click()]);}});
     selSrc.forEach(s=>{{const b=document.querySelector('.btn[data-src="'+s+'"]'); if(b)tokens.push([b.textContent, ()=>b.click()]);}});
@@ -963,6 +984,7 @@ function renderActiveFilters(){{
 function apply(){{
   if(currentMode==='favorieten'){{return;}}
   if(currentMode==='wandelingen'){{applyRoutes();return;}}
+  if(currentMode==='musea'){{applyMusea();return;}}
   let v=0;
   document.querySelectorAll('.event').forEach(ev=>{{
     const src=ev.dataset.src, dist=eventDist.get(ev)??9999;
@@ -970,13 +992,13 @@ function apply(){{
     const isExpo=ev.classList.contains('expo-item');
     let ok;
     if(currentMode==='uitjes'){{
-      ok=!isSport&&!isExpo&&(!selMuseum||ev.dataset.museum==='1')&&(selSrc.size===0||selSrc.has(src))&&(selGenre.size===0||selGenre.has(ev.dataset.genre))&&(selProv.size===0||selProv.has(ev.dataset.prov))&&dist<=maxDist;
+      ok=!isSport&&!isExpo&&(selSrc.size===0||selSrc.has(src))&&(selGenre.size===0||selGenre.has(ev.dataset.genre))&&(selProv.size===0||selProv.has(ev.dataset.prov))&&dist<=maxDist;
     }}else if(currentMode==='sport'){{
       const sp=SPORT_BY_SRC[src];
       const evGender=ev.dataset.gender||'heren';
       ok=isSport&&(selSport.size===0||selSport.has(sp))&&(selClub.size===0||selClub.has(src))&&(selGender==='all'||evGender===selGender||evGender==='gemengd')&&(selProv.size===0||selProv.has(ev.dataset.prov))&&dist<=maxDist;
     }}else{{
-      ok=isExpo&&(!selMuseum||ev.dataset.museum==='1')&&(selProv.size===0||selProv.has(ev.dataset.prov))&&dist<=maxDist;
+      ok=isExpo&&(selProv.size===0||selProv.has(ev.dataset.prov))&&dist<=maxDist;
     }}
     if(ok&&searchWords.length){{
       const hay=ev.dataset.search||'';
@@ -1030,6 +1052,76 @@ function apply(){{
   const apb=document.querySelector('.btn[data-prov="all"]'),apa=selProv.size===0;
   apb.classList.toggle('active',apa);if(apa)actBtn(apb,'#555');else deactBtn(apb);
   document.getElementById('dist-label').textContent=maxDist>=9999?'Alle afstanden':'≤ '+maxDist+' km';
+  renderActiveFilters();
+  updateFilterCounts();
+  syncURL();
+}}
+
+const DAGEN=['ma','di','wo','do','vr','za','zo'];
+function nowAmsterdam(){{
+  const s=new Date().toLocaleString('sv-SE',{{timeZone:'Europe/Amsterdam'}});
+  const date=s.slice(0,10), time=s.slice(11,16);
+  return {{date,time,wd:(new Date(date+'T12:00:00Z').getUTCDay()+6)%7}};
+}}
+function museumState(card){{
+  if(card.dataset.gesloten) return {{state:'dicht',text:card.dataset.gesloten}};
+  const now=nowAmsterdam(), geldig=card.dataset.geldig;
+  if((card.dataset.dichtop||'').split(',').includes(now.date)) return {{state:'dicht',text:'Vandaag gesloten (feestdag)'}};
+  if(!card.dataset.uren||(geldig&&now.date>geldig)) return {{state:'onbekend',text:'Openingstijden: zie de website'}};
+  const uren=JSON.parse(card.dataset.uren);
+  for(const [o,c] of uren[now.wd]) if(o<=now.time&&now.time<c) return {{state:'open',text:'Nu open \u00b7 tot '+c}};
+  for(const [o] of uren[now.wd]) if(o>now.time) return {{state:'dicht',text:'Gesloten \u00b7 opent vandaag '+o}};
+  for(let i=1;i<=7;i++){{
+    const d=(now.wd+i)%7;
+    if(uren[d].length) return {{state:'dicht',text:'Gesloten \u00b7 opent '+(i===1?'morgen':DAGEN[d])+' '+uren[d][0][0]}};
+  }}
+  return {{state:'onbekend',text:'Openingstijden: zie de website'}};
+}}
+function sortMusea(){{
+  const sort=document.querySelector('.btn[data-msort].active')?.dataset.msort||'afstand';
+  const wrap=document.getElementById('musea-wrap');
+  const items=Array.from(wrap.querySelectorAll('.museum-card'));
+  items.sort((a,c)=>sort==='afstand'
+    ? (eventDist.get(a)??9999)-(eventDist.get(c)??9999)||a.dataset.search.localeCompare(c.dataset.search)
+    : a.dataset.search.localeCompare(c.dataset.search));
+  items.forEach(it=>wrap.appendChild(it));
+}}
+function applyMusea(){{
+  let v=0;
+  document.querySelectorAll('.museum-card').forEach(mc=>{{
+    const st=museumState(mc);
+    mc.dataset.nu=st.state;
+    const b=mc.querySelector('.museum-status');
+    if(b){{b.textContent=st.text; b.className='museum-status status-'+st.state;}}
+    const dist=eventDist.get(mc)??9999;
+    let ok=(selProv.size===0||selProv.has(mc.dataset.prov))&&dist<=maxDist&&(!selNuOpen||st.state==='open');
+    if(ok&&searchWords.length) ok=searchWords.every(w=>(mc.dataset.search||'').includes(w));
+    mc.classList.toggle('hidden',!ok);if(ok)v++;
+  }});
+  document.getElementById('stats').textContent=v===TOTAL_MUSEA?'Toont alle '+TOTAL_MUSEA+' musea':'Toont '+v+' van '+TOTAL_MUSEA+' musea';
+  const emptyEl=document.getElementById('empty-state');
+  emptyEl.classList.toggle('hidden',v!==0);
+  if(v===0){{
+    emptyEl.innerHTML='';
+    const msg=document.createElement('span');
+    msg.textContent=selNuOpen?'Geen museum gevonden dat nu open is met deze filters. ':'Geen musea gevonden met de huidige filters. ';
+    emptyEl.appendChild(msg);
+    if(maxDist<9999){{
+      const distBtn=document.createElement('button');
+      distBtn.className='empty-action-btn';
+      distBtn.textContent='Alle afstanden';
+      distBtn.addEventListener('click',()=>document.querySelector('.dist-btn[data-dist="9999"]').click());
+      emptyEl.appendChild(distBtn);
+    }}
+    const clearBtn=document.createElement('button');
+    clearBtn.className='empty-action-btn';
+    clearBtn.textContent='Wis filters';
+    clearBtn.addEventListener('click',clearAllFilters);
+    emptyEl.appendChild(clearBtn);
+  }}
+  const apb2=document.querySelector('.btn[data-prov="all"]'),apa2=selProv.size===0;
+  apb2.classList.toggle('active',apa2);if(apa2)actBtn(apb2,'#555');else deactBtn(apb2);
+  document.getElementById('dist-label').textContent=maxDist>=9999?'Alle afstanden':'\u2264 '+maxDist+' km';
   renderActiveFilters();
   updateFilterCounts();
   syncURL();
@@ -1105,6 +1197,10 @@ document.querySelectorAll('.btn[data-routeprop]').forEach(b=>b.addEventListener(
   if(selRouteProps.has(v)){{selRouteProps.delete(v);b.classList.remove('active');}}
   else{{selRouteProps.add(v);b.classList.add('active');}}
   apply();
+}}));
+document.querySelectorAll('.btn[data-msort]').forEach(b=>b.addEventListener('click',()=>{{
+  document.querySelectorAll('.btn[data-msort]').forEach(x=>x.classList.toggle('active',x===b));
+  sortMusea();
 }}));
 document.querySelectorAll('.btn[data-rsort]').forEach(b=>b.addEventListener('click',()=>{{
   document.querySelectorAll('.btn[data-rsort]').forEach(x=>x.classList.toggle('active',x===b));
@@ -1590,7 +1686,7 @@ document.getElementById('src-dist-toggle').addEventListener('click',function(){{
 // --- "Wis filters": 1 centrale functie, hergebruikt door zowel de nieuwe
 // toolbar-knop als de "Wis alles"-token in de actieve-filter-samenvatting. ---
 function clearAllFilters(){{
-  selMuseum=false; syncMuseumBtn();
+  selNuOpen=false; syncNuOpenBtn();
   searchQuery=''; document.getElementById('search-input').value='';
   document.querySelector('#popover-when .btn[data-when="all"]')?.click();
   document.querySelector('.btn[data-prov="all"]')?.click();
@@ -1605,7 +1701,7 @@ function clearAllFilters(){{
   document.querySelectorAll('.btn[data-routeprop].active').forEach(b=>b.click());
   apply();
 }}
-document.getElementById('tb-museum').addEventListener('click',()=>{{selMuseum=!selMuseum;syncMuseumBtn();apply();}});
+document.getElementById('tb-nuopen').addEventListener('click',()=>{{selNuOpen=!selNuOpen;syncNuOpenBtn();apply();}});
 document.getElementById('clear-filters-btn').addEventListener('click',()=>{{clearAllFilters();closeAllPopovers();}});
 
 function setMode(m){{
@@ -1613,26 +1709,30 @@ function setMode(m){{
   document.getElementById('btn-uitjes').classList.toggle('active',m==='uitjes');
   document.getElementById('btn-sport').classList.toggle('active',m==='sport');
   document.getElementById('btn-exposities').classList.toggle('active',m==='exposities');
+  document.getElementById('btn-musea').classList.toggle('active',m==='musea');
   document.getElementById('btn-wandelingen').classList.toggle('active',m==='wandelingen');
   document.getElementById('btn-favorieten').classList.toggle('active',m==='favorieten');
   closeAllPopovers();
   // Welke toolbar-knoppen (en dus welke popovers) zijn relevant per modus --
   // 'Waar' en 'Sorteren' en het zoekveld blijven in alle 4 modi beschikbaar.
-  document.getElementById('tb-when').style.display=(m!=='exposities'&&m!=='wandelingen')?'':'none';
+  document.getElementById('tb-when').style.display=(m!=='exposities'&&m!=='wandelingen'&&m!=='musea')?'':'none';
   document.getElementById('tb-genre').style.display=m==='uitjes'?'':'none';
   document.getElementById('tb-src').style.display=m==='uitjes'?'':'none';
-  document.getElementById('tb-museum').style.display=(m==='uitjes'||m==='exposities')?'':'none';
-  if(m==='sport'||m==='wandelingen'){{selMuseum=false;syncMuseumBtn();}}
+  document.getElementById('tb-nuopen').style.display=m==='musea'?'':'none';
+  if(m!=='musea'){{selNuOpen=false;syncNuOpenBtn();}}
   document.getElementById('tb-sport').style.display=m==='sport'?'':'none';
   document.getElementById('tb-club').style.display=m==='sport'?'':'none';
   document.getElementById('tb-route').style.display=m==='wandelingen'?'':'none';
   document.getElementById('expo-filters').style.display=m==='exposities'?'flex':'none';
   document.getElementById('uitjes-sort').style.display=(m==='uitjes'||m==='sport')?'':'none';
   document.getElementById('route-sort').style.display=m==='wandelingen'?'flex':'none';
-  document.getElementById('month-nav-wrap').style.display=(m==='exposities'||m==='wandelingen'||m==='favorieten')?'none':'';
-  document.querySelector('main').style.display=(m==='exposities'||m==='wandelingen'||m==='favorieten')?'none':'';
+  document.getElementById('musea-sort').style.display=m==='musea'?'flex':'none';
+  document.getElementById('month-nav-wrap').style.display=(m==='exposities'||m==='wandelingen'||m==='musea'||m==='favorieten')?'none':'';
+  document.querySelector('main').style.display=(m==='exposities'||m==='wandelingen'||m==='musea'||m==='favorieten')?'none':'';
   document.getElementById('expo-wrap').style.display=m==='exposities'?'':'none';
   document.getElementById('routes-wrap').style.display=m==='wandelingen'?'':'none';
+  document.getElementById('musea-wrap').style.display=m==='musea'?'':'none';
+  if(m==='musea') sortMusea();
   document.getElementById('favorites-wrap').style.display=m==='favorieten'?'':'none';
   document.getElementById('toolbar').style.display=m==='favorieten'?'none':'';
   if(m==='favorieten') loadSupabaseLib(renderFavoritesWrap);
@@ -1757,7 +1857,7 @@ function syncURL(){{
     if(selWhenFrom) p.set('from',selWhenFrom);
     if(selWhenTo) p.set('to',selWhenTo);
   }}
-  if(selMuseum&&(currentMode==='uitjes'||currentMode==='exposities')) p.set('musea','1');
+  if(selNuOpen&&currentMode==='musea') p.set('open','1');
   if(currentMode==='uitjes'){{
     if(selGenre.size) p.set('genre',Array.from(selGenre).join(','));
     if(selSrc.size) p.set('src',Array.from(selSrc).join(','));
@@ -1783,7 +1883,7 @@ function restoreFromURL(){{
   const local=hasAnyParam?{{}}:loadLocalPrefs();
 
   const mode=p.get('mode')||local.mode;
-  if(mode==='sport'||mode==='exposities'||mode==='wandelingen') currentMode=mode;
+  if(mode==='sport'||mode==='exposities'||mode==='wandelingen'||mode==='musea') currentMode=mode;
 
   const prov=p.get('prov'); if(prov) prov.split(',').forEach(x=>selProv.add(x));
   const d=parseInt(p.get('d'),10); if(!isNaN(d)&&d>0) maxDist=d;
@@ -1812,7 +1912,7 @@ function restoreFromURL(){{
     whenFromInput.value=from||''; whenToInput.value=to||'';
   }}
 
-  if(p.get('musea')==='1'){{selMuseum=true;syncMuseumBtn();}}
+  if(p.get('open')==='1'){{selNuOpen=true;syncNuOpenBtn();}}
   const genre=p.get('genre'); if(genre) genre.split(',').forEach(x=>selGenre.add(x));
   const src=p.get('src'); if(src) src.split(',').forEach(x=>selSrc.add(x));
   const usort=p.get('usort');
@@ -1990,7 +2090,7 @@ body{{font-family:system-ui,sans-serif;background:var(--bg);color:var(--text);fo
 #empty-state.hidden{{display:none;}}
 main{{padding:0 16px 32px;max-width:1000px;margin:0 auto;}}
 #expo-wrap{{padding:0 16px 32px;max-width:1000px;margin:0 auto;}}
-#routes-wrap{{padding:0 16px 32px;max-width:1000px;margin:0 auto;}}
+#routes-wrap,#musea-wrap{{padding:0 16px 32px;max-width:1000px;margin:0 auto;}}
 #favorites-wrap{{padding:0 16px 32px;max-width:700px;margin:0 auto;}}
 .auth-box{{background:var(--card);border-radius:8px;padding:16px;display:flex;flex-direction:column;gap:8px;max-width:320px;}}
 .auth-box input{{padding:8px 10px;border-radius:20px;border:1.5px solid #ccc;font-size:0.9rem;}}
@@ -2008,6 +2108,17 @@ main{{padding:0 16px 32px;max-width:1000px;margin:0 auto;}}
 .fav-empty{{font-size:0.85rem;color:var(--muted);}}
 .route-card{{background:var(--card);border-left:3px solid #43a047;border-radius:4px;padding:8px 10px;margin-bottom:6px;content-visibility:auto;contain-intrinsic-size:auto 50px;display:grid;grid-template-columns:1fr auto;gap:8px;align-items:start;}}
 .route-card.hidden{{display:none;}}
+.museum-card{{background:var(--card);border-left:3px solid #6d4c41;border-radius:4px;padding:10px 12px;margin-bottom:8px;}}
+.museum-card.hidden{{display:none;}}
+.museum-desc{{font-size:0.85rem;margin:4px 0 6px;color:var(--text);}}
+.museum-status{{display:inline-block;font-size:0.75rem;padding:1px 8px;border-radius:10px;margin-left:4px;}}
+.museum-status.status-open{{background:#e8f5e9;color:#1b5e20;font-weight:600;}}
+.museum-status.status-dicht{{background:#eceff1;color:#455a64;}}
+.museum-status.status-onbekend{{background:#fff8e1;color:#795548;}}
+.museum-hours{{font-size:0.8rem;color:var(--muted);}}
+.museum-hours summary{{cursor:pointer;}}
+.museum-hours-table td{{padding:1px 12px 1px 0;}}
+.museum-hours-note{{margin-top:4px;}}
 .month-section{{margin-top:20px;}} .month-section.hidden{{display:none;}}
 .day-group.hidden{{display:none;}}
 .month-header{{font-size:1rem;font-weight:700;color:var(--muted);padding:8px 0 6px;border-bottom:1px solid var(--border);margin-bottom:8px;}}
@@ -2064,6 +2175,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{{outline:2px solid #156
       <button class="mode-btn active" id="btn-uitjes" onclick="setMode('uitjes')">🗓️ Uitjes</button>
       <button class="mode-btn" id="btn-sport" onclick="setMode('sport')">⚽ Sport</button>
       <button class="mode-btn" id="btn-exposities" onclick="setMode('exposities')">🖼️ Exposities</button>
+      <button class="mode-btn" id="btn-musea" onclick="setMode('musea')">🏛️ Musea</button>
       <button class="mode-btn" id="btn-wandelingen" onclick="setMode('wandelingen')">🥾 Wandelingen/tochten</button>
       <button class="mode-btn" id="btn-favorieten" onclick="setMode('favorieten')">⭐ Favorieten</button>
     </div>
@@ -2075,7 +2187,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{{outline:2px solid #156
       <button class="toolbar-btn" id="tb-when" data-popover="popover-when" aria-haspopup="true" aria-expanded="false" aria-controls="popover-when">Wanneer<span class="tb-count" id="tb-when-count"></span></button>
       <button class="toolbar-btn" id="tb-where" data-popover="popover-where" aria-haspopup="true" aria-expanded="false" aria-controls="popover-where">Waar<span class="tb-count" id="tb-where-count"></span></button>
       <button class="toolbar-btn" id="tb-genre" data-popover="popover-genre" aria-haspopup="true" aria-expanded="false" aria-controls="popover-genre">Genre<span class="tb-count" id="tb-genre-count"></span></button>
-      <button class="toolbar-btn toggle-btn" id="tb-museum" type="button" aria-pressed="false">🏛️ Musea</button>
+      <button class="toolbar-btn toggle-btn" id="tb-nuopen" type="button" aria-pressed="false" style="display:none">🟢 Nu open</button>
       <button class="toolbar-btn" id="tb-src" data-popover="popover-src" aria-haspopup="true" aria-expanded="false" aria-controls="popover-src">Bron<span class="tb-count" id="tb-src-count"></span></button>
       <button class="toolbar-btn" id="tb-sport" data-popover="popover-sport" aria-haspopup="true" aria-expanded="false" aria-controls="popover-sport">Sport<span class="tb-count" id="tb-sport-count"></span></button>
       <button class="toolbar-btn" id="tb-club" data-popover="popover-club" aria-haspopup="true" aria-expanded="false" aria-controls="popover-club">Club<span class="tb-count" id="tb-club-count"></span></button>
@@ -2218,6 +2330,11 @@ a:focus-visible,button:focus-visible,input:focus-visible{{outline:2px solid #156
     <button class="btn" data-sort="end">Einddatum</button>
     <button class="btn" data-sort="alpha">Alfabetisch</button>
   </div>
+  <div class="filters" id="musea-sort" style="display:none;border:none;padding:0;" role="group" aria-labelledby="lbl-msort">
+    <div class="filters-label" id="lbl-msort">Sorteren (Musea)</div>
+    <button class="btn active" data-msort="afstand">Afstand</button>
+    <button class="btn" data-msort="naam">Naam</button>
+  </div>
   <div class="filters" id="route-sort" style="display:none;border:none;padding:0;" role="group" aria-labelledby="lbl-rsort">
     <div class="filters-label" id="lbl-rsort">Sorteren (Wandelingen)</div>
     <button class="btn active" data-rsort="alpha">Alfabetisch</button>
@@ -2232,6 +2349,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{{outline:2px solid #156
 <div id="empty-state" class="hidden"></div>
 <main><div class="day-group hidden" id="nu-lopend-wrap"><h3 class="day-header">\U0001f534 Nu lopend</h3></div>{main_html}</main>
 <div id="expo-wrap" style="display:none;">{expo_html}</div>
+<div id="musea-wrap" style="display:none;">{musea_html}</div>
 <div id="routes-wrap" style="display:none;">{routes_html}</div>
 <div id="favorites-wrap" style="display:none;"></div>
 <button id="back-to-top" class="hidden" title="Naar boven" aria-label="Naar boven" onclick="window.scrollTo({{top:0,behavior:'smooth'}})">&uarr;</button>

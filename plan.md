@@ -7,6 +7,11 @@ De volledige oude tekst (sessiesecties 2026-08 t/m 2026-11-28, ~170 afgevinkte p
 ## Laatste sessie: 2026-12-01 t/m 2026-12-06
 Knop 🏛️ Musea (`musea.py`, `test_musea.py`), museumgids uitgewerkt in overleg 37, Tivoli-scraper stopt netjes bij een 403 (nu ook met diagnoseregel), quarantaine pas na twee nachten achter elkaar (`quarantine.py`, overleg 38 besloten), Kamp Westerbork en Machinefabriek teruggezet. Daarvoor (2026-11-29/30): spookrijen opgelost, alarmen SPOOK/DIP, `delete_stale`, 17+ scrapers zonder Playwright, Paradiso 404 events, Expo Hal Assen, De Bonte Wever, 33 museumscrapers, Rotterdams Philharmonisch Orkest als alternatief voor De Doelen. Details: `decisions.md`.
 
+## Voortgang nacht 6-7 december (Michiel slaapt; hervat-taak 07-12 04:35 `uitjesagenda-nachtwerk-hervatten`)
+Opdracht Michiel: (1) nieuwe modus **Musea** tussen Exposities en Wandelingen/tochten: statische lijst uit `musea.py` (Museum-dataclass met beschrijving, link, coördinaten, **openingstijden**), filter op afstand/provincie, sorteren op afstand/naam, filter **Nu open** (op de dag zelf); de oude toolbar-knop 🏛️ Musea (data-museum) komt te vervallen. (2) daarna **Bioscopen**: knop na Wandelingen/tochten, vóór Favorieten (Favorieten altijd laatst); in kaart brengen welke bioscopen er zijn en welke films er draaien.
+- **Musea-modus is af** (zie decisions.md 2026-12-07, getest en gecommit). Verder met Bioscopen.
+- Bioscopen: inventaris via zoekopdrachten gedaan (Pathé Groningen/Leeuwarden, Kinepolis Groningen/Emmen, Vue Hoogezand/Hoogeveen, Smoky Stadskanaal, RKZbios, Forum, De Nieuwe Kolk, Astra Klazienaveen, Geliekvloers Buinen, Slieker Film, De Bios Drachten/Heerenveen, Cine Sneek, filmhuizen Stiens/Kollum/Schiermonnikoog/Winschoten De Klinker/Van Beresteyn Veendam); `biosagenda.nl` heeft per stad een server-gerenderde pagina met alle films en tijden (robots: Allow /; geen ai-train) en is de voorgestelde bron voor het programma.
+
 ## Open
 
 **Wacht op Michiel**
@@ -17,7 +22,7 @@ Knop 🏛️ Musea (`musea.py`, `test_musea.py`), museumgids uitgewerkt in overl
 **Ik kan oppakken**
 - [ ] Musea die nog niet gescrapet zijn: heropening afwachten en dan bouwen (Museum aan de A, Veenpark, Museum Borg Verhildersum, Musea Heiligerlee, Kollumer Museum, Visserijmuseum Zoutkamp, Museum de Wemme); niet onderzocht: Arkmuseum Franeker, Museum De Tiid Bolsward, Tresoar, Kazemattenmuseum, Waddeneilanden-musea, Het Behouden Blik, Legio Museum (SSL-fout), Orvelte, Museum Collectie Brands, Smalspoormuseum
 - [ ] **Tivoli 403 's nachts:** de diagnoseregel (tijd, headers, body) staat sinds 2026-12-06 in het nachtlog; lees na een paar nachten wat de 403 is en beslis dan (met Michiel) over een latere starttijd voor alleen Tivoli. Controleer ook of Kamp Westerbork en Machinefabriek weer meedraaien en of 'nacht 1 van 2' in het log voorkomt (`grep "nacht 1 van" refresh_log.txt`)
-- [ ] **Museumgids (overleg 37):** vaste collectie ('wat is er te zien') en openingstijden ('zijn ze open'), ook voor musea zonder agenda of tijdelijk gesloten; wacht op Michiels keuzes (scope, modus, optie A-D voor openingstijden, collectietekst). De knop 🏛️ Musea is al klaar.
+- [ ] **Museumgids nalopen:** tijden van 17 musea ontbreken en de beschrijvingen zijn niet door Michiel gelezen (overleg 37); seizoenswissel april 2027: `gecontroleerd` en `uren_geldig_tot` nalopen (zie ARCHITECTURE.md §Modus Musea)
 - [ ] Museumscrapers hebben geen unittests (testniveau 'ran'); de alarmen SPOOK/DIP/NUL vangen sitewijzigingen
 - [ ] `delete_stale` ook voor de andere bronnen met een volledige lijst (nu 9): bij aggregators met meerdere scripts (drenthe.nl, friesland.nl, visitgroningen) eerst per script een eigen sleutel bedenken, en kijken hoeveel verouderde rijen er nog in de database staan (verhuisde of hernoemde evenementen)
 - [ ] Paradiso: de sitemap is sinds 2026-12-05 helemaal gecontroleerd (0 id's over, ~414 events, run binnen de tijd). Luxtura (14 jan 2027, door RA genoemd) staat er niet in: op 14 jan staat alleen 'Qlas'. Waarschijnlijk geen publieke route voor dat event; laten liggen tenzij Michiel het mist
