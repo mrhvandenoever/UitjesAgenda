@@ -123,6 +123,8 @@ en `scrape_handmatig.py` (zie ✋ hieronder).
 
 > **Genre Film (2026-11-29):** `visitgroningen` leest ook de regiopagina's (`/nl/plekken/<regio>/uitagenda-<regio>`; films in Winschoten/Veendam) en geeft tag 'Film' door als `cats=['film']`; titelwoorden (film, kidsfilm, filmavond, filmhuis) doen hetzelfde. Bioscopen als bron: nog te onderzoeken (plan.md). `concertgebouw` geeft een genre-signaal door (werkenlijst = klassiek, zie decisions.md 2026-11-29).
 
+> **Bioscopen (2026-12-07, ran):** `scrape_biosagenda.py` haalt per stad de BiosAgenda-pagina op (17 steden, 25 bioscopen/filmhuizen in Groningen, Drenthe en Friesland) en schrijft `bioscopen.json` voor de modus Bioscopen (zie decisions.md 2026-12-07). Geen events in de database. Niet op BiosAgenda en dus niet gedekt: Cine Sneek, filmhuizen in Franeker, Stiens, Buinen, Schiermonnikoog en andere kleine zalen.
+
 ## 🤝 Handmatig door Claude in Chrome (geplande taak)
 
 | Bron | Aanpak |

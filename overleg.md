@@ -24,6 +24,12 @@ De modus Musea staat er (decisions.md 2026-12-07). Wat nog van jou nodig is:
 2. **Ontbrekende tijden:** 17 musea tonen 'zie de website' (tijden verschilden per bron of waren niet te vinden). Wil je dat ik die nog stuk voor stuk bel-/site-controleer, of is 'zie de website' voldoende?
 3. **Meer musea?** Nu 49 (de scrapers plus agenda-loze en gesloten musea). Mijn lijst met niet onderzochte musea staat in plan.md; zeg welke je erbij wilt.
 
+### 39. BiosAgenda.nl als bron voor de bioscoopmodus (nieuw 2026-12-07)
+De modus Bioscopen haalt het programma elke nacht bij BiosAgenda.nl (17 paginaverzoeken, eerlijke UA, 2 s pauze). Hun `robots.txt` staat dat toe (`Allow: /`), en hun Content-Signal zegt `search=yes, ai-train=no`; wij tonen alleen titel en tijd met een link terug. Het blijft een bron van een derde die dit niet voor ons doet. Keuzes:
+1. **Zo laten** (mijn voorstel voor een hobbyproject), of een bericht aan BiosAgenda sturen om het te melden?
+2. **Eigen scrapers per bioscoop** (Pathé, Kinepolis, Vue, Luxor, enz.) als je niet van BiosAgenda wilt afhangen: 25 sites, meer onderhoud.
+3. **Ontbrekende zalen** (Cine Sneek, Franeker, Stiens, Buinen, Schiermonnikoog): wil je die als eigen scraper?
+
 ## Status
 
 Laatste sessie: 2026-11-29. Samenvatting en de actuele open lijst: `plan.md`. Sessie-voor-sessie-geschiedenis: `decisions.md` (op datum) en git.

@@ -825,6 +825,49 @@ def museum_card_html(m):
 musea_html = ''.join(museum_card_html(m) for m in sorted(MUSEA.values(), key=lambda m: fold_diacritics(m.naam.lower())))
 TOTAL_MUSEA = len(MUSEA)
 
+# Bioscopen: statische bioscopen (bioscopen.py) + programma uit bioscopen.json (scrape_biosagenda.py)
+from bioscopen import BIOSCOPEN
+try:
+    with open(os.path.join(SCRIPT_DIR, 'bioscopen.json'), encoding='utf-8') as _f:
+        bios_data = json.load(_f)
+except (OSError, ValueError):
+    bios_data = {'programma': {}, 'opgehaald': ''}
+BIOS_OPGEHAALD = bios_data.get('opgehaald', '')
+_BIOS_VANDAAG = datetime.now().strftime('%Y-%m-%d')
+
+
+def bios_card_html(b, films):
+    """Kaart per bioscoop met een rij per film; de tijden van de gekozen dag tekent de JS (applyBios)."""
+    rows = []
+    for f in sorted(films, key=lambda f: f['titel'].lower()):
+        links, shows = [], []
+        for iso, link in f['shows']:
+            if iso[:10] < _BIOS_VANDAAG:
+                continue
+            if link and link not in links:
+                links.append(link)
+            shows.append([iso, links.index(link) if link else -1])
+        if not shows:
+            continue
+        meta = ' · '.join(x for x in (f['meta'], f"{f['duur']} min" if f['duur'] else '') if x)
+        title_html = (f'<a href="{esc(f["url"])}" target="_blank" rel="noopener">{esc(f["titel"])}</a>' if f['url'] else esc(f['titel']))
+        rows.append(f'<div class="bios-film" data-title="{esc(fold_diacritics(f["titel"].lower()))}" data-shows="{esc(json.dumps(shows))}" '
+                    f'data-links="{esc(json.dumps(links))}" title="{esc(f["beschrijving"])}"><div class="bios-film-title">{title_html} '
+                    f'<span class="bios-meta">{esc(meta)}</span></div><div class="bios-times"></div></div>')
+    if not rows:
+        return ''
+    search_txt = esc(fold_diacritics(f'{b.naam} {b.plaats} {b.provincie} {b.soort}'.lower()))
+    return (f'<div class="bios-card" data-latlon="{b.lat},{b.lon}" data-prov="{esc(b.provincie)}" data-search="{search_txt}">'
+            f'<div class="event-main"><div class="event-title"><a href="{esc(b.url)}" target="_blank" rel="noopener">{esc(b.naam)}</a> '
+            f'<span class="bios-soort">{esc(b.soort)}</span></div>'
+            f'<div class="event-venue">{esc(b.adres)}, {esc(b.plaats)}, {esc(b.provincie)} <span class="dist-badge"></span> '
+            f'<span class="bios-count"></span></div>{"".join(rows)}</div></div>')
+
+
+bios_html = ''.join(bios_card_html(b, bios_data.get('programma', {}).get(b.key, []))
+                    for b in sorted(BIOSCOPEN.values(), key=lambda b: fold_diacritics(b.naam.lower())))
+TOTAL_BIOS = bios_html.count('class="bios-card"')
+
 # Locale-onafhankelijk (was strftime('%B') — Engelse maandnaam op deze Windows-
 # server-locale, zie decisions.md 2026-08-17, Claude Design-review).
 # Gebruikt NOW (NL-lokale tijd, zie _netherlands_now() hierboven) i.p.v.
@@ -877,8 +920,8 @@ landelijk_json = _json.dumps(sorted(LANDELIJK))
 
 js = f'''
 const TOTAL={total+expo_total};
-const TOTAL_UITJES={total_uitjes}, TOTAL_SPORT={total_sport}, TOTAL_EXPO={expo_total}, TOTAL_ROUTES={TOTAL_ROUTES}, TOTAL_MUSEA={TOTAL_MUSEA};
-let selSrc=new Set(), selGenre=new Set(), selProv=new Set(), maxDist=9999, selNuOpen=false;
+const TOTAL_UITJES={total_uitjes}, TOTAL_SPORT={total_sport}, TOTAL_EXPO={expo_total}, TOTAL_ROUTES={TOTAL_ROUTES}, TOTAL_MUSEA={TOTAL_MUSEA}, TOTAL_BIOS={TOTAL_BIOS};
+let selSrc=new Set(), selGenre=new Set(), selProv=new Set(), maxDist=9999, selNuOpen=false, selBiosDay='';
 function syncNuOpenBtn(){{const b=document.getElementById('tb-nuopen'); if(!b)return; b.classList.toggle('active',selNuOpen); b.setAttribute('aria-pressed',selNuOpen?'true':'false');}}
 let selRouteType=new Set(), selRouteLen=new Set(), selRouteProps=new Set();
 let currentMode='uitjes', selSport=new Set(), selClub=new Set(), selGender='all';
@@ -921,7 +964,7 @@ function haversine(lat1,lon1,lat2,lon2){{
 // zie decisions.md 2026-08-17 (Claude Design-review).
 const eventDist=new Map();
 function updateDistances(){{
-  document.querySelectorAll('.event[data-latlon],.route-card[data-latlon],.museum-card[data-latlon]').forEach(ev=>{{
+  document.querySelectorAll('.event[data-latlon],.route-card[data-latlon],.museum-card[data-latlon],.bios-card[data-latlon]').forEach(ev=>{{
     const ll=ev.dataset.latlon;
     if(!ll)return;
     const [lat,lon]=ll.split(',').map(Number);
@@ -931,6 +974,7 @@ function updateDistances(){{
     if(b)b.textContent='~'+d+'km';
   }});
   if(currentMode==='musea') sortMusea();
+  if(currentMode==='bioscopen') sortBios();
   filterSrcList();
 }}
 
@@ -985,6 +1029,7 @@ function apply(){{
   if(currentMode==='favorieten'){{return;}}
   if(currentMode==='wandelingen'){{applyRoutes();return;}}
   if(currentMode==='musea'){{applyMusea();return;}}
+  if(currentMode==='bioscopen'){{applyBios();return;}}
   let v=0;
   document.querySelectorAll('.event').forEach(ev=>{{
     const src=ev.dataset.src, dist=eventDist.get(ev)??9999;
@@ -1076,6 +1121,95 @@ function museumState(card){{
     if(uren[d].length) return {{state:'dicht',text:'Gesloten \u00b7 opent '+(i===1?'morgen':DAGEN[d])+' '+uren[d][0][0]}};
   }}
   return {{state:'onbekend',text:'Openingstijden: zie de website'}};
+}}
+function biosDaysList(){{
+  const n=nowAmsterdam(), out=[];
+  for(let i=0;i<7;i++){{
+    const dt=new Date(n.date+'T12:00:00Z'); dt.setUTCDate(dt.getUTCDate()+i);
+    const date=dt.toISOString().slice(0,10);
+    out.push({{date,label:i===0?'Vandaag':i===1?'Morgen':DAGEN[(n.wd+i)%7]+' '+parseInt(date.slice(8),10)}});
+  }}
+  return out;
+}}
+function renderBiosDays(){{
+  const wrap=document.getElementById('bios-days'), days=biosDaysList();
+  if(!selBiosDay||selBiosDay<days[0].date) selBiosDay=days[0].date;
+  wrap.innerHTML='';
+  days.forEach(d=>{{
+    const b=document.createElement('button');
+    b.className='btn'+(d.date===selBiosDay?' active':'');
+    b.dataset.biosday=d.date; b.textContent=d.label;
+    b.addEventListener('click',()=>{{selBiosDay=d.date;renderBiosDays();applyBios();}});
+    wrap.appendChild(b);
+  }});
+}}
+function sortBios(){{
+  const sort=document.querySelector('.btn[data-bsort].active')?.dataset.bsort||'afstand';
+  const wrap=document.getElementById('bios-wrap');
+  const items=Array.from(wrap.querySelectorAll('.bios-card'));
+  items.sort((a,c)=>sort==='afstand'
+    ? (eventDist.get(a)??9999)-(eventDist.get(c)??9999)||a.dataset.search.localeCompare(c.dataset.search)
+    : a.dataset.search.localeCompare(c.dataset.search));
+  items.forEach(it=>wrap.appendChild(it));
+}}
+function applyBios(){{
+  const now=nowAmsterdam();
+  if(!selBiosDay||selBiosDay<now.date) selBiosDay=now.date;
+  let v=0, filmsTotal=0;
+  document.querySelectorAll('.bios-card').forEach(card=>{{
+    const dist=eventDist.get(card)??9999;
+    let ok=(selProv.size===0||selProv.has(card.dataset.prov))&&dist<=maxDist;
+    const cardHit=searchWords.length>0&&searchWords.every(w=>card.dataset.search.includes(w));
+    let count=0;
+    card.querySelectorAll('.bios-film').forEach(row=>{{
+      if(!row._shows){{row._shows=JSON.parse(row.dataset.shows); row._links=JSON.parse(row.dataset.links);}}
+      const shows=row._shows.filter(x=>x[0].slice(0,10)===selBiosDay);
+      let hit=ok&&shows.length>0;
+      if(hit&&searchWords.length&&!cardHit) hit=searchWords.every(w=>row.dataset.title.includes(w));
+      row.classList.toggle('hidden',!hit);
+      if(!hit) return;
+      count++;
+      const box=row.querySelector('.bios-times'); box.innerHTML='';
+      shows.forEach(([iso,li])=>{{
+        const t=iso.slice(11,16);
+        const el=document.createElement(li>=0?'a':'span');
+        if(li>=0){{el.href=row._links[li]; el.target='_blank'; el.rel='noopener nofollow';}}
+        el.className='bios-time'+(selBiosDay===now.date&&t<now.time?' past':'');
+        el.textContent=t; box.appendChild(el);
+      }});
+    }});
+    card.querySelector('.bios-count').textContent=count===1?'1 film':count+' films';
+    card.classList.toggle('hidden',count===0);
+    if(count>0){{v++; filmsTotal+=count;}}
+  }});
+  const dagLabel=document.querySelector('#bios-days .btn.active')?.textContent||'';
+  document.getElementById('stats').textContent=v+' van '+TOTAL_BIOS+' bioscopen met voorstellingen ('+dagLabel.toLowerCase()+')';
+  const emptyEl=document.getElementById('empty-state');
+  emptyEl.classList.toggle('hidden',v!==0);
+  if(v===0){{
+    emptyEl.innerHTML='';
+    const msg=document.createElement('span');
+    msg.textContent='Geen voorstellingen gevonden met de huidige filters. ';
+    emptyEl.appendChild(msg);
+    if(maxDist<9999){{
+      const distBtn=document.createElement('button');
+      distBtn.className='empty-action-btn';
+      distBtn.textContent='Alle afstanden';
+      distBtn.addEventListener('click',()=>document.querySelector('.dist-btn[data-dist="9999"]').click());
+      emptyEl.appendChild(distBtn);
+    }}
+    const clearBtn=document.createElement('button');
+    clearBtn.className='empty-action-btn';
+    clearBtn.textContent='Wis filters';
+    clearBtn.addEventListener('click',clearAllFilters);
+    emptyEl.appendChild(clearBtn);
+  }}
+  const apb2=document.querySelector('.btn[data-prov="all"]'),apa2=selProv.size===0;
+  apb2.classList.toggle('active',apa2);if(apa2)actBtn(apb2,'#555');else deactBtn(apb2);
+  document.getElementById('dist-label').textContent=maxDist>=9999?'Alle afstanden':'\u2264 '+maxDist+' km';
+  renderActiveFilters();
+  updateFilterCounts();
+  syncURL();
 }}
 function sortMusea(){{
   const sort=document.querySelector('.btn[data-msort].active')?.dataset.msort||'afstand';
@@ -1197,6 +1331,10 @@ document.querySelectorAll('.btn[data-routeprop]').forEach(b=>b.addEventListener(
   if(selRouteProps.has(v)){{selRouteProps.delete(v);b.classList.remove('active');}}
   else{{selRouteProps.add(v);b.classList.add('active');}}
   apply();
+}}));
+document.querySelectorAll('.btn[data-bsort]').forEach(b=>b.addEventListener('click',()=>{{
+  document.querySelectorAll('.btn[data-bsort]').forEach(x=>x.classList.toggle('active',x===b));
+  sortBios();
 }}));
 document.querySelectorAll('.btn[data-msort]').forEach(b=>b.addEventListener('click',()=>{{
   document.querySelectorAll('.btn[data-msort]').forEach(x=>x.classList.toggle('active',x===b));
@@ -1687,6 +1825,7 @@ document.getElementById('src-dist-toggle').addEventListener('click',function(){{
 // toolbar-knop als de "Wis alles"-token in de actieve-filter-samenvatting. ---
 function clearAllFilters(){{
   selNuOpen=false; syncNuOpenBtn();
+  selBiosDay=''; if(currentMode==='bioscopen') renderBiosDays();
   searchQuery=''; document.getElementById('search-input').value='';
   document.querySelector('#popover-when .btn[data-when="all"]')?.click();
   document.querySelector('.btn[data-prov="all"]')?.click();
@@ -1711,11 +1850,12 @@ function setMode(m){{
   document.getElementById('btn-exposities').classList.toggle('active',m==='exposities');
   document.getElementById('btn-musea').classList.toggle('active',m==='musea');
   document.getElementById('btn-wandelingen').classList.toggle('active',m==='wandelingen');
+  document.getElementById('btn-bioscopen').classList.toggle('active',m==='bioscopen');
   document.getElementById('btn-favorieten').classList.toggle('active',m==='favorieten');
   closeAllPopovers();
   // Welke toolbar-knoppen (en dus welke popovers) zijn relevant per modus --
   // 'Waar' en 'Sorteren' en het zoekveld blijven in alle 4 modi beschikbaar.
-  document.getElementById('tb-when').style.display=(m!=='exposities'&&m!=='wandelingen'&&m!=='musea')?'':'none';
+  document.getElementById('tb-when').style.display=(m!=='exposities'&&m!=='wandelingen'&&m!=='musea'&&m!=='bioscopen')?'':'none';
   document.getElementById('tb-genre').style.display=m==='uitjes'?'':'none';
   document.getElementById('tb-src').style.display=m==='uitjes'?'':'none';
   document.getElementById('tb-nuopen').style.display=m==='musea'?'':'none';
@@ -1727,12 +1867,15 @@ function setMode(m){{
   document.getElementById('uitjes-sort').style.display=(m==='uitjes'||m==='sport')?'':'none';
   document.getElementById('route-sort').style.display=m==='wandelingen'?'flex':'none';
   document.getElementById('musea-sort').style.display=m==='musea'?'flex':'none';
-  document.getElementById('month-nav-wrap').style.display=(m==='exposities'||m==='wandelingen'||m==='musea'||m==='favorieten')?'none':'';
-  document.querySelector('main').style.display=(m==='exposities'||m==='wandelingen'||m==='musea'||m==='favorieten')?'none':'';
+  document.getElementById('bios-sort').style.display=m==='bioscopen'?'flex':'none';
+  document.getElementById('month-nav-wrap').style.display=(m==='exposities'||m==='wandelingen'||m==='musea'||m==='bioscopen'||m==='favorieten')?'none':'';
+  document.querySelector('main').style.display=(m==='exposities'||m==='wandelingen'||m==='musea'||m==='bioscopen'||m==='favorieten')?'none':'';
   document.getElementById('expo-wrap').style.display=m==='exposities'?'':'none';
   document.getElementById('routes-wrap').style.display=m==='wandelingen'?'':'none';
   document.getElementById('musea-wrap').style.display=m==='musea'?'':'none';
   if(m==='musea') sortMusea();
+  document.getElementById('bios-wrap').style.display=m==='bioscopen'?'':'none';
+  if(m==='bioscopen'){{renderBiosDays();sortBios();}}
   document.getElementById('favorites-wrap').style.display=m==='favorieten'?'':'none';
   document.getElementById('toolbar').style.display=m==='favorieten'?'none':'';
   if(m==='favorieten') loadSupabaseLib(renderFavoritesWrap);
@@ -1858,6 +2001,7 @@ function syncURL(){{
     if(selWhenTo) p.set('to',selWhenTo);
   }}
   if(selNuOpen&&currentMode==='musea') p.set('open','1');
+  if(currentMode==='bioscopen'&&selBiosDay&&selBiosDay!==nowAmsterdam().date) p.set('dag',selBiosDay);
   if(currentMode==='uitjes'){{
     if(selGenre.size) p.set('genre',Array.from(selGenre).join(','));
     if(selSrc.size) p.set('src',Array.from(selSrc).join(','));
@@ -1883,7 +2027,8 @@ function restoreFromURL(){{
   const local=hasAnyParam?{{}}:loadLocalPrefs();
 
   const mode=p.get('mode')||local.mode;
-  if(mode==='sport'||mode==='exposities'||mode==='wandelingen'||mode==='musea') currentMode=mode;
+  if(mode==='sport'||mode==='exposities'||mode==='wandelingen'||mode==='musea'||mode==='bioscopen') currentMode=mode;
+  const dagParam=p.get('dag'); if(dagParam&&/^[0-9]{{4}}-[0-9]{{2}}-[0-9]{{2}}$/.test(dagParam)) selBiosDay=dagParam;
 
   const prov=p.get('prov'); if(prov) prov.split(',').forEach(x=>selProv.add(x));
   const d=parseInt(p.get('d'),10); if(!isNaN(d)&&d>0) maxDist=d;
@@ -2040,6 +2185,7 @@ body{{font-family:system-ui,sans-serif;background:var(--bg);color:var(--text);fo
 .btn:hover{{opacity:.8;}}
 .btn[data-src="all"].active,.btn[data-genre="all"].active,.btn[data-prov="all"].active,.btn[data-when="all"].active{{background:#555;color:#fff;border-color:#555;}}
 .btn[data-sport="all"].active,.btn[data-club="all"].active{{background:#555;color:#fff;border-color:#555;}}
+.btn[data-biosday].active,.btn[data-bsort].active,.btn[data-msort].active{{background:#555;color:#fff;border-color:#555;}}
 {sport_css}
 {club_css}
 {gender_css}
@@ -2090,7 +2236,7 @@ body{{font-family:system-ui,sans-serif;background:var(--bg);color:var(--text);fo
 #empty-state.hidden{{display:none;}}
 main{{padding:0 16px 32px;max-width:1000px;margin:0 auto;}}
 #expo-wrap{{padding:0 16px 32px;max-width:1000px;margin:0 auto;}}
-#routes-wrap,#musea-wrap{{padding:0 16px 32px;max-width:1000px;margin:0 auto;}}
+#routes-wrap,#musea-wrap,#bios-wrap{{padding:0 16px 32px;max-width:1000px;margin:0 auto;}}
 #favorites-wrap{{padding:0 16px 32px;max-width:700px;margin:0 auto;}}
 .auth-box{{background:var(--card);border-radius:8px;padding:16px;display:flex;flex-direction:column;gap:8px;max-width:320px;}}
 .auth-box input{{padding:8px 10px;border-radius:20px;border:1.5px solid #ccc;font-size:0.9rem;}}
@@ -2119,6 +2265,19 @@ main{{padding:0 16px 32px;max-width:1000px;margin:0 auto;}}
 .museum-hours summary{{cursor:pointer;}}
 .museum-hours-table td{{padding:1px 12px 1px 0;}}
 .museum-hours-note{{margin-top:4px;}}
+.bios-card{{background:var(--card);border-left:3px solid #c62828;border-radius:4px;padding:10px 12px;margin-bottom:8px;}}
+.bios-card.hidden,.bios-film.hidden{{display:none;}}
+.bios-days{{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px;}}
+.bios-bron{{font-size:0.75rem;color:var(--muted);margin-bottom:8px;}}
+.bios-soort{{font-size:0.7rem;background:#ffebee;color:#b71c1c;border-radius:10px;padding:1px 8px;margin-left:4px;font-weight:600;}}
+.bios-count{{font-size:0.75rem;color:var(--muted);margin-left:4px;}}
+.bios-film{{padding:5px 0;border-top:1px solid rgba(128,128,128,0.2);}}
+.bios-film-title{{font-size:0.88rem;font-weight:600;}}
+.bios-meta{{font-size:0.75rem;font-weight:400;color:var(--muted);}}
+.bios-times{{display:flex;flex-wrap:wrap;gap:6px;margin-top:3px;}}
+.bios-time{{font-size:0.8rem;border:1px solid #c62828;color:#b71c1c;border-radius:12px;padding:1px 9px;text-decoration:none;}}
+a.bios-time:hover{{background:#ffebee;}}
+.bios-time.past{{opacity:0.45;text-decoration:line-through;}}
 .month-section{{margin-top:20px;}} .month-section.hidden{{display:none;}}
 .day-group.hidden{{display:none;}}
 .month-header{{font-size:1rem;font-weight:700;color:var(--muted);padding:8px 0 6px;border-bottom:1px solid var(--border);margin-bottom:8px;}}
@@ -2177,6 +2336,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{{outline:2px solid #156
       <button class="mode-btn" id="btn-exposities" onclick="setMode('exposities')">🖼️ Exposities</button>
       <button class="mode-btn" id="btn-musea" onclick="setMode('musea')">🏛️ Musea</button>
       <button class="mode-btn" id="btn-wandelingen" onclick="setMode('wandelingen')">🥾 Wandelingen/tochten</button>
+      <button class="mode-btn" id="btn-bioscopen" onclick="setMode('bioscopen')">🎬 Bioscopen</button>
       <button class="mode-btn" id="btn-favorieten" onclick="setMode('favorieten')">⭐ Favorieten</button>
     </div>
   </div>
@@ -2335,6 +2495,11 @@ a:focus-visible,button:focus-visible,input:focus-visible{{outline:2px solid #156
     <button class="btn active" data-msort="afstand">Afstand</button>
     <button class="btn" data-msort="naam">Naam</button>
   </div>
+  <div class="filters" id="bios-sort" style="display:none;border:none;padding:0;" role="group" aria-labelledby="lbl-bsort">
+    <div class="filters-label" id="lbl-bsort">Sorteren (Bioscopen)</div>
+    <button class="btn active" data-bsort="afstand">Afstand</button>
+    <button class="btn" data-bsort="naam">Naam</button>
+  </div>
   <div class="filters" id="route-sort" style="display:none;border:none;padding:0;" role="group" aria-labelledby="lbl-rsort">
     <div class="filters-label" id="lbl-rsort">Sorteren (Wandelingen)</div>
     <button class="btn active" data-rsort="alpha">Alfabetisch</button>
@@ -2350,6 +2515,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{{outline:2px solid #156
 <main><div class="day-group hidden" id="nu-lopend-wrap"><h3 class="day-header">\U0001f534 Nu lopend</h3></div>{main_html}</main>
 <div id="expo-wrap" style="display:none;">{expo_html}</div>
 <div id="musea-wrap" style="display:none;">{musea_html}</div>
+<div id="bios-wrap" style="display:none;"><div id="bios-days" class="bios-days" role="group" aria-label="Dag"></div><div class="bios-bron">Programma van <a href="https://www.biosagenda.nl" target="_blank" rel="noopener">BiosAgenda.nl</a>, opgehaald {BIOS_OPGEHAALD.replace('T', ' ')}. Controleer tijden en kaartjes bij de bioscoop.</div>{bios_html}</div>
 <div id="routes-wrap" style="display:none;">{routes_html}</div>
 <div id="favorites-wrap" style="display:none;"></div>
 <button id="back-to-top" class="hidden" title="Naar boven" aria-label="Naar boven" onclick="window.scrollTo({{top:0,behavior:'smooth'}})">&uarr;</button>
