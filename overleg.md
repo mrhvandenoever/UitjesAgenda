@@ -18,10 +18,10 @@ van de punten 1-31) staat in git: `git show bf885a3:overleg.md`.
 ### 6. Landelijke uitbreiding — LATER (Michiel 2026-11-29)
 - Ambitie: de tool op termijn landelijk maken (nu vooral Noord-Nederland + landelijke podia). Nader te bepalen: schaal, of de scraper-architectuur dat aankan, prioritering t.o.v. de rest. Zie ook punt 13 (dezelfde 'hoe ver breiden we uit'-vraag, concreet voor Exposities).
 
-### 37. Museumgids: Buitenplaats weghalen en extra musea (gebouwd 2026-12-07)
+### 37. Museumgids: extra musea (gebouwd 2026-12-07)
 De modus Musea staat er (decisions.md 2026-12-07). Wat nog van jou nodig is:
 1. ~~**Beschrijvingen lezen**~~ (goedgekeurd door Michiel 2026-12-07) (`musea.py`, veld `beschrijving`, 49 stuks): het zijn feitelijke claims over een museum, geschreven uit de site-teksten en algemene kennis. Klopt iets niet of mis je iets, zeg het dan.
-2. **Ontbrekende tijden:** 6 musea zijn op 2026-12-07 ingevuld uit hun eigen site, GRID staat als gesloten en 8 zijn dicht tot heropening (zie decisions.md). Nog twee zonder tijden: Museum Hoogeveen (alleen op afspraak, dus dat blijft zo) en De Buitenplaats (de site beschrijft nu een gezondheidscentrum, geen museum): uit de lijst halen?
+2. **Ontbrekende tijden:** 6 musea zijn op 2026-12-07 ingevuld uit hun eigen site, GRID staat als gesloten en 8 zijn dicht tot heropening (zie decisions.md). Nog één zonder tijden: Museum Hoogeveen (alleen op afspraak, dus dat blijft zo). De Buitenplaats is gecorrigeerd (verkeerde site, Michiel gaf de juiste).
 3. **Meer musea?** Nu 49 (de scrapers plus agenda-loze en gesloten musea). Mijn lijst met niet onderzochte musea staat in plan.md; zeg welke je erbij wilt.
 
 ### 39. BiosAgenda.nl als bron voor de bioscoopmodus (nieuw 2026-12-07)
