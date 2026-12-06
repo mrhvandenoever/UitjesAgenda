@@ -56,6 +56,9 @@ TAG_TO_CAT = {'theater': 'theater', 'cabaret': 'cabaret', 'familie-kids': 'kinde
 
 # De bibliotheek e.d. meldt dienstverlening (spreekuren, taalhuis, schuldhulp): geen uitjes.
 SKIP_TITLE = re.compile(r'spreekuur|taalhuis|schuldhulp|werkcentrum|taalcaf[eé]|praatgroep|inloop', re.I)
+# Iduna heeft sinds 2026-12-07 een eigen scraper (scrape_iduna.py). Deze aggregator meldde onder Iduna ook tourdata van andere
+# zalen (Evil Invaders 14/20/27 feb, John Corabi 2 dec) en gaf geen aanvangstijd.
+SKIP_VENUE = re.compile(r'iduna|oliemolenstraat 16', re.I)  # ook het adres: een paar events noemen alleen dat
 CARD_PAT  = re.compile(r'<article class="event-card.*?</article>', re.S)
 STAMP_PAT = re.compile(r'(\d{1,2})(?:\s+([a-z]{3}))?\s*(?:[–-]\s*(\d{1,2})\s+([a-z]{3}))?')
 WEEKDAY_PAT = re.compile(r'^(ma|di|wo|do|vr|za|zo)(?![a-z])')
@@ -177,7 +180,7 @@ def shares_name_word(a: dict, b: dict) -> bool:
 
 def build_events(items: list[dict]) -> list[dict]:
     """Eén kaart per dag/zaal/voorstelling: de kaart met tijd wint, dan de kortste titel."""
-    upcoming = [it for it in items if (it['end'] or it['start']) >= TODAY and not SKIP_TITLE.search(it['title'])]
+    upcoming = [it for it in items if (it['end'] or it['start']) >= TODAY and not SKIP_TITLE.search(it['title']) and not SKIP_VENUE.search(it['venue'] or '')]
     upcoming.sort(key=lambda it: (it['time'] is None, len(it['title'])))
     kept = []
     for it in upcoming:

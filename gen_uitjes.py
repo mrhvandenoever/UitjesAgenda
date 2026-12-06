@@ -81,6 +81,7 @@ except FileNotFoundError:
 SRC = {
     'spotgroningen.nl':    ('Spot',            '🔴', '#e53935'),
     'lawei':               ('De Lawei',        '🎶', '#6d4c41'),
+    'iduna':               ('Iduna',           '🎸', '#c62828'),
     'atlastheater':        ('Atlas Emmen',     '🟡', '#f57f17'),
     'drenthe.nl':          ('Drenthe',         '🟢', '#2e7d32'),
     'visitgroningen':      ('Visitgroningen',  '🟣', '#6a1b9a'),
@@ -257,6 +258,7 @@ VENUE_LOC = {
     'denoorderbron.nl':     (53.0310, 6.7460, 'Drenthe'),
     'be-wonder.com':        (52.9200, 6.7900, 'Drenthe'),
     'lawei':                (53.1108, 6.0961, 'Friesland'),
+    'iduna':                (53.1056, 6.0968, 'Friesland'),
     'posthuistheater':      (52.9596, 5.9192, 'Friesland'),
     'neushoorn':            (53.2012, 5.7999, 'Friesland'),
     'ontdekpoort':          (53.0328, 5.6603, 'Friesland'),
@@ -303,7 +305,7 @@ VENUE_LOC = {
 }
 
 MUSIC_VENUES  = {'vera','simplon','em2groningen','spotgroningen.nl','grandcafe_zuidlaren',
-                 'kielzog','machinefabriek','usva','detamboer','neushoorn',
+                 'kielzog','machinefabriek','usva','detamboer','neushoorn','iduna',
                  'tivolivredenburg','melkweg','paradiso','013','ziggodome','effenaar','doornroosje','ahoy','paard','hedon',
                  'afaslive','rotown','dedoelen','gelredome','concertgebouw'}
 SPORT_CLUBS = {

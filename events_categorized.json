@@ -3539,17 +3539,6 @@
     "url": "https://forum.nl/nl/agenda/3d-design-een-bijzondere-kerstbal?date=09-12-2026"
   },
   {
-    "title": "40up – Let’s Dance Again!",
-    "date": "2026-12-09",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/40up-lets-dance-again-2/",
-    "subtitle": "Uit Drachten"
-  },
-  {
     "title": "50 jaar The Last Waltz - gepresenteerd door Dawn Brothers & Friends",
     "date": "2026-12-09",
     "source": "dedoelen",
@@ -3568,7 +3557,7 @@
     "url": "https://www.doornroosje.nl/event/alex-henry-foster/"
   },
   {
-    "title": "Als het ijs roept...",
+    "title": "Als het ijs roept... - Een avond over de Tocht der Tochten",
     "date": "2026-12-09",
     "source": "posthuistheater",
     "genre": "overig",
@@ -3577,11 +3566,7 @@
     "city": "Heerenveen",
     "province": "Friesland",
     "url": "https://www.posthuistheater.nl/agenda",
-    "price": "€ 22,50",
-    "subtitle": "Een avond over de Tocht der Tochten",
-    "cats": [
-      "overig"
-    ]
+    "price": "€ 22,50"
   },
   {
     "title": "Angelika Niescier & Mariá Portugal",
@@ -3657,15 +3642,17 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1145945334/creatieve-speelplaats-4"
   },
   {
-    "title": "David Ellefson \"Countdown To Extinction\" – Iduna, Drachten",
+    "title": "David Ellefson",
     "date": "2026-12-09",
-    "source": "uitdrachten",
+    "source": "iduna",
     "genre": "overig",
-    "venue": "Poppoadium Iduna",
+    "time": "20:00",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://uitdrachten.com/event/david-ellefson-countdown-to-extinction-iduna-drachten/",
-    "subtitle": "Uit Drachten"
+    "url": "https://iduna.nl/agenda/david-ellefson/",
+    "price": "€ 26 vvk, € 29 deur",
+    "subtitle": "\"Countdown to Extinction\" met When The Deadbolt Breaks"
   },
   {
     "title": "Davina Michelle - Extra Show",
@@ -4076,17 +4063,6 @@
     "city": "Sneek",
     "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/8633/milo-berlijn-presenteert-de-zorg-theatershow/"
-  },
-  {
-    "title": "Moving Pictures – Rush Tribute",
-    "date": "2026-12-09",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/moving-pictures-rush-tribute-2/",
-    "subtitle": "Uit Drachten"
   },
   {
     "title": "Muganga — Movies that Matter",
@@ -5225,13 +5201,15 @@
   {
     "title": "40UP",
     "date": "2026-12-11",
-    "source": "uitdrachten",
+    "source": "iduna",
     "genre": "overig",
-    "venue": "Poppodium Iduna",
+    "time": "20:00",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://uitdrachten.com/event/40up/",
-    "subtitle": "Uit Drachten"
+    "url": "https://iduna.nl/agenda/40up-6/",
+    "price": "€ 19 vvk",
+    "subtitle": "Let's dance again!"
   },
   {
     "title": "Abel Ghekiere",
@@ -6355,17 +6333,6 @@
     "city": "Drachten",
     "province": "Friesland",
     "url": "https://uitdrachten.com/event/move/",
-    "subtitle": "Uit Drachten"
-  },
-  {
-    "title": "Moving Pictures – Rush Tribute",
-    "date": "2026-12-11",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/moving-pictures-rush-tribute-3/",
     "subtitle": "Uit Drachten"
   },
   {
@@ -8657,15 +8624,17 @@
     "sport": "handbal"
   },
   {
-    "title": "Moving Pictures – Rush Tribute",
+    "title": "Moving Pictures - Rush Tribute",
     "date": "2026-12-12",
-    "source": "uitdrachten",
+    "source": "iduna",
     "genre": "overig",
-    "venue": "Iduna",
+    "time": "20:30",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://uitdrachten.com/event/moving-pictures-rush-tribute/",
-    "subtitle": "Uit Drachten"
+    "url": "https://iduna.nl/agenda/moving-pictures-rush-tribute/",
+    "price": "€ 22,50 vvk, € 25 deur",
+    "subtitle": "Doorgewinterde Rush tribute voor fans van jong en oud"
   },
   {
     "title": "Museum Borg Verhildersum",
@@ -8856,17 +8825,6 @@
     "time": "22:00",
     "venue": "TivoliVredenburg, Utrecht",
     "url": "https://www.tivolivredenburg.nl/agenda/72364459/park-6-met-gilles-van-wees-12-12-2026"
-  },
-  {
-    "title": "Platenbeurs",
-    "date": "2026-12-12",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/platenbeurs/",
-    "subtitle": "Uit Drachten"
   },
   {
     "title": "Pubquiz",
@@ -10005,17 +9963,6 @@
     "url": "https://www.tivolivredenburg.nl/agenda/90971514/filmconcert-hitchcock-the-lodger-13-12-2026"
   },
   {
-    "title": "Fortune Child",
-    "date": "2026-12-13",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/fortune-child-2/",
-    "subtitle": "Uit Drachten"
-  },
-  {
     "title": "Fries Blauw x Tour de Fryslân in VHDG",
     "date": "2026-12-13",
     "source": "friesland.nl",
@@ -10836,13 +10783,14 @@
   {
     "title": "Platenbeurs",
     "date": "2026-12-13",
-    "source": "uitdrachten",
+    "source": "iduna",
     "genre": "overig",
-    "venue": "Iduna",
+    "time": "11:00",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://uitdrachten.com/event/platenbeurs-2/",
-    "subtitle": "Uit Drachten"
+    "url": "https://iduna.nl/agenda/platenbeurs/",
+    "price": "€ 2,50 vvk, € 2,50 deur"
   },
   {
     "title": "PodiumZuid met BRAZA",
@@ -12738,12 +12686,15 @@
   {
     "title": "Fortune Child",
     "date": "2026-12-17",
-    "source": "friesland.nl",
+    "source": "iduna",
     "genre": "overig",
-    "time": "19:30",
+    "time": "20:00",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1187595528/fortune-child"
+    "url": "https://iduna.nl/agenda/fortune-child/",
+    "price": "€ 14,50 vvk, € 16 deur",
+    "subtitle": "Southern rock voor fans van Led Zeppelin, Royal Blood"
   },
   {
     "title": "Games bouwen met Scratch",
@@ -13115,17 +13066,6 @@
     "city": "Gorredijk",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/227744298/optreden-leerlingen-eijerproducties"
-  },
-  {
-    "title": "Pink Floyd Project",
-    "date": "2026-12-17",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/pink-floyd-project-2/",
-    "subtitle": "Uit Drachten"
   },
   {
     "title": "Queen Must Go On",
@@ -14370,15 +14310,17 @@
     "url": "https://www.tivolivredenburg.nl/agenda/82453600/rabo-open-winter-stage-18-12-2026"
   },
   {
-    "title": "Regenboog Belang Smallingerland – Film- & Gamemiddag met aansluitend Kerstdiner",
+    "title": "Regenboog Belang Smallingerland",
     "date": "2026-12-18",
-    "source": "uitdrachten",
+    "source": "iduna",
     "genre": "overig",
-    "venue": "Iduna",
+    "time": "15:00",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://uitdrachten.com/event/regenboog-belang-smallingerland-film-gamemiddag-met-aansluitend-kerstdiner/",
-    "subtitle": "Uit Drachten"
+    "url": "https://iduna.nl/agenda/regenboog-belang-smallingerland/",
+    "price": "Gratis toegang",
+    "subtitle": "Film- & gamemiddag met aansluitend kerstdiner"
   },
   {
     "title": "Rolf Koster, Liesanne van Dongen - Titanique",
@@ -15817,23 +15759,15 @@
   {
     "title": "Pink Floyd Project",
     "date": "2026-12-19",
-    "source": "friesland.nl",
+    "source": "iduna",
     "genre": "overig",
-    "time": "19:30",
+    "time": "20:30",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1408864048/pink-floyd-project-4"
-  },
-  {
-    "title": "Pink Floyd Project – The Full Circle",
-    "date": "2026-12-19",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/pink-floyd-project-the-full-circle-2/",
-    "subtitle": "Uit Drachten"
+    "url": "https://iduna.nl/agenda/pink-floyd-project-3/",
+    "price": "€ 33,50 vvk, € 33,50 deur",
+    "subtitle": "speelt The Full Circle ter ere van 20e jubileum"
   },
   {
     "title": "Pop-O-Matic",
@@ -17318,12 +17252,14 @@
   {
     "title": "The Vipers Queen Tribute",
     "date": "2026-12-20",
-    "source": "friesland.nl",
-    "genre": "Muziek",
-    "time": "15:00",
+    "source": "iduna",
+    "genre": "overig",
+    "time": "15:30",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/835614110/the-vipers-queen-tribute"
+    "url": "https://iduna.nl/agenda/the-vipers-queen-tribute/",
+    "price": "€ 26 vvk, € 28,50 deur"
   },
   {
     "title": "Theaterdiner",
@@ -17357,17 +17293,6 @@
     "cats": [
       "niet-klassiek"
     ]
-  },
-  {
-    "title": "Top 2000 Popquiz 2026",
-    "date": "2026-12-20",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/top-2000-popquiz-2026/",
-    "subtitle": "Uit Drachten"
   },
   {
     "title": "Top2000 pubquiz",
@@ -18571,17 +18496,6 @@
     "cats": [
       "actief"
     ]
-  },
-  {
-    "title": "Bettie Serveert",
-    "date": "2026-12-23",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/bettie-serveert-2/",
-    "subtitle": "Uit Drachten"
   },
   {
     "title": "Carnaval",
@@ -21791,17 +21705,6 @@
     "url": "https://www.doornroosje.nl/event/40up-15/"
   },
   {
-    "title": "7 Shades of Blue – Nieuwjaarsoptreden",
-    "date": "2026-12-30",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/7-shades-of-blue-nieuwjaarsoptreden-3/",
-    "subtitle": "Uit Drachten"
-  },
-  {
     "title": "Ald en Nij Quiz",
     "date": "2026-12-30",
     "source": "friesland.nl",
@@ -22254,13 +22157,15 @@
   {
     "title": "Top 2000 Popquiz 2026",
     "date": "2026-12-30",
-    "source": "uitdrachten",
+    "source": "iduna",
     "genre": "overig",
-    "venue": "Poppodium Iduna",
+    "time": "19:30",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://uitdrachten.com/event/top-2000-popquiz-2026-2/",
-    "subtitle": "Uit Drachten"
+    "url": "https://iduna.nl/agenda/top-2000-popquiz-2026/",
+    "price": "€ 12,50 vvk",
+    "subtitle": "Met Jankobus Seunnenga live!"
   },
   {
     "title": "Vaartocht door Nationaal Park De Alde Feanen",
@@ -25131,15 +25036,17 @@
     "url": "https://www.013.nl/programma/162932/zumme-zinge"
   },
   {
-    "title": "7 Shades of Blue – Nieuwjaarsoptreden",
+    "title": "7 Shades of Blue",
     "date": "2027-01-10",
-    "source": "uitdrachten",
+    "source": "iduna",
     "genre": "overig",
-    "venue": "Oliemolenstraat 16",
+    "time": "15:30",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://uitdrachten.com/event/7-shades-of-blue-nieuwjaarsoptreden-2/",
-    "subtitle": "Uit Drachten"
+    "url": "https://iduna.nl/agenda/7-shades-of-blue-nieuwjaarsoptreden/",
+    "price": "Gratis toegang",
+    "subtitle": "Nieuwjaarsoptreden"
   },
   {
     "title": "Adri de Boer, 55 jaar op het podium en nog altijd on tour",
@@ -25404,17 +25311,6 @@
     "time": "16:00",
     "venue": "Grand Café Zuidlaren",
     "url": "https://grandcafezuidlaren.nl/agenda/zondag-10-januari-mojo-overdrive/"
-  },
-  {
-    "title": "Monsters of Rock – Gojira · Nirvana · Slayer · Pantera",
-    "date": "2027-01-10",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/monsters-of-rock-gojira-%c2%b7-nirvana-%c2%b7-slayer-%c2%b7-pantera/",
-    "subtitle": "Uit Drachten"
   },
   {
     "title": "Mozart en Tsjaikovski door het Fibonacci Quartet",
@@ -27243,15 +27139,17 @@
     ]
   },
   {
-    "title": "Monsters of Rock Gojira • Nirvana • Slayer • Pantera",
+    "title": "Monsters of Rock",
     "date": "2027-01-16",
-    "source": "uitdrachten",
+    "source": "iduna",
     "genre": "overig",
-    "venue": "Iduna",
+    "time": "19:30",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://uitdrachten.com/event/monsters-of-rock-gojira-nirvana-slayer-pantera/",
-    "subtitle": "Uit Drachten"
+    "url": "https://iduna.nl/agenda/monsters-of-rock-2/",
+    "price": "€ 20 vvk, € 22,50 deur",
+    "subtitle": "Gojira • Nirvana • Slayer • Pantera"
   },
   {
     "title": "Nabil",
@@ -27399,17 +27297,6 @@
     "city": "Leeuwarden",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2530917855/richard-groenendijk"
-  },
-  {
-    "title": "Rick de Leeuw",
-    "date": "2027-01-16",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/rick-de-leeuw/",
-    "subtitle": "Uit Drachten"
   },
   {
     "title": "SC Cambuur Leeuwarden - Willem II",
@@ -27685,17 +27572,6 @@
     "city": "Ruinerwold",
     "province": "Drenthe",
     "url": "https://www.drenthe.nl/evenementen-activiteiten/1894945127/aquatica-de-zeemeermin-show-bij-de-drentse-koe"
-  },
-  {
-    "title": "Bettie Serveert – Support: Nelles",
-    "date": "2027-01-17",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/bettie-serveert-support-nelles-2/",
-    "subtitle": "Uit Drachten"
   },
   {
     "title": "Boudewijn de Groot Project",
@@ -28062,15 +27938,17 @@
     "url": "https://www.paradiso.nl/programma/paradiso-korendagen-2027---zondag/2807461"
   },
   {
-    "title": "Rick de Leeuw Tröckener Kecks",
+    "title": "Rick de Leeuw",
     "date": "2027-01-17",
-    "source": "uitdrachten",
+    "source": "iduna",
     "genre": "overig",
-    "venue": "Iduna",
+    "time": "15:30",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://uitdrachten.com/event/rick-de-leeuw-trockener-kecks/",
-    "subtitle": "Uit Drachten"
+    "url": "https://iduna.nl/agenda/rick-de-leeuw/",
+    "price": "€ 26 vvk, € 30 deur",
+    "subtitle": "Tröckener Kecks icoon en rasmuzikant"
   },
   {
     "title": "SC Cambuur Leeuwarden - Willem II",
@@ -29808,6 +29686,19 @@
     "url": "https://www.tivolivredenburg.nl/agenda/17895412/zer00s-heroes-22-01-2027"
   },
   {
+    "title": "goud & fout",
+    "date": "2027-01-22",
+    "source": "iduna",
+    "genre": "overig",
+    "time": "20:00",
+    "venue": "Iduna, Drachten",
+    "city": "Drachten",
+    "province": "Friesland",
+    "url": "https://iduna.nl/agenda/goud-fout/",
+    "price": "€ 19 vvk",
+    "subtitle": "40UP presenteert: Goud & Fout in Drachten!"
+  },
+  {
     "title": "only tears",
     "date": "2027-01-22",
     "source": "neushoorn",
@@ -29933,23 +29824,15 @@
   {
     "title": "Bettie Serveert",
     "date": "2027-01-23",
-    "source": "friesland.nl",
+    "source": "iduna",
     "genre": "overig",
-    "time": "20:00",
+    "time": "20:30",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3187142172/bettie-serveert"
-  },
-  {
-    "title": "Bettie Serveert Support: Nelles",
-    "date": "2027-01-23",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/bettie-serveert-support-nelles/",
-    "subtitle": "Uit Drachten"
+    "url": "https://iduna.nl/agenda/bettie-serveert/",
+    "price": "€ 28 vvk, € 28 deur",
+    "subtitle": "support: Nelles"
   },
   {
     "title": "Biga*Ranx",
@@ -29968,17 +29851,6 @@
     "time": "20:00",
     "venue": "Effenaar, Eindhoven",
     "url": "https://www.effenaar.nl/agenda/black-box-revelation"
-  },
-  {
-    "title": "Bluegrass Boogiemen & Pieternel",
-    "date": "2027-01-23",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/bluegrass-boogiemen-pieternel/",
-    "subtitle": "Uit Drachten"
   },
   {
     "title": "Boerenstreekmarkt Treemter Balk",
@@ -30710,15 +30582,17 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/467000814/bluegrass-boogieman-pieternel"
   },
   {
-    "title": "Bluegrass Boogiemen & Pieternel – Club Tour 2027",
+    "title": "Bluegrass Boogiemen & Pieternel",
     "date": "2027-01-24",
-    "source": "uitdrachten",
+    "source": "iduna",
     "genre": "overig",
-    "venue": "Iduna",
+    "time": "15:30",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://uitdrachten.com/event/bluegrass-boogiemen-pieternel-club-tour-2027/",
-    "subtitle": "Uit Drachten"
+    "url": "https://iduna.nl/agenda/bluegrass-boogiemen-pieternel/",
+    "price": "€ 26 vvk, € 27,50 deur",
+    "subtitle": "Authentic Americana meets Classic Bluegrass Club Tour 2027, met support van The Ain't No Mountain Boys"
   },
   {
     "title": "Bluesclub Kielzog",
@@ -30763,17 +30637,6 @@
     "date": "2027-01-24",
     "source": "ahoy",
     "genre": "overig"
-  },
-  {
-    "title": "Doogie White",
-    "date": "2027-01-24",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/doogie-white/",
-    "subtitle": "Uit Drachten"
   },
   {
     "title": "Echt Gebeurd op Tour!",
@@ -32344,13 +32207,15 @@
   {
     "title": "Doogie White · Why Amnesia",
     "date": "2027-01-29",
-    "source": "uitdrachten",
+    "source": "iduna",
     "genre": "overig",
-    "venue": "Iduna",
+    "time": "20:30",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://uitdrachten.com/event/doogie-white-%c2%b7-why-amnesia/",
-    "subtitle": "Uit Drachten"
+    "url": "https://iduna.nl/agenda/doogie-white/",
+    "price": "€ 24 vvk, € 27,50 deur",
+    "subtitle": "Één van de meest herkenbare stemmen uit de rockgeschiedenis"
   },
   {
     "title": "Droom en fantaseer! — Nationaal Theaterweekend: Muziektheater blind date",
@@ -32737,17 +32602,6 @@
       "Rock",
       "Pop / Rock"
     ]
-  },
-  {
-    "title": "The Fortunate Sons",
-    "date": "2027-01-29",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/the-fortunate-sons-2/",
-    "subtitle": "Uit Drachten"
   },
   {
     "title": "The Mary Wallopers",
@@ -33454,17 +33308,6 @@
     ]
   },
   {
-    "title": "Seven Wonders – 50 Years of Rumours",
-    "date": "2027-01-30",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/seven-wonders-50-years-of-rumours-2/",
-    "subtitle": "Uit Drachten"
-  },
-  {
     "title": "Sita Vermeulen - Woezel & Pip De Musical - Feest in de Tovertuin (2+)",
     "date": "2027-01-30",
     "source": "posthuistheater",
@@ -33549,12 +33392,15 @@
   {
     "title": "The Fortunate Sons",
     "date": "2027-01-30",
-    "source": "friesland.nl",
+    "source": "iduna",
     "genre": "overig",
-    "time": "19:30",
+    "time": "20:30",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/4124818626/the-fortunate-sons-1"
+    "url": "https://iduna.nl/agenda/the-fortunate-sons-2/",
+    "price": "€ 30,- vvk, € 30,- deur",
+    "subtitle": "Europa's beste CCR tribute band"
   },
   {
     "title": "The Mary Wallopers",
@@ -35512,17 +35358,6 @@
     ]
   },
   {
-    "title": "Drachten Deathfest",
-    "date": "2027-02-05",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/drachten-deathfest-2/",
-    "subtitle": "Uit Drachten"
-  },
-  {
     "title": "Dusky",
     "date": "2027-02-05",
     "source": "melkweg",
@@ -35796,15 +35631,17 @@
     "url": "https://www.paradiso.nl/programma/sdf-presents-super-sonic-jam/2955590"
   },
   {
-    "title": "Seven Wonders 50 Years of Rumours",
+    "title": "Seven Wonders",
     "date": "2027-02-05",
-    "source": "uitdrachten",
+    "source": "iduna",
     "genre": "overig",
-    "venue": "Iduna",
+    "time": "20:30",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://uitdrachten.com/event/seven-wonders-50-years-of-rumours/",
-    "subtitle": "Uit Drachten"
+    "url": "https://iduna.nl/agenda/seven-wonders/",
+    "price": "€ 25 vvk, € 28 deur",
+    "subtitle": "50 Years of Rumours"
   },
   {
     "title": "Spit For The Masses - + Radeloos///Ziedend",
@@ -36173,27 +36010,17 @@
     "subtitle": "Ontdek de kunst van het pottenbakken in één dag."
   },
   {
-    "title": "Drachten Deathfest 2027 – o.a. The Black Dahlia Murder, Wolfbrigade – Iduna, Drachten",
+    "title": "Drachten Deathfest",
     "date": "2027-02-06",
-    "source": "uitdrachten",
+    "source": "iduna",
     "genre": "overig",
-    "venue": "Oliemolenstraat 16",
+    "time": "14:30",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://uitdrachten.com/event/drachten-deathfest-2027-o-a-the-black-dahlia-murder-wolfbrigade-iduna-drachten/",
-    "subtitle": "Uit Drachten"
-  },
-  {
-    "title": "Drachten Deathfest met o.a. The Black Dahlia Murder & Wolfbrigade",
-    "date": "2027-02-06",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "time": "08:00",
-    "venue": "Poppodium Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/drachten-deathfest-met-o-a-the-black-dahlia-murder-wolfbrigade/",
-    "subtitle": "Uit Drachten"
+    "url": "https://iduna.nl/agenda/drachten-deathfest-3/",
+    "price": "€ 40 vvk, € 45 deur",
+    "subtitle": "Met o.a. The Black Dahlia Murder, Fuming Mouth & Wolfbrigade"
   },
   {
     "title": "Draisma Dynamo H1 – Simplex SSS",
@@ -36522,17 +36349,6 @@
     "cats": [
       "cabaret"
     ]
-  },
-  {
-    "title": "Rock Party of the Year 2027",
-    "date": "2027-02-06",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/rock-party-of-the-year-2027/",
-    "subtitle": "Uit Drachten"
   },
   {
     "title": "Roder Jongenskoor",
@@ -38867,17 +38683,6 @@
     ]
   },
   {
-    "title": "Connolly Hayes",
-    "date": "2027-02-13",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/connolly-hayes/",
-    "subtitle": "Uit Drachten"
-  },
-  {
     "title": "DOS '46/VDK Groep 1 - PKC/Vertom 1",
     "date": "2027-02-13",
     "source": "dos46",
@@ -39180,18 +38985,6 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3905449423/noord-nederlands-saxofoon-kwartet-kamermuziek-met-een-twist"
   },
   {
-    "title": "Ozzyfied: In Memory of Ozzy Osbourne",
-    "date": "2027-02-13",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "date_end": "2027-02-14",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/ozzyfied-in-memory-of-ozzy-osbourne/",
-    "subtitle": "Uit Drachten"
-  },
-  {
     "title": "Paard Balkbrug 2027",
     "date": "2027-02-13",
     "source": "gem_hardenberg",
@@ -39227,11 +39020,15 @@
   {
     "title": "Rock Party Of The Year 2027",
     "date": "2027-02-13",
-    "source": "friesland.nl",
+    "source": "iduna",
     "genre": "overig",
+    "time": "20:30",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2242988109/rock-party-of-the-year-2027"
+    "url": "https://iduna.nl/agenda/rock-party-of-the-year-2027/",
+    "price": "€ 32,50 vvk, € 35 deur",
+    "subtitle": "Het allergrootste rockspektakel van het jaar!"
   },
   {
     "title": "Role Model",
@@ -39576,24 +39373,15 @@
   {
     "title": "Connolly Hayes",
     "date": "2027-02-14",
-    "source": "uitdrachten",
+    "source": "iduna",
     "genre": "overig",
-    "venue": "Iduna",
+    "time": "15:30",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://uitdrachten.com/event/connolly-hayes-2/",
-    "subtitle": "Uit Drachten"
-  },
-  {
-    "title": "Connolly Hayes – Iduna, Drachten",
-    "date": "2027-02-14",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Oliemolenstraat 16",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/connolly-hayes-iduna-drachten/",
-    "subtitle": "Uit Drachten"
+    "url": "https://iduna.nl/agenda/connolly-hayes/",
+    "price": "€ 24 vvk, € 27 deur",
+    "subtitle": "Britse blues- en soulsensatie met dubbele zang"
   },
   {
     "title": "Electric Callboy - TANZNEID WORLD TOUR 2027",
@@ -39621,17 +39409,6 @@
     "time": "19:30",
     "venue": "Tolhuistuin, Amsterdam",
     "url": "https://www.paradiso.nl/programma/erotic-poetry-night-valentine-special/2944162"
-  },
-  {
-    "title": "Evil Invaders • Heathen • Exhorder • Warfield – Triple Thrash Alliance Tour",
-    "date": "2027-02-14",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/evil-invaders-heathen-exhorder-warfield-triple-thrash-alliance-tour-2/",
-    "subtitle": "Uit Drachten"
   },
   {
     "title": "Frankie Stew & Harvey Gunn",
@@ -39849,17 +39626,6 @@
     "genre": "overig",
     "venue": "TivoliVredenburg, Utrecht",
     "url": "https://www.tivolivredenburg.nl/agenda/40986352/nederlandse-bachvereniging-14-02-2027"
-  },
-  {
-    "title": "Obie Trice",
-    "date": "2027-02-14",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/obie-trice/",
-    "subtitle": "Uit Drachten"
   },
   {
     "title": "Regina Forte",
@@ -41518,13 +41284,15 @@
   {
     "title": "Subterranean Street Society",
     "date": "2027-02-19",
-    "source": "uitdrachten",
+    "source": "iduna",
     "genre": "overig",
-    "venue": "Iduna",
+    "time": "20:30",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://uitdrachten.com/event/subterranean-street-society/",
-    "subtitle": "Uit Drachten"
+    "url": "https://iduna.nl/agenda/subterranean-street-society/",
+    "price": "€ 16 vvk, € 17 deur",
+    "subtitle": "Rauw, literair, kwetsbaar en explosief."
   },
   {
     "title": "The Current Club Guy & Roni, Boris Acket en HIIIT",
@@ -41781,17 +41549,6 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/3844268598/booming-piano-s"
   },
   {
-    "title": "Born from Pain – Rise or Die Tour met Inherited",
-    "date": "2027-02-20",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/born-from-pain-rise-or-die-tour-met-inherited/",
-    "subtitle": "Uit Drachten"
-  },
-  {
     "title": "Circumstances - BEYOND",
     "date": "2027-02-20",
     "source": "drenthe.nl",
@@ -41921,17 +41678,6 @@
     "genre": "overig",
     "venue": "TivoliVredenburg, Utrecht",
     "url": "https://www.tivolivredenburg.nl/agenda/76210792/enslaved-solstafir-gaahls-wyrd-20-02-2027"
-  },
-  {
-    "title": "Evil Invaders • Heathen • Exhorder • Warfield – Triple Thrash Alliance Tour",
-    "date": "2027-02-20",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/evil-invaders-heathen-exhorder-warfield-triple-thrash-alliance-tour-4/",
-    "subtitle": "Uit Drachten"
   },
   {
     "title": "Ezra Collective",
@@ -42216,13 +41962,15 @@
   {
     "title": "Obie Trice",
     "date": "2027-02-20",
-    "source": "uitdrachten",
+    "source": "iduna",
     "genre": "overig",
-    "venue": "Iduna",
+    "time": "20:30",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://uitdrachten.com/event/obie-trice-2/",
-    "subtitle": "Uit Drachten"
+    "url": "https://iduna.nl/agenda/obie-trice/",
+    "price": "€ 32,50 vvk, € 32,50 deur",
+    "subtitle": "Detroit-rapper en voormalig Shady Records-artiest komt naar Iduna!"
   },
   {
     "title": "Oh Voyage",
@@ -42366,17 +42114,6 @@
     "city": "Cornjum",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3565219289/stinzenplanten-ontdekken-waarvan-vroeger-alleen-de-adel-genoot-8"
-  },
-  {
-    "title": "Super Classics XL",
-    "date": "2027-02-20",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/super-classics-xl/",
-    "subtitle": "Uit Drachten"
   },
   {
     "title": "TRIBE",
@@ -44379,15 +44116,17 @@
     ]
   },
   {
-    "title": "Born from Pain – Rise or Die Tour met Inherited",
+    "title": "Born From Pain",
     "date": "2027-02-26",
-    "source": "uitdrachten",
+    "source": "iduna",
     "genre": "overig",
-    "venue": "Iduna",
+    "time": "20:30",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://uitdrachten.com/event/born-from-pain-rise-or-die-tour-met-inherited-2/",
-    "subtitle": "Uit Drachten"
+    "url": "https://iduna.nl/agenda/born-from-pain/",
+    "price": "€ 20 vvk, € 22,50 deur",
+    "subtitle": "Rise Or Die Tour met Inherited"
   },
   {
     "title": "Buurt op de Bühne",
@@ -44757,17 +44496,6 @@
     "url": "https://www.paradiso.nl/programma/soak/2927334"
   },
   {
-    "title": "Super Classics – Superclassics XL: terug naar de mooiste stapjaren van de 80s, 90s & 00s!",
-    "date": "2027-02-26",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/super-classics-superclassics-xl-terug-naar-de-mooiste-stapjaren-van-de-80s-90s-00s/",
-    "subtitle": "Uit Drachten"
-  },
-  {
     "title": "The Halo Effect",
     "date": "2027-02-26",
     "source": "tivolivredenburg",
@@ -45056,17 +44784,6 @@
     "time": "19:30",
     "venue": "Paradiso, Amsterdam",
     "url": "https://www.paradiso.nl/programma/eosine/2940800"
-  },
-  {
-    "title": "Evil Invaders • Heathen • Exhorder • Warfield – Triple Thrash Alliance Tour",
-    "date": "2027-02-27",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/evil-invaders-heathen-exhorder-warfield-triple-thrash-alliance-tour-5/",
-    "subtitle": "Uit Drachten"
   },
   {
     "title": "Familiemusical De Kleine Prins (8+)",
@@ -45460,15 +45177,17 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1193684502/street-fighting-men-the-stones-tribute"
   },
   {
-    "title": "Super Classics XL: terug naar de mooiste stapjaren van de 80s, 90s & 00s!",
+    "title": "Super Classics",
     "date": "2027-02-27",
-    "source": "uitdrachten",
+    "source": "iduna",
     "genre": "overig",
-    "venue": "Iduna",
+    "time": "21:00",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://uitdrachten.com/event/super-classics-xl-terug-naar-de-mooiste-stapjaren-van-de-80s-90s-00s/",
-    "subtitle": "Uit Drachten"
+    "url": "https://iduna.nl/agenda/super-classics-4/",
+    "price": "€ 16 vvk, € 19 deur",
+    "subtitle": "Superclassics XL: terug naar de mooiste stapjaren van de 80s, 90s & 00s!"
   },
   {
     "title": "The Songs. The Stories. The Legacy. - The Sound Of Springsteen",
@@ -47039,15 +46758,17 @@
     ]
   },
   {
-    "title": "Evil Invaders • Heathen • Exhorder • Warfield – Iduna, Drachten",
+    "title": "Evil Invaders • Heathen • Exhorder • Warfield",
     "date": "2027-03-05",
-    "source": "uitdrachten",
+    "source": "iduna",
     "genre": "overig",
-    "venue": "Poppoadium Iduna",
+    "time": "18:30",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://uitdrachten.com/event/evil-invaders-heathen-exhorder-warfield-iduna-drachten/",
-    "subtitle": "Uit Drachten"
+    "url": "https://iduna.nl/agenda/evil-invaders-heathen-exhorder-warfield/",
+    "price": "€ 28,50 vvk, € 32,50 deur",
+    "subtitle": "Triple Thrash Alliance Tour"
   },
   {
     "title": "FC Emmen - FC Dordrecht",
@@ -47276,17 +46997,6 @@
     "cats": [
       "uitje"
     ]
-  },
-  {
-    "title": "Ozzyfied: In Memory of Ozzy Osbourne – Ozzy Osbourne tribute die griezelig dicht bij het origineel komt",
-    "date": "2027-03-05",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/ozzyfied-in-memory-of-ozzy-osbourne-ozzy-osbourne-tribute-die-griezelig-dicht-bij-het-origineel-komt/",
-    "subtitle": "Uit Drachten"
   },
   {
     "title": "Patrick Laureij",
@@ -47956,6 +47666,19 @@
     "sport": "voetbal"
   },
   {
+    "title": "PIÑA",
+    "date": "2027-03-06",
+    "source": "iduna",
+    "genre": "overig",
+    "time": "21:00",
+    "venue": "Iduna, Drachten",
+    "city": "Drachten",
+    "province": "Friesland",
+    "url": "https://iduna.nl/agenda/pina-7/",
+    "price": "€ 19,50 vvk",
+    "subtitle": "Tropisch, gezellig, PIÑA!"
+  },
+  {
     "title": "Peltokoski & Meeuwsen met Prokofjev",
     "date": "2027-03-06",
     "source": "rotterdamsphilharmonisch",
@@ -47988,17 +47711,6 @@
     "time": "20:15",
     "venue": "Koornbeurs, Franeker",
     "url": "https://www.theaterdekoornbeurs.nl/voorstelling/10047641/altijd-aan/10362830"
-  },
-  {
-    "title": "Piña",
-    "date": "2027-03-06",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/pina/",
-    "subtitle": "Uit Drachten"
   },
   {
     "title": "Ro(c)k",
@@ -48241,34 +47953,12 @@
     ]
   },
   {
-    "title": "Black Bottle Riot",
-    "date": "2027-03-07",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/black-bottle-riot-2/",
-    "subtitle": "Uit Drachten"
-  },
-  {
     "title": "Bluesclub Kielzog",
     "date": "2027-03-07",
     "source": "kielzog",
     "genre": "overig",
     "venue": "Kielzog, Winschoten",
     "url": "https://www.kielzog.nl/evenementen/bluesclub-kielzog-3?instance=yesplan-3944879873-1788251788"
-  },
-  {
-    "title": "Britpop – A Flashback to the Nineties",
-    "date": "2027-03-07",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/britpop-a-flashback-to-the-nineties-2/",
-    "subtitle": "Uit Drachten"
   },
   {
     "title": "Britta Maria",
@@ -48639,13 +48329,15 @@
   {
     "title": "Ozzyfied: In Memory of Ozzy Osbourne",
     "date": "2027-03-07",
-    "source": "uitdrachten",
+    "source": "iduna",
     "genre": "overig",
-    "venue": "Iduna",
+    "time": "15:30",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://uitdrachten.com/event/ozzyfied-in-memory-of-ozzy-osbourne-2/",
-    "subtitle": "Uit Drachten"
+    "url": "https://iduna.nl/agenda/ozzyfied-in-memory-of-ozzy-osbourne/",
+    "price": "€ 24 vvk, € 27,50 deur",
+    "subtitle": "Ozzy Osbourne tribute die griezelig dicht bij het origineel komt"
   },
   {
     "title": "Pinokkio (7+)",
@@ -49865,13 +49557,15 @@
   {
     "title": "Black Bottle Riot",
     "date": "2027-03-12",
-    "source": "uitdrachten",
+    "source": "iduna",
     "genre": "overig",
-    "venue": "Iduna",
+    "time": "20:30",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://uitdrachten.com/event/black-bottle-riot/",
-    "subtitle": "Uit Drachten"
+    "url": "https://iduna.nl/agenda/black-bottle-riot/",
+    "price": "€ 19 vvk, € 22,50 deur",
+    "subtitle": "Nijmeegse blues- en rockband keert terug naar Iduna"
   },
   {
     "title": "Brothers in Band",
@@ -50171,17 +49865,6 @@
     ]
   },
   {
-    "title": "Neuk! – Albumreleaseparty ‘Een plaat voor je kop’",
-    "date": "2027-03-12",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/neuk-albumreleaseparty-een-plaat-voor-je-kop-2/",
-    "subtitle": "Uit Drachten"
-  },
-  {
     "title": "NieR:Orchestra Concert",
     "date": "2027-03-12",
     "source": "rotterdamsphilharmonisch",
@@ -50407,17 +50090,6 @@
     "city": "Hoogeveen",
     "province": "Drenthe",
     "url": "https://www.drenthe.nl/evenementen-activiteiten/1880764584/bombus"
-  },
-  {
-    "title": "Britpop – A Flashback to the Nineties",
-    "date": "2027-03-13",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/britpop-a-flashback-to-the-nineties-3/",
-    "subtitle": "Uit Drachten"
   },
   {
     "title": "Chef'Special",
@@ -50782,15 +50454,17 @@
     ]
   },
   {
-    "title": "Neuk! Albumreleaseparty ‘Een Plaat voor je Kop’",
+    "title": "Neuk!",
     "date": "2027-03-13",
-    "source": "uitdrachten",
+    "source": "iduna",
     "genre": "overig",
-    "venue": "Iduna",
+    "time": "20:30",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://uitdrachten.com/event/neuk-albumreleaseparty-een-plaat-voor-je-kop/",
-    "subtitle": "Uit Drachten"
+    "url": "https://iduna.nl/agenda/neuk-2/",
+    "price": "€ 15 vvk, € 17,50 deur",
+    "subtitle": "Albumreleaseparty 'Een Plaat Voor Je Kop' met support van Cornered"
   },
   {
     "title": "NieR:Orchestra Concert",
@@ -52335,6 +52009,19 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/659362492/de-week-van-de-circulaire-economie"
   },
   {
+    "title": "BRITPOP - A Flashback To The Nineties",
+    "date": "2027-03-19",
+    "source": "iduna",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Iduna, Drachten",
+    "city": "Drachten",
+    "province": "Friesland",
+    "url": "https://iduna.nl/agenda/britpop-a-flashback-to-the-nineties/",
+    "price": "€ 22,50 vvk, € 25 deur",
+    "subtitle": "De allerbeste hits uit de Britpop: Oasis, Blur, The Verve & meer"
+  },
+  {
     "title": "Bachs Matthäus-Passion met het Concertgebouworkest",
     "date": "2027-03-19",
     "source": "concertgebouw",
@@ -52346,17 +52033,6 @@
     "cats": [
       "klassiek"
     ]
-  },
-  {
-    "title": "Britpop – A Flashback to the Nineties",
-    "date": "2027-03-19",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/britpop-a-flashback-to-the-nineties/",
-    "subtitle": "Uit Drachten"
   },
   {
     "title": "Club Guy & Roni invites: Mohamed Yusuf Boss",
@@ -52825,17 +52501,6 @@
     "cats": [
       "concert"
     ]
-  },
-  {
-    "title": "The Skatalites",
-    "date": "2027-03-19",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/the-skatalites-3/",
-    "subtitle": "Uit Drachten"
   },
   {
     "title": "The Waiting - A tribute to Tom Petty",
@@ -53385,15 +53050,17 @@
     "url": "https://www.atlastheater.nl/voorstellingen/spy-festival-20-mrt/"
   },
   {
-    "title": "Single Meet Single in Iduna!",
+    "title": "Single meet single",
     "date": "2027-03-20",
-    "source": "uitdrachten",
+    "source": "iduna",
     "genre": "overig",
-    "venue": "Iduna",
+    "time": "20:00",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://uitdrachten.com/event/single-meet-single-in-iduna/",
-    "subtitle": "Uit Drachten"
+    "url": "https://iduna.nl/agenda/2142/",
+    "price": "€ 17 vvk, € 20 deur",
+    "subtitle": "Single Meet Single in Iduna!"
   },
   {
     "title": "Slagerij van Kampen - Rhythm of Freedom",
@@ -54019,26 +53686,17 @@
     "subtitle": "Laat horen wat je al kunt, jam gezellig mee!"
   },
   {
-    "title": "The Legend of Springsteen",
-    "date": "2027-03-21",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/the-legend-of-springsteen/",
-    "subtitle": "Uit Drachten"
-  },
-  {
     "title": "The Skatalites",
     "date": "2027-03-21",
-    "source": "uitdrachten",
+    "source": "iduna",
     "genre": "overig",
-    "venue": "Iduna",
+    "time": "15:30",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://uitdrachten.com/event/the-skatalites/",
-    "subtitle": "Uit Drachten"
+    "url": "https://iduna.nl/agenda/the-skatalites/",
+    "price": "€ 30 vvk, € 34 deur",
+    "subtitle": "Dé Jamaicaanse grondleggers van ska"
   },
   {
     "title": "Thomas Heikoop & band  Having a Chet with Baker",
@@ -63559,15 +63217,17 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/1652801013/micheline-van-hautem-lokaal-orkest-malle-babbe-rob-de-nijs-brass"
   },
   {
-    "title": "Mother’s Finest",
+    "title": "Mother's Finest",
     "date": "2027-04-18",
-    "source": "uitdrachten",
+    "source": "iduna",
     "genre": "overig",
-    "venue": "Iduna",
+    "time": "15:30",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://uitdrachten.com/event/mothers-finest/",
-    "subtitle": "Uit Drachten"
+    "url": "https://iduna.nl/agenda/mothers-finest-2/",
+    "price": "€ 39 vvk, € 45 deur",
+    "subtitle": "De laatste keer in Iduna!"
   },
   {
     "title": "Music for Breakfast #3",
@@ -65706,13 +65366,15 @@
   {
     "title": "A Taste of Rory by Dom Martin",
     "date": "2027-04-25",
-    "source": "uitdrachten",
+    "source": "iduna",
     "genre": "overig",
-    "venue": "Iduna",
+    "time": "15:30",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://uitdrachten.com/event/a-taste-of-rory-by-dom-martin/",
-    "subtitle": "Uit Drachten"
+    "url": "https://iduna.nl/agenda/a-taste-of-rory-by-dom-martin/",
+    "price": "€ 22,50 vvk, € 25 deur",
+    "subtitle": "Een eerbetoon aan de legendarische bluesgitarist Rory Gallagher"
   },
   {
     "title": "Academy 2027 Van Cappellenhuis",
@@ -66527,17 +66189,6 @@
     "url": "https://www.melkweg.nl/nl/agenda/rolf-sanchez-29-04-2027/"
   },
   {
-    "title": "Ryan McGarvey",
-    "date": "2027-04-29",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Iduna",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/ryan-mcgarvey/",
-    "subtitle": "Uit Drachten"
-  },
-  {
     "title": "Stef Bos & band",
     "date": "2027-04-29",
     "source": "visitgroningen",
@@ -66588,13 +66239,15 @@
   {
     "title": "The Legend of Springsteen",
     "date": "2027-04-29",
-    "source": "uitdrachten",
+    "source": "iduna",
     "genre": "overig",
-    "venue": "Iduna",
+    "time": "20:30",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://uitdrachten.com/event/the-legend-of-springsteen-2/",
-    "subtitle": "Uit Drachten"
+    "url": "https://iduna.nl/agenda/the-legend-of-springsteen/",
+    "price": "€ 25 vvk, € 29 deur",
+    "subtitle": "The Boss is back!"
   },
   {
     "title": "The Listening Room",
@@ -70839,13 +70492,15 @@
   {
     "title": "Ryan McGarvey",
     "date": "2027-05-15",
-    "source": "uitdrachten",
+    "source": "iduna",
     "genre": "overig",
-    "venue": "Iduna",
+    "time": "20:30",
+    "venue": "Iduna, Drachten",
     "city": "Drachten",
     "province": "Friesland",
-    "url": "https://uitdrachten.com/event/ryan-mcgarvey-2/",
-    "subtitle": "Uit Drachten"
+    "url": "https://iduna.nl/agenda/ryan-mcgarvey/",
+    "price": "€ 24 vvk, € 27 deur",
+    "subtitle": "Blues fans opgelet!"
   },
   {
     "title": "Teun Van den Elzen - ZE MOESTEN EENS WETEN",
@@ -80354,6 +80009,19 @@
     "city": "Jubbega",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/536577004/luuk-lenders-muzikale-duizendpoot-3"
+  },
+  {
+    "title": "Richie Malone & Leon Cave from Status Quo featuring Belgian Quo band",
+    "date": "2027-11-28",
+    "source": "iduna",
+    "genre": "overig",
+    "time": "15:30",
+    "venue": "Iduna, Drachten",
+    "city": "Drachten",
+    "province": "Friesland",
+    "url": "https://iduna.nl/agenda/richie-malone-leon-cave-from-status-quo-featuring-belgian-quo-band/",
+    "price": "€ 26 vvk, € 30 deur",
+    "subtitle": "Status Quo hits gespeeld door originele leden!"
   },
   {
     "title": "Public Image Ltd (PiL)",

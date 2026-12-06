@@ -10,7 +10,6 @@ Modus Musea (60 musea met beschrijving, afstand, sorteren en Nu open; `musea.py`
 ## Open
 
 **Wacht op Michiel**
-- [ ] Na 1 dec: is de geplande Posthuis-ververs gelukt? Klik in de app bij de taak (`posthuis-agenda-verversen`) één keer op 'Run now' om toestemmingen vooraf goed te keuren
 - [ ] Telling bekijken: Cloudflare-dashboard -> Workers & Pages -> uitjesagenda -> Metrics -> Web Analytics (aan sinds 2026-11-29; data na de eerstvolgende deployment). Je eigen bezoeken tellen mee
 - [ ] Eigen logboek van vier weken (n=1): per weekend noteren wat je koos en deed, en of het via de agenda kwam (visie.md §6)
 
@@ -23,7 +22,7 @@ Modus Musea (60 musea met beschrijving, afstand, sorteren en Nu open; `musea.py`
 - [ ] Paradiso: de sitemap is sinds 2026-12-05 helemaal gecontroleerd (0 id's over, ~414 events, run binnen de tijd). Luxtura (14 jan 2027, door RA genoemd) staat er niet in: op 14 jan staat alleen 'Qlas'. Waarschijnlijk geen publieke route voor dat event; laten liggen tenzij Michiel het mist
 - [ ] Rotterdams Philharmonisch Orkest dekt alleen de eigen concerten in De Doelen; de rest van De Doelen blijft geblokkeerd (hertest maandelijks)
 - [ ] **Bioscopen aanvullen:** Cine Sneek, filmhuizen in Franeker, Stiens, Buinen, Schiermonnikoog en andere kleine zalen die BiosAgenda mist (eigen scraper per zaal); nachtelijke run met `scrape_biosagenda.py` nakijken (`refresh_log.txt`, regel 'biosagenda'); mogelijk filter op genre of 'film in alle bioscopen' (decisions.md 2026-12-07)
-- [ ] Uit Drachten: John Corabi staat op 2 én 3 dec (de bron meldt beide; niet geraden); 'Evil Invaders' op 14, 20 en 27 feb en 5 mrt: tourdata van andere zalen onder Iduna? nagaan
+- [ ] Uit Drachten (uitdrachten.com) meldde onder Iduna tourdata van andere zalen; nagaan of dat ook voor andere zalen geldt (De Lawei, kleinere locaties): vergelijk een steekproef met de eigen sites
 - [ ] Resterende events zonder tijd (15% van de komende 60 dagen; onderzocht, zie decisions.md 2026-11-29 autonoom): nog te doen is Ahoy (scraper laat de tijd weg, geen url) en per bron nagaan of de lijstpagina een tijd heeft
 - [ ] De maandelijkse volledigheidssteekproef draait vanzelf; de uitkomst in `coverage_log.md` lezen (per laag) en echte gaten onderzoeken: Leeuwarden-stadsevenementen, de expat-/gemeenschapslaag, Slieker Film
 - [ ] Kleurstrategie van de site (smaakkwestie; de rest van de design-suggesties bleek al gebouwd)
