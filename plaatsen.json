@@ -477,6 +477,14 @@
    "provincie": "Friesland"
   }
  ],
+ "Drachtstercompagnie": [
+  {
+   "gemeente": "Smallingerland",
+   "lat": 53.13287,
+   "lon": 6.15104,
+   "provincie": "Friesland"
+  }
+ ],
  "Drogeham": [
   {
    "gemeente": "Achtkarspelen",
@@ -1514,6 +1522,14 @@
    "gemeente": "Midden-Groningen",
    "lat": 53.14148,
    "lon": 6.8693,
+   "provincie": "Groningen"
+  }
+ ],
+ "Mussel": [
+  {
+   "gemeente": "Stadskanaal",
+   "lat": 52.95759,
+   "lon": 7.04723,
    "provincie": "Groningen"
   }
  ],
