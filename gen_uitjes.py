@@ -162,6 +162,7 @@ SRC = {
     # Kleine expositievenues (overleg.md punt 13, 2026-08-21)
     'debuitenplaats':      ('De Buitenplaats', '🖼️', '#6d4c41'),
     'rtvnoord_kerstmarkten': ('Kerstmarkten (RTV Noord)', '🎄', '#c62828'),
+    'rtvdrenthe_kerstmarkten': ('Kerstmarkten (RTV Drenthe)', '🎄', '#c62828'),
     'grandtheatregroningen': ('Grand Theatre', '🎭', '#6a1b9a'),
     'groningen_jaarplanning': ('Grote evenementen Groningen (gemeente)', '🏙️', '#455a64'),
     'summerstage':         ('Summerstage (SPOT)', '🎪', '#ef6c00'),   # ontbrak (bron had events maar geen label), 2026-11-28

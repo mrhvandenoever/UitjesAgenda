@@ -44,7 +44,7 @@ JSON_PATH  = os.path.join(SCRIPT_DIR, 'events_categorized.json')
 # Regionale agenda's die events herlisten die al rechtstreeks van de venue-site
 # gescraped zijn (vaak met net iets andere titel: support-act, subtitel, landcode).
 AGGREGATOR_SOURCES = {'visitgroningen', 'drenthe.nl', 'friesland.nl', 'kunstpuntgroningen', 'uitzinnig',
-                      'groningen_jaarplanning', 'uitdrachten', 'rtvnoord_kerstmarkten'}   # planning (verwachting), directe bronnen winnen
+                      'groningen_jaarplanning', 'uitdrachten', 'rtvnoord_kerstmarkten', 'rtvdrenthe_kerstmarkten'}   # planning (verwachting), directe bronnen winnen
 CROSS_DUPE_MIN_CORE_LEN = 10  # kortere titels zijn te generiek om veilig te matchen
 
 SCHEMA = """
@@ -329,7 +329,7 @@ def _cross_dupe_norm(title: str) -> str:
 # aggregators voor Posthuis/De Lawei/OntdekPoort); voorheen alleen aggregator
 # vs direct.
 SOURCE_TIER_OVERRIDE = {'groningen_jaarplanning': 2}
-AGGREGATOR_ORDER = ['visitgroningen', 'friesland.nl', 'drenthe.nl', 'kunstpuntgroningen', 'uitzinnig', 'uitdrachten', 'rtvnoord_kerstmarkten']
+AGGREGATOR_ORDER = ['visitgroningen', 'friesland.nl', 'drenthe.nl', 'kunstpuntgroningen', 'uitzinnig', 'uitdrachten', 'rtvnoord_kerstmarkten', 'rtvdrenthe_kerstmarkten']
 
 
 def _source_rank(src: str) -> tuple:
