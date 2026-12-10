@@ -1654,161 +1654,6 @@
     ]
   },
   {
-    "title": "3D Design Een Bijzondere Kerstbal",
-    "date": "2026-12-09",
-    "source": "forum.nl",
-    "genre": "overig",
-    "time": "19:30",
-    "venue": "Forum Groningen",
-    "url": "https://forum.nl/nl/agenda/3d-design-een-bijzondere-kerstbal?date=09-12-2026"
-  },
-  {
-    "title": "50 jaar The Last Waltz - gepresenteerd door Dawn Brothers & Friends",
-    "date": "2026-12-09",
-    "source": "dedoelen",
-    "genre": "overig",
-    "time": "20:30",
-    "venue": "Grote Zaal, Rotterdam",
-    "url": "https://www.dedoelen.nl/nl/agenda/50-jaar-the-last-waltz-9dhz"
-  },
-  {
-    "title": "Alex Henry Foster",
-    "date": "2026-12-09",
-    "source": "doornroosje",
-    "genre": "overig",
-    "time": "22:00",
-    "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/alex-henry-foster/"
-  },
-  {
-    "title": "Als het ijs roept... - Een avond over de Tocht der Tochten",
-    "date": "2026-12-09",
-    "source": "posthuistheater",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "Posthuis Theater, Heerenveen",
-    "city": "Heerenveen",
-    "province": "Friesland",
-    "url": "https://www.posthuistheater.nl/agenda",
-    "price": "€ 22,50"
-  },
-  {
-    "title": "Angelika Niescier & Mariá Portugal",
-    "date": "2026-12-09",
-    "source": "visitgroningen",
-    "genre": "Muziek",
-    "time": "20:30",
-    "city": "Groningen",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/1156409274/angelika-niescier-maria-portugal",
-    "category": "Jazz"
-  },
-  {
-    "title": "BoekStart ochtend 0-4 jaar",
-    "date": "2026-12-09",
-    "source": "friesland.nl",
-    "genre": "overig",
-    "time": "10:30",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3799430221/boekstartochtend-0-4-jaar"
-  },
-  {
-    "title": "Charl zingt Shaffy Ode aan Ramses Shaffy",
-    "date": "2026-12-09",
-    "source": "detamboer",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "De Tamboer, Hoogeveen",
-    "url": "https://www.detamboer.nl/programma"
-  },
-  {
-    "title": "Code S.T.O.R.M. - Sallandse Heuvelrug",
-    "date": "2026-12-09",
-    "source": "staatsbosbeheer",
-    "genre": "overig",
-    "time": "10:30",
-    "venue": "Salland",
-    "province": "Overijssel",
-    "url": "https://www.staatsbosbeheer.nl/activiteiten/salland/code-storm-sallandse-heuvelrug",
-    "subtitle": "De natuur is in gevaar! Een grote storm zal alles verwoesten en jij kan helpen deze te stoppen. Voltooi alle opdrachten in het bos en kom zo achter de code om de weermachine te activeren die de storm tegenhoudt.",
-    "lat": 52.365946,
-    "lon": 6.443639,
-    "cats": [
-      "actief"
-    ]
-  },
-  {
-    "title": "Comedytunes Comedynight",
-    "date": "2026-12-09",
-    "source": "simplon",
-    "genre": "overig",
-    "time": "20:30",
-    "venue": "Simplon, Groningen",
-    "url": "https://simplon.nl/events/comedy-tunes-9-12/"
-  },
-  {
-    "title": "Computercursus: Klik & Tik",
-    "date": "2026-12-09",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "time": "13:30",
-    "venue": "Bibliotheek Drachten | Smallingerland",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/computercursus-klik-tik-2/",
-    "subtitle": "Uit Drachten"
-  },
-  {
-    "title": "Creatieve Speelplaats",
-    "date": "2026-12-09",
-    "source": "friesland.nl",
-    "genre": "overig",
-    "time": "10:00",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1145945334/creatieve-speelplaats-4"
-  },
-  {
-    "title": "David Ellefson",
-    "date": "2026-12-09",
-    "source": "iduna",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "Iduna, Drachten",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://iduna.nl/agenda/david-ellefson/",
-    "price": "€ 26 vvk, € 29 deur",
-    "subtitle": "\"Countdown to Extinction\" met When The Deadbolt Breaks"
-  },
-  {
-    "title": "Davina Michelle - Extra Show",
-    "date": "2026-12-09",
-    "source": "hedon",
-    "genre": "overig",
-    "time": "19:30",
-    "venue": "Hedon - Grote Zaal, Zwolle",
-    "city": "Zwolle",
-    "url": "https://shop.tickets.cm.com/eb20e311-5c4a-2829-651b-a9727d7aae92",
-    "image": "https://hedon-zwolle.nl/media/Davina Michelle persfoto_s 202533789.jpg",
-    "price": "43.5",
-    "subtitle": "AFTERPARTY TOUR 2026",
-    "genres": [
-      "Pop",
-      "Nederlands"
-    ]
-  },
-  {
-    "title": "Dayna Kurtz & Robert Maché",
-    "date": "2026-12-09",
-    "source": "paradiso",
-    "genre": "overig",
-    "time": "20:30",
-    "venue": "Zonnehuis, Amsterdam",
-    "url": "https://www.paradiso.nl/programma/dayna-kurtz-robert-mache/2905460"
-  },
-  {
     "title": "De Landbouwbeurs",
     "date": "2026-12-09",
     "source": "friesland.nl",
@@ -1817,54 +1662,6 @@
     "city": "Leeuwarden",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1837511192/de-landbouwbeurs-2"
-  },
-  {
-    "title": "De Notenkraker - Staatsopera van Stara Zagora",
-    "date": "2026-12-09",
-    "source": "drenthe.nl",
-    "genre": "overig",
-    "venue": "Theater De Tamboer",
-    "url": "https://www.drenthe.nl/evenementen-activiteiten/1647249594/de-notenkraker-staatsopera-van-stara-zagora",
-    "category": "uitje",
-    "cats": [
-      "uitje"
-    ]
-  },
-  {
-    "title": "Docs You Can See Everything",
-    "date": "2026-12-09",
-    "source": "forum.nl",
-    "genre": "overig",
-    "time": "18:00",
-    "venue": "Forum Groningen",
-    "url": "https://forum.nl/nl/agenda/docs-you-can-see-everything?date=09-12-2026"
-  },
-  {
-    "title": "Draisma Dynamo H1 – Neftohimik Burgas (BUL)",
-    "date": "2026-12-09",
-    "source": "omnisport",
-    "genre": "overig",
-    "time": "19:30",
-    "venue": "Omnisport Apeldoorn",
-    "city": "Apeldoorn",
-    "province": "Gelderland",
-    "url": "https://omnisport.nl/sport/wie-sporten-er/draisma-dynamo/",
-    "cats": [
-      "sport"
-    ]
-  },
-  {
-    "title": "Draisma Dynamo H1 – Neftohmik Bugas (Bulgarije) H1",
-    "date": "2026-12-09",
-    "source": "omnisport",
-    "genre": "overig",
-    "venue": "Omnisport Apeldoorn",
-    "city": "Apeldoorn",
-    "province": "Gelderland",
-    "url": "https://omnisport.nl/evenement/draisma-dynamo-h1-neftohmik-bugas-bulgarije-h1/",
-    "cats": [
-      "sport"
-    ]
   },
   {
     "title": "EVITA",
@@ -1876,524 +1673,6 @@
     "province": "Groningen",
     "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/366371483/evita",
     "category": "Musical of Show"
-  },
-  {
-    "title": "Fabio Luisi en het Concertgebouworkest met Brahms' Symfonie nr. 2",
-    "date": "2026-12-09",
-    "source": "concertgebouw",
-    "genre": "overig",
-    "time": "20:15",
-    "location": "Amsterdam",
-    "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45889150-fabio-luisi-en-het-concertgebouworkest-met-brahms-symfonie-nr.-2",
-    "cats": [
-      "klassiek"
-    ]
-  },
-  {
-    "title": "Film: Time and Water",
-    "date": "2026-12-09",
-    "source": "visitgroningen",
-    "genre": "overig",
-    "time": "20:00",
-    "city": "Winschoten",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/3852636241/film-time-and-water",
-    "category": "Film",
-    "cats": [
-      "film"
-    ]
-  },
-  {
-    "title": "Friso - Apollo 8 DS 1",
-    "date": "2026-12-09",
-    "source": "friso",
-    "genre": "sport",
-    "time": "20:00",
-    "venue": "Sneker Sporthal, van Giffenstraat 3, 8601EX  Sneek",
-    "url": "https://api.nevobo.nl/permalink/wedstrijd/2101420",
-    "gender": "dames",
-    "sport": "volleybal"
-  },
-  {
-    "title": "Gratis Lunchconcert: Openbare repetitie Concertgebouworkest",
-    "date": "2026-12-09",
-    "source": "concertgebouw",
-    "genre": "overig",
-    "time": "12:30",
-    "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/46022645-gratis-lunchconcert-openbare-repetitie-concertgebouworkest",
-    "status": "uitverkocht",
-    "cats": [
-      "klassiek"
-    ]
-  },
-  {
-    "title": "Gurriers + Enola Gay",
-    "date": "2026-12-09",
-    "source": "paradiso",
-    "genre": "overig",
-    "time": "19:30",
-    "venue": "Paradiso, Amsterdam",
-    "url": "https://www.paradiso.nl/programma/gurriers/2888304",
-    "status": "uitverkocht"
-  },
-  {
-    "title": "Hopper Pubquiz",
-    "date": "2026-12-09",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "time": "20:30",
-    "venue": "Schouwburg de Lawei, Hopper",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/hopper-pubquiz-4/",
-    "subtitle": "Uit Drachten",
-    "cats": [
-      "kinderen"
-    ]
-  },
-  {
-    "title": "Huub Stapel",
-    "date": "2026-12-09",
-    "source": "denieuwekolk.nl",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "De Nieuwe Kolk, Assen",
-    "url": "https://denieuwekolk.nl/theater/agenda/huub-stapel",
-    "category": "uitje",
-    "cats": [
-      "uitje"
-    ]
-  },
-  {
-    "title": "In singeliere sangjûn mei Singelier",
-    "date": "2026-12-09",
-    "source": "friesland.nl",
-    "genre": "overig",
-    "time": "19:30",
-    "city": "Lemmer",
-    "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/4103883275/in-singeliere-sangjun-mei-singelier"
-  },
-  {
-    "title": "Informatieplein Haren",
-    "date": "2026-12-09",
-    "source": "forum.nl",
-    "genre": "overig",
-    "time": "14:00",
-    "venue": "Forum Groningen",
-    "url": "https://forum.nl/nl/agenda/informatieplein-haren?date=09-12-2026"
-  },
-  {
-    "title": "Informatieplein Ten Boer",
-    "date": "2026-12-09",
-    "source": "forum.nl",
-    "genre": "overig",
-    "time": "10:00",
-    "venue": "Forum Groningen",
-    "url": "https://forum.nl/nl/agenda/informatieplein-ten-boer?date=09-12-2026"
-  },
-  {
-    "title": "Kadavar",
-    "date": "2026-12-09",
-    "source": "melkweg",
-    "genre": "overig",
-    "time": "19:00",
-    "venue": "Melkweg, Amsterdam",
-    "url": "https://www.melkweg.nl/nl/agenda/kadavar-09-12-2026/"
-  },
-  {
-    "title": "Kerst Korenconcert",
-    "date": "2026-12-09",
-    "source": "tivolivredenburg",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "TivoliVredenburg, Utrecht",
-    "url": "https://www.tivolivredenburg.nl/agenda/74977453/kerst-korenconcert-09-12-2026"
-  },
-  {
-    "title": "Kerstfilm The Holdovers Valthermond, Buinen en Borger",
-    "date": "2026-12-09",
-    "source": "drenthe.nl",
-    "genre": "overig",
-    "time": "13:45",
-    "city": "Buinen",
-    "province": "Drenthe",
-    "url": "https://www.drenthe.nl/evenementen-activiteiten/2778828838/filmhuis-in-theater-geliekvloers"
-  },
-  {
-    "title": "Kerstmarkt Balkbrug",
-    "date": "2026-12-09",
-    "source": "gem_hardenberg",
-    "genre": "overig",
-    "venue": "Balkbrug",
-    "city": "Balkbrug",
-    "province": "Overijssel",
-    "url": "https://www.hardenberg.nl/evenementen/vergunning/overzicht-evenementen",
-    "subtitle": "Evenementenkalender gemeente Hardenberg",
-    "cats": [
-      "evenement"
-    ]
-  },
-  {
-    "title": "Kerstmarkt CTP Veldzicht",
-    "date": "2026-12-09",
-    "source": "gem_hardenberg",
-    "genre": "overig",
-    "venue": "Balkbrug",
-    "city": "Balkbrug",
-    "province": "Overijssel",
-    "url": "https://www.hardenberg.nl/evenementen/vergunning/overzicht-evenementen",
-    "subtitle": "Evenementenkalender gemeente Hardenberg",
-    "cats": [
-      "evenement"
-    ]
-  },
-  {
-    "title": "Kerstmarkt Campus Winschoten",
-    "date": "2026-12-09",
-    "source": "rtvnoord_kerstmarkten",
-    "genre": "overig",
-    "time": "15:00",
-    "venue": "P.C. Hooftlaan 1",
-    "city": "Winschoten",
-    "province": "Groningen",
-    "url": "https://www.dollardcollege.nl",
-    "subtitle": "Kerstmarkt van Dollard College en Noorderpoort op Campus Winschoten. Er is een enorme varieteit aan producten. Heerlijke baksels van HBR, prachtige… · 15:00–19:00 uur",
-    "lat": 53.13798028737663,
-    "lon": 7.039900794625283,
-    "cats": [
-      "kerstmarkt"
-    ]
-  },
-  {
-    "title": "Kerstmarkt Gramsbergen",
-    "date": "2026-12-09",
-    "source": "gem_hardenberg",
-    "genre": "overig",
-    "venue": "Gramsbergen",
-    "province": "Overijssel",
-    "url": "https://www.hardenberg.nl/evenementen/vergunning/overzicht-evenementen",
-    "subtitle": "Evenementenkalender gemeente Hardenberg",
-    "cats": [
-      "evenement"
-    ]
-  },
-  {
-    "title": "Kerstmarkt Marienberg",
-    "date": "2026-12-09",
-    "source": "gem_hardenberg",
-    "genre": "overig",
-    "venue": "Mariënberg",
-    "province": "Overijssel",
-    "url": "https://www.hardenberg.nl/evenementen/vergunning/overzicht-evenementen",
-    "subtitle": "Evenementenkalender gemeente Hardenberg",
-    "cats": [
-      "evenement"
-    ]
-  },
-  {
-    "title": "Kerstmarkt Vries",
-    "date": "2026-12-09",
-    "source": "rtvdrenthe_kerstmarkten",
-    "genre": "overig",
-    "time": "14:00",
-    "city": "Vries",
-    "province": "Drenthe",
-    "url": "https://www.rtvdrenthe.nl/nieuws/19006575/deze-kerstmarkten-en-winterfairs-zijn-er-dit-jaar-in-drenthe",
-    "subtitle": "Dickens kerstmarkt in Vries is rondom de monumentale Bonifatiuskerk en wordt prachtig verlicht door honderden lichtjes. · 14.00-20.30 uur",
-    "lat": 53.077358,
-    "lon": 6.5749287,
-    "cats": [
-      "kerstmarkt"
-    ]
-  },
-  {
-    "title": "Kidsfilm: Yugly",
-    "date": "2026-12-09",
-    "source": "visitgroningen",
-    "genre": "overig",
-    "time": "14:30",
-    "city": "Winschoten",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/2162349755/kidsfilm-yugly",
-    "category": "Film",
-    "cats": [
-      "film"
-    ]
-  },
-  {
-    "title": "Kleintje Koffie",
-    "date": "2026-12-09",
-    "source": "forum.nl",
-    "genre": "overig",
-    "time": "10:00",
-    "venue": "Forum Groningen",
-    "url": "https://forum.nl/nl/agenda/kleintje-koffie?date=09-12-2026"
-  },
-  {
-    "title": "L'Amour Et Les Forêts",
-    "date": "2026-12-09",
-    "source": "denieuwekolk.nl",
-    "genre": "overig",
-    "time": "19:30",
-    "venue": "De Nieuwe Kolk, Assen",
-    "url": "https://denieuwekolk.nl/bios/agenda/lamour-et-les-forets",
-    "cats": [
-      "film"
-    ]
-  },
-  {
-    "title": "LEMMING - Merijn Scholten",
-    "date": "2026-12-09",
-    "source": "atlastheater",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "Grote Zaal, Emmen",
-    "url": "https://www.atlastheater.nl/voorstellingen/lemming-merijn-scholten-09-dec/"
-  },
-  {
-    "title": "Le Caravansérail",
-    "date": "2026-12-09",
-    "source": "tivolivredenburg",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "TivoliVredenburg, Utrecht",
-    "url": "https://www.tivolivredenburg.nl/agenda/27821520/le-caravanserail-09-12-2026"
-  },
-  {
-    "title": "Maak je eigen kerstkaart in Bibliotheek Wommels",
-    "date": "2026-12-09",
-    "source": "friesland.nl",
-    "genre": "overig",
-    "time": "10:15",
-    "city": "Wommels",
-    "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/4153578852/maak-je-eigen-kerstkaart-in-bibliotheek-wommels"
-  },
-  {
-    "title": "Maakplaats: Kennismaking met 3D-printen (9-14 jaar)",
-    "date": "2026-12-09",
-    "source": "friesland.nl",
-    "genre": "overig",
-    "time": "14:30",
-    "city": "Sneek",
-    "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3395709917/maakplaats-kennismaking-met-3d-printen-9-14-jaar"
-  },
-  {
-    "title": "Margaretha Consort - Kerst anno 1640",
-    "date": "2026-12-09",
-    "source": "drenthe.nl",
-    "genre": "overig",
-    "time": "20:00",
-    "city": "Roden",
-    "province": "Drenthe",
-    "url": "https://www.drenthe.nl/evenementen-activiteiten/4022128444/margaretha-consort-kerst-anno-1640"
-  },
-  {
-    "title": "Marlijn Weerdenburg Geworteld",
-    "date": "2026-12-09",
-    "source": "spotgroningen.nl",
-    "genre": "overig",
-    "time": "20:15",
-    "venue": "Oosterpoort, Groningen",
-    "province": "Groningen",
-    "url": "https://www.spotgroningen.nl/programma/marlijn-weerdenburg/",
-    "subtitle": "Gloednieuw theaterconcert waarin Marlijn op zoek gaat naar het fenomeen ‘thuis’",
-    "cats": [
-      "cabaret",
-      "theater"
-    ]
-  },
-  {
-    "title": "Milo Berlijn presenteert: De Zorg Theatershow",
-    "date": "2026-12-09",
-    "source": "ontdekpoort",
-    "genre": "overig",
-    "time": "20:15",
-    "venue": "Theater - Westersingel 28, Sneek",
-    "city": "Sneek",
-    "province": "Friesland",
-    "url": "https://ontdekpoort.nl/programma/8633/milo-berlijn-presenteert-de-zorg-theatershow/"
-  },
-  {
-    "title": "Muganga — Movies that Matter",
-    "date": "2026-12-09",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Schouwburg De Lawei",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/muganga-movies-that-matter/",
-    "subtitle": "Uit Drachten"
-  },
-  {
-    "title": "NAFT",
-    "date": "2026-12-09",
-    "source": "tivolivredenburg",
-    "genre": "overig",
-    "time": "21:00",
-    "venue": "TivoliVredenburg, Utrecht",
-    "url": "https://www.tivolivredenburg.nl/agenda/12384989/naft-09-12-2026"
-  },
-  {
-    "title": "NITE Oersoep",
-    "date": "2026-12-09",
-    "source": "spotgroningen.nl",
-    "genre": "overig",
-    "time": "20:15",
-    "venue": "Stadsschouwburg, Groningen",
-    "province": "Groningen",
-    "url": "https://www.spotgroningen.nl/programma/nite-49/",
-    "subtitle": "Een passie voor de 21e eeuw",
-    "cats": [
-      "theater"
-    ]
-  },
-  {
-    "title": "Noord Nederlands Orkest Openbare repetitie",
-    "date": "2026-12-09",
-    "source": "spotgroningen.nl",
-    "genre": "overig",
-    "time": "12:00",
-    "venue": "Oosterpoort, Groningen",
-    "province": "Groningen",
-    "url": "https://www.spotgroningen.nl/programma/noord-nederlands-orkest-246/",
-    "subtitle": "Explosief orkestgeluid met Grieg en Prokofjev",
-    "cats": [
-      "klassiek"
-    ]
-  },
-  {
-    "title": "Opus Kink",
-    "date": "2026-12-09",
-    "source": "paradiso",
-    "genre": "overig",
-    "time": "20:30",
-    "venue": "Paradiso, Amsterdam",
-    "url": "https://www.paradiso.nl/programma/opus-kink/2876931",
-    "status": "uitverkocht"
-  },
-  {
-    "title": "Opus13 speelt Schuberts ‘Der Tod und das Mädchen’",
-    "date": "2026-12-09",
-    "source": "concertgebouw",
-    "genre": "overig",
-    "time": "20:15",
-    "location": "Amsterdam",
-    "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37401728-opus13-speelt-schuberts-der-tod-und-das-madchen",
-    "cats": [
-      "klassiek"
-    ]
-  },
-  {
-    "title": "Proefles Drums",
-    "date": "2026-12-09",
-    "source": "tivolivredenburg",
-    "genre": "overig",
-    "time": "12:45",
-    "venue": "TivoliVredenburg, Utrecht",
-    "url": "https://www.tivolivredenburg.nl/agenda/48841619/proefles-drums-09-12-2026"
-  },
-  {
-    "title": "Profound Play - Play Café",
-    "date": "2026-12-09",
-    "source": "grandtheatregroningen",
-    "genre": "overig",
-    "time": "11:15",
-    "venue": "Grand Theatre, Groningen",
-    "url": "https://www.grandtheatregroningen.nl/nl/programma/archief/profound-play-play-cafe-template-kopieren"
-  },
-  {
-    "title": "Remko Vrijdag",
-    "date": "2026-12-09",
-    "source": "geertteis",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "Geert Teis, Stadskanaal",
-    "url": "https://www.theatergeertteis.nl/voorstellingen/remko-vrijdag"
-  },
-  {
-    "title": "Repair Cafe Kids",
-    "date": "2026-12-09",
-    "source": "forum.nl",
-    "genre": "overig",
-    "time": "14:30",
-    "venue": "Forum Groningen",
-    "url": "https://forum.nl/nl/agenda/repair-cafe-kids?date=09-12-2026"
-  },
-  {
-    "title": "SONS",
-    "date": "2026-12-09",
-    "source": "013",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "013, Tilburg",
-    "url": "https://www.013.nl/programma/126692/sons"
-  },
-  {
-    "title": "Seb Lowe",
-    "date": "2026-12-09",
-    "source": "melkweg",
-    "genre": "overig",
-    "time": "19:30",
-    "venue": "Melkweg, Amsterdam",
-    "url": "https://www.melkweg.nl/nl/agenda/seb-lowe-09-12-2026/"
-  },
-  {
-    "title": "Sekou",
-    "date": "2026-12-09",
-    "source": "melkweg",
-    "genre": "overig",
-    "time": "19:30",
-    "venue": "Melkweg, Amsterdam",
-    "url": "https://www.melkweg.nl/nl/agenda/sekou-09-12-2026/"
-  },
-  {
-    "title": "Sherlock Holmes Mark Rietman, Ferdi Stofmeel e.a.",
-    "date": "2026-12-09",
-    "source": "detamboer",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "De Tamboer, Hoogeveen",
-    "url": "https://www.detamboer.nl/programma"
-  },
-  {
-    "title": "Sleutelhanger ontwerpen",
-    "date": "2026-12-09",
-    "source": "denieuwekolk.nl",
-    "genre": "overig",
-    "time": "15:00",
-    "venue": "De Nieuwe Kolk, Assen",
-    "url": "https://denieuwekolk.nl/bieb/agenda/sleutelhanger-ontwerpen"
-  },
-  {
-    "title": "Slipjacht Gramsbergen",
-    "date": "2026-12-09",
-    "source": "gem_hardenberg",
-    "genre": "overig",
-    "venue": "Gramsbergen",
-    "province": "Overijssel",
-    "url": "https://www.hardenberg.nl/evenementen/vergunning/overzicht-evenementen",
-    "subtitle": "Evenementenkalender gemeente Hardenberg",
-    "cats": [
-      "evenement"
-    ]
-  },
-  {
-    "title": "Spreekuur voor stenen en fossielen",
-    "date": "2026-12-09",
-    "source": "hunebedcentrum",
-    "genre": "overig",
-    "time": "13:00",
-    "venue": "Hunebedcentrum, Borger",
-    "city": "Borger",
-    "province": "Drenthe",
-    "url": "https://www.hunebedcentrum.eu/events/spreekuur-stenen-fossielen/",
-    "subtitle": "[vc_row type=\"in_container\" full_screen_row_position=\"middle\" column_margin=\"default\" column_direction=\"default\" column_direction_tablet=\"default\" column_direction_phone=\"default\"…"
   },
   {
     "title": "Storyworld",
@@ -2414,82 +1693,6 @@
     "url": "https://forum.nl/nl/agenda/taalhuis"
   },
   {
-    "title": "Talent Break - in samenwerking met Codarts Rotterdam",
-    "date": "2026-12-09",
-    "source": "dedoelen",
-    "genre": "overig",
-    "time": "12:30",
-    "venue": "Jurriaanse Zaal, Rotterdam",
-    "url": "https://www.dedoelen.nl/nl/agenda/talent-break-qf99"
-  },
-  {
-    "title": "Tessa Rose Jackson",
-    "date": "2026-12-09",
-    "source": "paard",
-    "genre": "Pop / Rock",
-    "time": "20:00",
-    "location": "Den Haag",
-    "province": "Zuid-Holland",
-    "url": "https://www.paard.nl/en/event/tessa-rose-jackson-4/"
-  },
-  {
-    "title": "The Tubs",
-    "date": "2026-12-09",
-    "source": "rotown",
-    "genre": "overig",
-    "time": "20:30",
-    "venue": "Rotown, Rotterdam",
-    "url": "https://www.rotown.nl/agenda/the-tubs/"
-  },
-  {
-    "title": "The Tubs - woensdag 9 december 2026 - V11, Rotterdam",
-    "date": "2026-12-09",
-    "source": "rotown",
-    "genre": "Muziek",
-    "time": "20:30",
-    "location": "Rotterdam",
-    "url": "https://www.rotown.nl/agenda/the-tubs/",
-    "image": "https://www.rotown.nl/wp-content/uploads/2026/04/The-Tubs-KL-e1776785932443.jpg"
-  },
-  {
-    "title": "Tim Akkerman & The Ivy League",
-    "date": "2026-12-09",
-    "source": "paard",
-    "genre": "overig",
-    "time": "20:00",
-    "location": "Den Haag",
-    "venue": "Het Paard, Den Haag",
-    "province": "Zuid-Holland",
-    "url": "https://denhaag.com/nl/agenda/tim-akkerman-the-ivy-league-0"
-  },
-  {
-    "title": "Turner Williams Jr.",
-    "date": "2026-12-09",
-    "source": "vera",
-    "genre": "overig",
-    "time": "20:30",
-    "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154978&lang=nl"
-  },
-  {
-    "title": "VOILÀ",
-    "date": "2026-12-09",
-    "source": "tivolivredenburg",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "TivoliVredenburg, Utrecht",
-    "url": "https://www.tivolivredenburg.nl/agenda/67542809/voila-09-12-2026"
-  },
-  {
-    "title": "Vajèn van den Bosch, Milan van Waardenburg - Evita",
-    "date": "2026-12-09",
-    "source": "martiniplaza",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "Martiniplaza, Groningen",
-    "url": "https://www.theater.nl/evita-gouden-jubileum-musicalconcert?voorstelling=09-12-2026&editie=191062"
-  },
-  {
     "title": "Winterstad Groningen",
     "date": "2026-12-09",
     "source": "rtvnoord_kerstmarkten",
@@ -2506,15 +1709,6 @@
     "cats": [
       "kerstmarkt"
     ]
-  },
-  {
-    "title": "Women Only",
-    "date": "2026-12-09",
-    "source": "grandcafe_zuidlaren",
-    "genre": "overig",
-    "time": "19:30",
-    "venue": "Grand Café Zuidlaren",
-    "url": "https://grandcafezuidlaren.nl/agenda/woensdag-9-december-women-only/"
   },
   {
     "title": "A.D.K + Plastic Psyche",
@@ -2579,7 +1773,8 @@
     "subtitle": "Hilarische sketches, kleurrijke personages en aanstekelijke liedjes.",
     "category": "uitje",
     "cats": [
-      "cabaret"
+      "cabaret",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -2643,6 +1838,22 @@
     "time": "19:30",
     "venue": "Studio Blendd @ de Doelen, Rotterdam",
     "url": "https://www.dedoelen.nl/nl/agenda/codarts-jazz-global-sessions-felix-ros-s8cv"
+  },
+  {
+    "title": "Code S.T.O.R.M. - Sallandse Heuvelrug",
+    "date": "2026-12-10",
+    "source": "staatsbosbeheer",
+    "genre": "overig",
+    "time": "10:30",
+    "venue": "Salland",
+    "province": "Overijssel",
+    "url": "https://www.staatsbosbeheer.nl/activiteiten/salland/code-storm-sallandse-heuvelrug",
+    "subtitle": "De natuur is in gevaar! Een grote storm zal alles verwoesten en jij kan helpen deze te stoppen. Voltooi alle opdrachten in het bos en kom zo achter de code om de weermachine te activeren die de storm tegenhoudt.",
+    "lat": 52.365946,
+    "lon": 6.443639,
+    "cats": [
+      "actief"
+    ]
   },
   {
     "title": "Daddy Cool Turns 50",
@@ -2807,7 +2018,7 @@
     "genre": "overig",
     "time": "20:15",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/gotu-jim-4/"
+    "url": "https://www.doornroosje.nl/event/gotu-jim-4/"
   },
   {
     "title": "Het Zwanenmeer",
@@ -3053,7 +2264,7 @@
     "genre": "overig",
     "time": "20:00",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/l-a-sagne-x-femme-fugazi/"
+    "url": "https://www.doornroosje.nl/event/l-a-sagne-x-femme-fugazi/"
   },
   {
     "title": "Letz Zep / Aerochicks",
@@ -3314,7 +2525,7 @@
     "genre": "overig",
     "time": "22:00",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/state-power/"
+    "url": "https://www.doornroosje.nl/event/state-power/"
   },
   {
     "title": "Stichting Districtshow Groningen",
@@ -3342,6 +2553,15 @@
     "image": "https://www.rotown.nl/wp-content/uploads/2026/06/Stippenlift-kl-website-e1780483338629.jpg"
   },
   {
+    "title": "Storyworld",
+    "date": "2026-12-10",
+    "source": "forum.nl",
+    "genre": "overig",
+    "date_end": "2026-12-13",
+    "venue": "Forum Groningen",
+    "url": "https://forum.nl/nl/agenda/storyworld"
+  },
+  {
     "title": "Stranger Things Have Happened: Happy Family",
     "date": "2026-12-10",
     "source": "usva",
@@ -3349,6 +2569,15 @@
     "time": "20:30",
     "venue": "USVA, Groningen",
     "url": "https://www.usva.nl/stranger-things-have-happened-happy-family/"
+  },
+  {
+    "title": "Taalhuis",
+    "date": "2026-12-10",
+    "source": "forum.nl",
+    "genre": "overig",
+    "time": "10:00",
+    "venue": "Forum Groningen",
+    "url": "https://forum.nl/nl/agenda/taalhuis?date=10-12-2026"
   },
   {
     "title": "Talks Events/Fashion Repair",
@@ -3412,7 +2641,25 @@
     "genre": "overig",
     "time": "20:00",
     "venue": "Martiniplaza, Groningen",
-    "url": "https://www.theater.nl/evita-gouden-jubileum-musicalconcert?voorstelling=10-12-2026&editie=191063"
+    "url": "https://www.theater.nl/evita?voorstelling=10-12-2026&editie=191063"
+  },
+  {
+    "title": "Winterstad Groningen",
+    "date": "2026-12-10",
+    "source": "rtvnoord_kerstmarkten",
+    "genre": "overig",
+    "date_end": "2026-12-29",
+    "time": "11:00",
+    "venue": "Grote Markt 1",
+    "city": "Groningen",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/1725469147/winterstad-groningen-1",
+    "subtitle": "11:00–00:00 uur",
+    "lat": 53.21857,
+    "lon": 6.567197,
+    "cats": [
+      "kerstmarkt"
+    ]
   },
   {
     "title": "Zing Nederlands Met Me",
@@ -3430,7 +2677,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/frytz-2/"
+    "url": "https://www.doornroosje.nl/event/frytz-2/"
   },
   {
     "title": "samen@dedrait",
@@ -3480,7 +2727,7 @@
     "genre": "overig",
     "time": "22:00",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/abel-ghekiere/"
+    "url": "https://www.doornroosje.nl/event/abel-ghekiere/"
   },
   {
     "title": "Al het blauw van de hemel Buddy Vedder & Shelley Bos",
@@ -4081,7 +3328,7 @@
     "genre": "overig",
     "time": "20:15",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/j-bernardt-4/"
+    "url": "https://www.doornroosje.nl/event/j-bernardt-4/"
   },
   {
     "title": "Jack and the Weatherman - + Neon Dreams",
@@ -4090,7 +3337,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/jack-and-the-weatherman-2/"
+    "url": "https://www.doornroosje.nl/event/jack-and-the-weatherman-2/"
   },
   {
     "title": "Jasper Hoibys 3elements",
@@ -4198,6 +3445,16 @@
     "city": "Leeuwarden",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/523459174/kerstfair-vosseparkwijk-1"
+  },
+  {
+    "title": "Kerstfilm The Holdovers Valthermond, Buinen en Borger",
+    "date": "2026-12-11",
+    "source": "drenthe.nl",
+    "genre": "overig",
+    "time": "18:30",
+    "city": "Buinen",
+    "province": "Drenthe",
+    "url": "https://www.drenthe.nl/evenementen-activiteiten/2778828838/filmhuis-in-theater-geliekvloers"
   },
   {
     "title": "Kerstmarkt",
@@ -5032,7 +4289,8 @@
     "subtitle": "Een interactieve theateravond vol verhalen, tips, do’s en don’ts over het huwelijk.",
     "category": "uitje",
     "cats": [
-      "cabaret"
+      "cabaret",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -5100,6 +4358,15 @@
     "date": "2026-12-11",
     "source": "ahoy",
     "genre": "overig"
+  },
+  {
+    "title": "Talks Events/Newsnight Jaaroverzicht 2026",
+    "date": "2026-12-11",
+    "source": "forum.nl",
+    "genre": "overig",
+    "time": "20:00",
+    "venue": "Forum Groningen",
+    "url": "https://forum.nl/nl/agenda/talks-events/newsnight-jaaroverzicht-2026?date=11-12-2026"
   },
   {
     "title": "The Academy & Hiske Oosterwijk - THE CHRISTMAS SHOW",
@@ -5208,7 +4475,7 @@
     "genre": "overig",
     "time": "20:00",
     "venue": "Martiniplaza, Groningen",
-    "url": "https://www.theater.nl/evita-gouden-jubileum-musicalconcert?voorstelling=11-12-2026&editie=191064"
+    "url": "https://www.theater.nl/evita?voorstelling=11-12-2026&editie=191064"
   },
   {
     "title": "Van Dik Hout",
@@ -5447,6 +4714,16 @@
     "cats": [
       "uitje"
     ]
+  },
+  {
+    "title": "Album Release - Grymtosk",
+    "date": "2026-12-12",
+    "source": "friesland.nl",
+    "genre": "overig",
+    "time": "14:30",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2659284089/album-release-grymtosk-wachten-op-check-gideon-locatie"
   },
   {
     "title": "Alice in wonderland (8+) De Toneelmakerij",
@@ -5821,6 +5098,16 @@
     "url": "https://shop.tickets.cm.com/5a2f31eb-fc03-9dda-d261-c6d29348e85f"
   },
   {
+    "title": "Dickens in Daam",
+    "date": "2026-12-12",
+    "source": "visitgroningen",
+    "genre": "Festival",
+    "city": "Appingedam",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/274142067/dickens-in-daam-1",
+    "category": "Theaterfestival"
+  },
+  {
     "title": "Draisma Dynamo D1 – Sliedrecht Sport D1",
     "date": "2026-12-12",
     "source": "omnisport",
@@ -6019,7 +5306,7 @@
     "genre": "overig",
     "time": "19:30",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/gallowstreet-4/"
+    "url": "https://www.doornroosje.nl/event/gallowstreet-4/"
   },
   {
     "title": "Gewoon Aans Wat 'n gedoo!",
@@ -6184,7 +5471,7 @@
     "genre": "overig",
     "time": "23:59",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/iconic-3/"
+    "url": "https://www.doornroosje.nl/event/iconic-3/"
   },
   {
     "title": "Indoor Kerstmarkt Schoonebeek",
@@ -7782,7 +7069,7 @@
     "time": "09:30",
     "city": "Workum",
     "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3129771107/uitwaaien-in-de-vogelrijke-warkumerwaard-aan-de-ijsselmeerkust-8"
+    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1153966088/uitwaaien-in-de-vogelrijke-warkumerwaard-aan-de-ijsselmeerkust-9"
   },
   {
     "title": "Utrechtse Meezingerij | met Dickens Kerstkoor Mizzelto",
@@ -7830,7 +7117,7 @@
     "genre": "overig",
     "time": "20:00",
     "venue": "Martiniplaza, Groningen",
-    "url": "https://www.theater.nl/evita-gouden-jubileum-musicalconcert?voorstelling=12-12-2026&editie=191065"
+    "url": "https://www.theater.nl/evita?voorstelling=12-12-2026&editie=191065"
   },
   {
     "title": "Ven van Kerst",
@@ -8156,7 +7443,7 @@
     "genre": "overig",
     "time": "23:00",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/freq/"
+    "url": "https://www.doornroosje.nl/event/freq/"
   },
   {
     "title": "reuzenkerstmarkt Ellert en Brammert",
@@ -8612,6 +7899,18 @@
     "category": "Jazz"
   },
   {
+    "title": "Feestelijk plezier met Peppa",
+    "date": "2026-12-13",
+    "source": "denieuwekolk.nl",
+    "genre": "overig",
+    "time": "10:40",
+    "venue": "De Nieuwe Kolk, Assen",
+    "url": "https://denieuwekolk.nl/bios/agenda/feestelijk-plezier-met-peppa-pig",
+    "cats": [
+      "film"
+    ]
+  },
+  {
     "title": "Film: Youri",
     "date": "2026-12-13",
     "source": "visitgroningen",
@@ -8855,6 +8154,16 @@
     "city": "Ruinerwold",
     "province": "Drenthe",
     "url": "https://www.drenthe.nl/evenementen-activiteiten/3011382694/kerst-in-de-perenhoeve-12-en-13-december"
+  },
+  {
+    "title": "Kerstconcert",
+    "date": "2026-12-13",
+    "source": "friesland.nl",
+    "genre": "Muziek",
+    "time": "16:00",
+    "city": "Sibrandabuorren",
+    "province": "Friesland",
+    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/4209881469/kerstconcert-1"
   },
   {
     "title": "Kerstconcert Accordeonorkesten Neptunes en Lucht Genoeg",
@@ -9533,6 +8842,21 @@
     ]
   },
   {
+    "title": "Performance Marieke van Rooy",
+    "date": "2026-12-13",
+    "source": "princessehof",
+    "genre": "overig",
+    "date_end": "2027-10-31",
+    "time": "13:00",
+    "venue": "Keramiekmuseum Princessehof, Leeuwarden",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.princessehof.nl/te-zien-en-te-doen/activiteiten/performance-marieke-van-rooy",
+    "cats": [
+      "expositie"
+    ]
+  },
+  {
     "title": "Pier 21 - WAT SPILET",
     "date": "2026-12-13",
     "source": "koornbeurs",
@@ -9612,7 +8936,7 @@
     "genre": "overig",
     "time": "19:45",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/rikas/"
+    "url": "https://www.doornroosje.nl/event/rikas/"
   },
   {
     "title": "Rita  Antonopoulou & Revans",
@@ -9795,7 +9119,7 @@
     "genre": "overig",
     "time": "15:00",
     "venue": "Martiniplaza, Groningen",
-    "url": "https://www.theater.nl/evita-gouden-jubileum-musicalconcert?voorstelling=13-12-2026&editie=191066"
+    "url": "https://www.theater.nl/evita?voorstelling=13-12-2026&editie=191066"
   },
   {
     "title": "Vertelcafé: Koekje van eigen deeg",
@@ -10398,7 +9722,7 @@
     "date": "2026-12-15",
     "source": "forum.nl",
     "genre": "overig",
-    "date_end": "2026-12-17",
+    "date_end": "2026-12-20",
     "time": "10:00",
     "venue": "Forum Groningen",
     "url": "https://forum.nl/nl/agenda/expositie/wes-anderson-the-archives"
@@ -10443,7 +9767,7 @@
     "genre": "overig",
     "time": "20:15",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/haevn-9/"
+    "url": "https://www.doornroosje.nl/event/haevn-9/"
   },
   {
     "title": "Ibeyi + Parsa Sabet",
@@ -10615,7 +9939,7 @@
     "date": "2026-12-15",
     "source": "forum.nl",
     "genre": "overig",
-    "date_end": "2026-12-17",
+    "date_end": "2026-12-20",
     "time": "10:00",
     "venue": "Forum Groningen",
     "url": "https://forum.nl/nl/agenda/storyworld"
@@ -10915,6 +10239,16 @@
     "url": "https://forum.nl/nl/agenda/informatieplein-ten-boer?date=16-12-2026"
   },
   {
+    "title": "Inloopmiddag Dorpshuis Dwingeloo in kerstsfeer",
+    "date": "2026-12-16",
+    "source": "drenthe.nl",
+    "genre": "overig",
+    "time": "14:00",
+    "city": "Dwingeloo",
+    "province": "Drenthe",
+    "url": "https://www.drenthe.nl/evenementen-activiteiten/2046056520/inloopmiddag-dorpshuis-dwingeloo-in-kerstsfeer"
+  },
+  {
     "title": "Jaimi Faulkner",
     "date": "2026-12-16",
     "source": "tivolivredenburg",
@@ -11077,6 +10411,16 @@
     "url": "https://www.effenaar.nl/agenda/merol-16dec"
   },
   {
+    "title": "Maak je eigen kerstkaart in Bibliotheek Wommels",
+    "date": "2026-12-16",
+    "source": "friesland.nl",
+    "genre": "overig",
+    "time": "10:15",
+    "city": "Wommels",
+    "province": "Friesland",
+    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/4153578852/maak-je-eigen-kerstkaart-in-bibliotheek-wommels"
+  },
+  {
     "title": "Maarten Heijmans & Xander Vrienten Wachtend op de dood",
     "date": "2026-12-16",
     "source": "spotgroningen.nl",
@@ -11108,7 +10452,7 @@
     "genre": "overig",
     "time": "22:00",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/michael-prins-4/"
+    "url": "https://www.doornroosje.nl/event/michael-prins-4/"
   },
   {
     "title": "Miles (2026)",
@@ -11682,7 +11026,7 @@
     "genre": "overig",
     "time": "21:00",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/isabel-usher-2/"
+    "url": "https://www.doornroosje.nl/event/isabel-usher-2/"
   },
   {
     "title": "K-Otic",
@@ -11785,7 +11129,7 @@
     "genre": "overig",
     "time": "22:00",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/library-card/"
+    "url": "https://www.doornroosje.nl/event/library-card/"
   },
   {
     "title": "Lycurgus - Orion Stars HS 1",
@@ -12335,6 +11679,15 @@
     "url": "https://forum.nl/nl/agenda/classics-eyes-wide-shut?date=18-12-2026"
   },
   {
+    "title": "Classics The Muppet Christmas Carol",
+    "date": "2026-12-18",
+    "source": "forum.nl",
+    "genre": "overig",
+    "time": "18:30",
+    "venue": "Forum Groningen",
+    "url": "https://forum.nl/nl/agenda/classics-the-muppet-christmas-carol?date=18-12-2026"
+  },
+  {
     "title": "Dayseeker",
     "date": "2026-12-18",
     "source": "melkweg",
@@ -12437,7 +11790,7 @@
     "genre": "overig",
     "time": "23:15",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/fiber-21/"
+    "url": "https://www.doornroosje.nl/event/fiber-21/"
   },
   {
     "title": "Fiesta Macumba",
@@ -12759,7 +12112,7 @@
     "time": "17:00",
     "city": "Leeuwarden",
     "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1102623066/kerstconcert-door-stadsorganist-theo-jellema-2"
+    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2057172309/kerstconcert-door-stadsorganist-theo-jellema-3"
   },
   {
     "title": "Kerstconcert ft. Dutch Tenors & Lunedi",
@@ -12917,7 +12270,7 @@
     "genre": "overig",
     "time": "22:00",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/klezmagic/"
+    "url": "https://www.doornroosje.nl/event/klezmagic/"
   },
   {
     "title": "Knock Out Comedy Crew",
@@ -12949,7 +12302,7 @@
     "genre": "overig",
     "time": "20:00",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/la-pegatina/"
+    "url": "https://www.doornroosje.nl/event/la-pegatina/"
   },
   {
     "title": "Licht en Donker",
@@ -13289,6 +12642,15 @@
     "url": "https://landbouwmuseumfriesland.nl/activiteiten/symposium-samen-sterker"
   },
   {
+    "title": "The Holdovers",
+    "date": "2026-12-18",
+    "source": "forum.nl",
+    "genre": "overig",
+    "time": "21:20",
+    "venue": "Forum Groningen",
+    "url": "https://forum.nl/nl/agenda/the-holdovers?date=18-12-2026"
+  },
+  {
     "title": "The Lord of the Rings in Concert",
     "date": "2026-12-18",
     "source": "ahoy",
@@ -13301,7 +12663,7 @@
     "genre": "overig",
     "time": "19:30",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/thijs-boontjes-5/"
+    "url": "https://www.doornroosje.nl/event/thijs-boontjes-5/"
   },
   {
     "title": "Thomas Oliemans",
@@ -13547,14 +12909,13 @@
     "url": "https://www.tivolivredenburg.nl/agenda/90785448/ahmet-kaya-19-12-2026"
   },
   {
-    "title": "Amilia",
+    "title": "Amilia Cirque Acrobatique",
     "date": "2026-12-19",
-    "source": "drenthe.nl",
+    "source": "detamboer",
     "genre": "overig",
     "time": "20:00",
-    "city": "Hoogeveen",
-    "province": "Drenthe",
-    "url": "https://www.drenthe.nl/evenementen-activiteiten/1291311640/amilia-1"
+    "venue": "De Tamboer, Hoogeveen",
+    "url": "https://www.detamboer.nl/programma"
   },
   {
     "title": "Assen zingt met Kerst",
@@ -13591,7 +12952,7 @@
     "genre": "overig",
     "time": "19:30",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/bertolf-4/"
+    "url": "https://www.doornroosje.nl/event/bertolf-4/"
   },
   {
     "title": "Beste van Groningse Bodem 2026",
@@ -13623,7 +12984,6 @@
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
     "url": "https://www.concertgebouw.nl/concerten/43497501-celebrate-christmas-wishful-singing-voces8-scholars-ensemble",
-    "status": "uitverkocht",
     "cats": [
       "niet-klassiek"
     ]
@@ -13667,7 +13027,7 @@
     "genre": "overig",
     "time": "20:45",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/clean-petes-kerstshow-5/"
+    "url": "https://www.doornroosje.nl/event/clean-petes-kerstshow-5/"
   },
   {
     "title": "Club Motion 16+",
@@ -13718,6 +13078,7 @@
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
     "url": "https://www.concertgebouw.nl/concerten/45892414-concertgebouworkest-kinderconcert-kleine-sheku-en-het-dierenorkest-4",
+    "status": "uitverkocht",
     "cats": [
       "niet-klassiek"
     ]
@@ -14039,14 +13400,13 @@
     "status": "uitverkocht"
   },
   {
-    "title": "Kaaskop & van Vleuten",
+    "title": "Kaaskop & Van Vleuten Breekbare Mensen",
     "date": "2026-12-19",
-    "source": "drenthe.nl",
+    "source": "detamboer",
     "genre": "overig",
     "time": "20:00",
-    "city": "Hoogeveen",
-    "province": "Drenthe",
-    "url": "https://www.drenthe.nl/evenementen-activiteiten/741364733/kaaskop-van-vleuten-1"
+    "venue": "De Tamboer, Hoogeveen",
+    "url": "https://www.detamboer.nl/programma"
   },
   {
     "title": "Kerst Sterren",
@@ -14452,7 +13812,7 @@
     "genre": "overig",
     "time": "23:30",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/kiss-kiss-10/"
+    "url": "https://www.doornroosje.nl/event/kiss-kiss-10/"
   },
   {
     "title": "Krimewave",
@@ -14914,7 +14274,7 @@
     "genre": "overig",
     "time": "22:00",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/smells-like-alternative-18/"
+    "url": "https://www.doornroosje.nl/event/smells-like-alternative-18/"
   },
   {
     "title": "Sputnik Techno",
@@ -15405,7 +14765,7 @@
     "genre": "overig",
     "time": "14:00",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/clean-petes-kerstmatinee-2/"
+    "url": "https://www.doornroosje.nl/event/clean-petes-kerstmatinee-2/"
   },
   {
     "title": "Concert Merain Trio in Norger Brinkhof",
@@ -15654,7 +15014,7 @@
     "time": "15:15",
     "city": "Winschoten",
     "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/3647931044/inloopworkshop-teken-je-eigen-typetje-6-jaar-1",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/3114830657/inloopworkshop-teken-je-eigen-typetje-6-jaar",
     "category": "Theater overig"
   },
   {
@@ -15690,7 +15050,7 @@
     "date": "2026-12-20",
     "source": "flyers",
     "genre": "sport",
-    "time": "18:00",
+    "time": "15:30",
     "venue": "Thialf Heerenveen",
     "url": "https://www.unisflyers.nl/wedstrijden/",
     "gender": "heren",
@@ -15864,6 +15224,16 @@
     "time": "14:00",
     "venue": "Kielzog, Winschoten",
     "url": "https://www.kielzog.nl/evenementen/kerstensembles-kielzog?instance=yesplan-4816474113-1780576254"
+  },
+  {
+    "title": "Kerstkoopzondag in Joure",
+    "date": "2026-12-20",
+    "source": "friesland.nl",
+    "genre": "overig",
+    "time": "13:00",
+    "city": "Joure",
+    "province": "Friesland",
+    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2359426666/kerstkoopzondag-joure"
   },
   {
     "title": "Kerstmarkt Coevorden",
@@ -17241,7 +16611,7 @@
     "genre": "overig",
     "time": "20:45",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/jungle-by-night-6/"
+    "url": "https://www.doornroosje.nl/event/jungle-by-night-6/"
   },
   {
     "title": "Kerst met Clay Corners Bigband!",
@@ -17669,7 +17039,7 @@
     "genre": "overig",
     "time": "14:30",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/de-jukebox-25/"
+    "url": "https://www.doornroosje.nl/event/de-jukebox-25/"
   },
   {
     "title": "De Kleine Prins",
@@ -17968,6 +17338,16 @@
     "status": "uitverkocht"
   },
   {
+    "title": "Maakplaats: Kennismaking met 3D-printen (9-14 jaar)",
+    "date": "2026-12-23",
+    "source": "friesland.nl",
+    "genre": "overig",
+    "time": "14:30",
+    "city": "Sneek",
+    "province": "Friesland",
+    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3395709917/maakplaats-kennismaking-met-3d-printen-9-14-jaar"
+  },
+  {
     "title": "Maandelijks voorlezen en knutselen",
     "date": "2026-12-23",
     "source": "friesland.nl",
@@ -17976,6 +17356,15 @@
     "city": "Heerenveen",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3863015500/voorlezen-en-knutselen-in-bibliotheek-heerenveen"
+  },
+  {
+    "title": "Mad Science bij het Woudagemaal",
+    "date": "2026-12-23",
+    "source": "friesland.nl",
+    "genre": "overig",
+    "city": "Lemmer",
+    "province": "Friesland",
+    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/934824733/mad-science-bij-het-woudagemaal"
   },
   {
     "title": "Medialab Instuif",
@@ -18039,7 +17428,7 @@
     "genre": "overig",
     "time": "22:00",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/stippenlift-4/"
+    "url": "https://www.doornroosje.nl/event/stippenlift-4/"
   },
   {
     "title": "Vaartocht door Nationaal Park De Alde Feanen",
@@ -18271,6 +17660,16 @@
     "cats": [
       "klassiek"
     ]
+  },
+  {
+    "title": "Jingle & Mingle(wachten op controle Gideon)",
+    "date": "2026-12-24",
+    "source": "friesland.nl",
+    "genre": "overig",
+    "time": "20:00",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/4008411382/jingle-mingle-wachten-op-controle-gideon"
   },
   {
     "title": "Kerst Samenzang Eelde",
@@ -18524,7 +17923,7 @@
     "time": "22:00",
     "city": "Groningen",
     "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/2536711919/marcel-hensema-mijn-vrede",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/238712661/marcel-hensema-mijn-vrede-1",
     "category": "Toneel"
   },
   {
@@ -18901,7 +18300,7 @@
     "genre": "overig",
     "time": "23:00",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/house-classix-9/"
+    "url": "https://www.doornroosje.nl/event/house-classix-9/"
   },
   {
     "title": "Indie Disco",
@@ -18910,7 +18309,7 @@
     "genre": "overig",
     "time": "23:00",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/indie-disco-53/"
+    "url": "https://www.doornroosje.nl/event/indie-disco-53/"
   },
   {
     "title": "Keramiek glazuren",
@@ -18982,6 +18381,16 @@
     "city": "Terherne",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1183305637/kerstconcert-met-syb-van-der-ploeg"
+  },
+  {
+    "title": "Kerstconcert op het beroemde Müllerorgel",
+    "date": "2026-12-26",
+    "source": "friesland.nl",
+    "genre": "Muziek",
+    "time": "15:00",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1888425301/kerstconcert-op-het-beroemde-mullerorgel"
   },
   {
     "title": "Kerstconcert organist + mezzosopraan",
@@ -19487,6 +18896,16 @@
     "time": "13:00",
     "venue": "Forum Groningen",
     "url": "https://forum.nl/nl/agenda/docs-you-can-see-everything?date=27-12-2026"
+  },
+  {
+    "title": "Dollyfesto",
+    "date": "2026-12-27",
+    "source": "paradiso",
+    "genre": "overig",
+    "time": "20:00",
+    "venue": "Paradiso, Amsterdam",
+    "url": "https://www.paradiso.nl/programma/dollyfesto/2960385",
+    "status": "uitverkocht"
   },
   {
     "title": "Eindejaars Plantenjacht",
@@ -20078,6 +19497,16 @@
     "url": "https://www.tivolivredenburg.nl/agenda/88175921/domkerk-nationaal-gemengd-jeugdkoor-28-12-2026"
   },
   {
+    "title": "Eindejaarsshow Aquatec - Nieuwe sloepen, tenders en occasions",
+    "date": "2026-12-28",
+    "source": "friesland.nl",
+    "genre": "overig",
+    "date_end": "2026-12-30",
+    "city": "Woudsend",
+    "province": "Friesland",
+    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2163704097/eindejaarsshow-aquatec-nieuwe-sloepen-tenders-en-occasions"
+  },
+  {
     "title": "Grondtonen (9+) Het Houten Huis (try-out)",
     "date": "2026-12-28",
     "source": "spotgroningen.nl",
@@ -20462,7 +19891,7 @@
     "genre": "overig",
     "time": "19:45",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/black-bottle-riot-11/"
+    "url": "https://www.doornroosje.nl/event/black-bottle-riot-11/"
   },
   {
     "title": "Brahms & Beethoven - ultieme meesterwerken",
@@ -20698,7 +20127,7 @@
     "genre": "overig",
     "time": "21:00",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/mich-2/"
+    "url": "https://www.doornroosje.nl/event/mich-2/"
   },
   {
     "title": "Maria Iskariot, Kaat van Stralen en Grote Geelstaart",
@@ -20982,7 +20411,7 @@
     "genre": "overig",
     "time": "20:00",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/40up-15/"
+    "url": "https://www.doornroosje.nl/event/40up-15/"
   },
   {
     "title": "Ald en Nij Quiz",
@@ -21666,7 +21095,7 @@
     "genre": "overig",
     "time": "00:30",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/groeten-uit-zingelong-11/"
+    "url": "https://www.doornroosje.nl/event/groeten-uit-zingelong-11/"
   },
   {
     "title": "Hassiebassie Wandeltocht",
@@ -21920,7 +21349,7 @@
     "genre": "overig",
     "time": "00:30",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/parasol-nye-5/"
+    "url": "https://www.doornroosje.nl/event/parasol-nye-5/"
   },
   {
     "title": "Plan de Champagne",
@@ -22650,6 +22079,22 @@
     "url": "https://www.paradiso.nl/programma/raymond-van-het-groenewoud/2896797"
   },
   {
+    "title": "Seizoenswandeling Aekingerzand",
+    "date": "2027-01-03",
+    "source": "staatsbosbeheer",
+    "genre": "overig",
+    "time": "13:30",
+    "venue": "Drents-Friese Wold",
+    "province": "Drenthe",
+    "url": "https://www.staatsbosbeheer.nl/activiteiten/drents-friese-wold/seizoenswandeling-aekingerzand",
+    "subtitle": "Wandel mee over de grootste zandverstuiving van Noord-Nederland! Samen met de gids van Staatsbosbeheer loop je door het Drents-Friese Wold waar elk seizoen van zich laat zien.",
+    "lat": 52.936253,
+    "lon": 6.289589,
+    "cats": [
+      "actief"
+    ]
+  },
+  {
     "title": "Super Shaker",
     "date": "2027-01-03",
     "source": "grandcafe_zuidlaren",
@@ -22715,7 +22160,8 @@
     "subtitle": "Humoristische, avontuurlijke en leerzame familievoorstelling voor en door Wijsneuzen.",
     "category": "uitje",
     "cats": [
-      "vb kids"
+      "vb kids",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -23008,6 +22454,15 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/3747019846/nieuwjaarsconcert-noord-nederlands-orkest"
   },
   {
+    "title": "Open Mic Night",
+    "date": "2027-01-06",
+    "source": "rotown",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Rotown, Rotterdam",
+    "url": "https://www.rotown.nl/agenda/open-mic-night-1/"
+  },
+  {
     "title": "Opening 50 Jaar Punk in Paradiso - Glen Matlock",
     "date": "2027-01-06",
     "source": "paradiso",
@@ -23033,7 +22488,7 @@
     "genre": "overig",
     "time": "22:00",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/clitteband-emirhanx/"
+    "url": "https://www.doornroosje.nl/event/clitteband-emirhanx/"
   },
   {
     "title": "De Broers van Arkel",
@@ -23062,6 +22517,15 @@
     "cats": [
       "sport"
     ]
+  },
+  {
+    "title": "Fuckstep",
+    "date": "2027-01-07",
+    "source": "vera",
+    "genre": "overig",
+    "time": "22:00",
+    "venue": "Vera, Groningen",
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=156292&lang=nl"
   },
   {
     "title": "Het Nationale Theater Mefisto",
@@ -23137,7 +22601,8 @@
     "subtitle": "Psychiatrisch cabaret vol zwarte humor, gevoelige liedjes en schaamteloze verhalen.",
     "category": "uitje",
     "cats": [
-      "cabaret"
+      "cabaret",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -23304,6 +22769,15 @@
     ]
   },
   {
+    "title": "Zonneprijs #4 Scout • Elaine • Angelo Benson • marion",
+    "date": "2027-01-07",
+    "source": "paradiso",
+    "genre": "overig",
+    "time": "19:30",
+    "venue": "Zonnehuis, Amsterdam",
+    "url": "https://www.paradiso.nl/programma/zonneprijs-4/2917950"
+  },
+  {
     "title": "samen@dedrait",
     "date": "2027-01-07",
     "source": "uitdrachten",
@@ -23331,7 +22805,7 @@
     "genre": "overig",
     "time": "22:00",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/alice-olsthoorn/"
+    "url": "https://www.doornroosje.nl/event/alice-olsthoorn/"
   },
   {
     "title": "Back to the Country",
@@ -23356,13 +22830,11 @@
   {
     "title": "Brucified",
     "date": "2027-01-08",
-    "source": "visitgroningen",
-    "genre": "Muziek",
+    "source": "geertteis",
+    "genre": "overig",
     "time": "20:00",
-    "city": "Stadskanaal",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/3660070458/brucified",
-    "category": "Concert"
+    "venue": "Geert Teis, Stadskanaal",
+    "url": "https://www.theatergeertteis.nl/voorstellingen/brucified"
   },
   {
     "title": "Candlelight: Tribute aan ABBA & More",
@@ -23706,7 +23178,8 @@
     "subtitle": "Een ode aan de grote chansonniers van de Lage Landen en La France.",
     "category": "uitje",
     "cats": [
-      "populaire muziek"
+      "populaire muziek",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -23916,7 +23389,7 @@
     "genre": "overig",
     "time": "20:45",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/de-kift-10/"
+    "url": "https://www.doornroosje.nl/event/de-kift-10/"
   },
   {
     "title": "De Verleiders — Zoek dekking",
@@ -24145,7 +23618,7 @@
     "genre": "overig",
     "time": "22:00",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/lotte-melief/"
+    "url": "https://www.doornroosje.nl/event/lotte-melief/"
   },
   {
     "title": "Loïs Lane",
@@ -24406,7 +23879,8 @@
     "subtitle": "Bereid je voor op een avond vol muzikaal ambacht uit VanderLinde's rijke repertoire, afgewisseld met de kleurrijke en meeslepende verhalen...",
     "category": "uitje",
     "cats": [
-      "populaire muziek"
+      "populaire muziek",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -24416,7 +23890,7 @@
     "genre": "overig",
     "time": "19:30",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/vroegzat-12/"
+    "url": "https://www.doornroosje.nl/event/vroegzat-12/"
   },
   {
     "title": "Winterloop 2027",
@@ -24490,6 +23964,15 @@
     "time": "11:00",
     "venue": "Paradiso, Amsterdam",
     "url": "https://www.paradiso.nl/programma/backstage-blik-vooruit/2954260"
+  },
+  {
+    "title": "Crafternoon",
+    "date": "2027-01-10",
+    "source": "rotown",
+    "genre": "overig",
+    "time": "14:00",
+    "venue": "Rotown, Rotterdam",
+    "url": "https://www.rotown.nl/agenda/crafternoon-1/"
   },
   {
     "title": "DOEK!  Saskia Broertjes en Bas de Bruijn",
@@ -24625,7 +24108,7 @@
     "date": "2027-01-10",
     "source": "013",
     "genre": "overig",
-    "time": "19:30",
+    "time": "20:00",
     "venue": "013, Tilburg",
     "url": "https://www.013.nl/programma/143444/imminence"
   },
@@ -24831,7 +24314,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/the-gathering-try-out-show/"
+    "url": "https://www.doornroosje.nl/event/the-gathering-try-out-show/"
   },
   {
     "title": "The James Brown Experience",
@@ -24911,6 +24394,15 @@
     "time": "18:00",
     "venue": "Hedon - Kleine Zaal, Zwolle",
     "url": "https://www.hedon-zwolle.nl/programma"
+  },
+  {
+    "title": "Jam Session",
+    "date": "2027-01-11",
+    "source": "usva",
+    "genre": "overig",
+    "time": "20:00",
+    "venue": "USVA, Groningen",
+    "url": "https://www.usva.nl/jam-session/"
   },
   {
     "title": "Lokaal 1: Boekenclub voor leerkrachten",
@@ -25227,6 +24719,18 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/3392405589/nieuwjaarsbijeenkomst-2027-groot-alarm"
   },
   {
+    "title": "Nooit Te Oud",
+    "date": "2027-01-13",
+    "source": "denieuwekolk.nl",
+    "genre": "overig",
+    "time": "20:00",
+    "venue": "De Nieuwe Kolk, Assen",
+    "url": "https://denieuwekolk.nl/bios/agenda/ladies-night-nooit-te-oud",
+    "cats": [
+      "film"
+    ]
+  },
+  {
     "title": "Orgelwoensdag Concert: Jan Hogendoorn",
     "date": "2027-01-13",
     "source": "tivolivredenburg",
@@ -25256,6 +24760,15 @@
     "cats": [
       "evenement"
     ]
+  },
+  {
+    "title": "Spelletjesavond",
+    "date": "2027-01-13",
+    "source": "rotown",
+    "genre": "overig",
+    "time": "19:00",
+    "venue": "Rotown, Rotterdam",
+    "url": "https://www.rotown.nl/agenda/spelletjesavond-74/"
   },
   {
     "title": "Utrechtsch Studenten Concert",
@@ -25589,7 +25102,8 @@
     "subtitle": "Spetterend eerbetoon aan de pioniers van de populaire Ierse folk.",
     "category": "uitje",
     "cats": [
-      "populaire muziek"
+      "populaire muziek",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -26116,7 +25630,8 @@
     "subtitle": "Feelgoodshow met de sound van toen en de attitude van nu.",
     "category": "uitje",
     "cats": [
-      "populaire muziek"
+      "populaire muziek",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -26144,7 +25659,7 @@
     "genre": "overig",
     "time": "20:15",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/the-notwist-2/"
+    "url": "https://www.doornroosje.nl/event/the-notwist-2/"
   },
   {
     "title": "The Songs And Stories of The Dubliners - The Dubliners Experience",
@@ -26162,7 +25677,7 @@
     "genre": "overig",
     "time": "22:00",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/tra-phaidin/"
+    "url": "https://www.doornroosje.nl/event/tra-phaidin/"
   },
   {
     "title": "Vitesse - Jong Ajax",
@@ -26558,7 +26073,7 @@
     "genre": "overig",
     "time": "20:45",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/julian-sas-10/"
+    "url": "https://www.doornroosje.nl/event/julian-sas-10/"
   },
   {
     "title": "Karina Canellakis dirigeert Ravel, De Raaff en Janáček",
@@ -26680,7 +26195,8 @@
     "subtitle": "Ouderwetse humor, komische typetjes, scherpe observaties en muzikale verrassingen.",
     "category": "uitje",
     "cats": [
-      "cabaret"
+      "cabaret",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -26699,7 +26215,7 @@
     "genre": "overig",
     "time": "20:45",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/new-cool-collective-9/"
+    "url": "https://www.doornroosje.nl/event/new-cool-collective-9/"
   },
   {
     "title": "Nicolas Altstaedt en Maxim Emelyanychev in Beethoven, Britten, Schumann en Brahms",
@@ -27206,6 +26722,16 @@
     "city": "Jellum",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1913171311/erwin-nyhoff-1"
+  },
+  {
+    "title": "Game & Mingle",
+    "date": "2027-01-17",
+    "source": "friesland.nl",
+    "genre": "overig",
+    "time": "19:00",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2011353420/game-mingle-wachten-op-check-van-gideon"
   },
   {
     "title": "Go Ahead Eagles - AZ",
@@ -28044,7 +27570,7 @@
     "genre": "overig",
     "time": "14:30",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/de-jukebox-19/"
+    "url": "https://www.doornroosje.nl/event/de-jukebox-19/"
   },
   {
     "title": "De Verleiders Zoek Dekking!",
@@ -28294,7 +27820,7 @@
     "genre": "overig",
     "time": "19:00",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/comeback-kid/"
+    "url": "https://www.doornroosje.nl/event/comeback-kid/"
   },
   {
     "title": "Dave Hause",
@@ -28810,7 +28336,7 @@
     "genre": "overig",
     "time": "20:00",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/dewolff-6/"
+    "url": "https://www.doornroosje.nl/event/dewolff-6/"
   },
   {
     "title": "Distant",
@@ -29241,7 +28767,8 @@
     "cats": [
       "cabaret",
       "populaire muziek",
-      "vanb special"
+      "vanb special",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -29283,7 +28810,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/yong-yello/"
+    "url": "https://www.doornroosje.nl/event/yong-yello/"
   },
   {
     "title": "Zer00's Heroes",
@@ -29323,7 +28850,7 @@
     "genre": "overig",
     "time": "19:30",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/t-hollandse-roosje-2/"
+    "url": "https://www.doornroosje.nl/event/t-hollandse-roosje-2/"
   },
   {
     "title": "A-Fever",
@@ -29335,6 +28862,15 @@
     "city": "Sneek",
     "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/3055/a-fever/"
+  },
+  {
+    "title": "Aerobreaks.dnb",
+    "date": "2027-01-23",
+    "source": "neushoorn",
+    "genre": "overig",
+    "time": "23:00",
+    "venue": "Neushoorn, Leeuwarden",
+    "url": "https://neushoorn.nl/events/aerobreaks-dnb"
   },
   {
     "title": "Amilia",
@@ -29522,6 +29058,17 @@
     "url": "https://www.atlastheater.nl/voorstellingen/carel-kraayenhof-marietta-petkova-de-hand-van-de-beer-23-jan/"
   },
   {
+    "title": "Carmina Burana van Carl Orff",
+    "date": "2027-01-23",
+    "source": "visitgroningen",
+    "genre": "Muziek",
+    "time": "20:00",
+    "city": "Groningen",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/2742366968/carmina-burana-van-carl-orff",
+    "category": "Klassieke muziek"
+  },
+  {
     "title": "Club-X On Tour: J.D.A., Vince, DJ Yves en meer",
     "date": "2027-01-23",
     "source": "effenaar",
@@ -29556,7 +29103,7 @@
     "genre": "overig",
     "time": "21:00",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/de-swing-reunion-party/"
+    "url": "https://www.doornroosje.nl/event/de-swing-reunion-party/"
   },
   {
     "title": "De Vrienden van Amstel LIVE",
@@ -30053,7 +29600,8 @@
     "subtitle": "Topavond van muzikale verbroedering vol nostalgie en verrassingen.",
     "category": "uitje",
     "cats": [
-      "populaire muziek"
+      "populaire muziek",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -30714,7 +30262,8 @@
     "subtitle": "Dertig vrouwen. Vier weken. Eén onvergetelijke overwinning.",
     "category": "uitje",
     "cats": [
-      "toneel"
+      "toneel",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -31135,7 +30684,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/too-many-zooz/"
+    "url": "https://www.doornroosje.nl/event/too-many-zooz/"
   },
   {
     "title": "101 Dalmatiërs",
@@ -31148,7 +30697,7 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1939006355/101-dalmatiers"
   },
   {
-    "title": "BAWLER + Rover Onslow + Katie Bitchcoin + Glitz",
+    "title": "Bawler + Rover Onslow + Katie Bitchcoin + Glitz",
     "date": "2027-01-27",
     "source": "paradiso",
     "genre": "overig",
@@ -31302,7 +30851,7 @@
     "genre": "overig",
     "time": "20:00",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/julien-clerc-3/"
+    "url": "https://www.doornroosje.nl/event/julien-clerc-3/"
   },
   {
     "title": "KFPS",
@@ -31473,7 +31022,7 @@
     "genre": "overig",
     "time": "20:15",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/the-ocean-3/"
+    "url": "https://www.doornroosje.nl/event/the-ocean-3/"
   },
   {
     "title": "Too Many Zooz",
@@ -31692,7 +31241,7 @@
     "genre": "overig",
     "time": "20:15",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/kovacs-5/"
+    "url": "https://www.doornroosje.nl/event/kovacs-5/"
   },
   {
     "title": "Legendary Albums Live - BEACH BOY'S BEST",
@@ -31931,7 +31480,7 @@
     "genre": "overig",
     "time": "20:00",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/clan-of-xymox-2/"
+    "url": "https://www.doornroosje.nl/event/clan-of-xymox-2/"
   },
   {
     "title": "Concertgebouworkest Annual Gala met Klaus Mäkelä",
@@ -32033,7 +31582,7 @@
     "genre": "overig",
     "time": "23:30",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/fiesta-macumba-53/"
+    "url": "https://www.doornroosje.nl/event/fiesta-macumba-53/"
   },
   {
     "title": "Good Times",
@@ -32529,7 +32078,7 @@
     "genre": "overig",
     "time": "20:00",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/bezerkus-bingo-3/"
+    "url": "https://www.doornroosje.nl/event/bezerkus-bingo-3/"
   },
   {
     "title": "Backstage rondleiding",
@@ -32676,7 +32225,7 @@
     "genre": "overig",
     "time": "22:00",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/dope-purple/"
+    "url": "https://www.doornroosje.nl/event/dope-purple/"
   },
   {
     "title": "DÈLIRÈ",
@@ -32750,7 +32299,7 @@
     "genre": "overig",
     "time": "14:00",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/het-nest-10-jaar/"
+    "url": "https://www.doornroosje.nl/event/het-nest-10-jaar/"
   },
   {
     "title": "Jan Beuving",
@@ -33777,6 +33326,15 @@
     ]
   },
   {
+    "title": "Records, DJs & Drinks",
+    "date": "2027-01-31",
+    "source": "rotown",
+    "genre": "overig",
+    "time": "14:00",
+    "venue": "Rotown, Rotterdam",
+    "url": "https://www.rotown.nl/agenda/records-djs-drinks-51/"
+  },
+  {
     "title": "Roode haan Livemuziek - Trio Hiske Oosterwijk",
     "date": "2027-01-31",
     "source": "visitgroningen",
@@ -33873,7 +33431,7 @@
     "genre": "overig",
     "time": "19:45",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/the-mary-wallopers-2/"
+    "url": "https://www.doornroosje.nl/event/the-mary-wallopers-2/"
   },
   {
     "title": "The Mudbirds",
@@ -34202,7 +33760,7 @@
     "genre": "overig",
     "time": "20:15",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/robin-scherpen/"
+    "url": "https://www.doornroosje.nl/event/robin-scherpen/"
   },
   {
     "title": "Salsa on Tuesday",
@@ -34238,7 +33796,7 @@
     "genre": "overig",
     "time": "19:00",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/the-blend-5/"
+    "url": "https://www.doornroosje.nl/event/the-blend-5/"
   },
   {
     "title": "The Sunshine Boys",
@@ -34514,7 +34072,7 @@
     "genre": "overig",
     "time": "19:30",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/pain-of-truth/"
+    "url": "https://www.doornroosje.nl/event/pain-of-truth/"
   },
   {
     "title": "Sabine Krol, Pim Muda - Laat me",
@@ -34670,6 +34228,17 @@
     "url": "https://www.theater.nl/striptease-van-de-dood-david-linszen?voorstelling=04-02-2027&editie=197127"
   },
   {
+    "title": "De Belangelozen",
+    "date": "2027-02-04",
+    "source": "visitgroningen",
+    "genre": "Theater",
+    "time": "20:15",
+    "city": "Winschoten",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/1021621272/collectief-t-t",
+    "category": "Toneel"
+  },
+  {
     "title": "Erik Bosgraaf & Cordevento",
     "date": "2027-02-04",
     "source": "spotgroningen.nl",
@@ -34710,7 +34279,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/ghinzu/"
+    "url": "https://www.doornroosje.nl/event/ghinzu/"
   },
   {
     "title": "Henge",
@@ -34958,7 +34527,7 @@
     "genre": "overig",
     "time": "22:00",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/tom-forever/"
+    "url": "https://www.doornroosje.nl/event/tom-forever/"
   },
   {
     "title": "Twidde Kruikenconcert",
@@ -35186,7 +34755,8 @@
     "subtitle": "Richard van Berkhove was ooit een groots acteur. Tegenwoordig is hij vooral groots in zijn  drankgebruik en zijn nukken.",
     "category": "theater",
     "cats": [
-      "toneel"
+      "toneel",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -35261,7 +34831,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/henge-4/"
+    "url": "https://www.doornroosje.nl/event/henge-4/"
   },
   {
     "title": "Holland Baroque en Wu Wei (sheng)",
@@ -35494,7 +35064,7 @@
     "genre": "overig",
     "time": "22:00",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/spit-for-the-masses/"
+    "url": "https://www.doornroosje.nl/event/spit-for-the-masses/"
   },
   {
     "title": "Stadssafari - Met Bioloog Luc Hoogenstein",
@@ -35600,7 +35170,7 @@
     "genre": "overig",
     "time": "20:15",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/tramhaus-2/"
+    "url": "https://www.doornroosje.nl/event/tramhaus-2/"
   },
   {
     "title": "VERS! - Festival",
@@ -35691,7 +35261,8 @@
     "subtitle": "Machtig mooie countrysongs versmolten tot een heerlijk avondje nostalgie.",
     "category": "concert",
     "cats": [
-      "country"
+      "country",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -35814,7 +35385,7 @@
     "genre": "overig",
     "time": "22:00",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/de-mis-tompuss/"
+    "url": "https://www.doornroosje.nl/event/de-mis-tompuss/"
   },
   {
     "title": "De Verbouwing",
@@ -35915,7 +35486,7 @@
     "genre": "overig",
     "time": "22:00",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/emo-night-mainland-7/"
+    "url": "https://www.doornroosje.nl/event/emo-night-mainland-7/"
   },
   {
     "title": "Erwin Nyhoff & The Prodigal Sons",
@@ -35974,6 +35545,15 @@
     "url": "https://www.spotgroningen.nl/programma/feuerengel/",
     "subtitle": "Een vurige tributeband",
     "cats": []
+  },
+  {
+    "title": "First Timers",
+    "date": "2027-02-06",
+    "source": "vera",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Vera, Groningen",
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=156291&lang=nl"
   },
   {
     "title": "Frysk Harmony Festival",
@@ -36158,7 +35738,7 @@
     "venue": "Omnisport Apeldoorn",
     "city": "Apeldoorn",
     "province": "Gelderland",
-    "url": "https://omnisport.nl/agenda/nk-indoor-master-meerkamp?event_date=20270206&start_time=1796722200&end_time=1796756400",
+    "url": "https://omnisport.nl/agenda/nk-indoor-master-meerkamp?event_date=20270206&start_time=1796895000&end_time=1796929200",
     "cats": [
       "sport"
     ]
@@ -36744,7 +36324,8 @@
     "subtitle": "Groningse troubadour brengt pianoversie van z’n liedjes.",
     "category": "uitje",
     "cats": [
-      "oet grunn"
+      "oet grunn",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -36998,7 +36579,7 @@
     "genre": "overig",
     "time": "19:30",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/spanish-love-songs/"
+    "url": "https://www.doornroosje.nl/event/spanish-love-songs/"
   },
   {
     "title": "Sunday Jam",
@@ -37119,6 +36700,7 @@
     "date": "2027-02-08",
     "source": "kielzog",
     "genre": "overig",
+    "time": "10:00",
     "venue": "Kielzog, Winschoten",
     "url": "https://www.kielzog.nl/evenementen/muzikale-herinneringen?instance=yesplan-3822619393-1783518675",
     "subtitle": "Een harmonieuze en gezellige ochtend"
@@ -37145,6 +36727,7 @@
     "date": "2027-02-08",
     "source": "friesland.nl",
     "genre": "overig",
+    "time": "19:30",
     "city": "Oudega",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/325055579/speeddatekaffee"
@@ -37849,7 +37432,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/primitive-ring/"
+    "url": "https://www.doornroosje.nl/event/primitive-ring/"
   },
   {
     "title": "René van Meurs",
@@ -38190,7 +37773,7 @@
     "subtitle": "Bijzondere verhalen, anekdotes en kennis van een topfotograaf met vijftig jaar ervaring.",
     "category": "uitje",
     "cats": [
-      "uitje"
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -38431,7 +38014,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/the-intersphere/"
+    "url": "https://www.doornroosje.nl/event/the-intersphere/"
   },
   {
     "title": "The Wytches",
@@ -38545,7 +38128,7 @@
     "venue": "Omnisport Apeldoorn",
     "city": "Apeldoorn",
     "province": "Gelderland",
-    "url": "https://omnisport.nl/agenda/asics-nk-indoor-u18-u20?event_date=20270213&start_time=1796724000&end_time=1796756400",
+    "url": "https://omnisport.nl/agenda/asics-nk-indoor-u18-u20?event_date=20270213&start_time=1796896800&end_time=1796929200",
     "cats": [
       "sport"
     ]
@@ -38926,7 +38509,8 @@
     "category": "uitje",
     "cats": [
       "cabaret",
-      "vb next"
+      "vb next",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -39598,6 +39182,15 @@
     "url": "https://www.tivolivredenburg.nl/agenda/40986352/nederlandse-bachvereniging-14-02-2027"
   },
   {
+    "title": "Onder de Vulkaan",
+    "date": "2027-02-14",
+    "source": "grandtheatregroningen",
+    "genre": "overig",
+    "time": "15:00",
+    "venue": "Grand Theatre, Groningen",
+    "url": "https://www.grandtheatregroningen.nl/nl/programma/archief/onder-de-vulkaan-feb-27"
+  },
+  {
     "title": "Regina Forte",
     "date": "2027-02-14",
     "source": "friesland.nl",
@@ -39852,7 +39445,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/josh-ritter-3/"
+    "url": "https://www.doornroosje.nl/event/josh-ritter-3/"
   },
   {
     "title": "KNOX",
@@ -40203,7 +39796,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/de-jukebox-20/"
+    "url": "https://www.doornroosje.nl/event/de-jukebox-20/"
   },
   {
     "title": "Debby Gerritsen, Eveline Stallaart en Ronald Giphart Over de liefde - de theatershow",
@@ -40269,6 +39862,19 @@
     "url": "https://www.concertgebouw.nl/concerten/46186369-gratis-lunchconcert-koninklijk-conservatorium",
     "cats": [
       "klassiek"
+    ]
+  },
+  {
+    "title": "Groningse film en verhalenmiddag",
+    "date": "2027-02-17",
+    "source": "visitgroningen",
+    "genre": "overig",
+    "city": "Onstwedde",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/4284436909/groningse-film-en-verhalenmiddag",
+    "category": "Film",
+    "cats": [
+      "film"
     ]
   },
   {
@@ -40572,6 +40178,15 @@
     ]
   },
   {
+    "title": "Confess",
+    "date": "2027-02-18",
+    "source": "paradiso",
+    "genre": "overig",
+    "time": "22:00",
+    "venue": "Paradiso, Amsterdam",
+    "url": "https://www.paradiso.nl/programma/confess/2961169"
+  },
+  {
     "title": "Confess || DIP Night",
     "date": "2027-02-18",
     "source": "paradiso",
@@ -40831,7 +40446,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/tinlicker/"
+    "url": "https://www.doornroosje.nl/event/tinlicker/"
   },
   {
     "title": "Van der Laan & Woe - Dinsdagmiddag",
@@ -41061,7 +40676,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/enslaved-solstafir/"
+    "url": "https://www.doornroosje.nl/event/enslaved-solstafir/"
   },
   {
     "title": "Erwin Nyhoff & The Prodigal Sons",
@@ -41137,12 +40752,12 @@
     ]
   },
   {
-    "title": "Jesper Lindell & The Brunnsvick Sounds",
+    "title": "Jesper Lindell & The Brunnsvik Sounds",
     "date": "2027-02-19",
     "source": "effenaar",
     "genre": "overig",
     "venue": "Café Wilhelmina, Eindhoven",
-    "url": "https://www.effenaar.nl/agenda/jesper-lindell-brunnsvick-sounds"
+    "url": "https://www.effenaar.nl/agenda/jesper-lindell-brunnsvik-sounds"
   },
   {
     "title": "Job Knoester",
@@ -41500,7 +41115,7 @@
     "venue": "Omnisport Apeldoorn",
     "city": "Apeldoorn",
     "province": "Gelderland",
-    "url": "https://omnisport.nl/agenda/asics-nk-indoor?event_date=20270220&start_time=1796727600&end_time=1796752800",
+    "url": "https://omnisport.nl/agenda/asics-nk-indoor?event_date=20270220&start_time=1796900400&end_time=1796925600",
     "cats": [
       "sport"
     ]
@@ -41657,7 +41272,8 @@
     "subtitle": "Een billenavontuur voor klein en groot.",
     "category": "uitje",
     "cats": [
-      "vb kids"
+      "vb kids",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -42012,7 +41628,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/oh-voyage/"
+    "url": "https://www.doornroosje.nl/event/oh-voyage/"
   },
   {
     "title": "Only Joling - The Final Countdown",
@@ -42155,7 +41771,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/tribe-2/"
+    "url": "https://www.doornroosje.nl/event/tribe-2/"
   },
   {
     "title": "TWOFACED",
@@ -42213,7 +41829,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/the-reytons/"
+    "url": "https://www.doornroosje.nl/event/the-reytons/"
   },
   {
     "title": "Themadagen Expressionisme",
@@ -42274,6 +41890,7 @@
     "date": "2027-02-20",
     "source": "princessehof",
     "genre": "overig",
+    "time": "12:30",
     "venue": "Keramiekmuseum Princessehof, Leeuwarden",
     "city": "Leeuwarden",
     "province": "Friesland",
@@ -42584,7 +42201,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/master-peace/"
+    "url": "https://www.doornroosje.nl/event/master-peace/"
   },
   {
     "title": "Mick Flannery",
@@ -43285,7 +42902,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/the-love-buzz/"
+    "url": "https://www.doornroosje.nl/event/the-love-buzz/"
   },
   {
     "title": "The Menzingers",
@@ -43301,7 +42918,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/the-rasmus/"
+    "url": "https://www.doornroosje.nl/event/the-rasmus/"
   },
   {
     "title": "This Is Lorelei",
@@ -44066,7 +43683,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/the-skints-2/"
+    "url": "https://www.doornroosje.nl/event/the-skints-2/"
   },
   {
     "title": "The Wytches",
@@ -44272,7 +43889,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/eosine/"
+    "url": "https://www.doornroosje.nl/event/eosine/"
   },
   {
     "title": "Familieconcert: Sofie en het wonder van Fez (6+)",
@@ -44319,7 +43936,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/heideroosjes-2/"
+    "url": "https://www.doornroosje.nl/event/heideroosjes-2/"
   },
   {
     "title": "Help pake en beppe de vakantie door!",
@@ -44398,7 +44015,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/kakkmaddafakka-3/"
+    "url": "https://www.doornroosje.nl/event/kakkmaddafakka-3/"
   },
   {
     "title": "Kans",
@@ -44734,7 +44351,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/bongloard/"
+    "url": "https://www.doornroosje.nl/event/bongloard/"
   },
   {
     "title": "Bosbeheer uitgelegd - Blauwe bos",
@@ -44846,7 +44463,8 @@
     "subtitle": "Familiemusical naar het wereldberoemde sprookje van Antoine de Saint-Exupéry.",
     "category": "uitje",
     "cats": [
-      "vb kids"
+      "vb kids",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -44855,7 +44473,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/fatoumata-diawara-2/"
+    "url": "https://www.doornroosje.nl/event/fatoumata-diawara-2/"
   },
   {
     "title": "Feestje op wielen XXL",
@@ -44953,7 +44571,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/jake-vaadeland-2/"
+    "url": "https://www.doornroosje.nl/event/jake-vaadeland-2/"
   },
   {
     "title": "Jan Beuving - Dekpunt",
@@ -45446,6 +45064,16 @@
     "url": "https://www.afaslive.nl/agenda/dominic-fike"
   },
   {
+    "title": "Emo’s Tijdgeest 1175-1237 in Ten Boer",
+    "date": "2027-02-28",
+    "source": "visitgroningen",
+    "genre": "Theater",
+    "city": "Ten Boer",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/3564241518/emo-s-tijdgeest-1175-1237-in-ten-boer",
+    "category": "Theatervoorstelling"
+  },
+  {
     "title": "Faulty Towers The Dining Experience",
     "date": "2027-02-28",
     "source": "friesland.nl",
@@ -45577,7 +45205,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/loreena-mckennitt/"
+    "url": "https://www.doornroosje.nl/event/loreena-mckennitt/"
   },
   {
     "title": "Lustrum: Kielzog & De Wereld",
@@ -45983,7 +45611,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/robert-finlay/"
+    "url": "https://www.doornroosje.nl/event/robert-finlay/"
   },
   {
     "title": "Selma Visscher Trekvogel",
@@ -46013,7 +45641,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/the-blend-4/"
+    "url": "https://www.doornroosje.nl/event/the-blend-4/"
   },
   {
     "title": "75 jaar Nederlands Studenten Orkest met Sjostakovitsj en Rachmaninoff",
@@ -46114,7 +45742,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/de-staat-16/"
+    "url": "https://www.doornroosje.nl/event/de-staat-16/"
   },
   {
     "title": "Edwin Winkels",
@@ -46236,7 +45864,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/rezn-2/"
+    "url": "https://www.doornroosje.nl/event/rezn-2/"
   },
   {
     "title": "Robert Finley",
@@ -46359,7 +45987,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/de-staat-13/"
+    "url": "https://www.doornroosje.nl/event/de-staat-13/"
   },
   {
     "title": "De Zilveren Bal 2027",
@@ -46404,7 +46032,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/droom-dit-2/"
+    "url": "https://www.doornroosje.nl/event/droom-dit-2/"
   },
   {
     "title": "Eivør",
@@ -46465,7 +46093,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/longo-longo/"
+    "url": "https://www.doornroosje.nl/event/longo-longo/"
   },
   {
     "title": "Luuk Weggemans",
@@ -46793,7 +46421,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/de-staat-14/"
+    "url": "https://www.doornroosje.nl/event/de-staat-14/"
   },
   {
     "title": "De wichter van Champ Clark | Theatergroep Waark",
@@ -46861,7 +46489,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/hallo-venray-4/"
+    "url": "https://www.doornroosje.nl/event/hallo-venray-4/"
   },
   {
     "title": "Heroes of Rock - Bert Heerink & André Becker",
@@ -46897,7 +46525,8 @@
     "category": "uitje",
     "cats": [
       "klein vanberesteyn",
-      "populaire muziek"
+      "populaire muziek",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -47142,6 +46771,14 @@
     "url": "https://www.atlastheater.nl/voorstellingen/scheepers-op-zn-scherpst-rob-scheepers-05-mrt/"
   },
   {
+    "title": "Sex Mask",
+    "date": "2027-03-05",
+    "source": "doornroosje",
+    "genre": "overig",
+    "venue": "Merleyn, Nijmegen",
+    "url": "https://www.doornroosje.nl/event/sex-mask/"
+  },
+  {
     "title": "Sven Ross",
     "date": "2027-03-05",
     "source": "paradiso",
@@ -47221,7 +46858,7 @@
     "subtitle": "Een van de veelzijdigste stemmen van Nederland in een fraaie bloemlezing van Ierse muziek.",
     "category": "uitje",
     "cats": [
-      "uitje"
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -47239,7 +46876,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/banji-2/"
+    "url": "https://www.doornroosje.nl/event/banji-2/"
   },
   {
     "title": "BarokOpera Amsterdam - INDIAN QUEENS from ABYA YALA",
@@ -47328,7 +46965,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/come-as-you-are-3/"
+    "url": "https://www.doornroosje.nl/event/come-as-you-are-3/"
   },
   {
     "title": "Céline Janssen",
@@ -47377,7 +47014,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/de-staat-15/"
+    "url": "https://www.doornroosje.nl/event/de-staat-15/"
   },
   {
     "title": "Dirk Scheele en Dikkie Dik - Zing, spring, miauw (2+)",
@@ -47854,6 +47491,15 @@
     "url": "https://denieuwekolk.nl/bieb/agenda/scratch-basisniveau-8-2"
   },
   {
+    "title": "Sex Mask",
+    "date": "2027-03-06",
+    "source": "paradiso",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Bitterzoet, Amsterdam",
+    "url": "https://www.paradiso.nl/programma/sex-mask/2961024"
+  },
+  {
     "title": "Sterke Koffie",
     "date": "2027-03-06",
     "source": "hedon",
@@ -48023,7 +47669,8 @@
     "subtitle": "‘Koning van de kleine zalen’ speelt liedjes over de Drents-Groningse Veenkolonies.",
     "category": "uitje",
     "cats": [
-      "oet grunn"
+      "oet grunn",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -48093,6 +47740,7 @@
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
     "url": "https://www.concertgebouw.nl/concerten/45744618-countertenor-tim-mead-zingt-de-mooiste-barokarias-van-monteverdi-tot-purcell",
+    "status": "uitverkocht",
     "cats": [
       "klassiek"
     ]
@@ -48458,7 +48106,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/smote/"
+    "url": "https://www.doornroosje.nl/event/smote/"
   },
   {
     "title": "The Doors Rising (UK)",
@@ -48649,7 +48297,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/pussy-riot-riot-days/"
+    "url": "https://www.doornroosje.nl/event/pussy-riot-riot-days/"
   },
   {
     "title": "Zing en Ontdek Beethoven",
@@ -49114,7 +48762,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155294&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155294&lang=en"
   },
   {
     "title": "Smote (UK) + support",
@@ -49173,7 +48821,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/wende-12/"
+    "url": "https://www.doornroosje.nl/event/wende-12/"
   },
   {
     "title": "Anniek Pheifer, Ali-Ben Horsting - De Erfenis - Toneelgroep Maastricht",
@@ -49512,7 +49160,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/omasta/"
+    "url": "https://www.doornroosje.nl/event/omasta/"
   },
   {
     "title": "Piet van Eeghen - De Lieve Vrede",
@@ -49587,7 +49235,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/wende-13/"
+    "url": "https://www.doornroosje.nl/event/wende-13/"
   },
   {
     "title": "35 JAOR OP PAD! - MOOI WARK – MONSTERS VAN DE ROCK ’N ROLL",
@@ -49962,7 +49610,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/meltheads-2/"
+    "url": "https://www.doornroosje.nl/event/meltheads-2/"
   },
   {
     "title": "Nachtwacht NITE, Club Guy & Roni, HIIIT, Het Muziek",
@@ -50013,7 +49661,8 @@
     "subtitle": "Met de Nederlandse topacteurs Waldemar Torenstra en Judith Noyons in een van de invloedrijkste toneelstukken ooit geschreven.",
     "category": "uitje",
     "cats": [
-      "toneel"
+      "toneel",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -50057,7 +49706,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/roosbeef-7/"
+    "url": "https://www.doornroosje.nl/event/roosbeef-7/"
   },
   {
     "title": "TROUWAMBTENAAR JEROEN SMITS - VAN STRAAT NAAR TOGA",
@@ -50127,7 +49776,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/wende-14/"
+    "url": "https://www.doornroosje.nl/event/wende-14/"
   },
   {
     "title": "Al het blauw van de hemel",
@@ -50164,7 +49813,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/basht/"
+    "url": "https://www.doornroosje.nl/event/basht/"
   },
   {
     "title": "Beach Party",
@@ -50250,7 +49899,8 @@
     "category": "uitje",
     "cats": [
       "cabaret",
-      "populaire muziek"
+      "populaire muziek",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -50273,6 +49923,15 @@
   },
   {
     "title": "Een avondje blues, swing en boogie door Ed Bakers Boogie Machine",
+    "date": "2027-03-13",
+    "source": "dorpshuisannen",
+    "genre": "overig",
+    "time": "20:00",
+    "venue": "Dorpshuis Annen",
+    "url": "https://www.dorpshuisannen.nl/voorstellingen"
+  },
+  {
+    "title": "Een avondje blues, swing en boogie door Ed Bakers and the Boogie Machine",
     "date": "2027-03-13",
     "source": "dorpshuisannen",
     "genre": "overig",
@@ -51033,7 +50692,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/kendall-lujan/"
+    "url": "https://www.doornroosje.nl/event/kendall-lujan/"
   },
   {
     "title": "Krystl",
@@ -51156,6 +50815,15 @@
     "time": "15:00",
     "venue": "Koornbeurs, Franeker",
     "url": "https://www.theaterdekoornbeurs.nl/voorstelling/10047644/trump/10362833"
+  },
+  {
+    "title": "ROSEYE",
+    "date": "2027-03-14",
+    "source": "paradiso",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Tolhuistuin, Amsterdam",
+    "url": "https://www.paradiso.nl/programma/roseye/2961005"
   },
   {
     "title": "Sam & Julia op avontuur (3+)",
@@ -51801,7 +51469,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/the-haunted-youth-2/"
+    "url": "https://www.doornroosje.nl/event/the-haunted-youth-2/"
   },
   {
     "title": "Will Linley",
@@ -51845,7 +51513,8 @@
     "subtitle": "Anna Sollewijn zingt op prachtige wijze Amy Winehouse en haar inspiratiebronnen.",
     "category": "uitje",
     "cats": [
-      "populaire muziek"
+      "populaire muziek",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -51926,7 +51595,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/dressed-like-boys-2/"
+    "url": "https://www.doornroosje.nl/event/dressed-like-boys-2/"
   },
   {
     "title": "Edwin Evers Band",
@@ -52368,7 +52037,8 @@
     "subtitle": "Een swingend en spannend avontuur voor het hele gezin.",
     "cats": [
       "musical",
-      "vb kids"
+      "vb kids",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -52516,7 +52186,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/personal-trainer-8/"
+    "url": "https://www.doornroosje.nl/event/personal-trainer-8/"
   },
   {
     "title": "Pokey LaFarge",
@@ -52561,6 +52231,15 @@
     "url": "https://denhaag.com/nl/agenda/ruben-hillen"
   },
   {
+    "title": "Solemn Brigham",
+    "date": "2027-03-19",
+    "source": "paradiso",
+    "genre": "overig",
+    "time": "19:30",
+    "venue": "Paradiso, Amsterdam",
+    "url": "https://www.paradiso.nl/programma/solemn-brigham/2960799"
+  },
+  {
     "title": "Somer Kamerorkest Mythische proporties in een aards formaat",
     "date": "2027-03-19",
     "source": "spotgroningen.nl",
@@ -52602,7 +52281,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/striptopia/"
+    "url": "https://www.doornroosje.nl/event/striptopia/"
   },
   {
     "title": "T & Sugah",
@@ -52954,7 +52633,8 @@
     "subtitle": "Tributeband speelt staalkaart uit de iconische carrière van The Beatles.",
     "category": "uitje",
     "cats": [
-      "populaire muziek"
+      "populaire muziek",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -52963,7 +52643,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/hans-dulfer-5/"
+    "url": "https://www.doornroosje.nl/event/hans-dulfer-5/"
   },
   {
     "title": "ISH Dance Collective",
@@ -53378,7 +53058,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/x-factor-hardcore-classics-2/"
+    "url": "https://www.doornroosje.nl/event/x-factor-hardcore-classics-2/"
   },
   {
     "title": "'t Aol Volk",
@@ -53513,7 +53193,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/davina-michelle-5/"
+    "url": "https://www.doornroosje.nl/event/davina-michelle-5/"
   },
   {
     "title": "De Kleine Zeemeermin (2+)",
@@ -54240,7 +53920,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/de-jukebox-21/"
+    "url": "https://www.doornroosje.nl/event/de-jukebox-21/"
   },
   {
     "title": "Getdown Services + Classic Trucks",
@@ -54515,7 +54195,8 @@
     "subtitle": "Humoristische special over de hormonale chaos van de overgang.",
     "category": "uitje",
     "cats": [
-      "cabaret"
+      "cabaret",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -54534,7 +54215,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/getdown-services/"
+    "url": "https://www.doornroosje.nl/event/getdown-services/"
   },
   {
     "title": "Het Hooge Woord",
@@ -54609,7 +54290,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/kiefer/"
+    "url": "https://www.doornroosje.nl/event/kiefer/"
   },
   {
     "title": "Matthäus-Passion",
@@ -54682,7 +54363,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/takeshis-cashew/"
+    "url": "https://www.doornroosje.nl/event/takeshis-cashew/"
   },
   {
     "title": "Teun van den Elzen - Ze moesten eens weten (try-out)",
@@ -54847,7 +54528,8 @@
     "subtitle": "Ontdek de geheimen van Bachs ‘Matthäus Passion’.",
     "category": "klassiek",
     "cats": [
-      "klassiek"
+      "klassiek",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -54875,7 +54557,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/eddie-9v/"
+    "url": "https://www.doornroosje.nl/event/eddie-9v/"
   },
   {
     "title": "Guido Spek: ‘Voor Spek en Bonen’",
@@ -55217,7 +54899,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/chest/"
+    "url": "https://www.doornroosje.nl/event/chest/"
   },
   {
     "title": "AWKWARD i",
@@ -55234,7 +54916,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/absynthe-minded-2/"
+    "url": "https://www.doornroosje.nl/event/absynthe-minded-2/"
   },
   {
     "title": "Ainrommer Oavend Eenrum",
@@ -55376,7 +55058,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/dubioza-kolektiv-5/"
+    "url": "https://www.doornroosje.nl/event/dubioza-kolektiv-5/"
   },
   {
     "title": "Eddy van der Ley + Gertjan Verbeek & Foppe de Haan",
@@ -55477,7 +55159,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/knives-2/"
+    "url": "https://www.doornroosje.nl/event/knives-2/"
   },
   {
     "title": "Kalandra + Finnegan Tui",
@@ -55582,7 +55264,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/morpheus-2/"
+    "url": "https://www.doornroosje.nl/event/morpheus-2/"
   },
   {
     "title": "Nieloefaar",
@@ -56262,7 +55944,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/bad-nerves-3/"
+    "url": "https://www.doornroosje.nl/event/bad-nerves-3/"
   },
   {
     "title": "Carter Sampson & Malcolm MacWatt",
@@ -56554,7 +56236,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/shaemless-3/"
+    "url": "https://www.doornroosje.nl/event/shaemless-3/"
   },
   {
     "title": "Someone Like Her",
@@ -56690,7 +56372,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/flaire-3/"
+    "url": "https://www.doornroosje.nl/event/flaire-3/"
   },
   {
     "title": "Francis van Broekhuizen",
@@ -57086,6 +56768,15 @@
     "time": "20:30",
     "venue": "De Nieuwe Kolk, Assen",
     "url": "https://denieuwekolk.nl/theater/agenda/firma-frictie"
+  },
+  {
+    "title": "Foute Feestje Met Q Music",
+    "date": "2027-04-02",
+    "source": "hedon",
+    "genre": "overig",
+    "time": "18:30",
+    "venue": "Hedon - Grote Zaal, Zwolle",
+    "url": "http://www.foutefeestje.nl/zwolle"
   },
   {
     "title": "GUUS MEEUWIS LIVE IN AHOY",
@@ -57714,7 +57405,8 @@
     "subtitle": "Aanstormende talenten brengen een eerbetoon aan de kracht en schoonheid van dans.",
     "category": "dans",
     "cats": [
-      "dans"
+      "dans",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -57945,7 +57637,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/rip-magic/"
+    "url": "https://www.doornroosje.nl/event/rip-magic/"
   },
   {
     "title": "Rapalje",
@@ -58059,6 +57751,17 @@
     "url": "https://www.tivolivredenburg.nl/agenda/79631953/voltage-03-04-2027"
   },
   {
+    "title": "Workshops Koperslaan & Ciseleren",
+    "date": "2027-04-03",
+    "source": "museumjoure",
+    "genre": "overig",
+    "time": "10:15",
+    "venue": "Museum Joure, Joure",
+    "city": "Joure",
+    "province": "Friesland",
+    "url": "https://www.museumjoure.nl/agenda/workshops-koperslaan-ciseleren-2/"
+  },
+  {
     "title": "Zuidwolde Live Event: Hét ultieme pop- en rockspektakel",
     "date": "2027-04-03",
     "source": "drenthe.nl",
@@ -58159,7 +57862,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/boundaries/"
+    "url": "https://www.doornroosje.nl/event/boundaries/"
   },
   {
     "title": "Concert van Tom Mank, Sera Smolen & Friends",
@@ -58672,7 +58375,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/frans-kalf/"
+    "url": "https://www.doornroosje.nl/event/frans-kalf/"
   },
   {
     "title": "Gabriel Ríos, Augusto Bracho & Ruben Samama present: Sietepè",
@@ -58873,7 +58576,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/the-blend-6/"
+    "url": "https://www.doornroosje.nl/event/the-blend-6/"
   },
   {
     "title": "Vlieg met me mee — Simone Kleinsma, Brigitte Heitzer, Lisa Schol e.a.",
@@ -58944,7 +58647,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/chefspecial-10/"
+    "url": "https://www.doornroosje.nl/event/chefspecial-10/"
   },
   {
     "title": "De Gele Duikmachine (4+)",
@@ -59140,7 +58843,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/ao-2/"
+    "url": "https://www.doornroosje.nl/event/ao-2/"
   },
   {
     "title": "Adams, Reich en Glass",
@@ -59258,7 +58961,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/jim-gardner/"
+    "url": "https://www.doornroosje.nl/event/jim-gardner/"
   },
   {
     "title": "Julián Fontalvo - The Imitator",
@@ -59645,6 +59348,15 @@
     ]
   },
   {
+    "title": "Fenix Festival",
+    "date": "2027-04-09",
+    "source": "neushoorn",
+    "genre": "overig",
+    "time": "19:30",
+    "venue": "Neushoorn, Leeuwarden",
+    "url": "https://neushoorn.nl/events/fenix-festival"
+  },
+  {
     "title": "Fimme Bakker",
     "date": "2027-04-09",
     "source": "denieuwekolk.nl",
@@ -59982,7 +59694,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/sinizter-x-zombiez/"
+    "url": "https://www.doornroosje.nl/event/sinizter-x-zombiez/"
   },
   {
     "title": "The Bodyguard - de Musical",
@@ -60579,7 +60291,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/shtepi/"
+    "url": "https://www.doornroosje.nl/event/shtepi/"
   },
   {
     "title": "Skroetfest 2027",
@@ -60976,7 +60688,8 @@
     "cats": [
       "dans",
       "klassiek",
-      "klein vanberesteyn"
+      "klein vanberesteyn",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -60986,6 +60699,15 @@
     "genre": "overig",
     "venue": "TivoliVredenburg, Utrecht",
     "url": "https://www.tivolivredenburg.nl/agenda/20000149/kleutersinfonietta-stuiterstokken-4-11-04-2027"
+  },
+  {
+    "title": "LOOP Leeuwarden 2027",
+    "date": "2027-04-11",
+    "source": "friesland.nl",
+    "genre": "overig",
+    "city": "Leeuwarden",
+    "province": "Friesland",
+    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3407698695/loop-leeuwarden-2027"
   },
   {
     "title": "Lieven Scheire Robots",
@@ -61191,7 +60913,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/uuhai/"
+    "url": "https://www.doornroosje.nl/event/uuhai/"
   },
   {
     "title": "Werktuig Het Hoorspel",
@@ -61921,7 +61643,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/ruben-hillen/"
+    "url": "https://www.doornroosje.nl/event/ruben-hillen/"
   },
   {
     "title": "Rue Oberkampf",
@@ -62307,7 +62029,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/max-cooper/"
+    "url": "https://www.doornroosje.nl/event/max-cooper/"
   },
   {
     "title": "Michael Jackson Project ft. Jared Grant",
@@ -62481,7 +62203,8 @@
     "subtitle": "Intieme muziekshow vol persoonlijke herinneringen.",
     "category": "uitje",
     "cats": [
-      "populaire muziek"
+      "populaire muziek",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -62826,7 +62549,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/islandman-2/"
+    "url": "https://www.doornroosje.nl/event/islandman-2/"
   },
   {
     "title": "Ivgi&Greben",
@@ -62910,7 +62633,8 @@
     "subtitle": "Max van den Burg haalt je uit je comfortzone op ‘pantoffels on speed’.",
     "category": "uitje",
     "cats": [
-      "cabaret"
+      "cabaret",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -63272,7 +62996,8 @@
     "url": "https://www.vanberesteyn.nl/programma/dirk-scheele-3/",
     "subtitle": "Dirk en Dikkie dansen de Poezendans, spelen verstoppertje en drinken limonade met prik.",
     "cats": [
-      "vb kids"
+      "vb kids",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -63751,6 +63476,15 @@
     "url": "https://www.tivolivredenburg.nl/agenda/48788021/schoolconcert-metropole-orkest-met-joel-dominos-groep-7-8-19-04-2027"
   },
   {
+    "title": "Shallow Alcove",
+    "date": "2027-04-19",
+    "source": "paradiso",
+    "genre": "overig",
+    "time": "19:30",
+    "venue": "Paradiso, Amsterdam",
+    "url": "https://www.paradiso.nl/programma/shallow-alcove/2959328"
+  },
+  {
     "title": "Yoke Lore",
     "date": "2027-04-19",
     "source": "melkweg",
@@ -63998,7 +63732,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/de-jukebox-22/"
+    "url": "https://www.doornroosje.nl/event/de-jukebox-22/"
   },
   {
     "title": "De grillige zee van Britten en Debussy met het Concertgebouworkest",
@@ -64086,6 +63820,15 @@
     "url": "https://www.theater.nl/julian-fontalvo-the-imitator?voorstelling=21-04-2027&editie=201962"
   },
   {
+    "title": "Kazdoura",
+    "date": "2027-04-21",
+    "source": "paradiso",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Bitterzoet, Amsterdam",
+    "url": "https://www.paradiso.nl/programma/kazdoura/2961657"
+  },
+  {
     "title": "Kim Wilde",
     "date": "2027-04-21",
     "source": "paard",
@@ -64104,6 +63847,14 @@
     "time": "20:30",
     "venue": "Tolhuistuin, Amsterdam",
     "url": "https://www.paradiso.nl/programma/kingongolo-kiniata/2949586"
+  },
+  {
+    "title": "LUNA KILLS",
+    "date": "2027-04-21",
+    "source": "effenaar",
+    "genre": "overig",
+    "venue": "Effenaar, Eindhoven",
+    "url": "https://www.effenaar.nl/agenda/luna-kills-2027"
   },
   {
     "title": "Luwten",
@@ -64274,7 +64025,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/blackout-problems/"
+    "url": "https://www.doornroosje.nl/event/blackout-problems/"
   },
   {
     "title": "Brett Young",
@@ -64337,7 +64088,8 @@
     "subtitle": "Nieuwe show vol intimiteit, spektakel en muzikale veelzijdigheid.",
     "category": "uitje",
     "cats": [
-      "populaire muziek"
+      "populaire muziek",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -64489,7 +64241,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/kingongolo-kiniata/"
+    "url": "https://www.doornroosje.nl/event/kingongolo-kiniata/"
   },
   {
     "title": "Luwten",
@@ -64690,6 +64442,19 @@
     "url": "https://denieuwekolk.nl/theater/agenda/anneke-van-giersbergen"
   },
   {
+    "title": "Bob Color's Sixties Soul Show",
+    "date": "2027-04-23",
+    "source": "iduna",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Iduna, Drachten",
+    "city": "Drachten",
+    "province": "Friesland",
+    "url": "https://iduna.nl/agenda/bob-colors-sixties-soul-show/",
+    "price": "€ 21 vvk, € 25 deur",
+    "subtitle": "40-jarig jubileumconcert-tour"
+  },
+  {
     "title": "Classical Highlights: Operaklassiekers door Sophia Burgos en Linard Vrielink",
     "date": "2027-04-23",
     "source": "concertgebouw",
@@ -64846,7 +64611,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/kensington-5/"
+    "url": "https://www.doornroosje.nl/event/kensington-5/"
   },
   {
     "title": "Kim Wilde",
@@ -65050,6 +64815,14 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/1382012001/stef-bos-2027"
   },
   {
+    "title": "Suzane",
+    "date": "2027-04-23",
+    "source": "melkweg",
+    "genre": "overig",
+    "venue": "Melkweg, Amsterdam",
+    "url": "https://www.melkweg.nl/nl/agenda/suzane-23-04-2027/"
+  },
+  {
     "title": "Tim Knol - Wanderings",
     "date": "2027-04-23",
     "source": "theaterroden",
@@ -65199,7 +64972,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/do-nothing/"
+    "url": "https://www.doornroosje.nl/event/do-nothing/"
   },
   {
     "title": "Donar Groningen - Partena Professional Okapi Aalst",
@@ -65546,7 +65319,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/politie-warnsveld-5/"
+    "url": "https://www.doornroosje.nl/event/politie-warnsveld-5/"
   },
   {
     "title": "Proms: The Four Seasons",
@@ -65843,7 +65616,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/ghostkid-1/"
+    "url": "https://www.doornroosje.nl/event/ghostkid-1/"
   },
   {
     "title": "Iolanta",
@@ -66479,7 +66252,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/jett-rebel-13/"
+    "url": "https://www.doornroosje.nl/event/jett-rebel-13/"
   },
   {
     "title": "Josua Peter",
@@ -66487,7 +66260,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/josua-peter/"
+    "url": "https://www.doornroosje.nl/event/josua-peter/"
   },
   {
     "title": "Karsu",
@@ -66517,7 +66290,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/moss-2/"
+    "url": "https://www.doornroosje.nl/event/moss-2/"
   },
   {
     "title": "Nastaran Razawi Khorasani, Milou van Duijnhoven - The Scream - Theater Utrecht",
@@ -66972,7 +66745,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/tiny-habits/"
+    "url": "https://www.doornroosje.nl/event/tiny-habits/"
   },
   {
     "title": "Van Bach tot Händel met het Concertgebouworkest",
@@ -67553,7 +67326,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/luwten/"
+    "url": "https://www.doornroosje.nl/event/luwten/"
   },
   {
     "title": "Morgan Jay",
@@ -67650,7 +67423,8 @@
     "subtitle": "Nieuwe familiemusical vol aanstekelijke liedjes en kleurrijke personages.",
     "cats": [
       "musical",
-      "vb kids"
+      "vb kids",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -67682,7 +67456,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/zoe-livay-2/"
+    "url": "https://www.doornroosje.nl/event/zoe-livay-2/"
   },
   {
     "title": "sc Heerenveen - FC Utrecht",
@@ -67945,7 +67719,8 @@
     "url": "https://www.vanberesteyn.nl/programma/meneer-monster/",
     "subtitle": "Ze zijn weer terug! Na het grote succes van ‘De Waanzinnige Boomhut van 13 Verdiepingen’ – dat de ZAPP Theaterprijs en een Zilveren...",
     "cats": [
-      "vb kids"
+      "vb kids",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -68049,7 +67824,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/snayx-2/"
+    "url": "https://www.doornroosje.nl/event/snayx-2/"
   },
   {
     "title": "Spraakmakers",
@@ -68395,7 +68170,8 @@
     "cats": [
       "klein vanberesteyn",
       "muziektheater",
-      "toneel"
+      "toneel",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -68423,7 +68199,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/sonic-whip-2027-1/"
+    "url": "https://www.doornroosje.nl/event/sonic-whip-2027-1/"
   },
   {
     "title": "Starman: Heroes - 50 Years Tour",
@@ -68731,7 +68507,8 @@
     "subtitle": "Scherpe humor, een flinke portie straatwijsheid en onverwachte inzichten.",
     "category": "uitje",
     "cats": [
-      "cabaret"
+      "cabaret",
+      "vip-kaart vriendenloterij"
     ]
   },
   {
@@ -68846,7 +68623,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/sonic-whip-2027/"
+    "url": "https://www.doornroosje.nl/event/sonic-whip-2027/"
   },
   {
     "title": "Stereo MC's",
@@ -70063,6 +69840,14 @@
     "url": "https://www.theater.nl/theaterlezing-maarten-van-rossem?voorstelling=13-05-2027&editie=197186"
   },
   {
+    "title": "Valerie June",
+    "date": "2027-05-13",
+    "source": "doornroosje",
+    "genre": "overig",
+    "venue": "Doornroosje, Nijmegen",
+    "url": "https://www.doornroosje.nl/event/valerie-june-2/"
+  },
+  {
     "title": "80's New Wave Night: Depeche Mood + Pure Kult + The Mistress of Jersey",
     "date": "2027-05-14",
     "source": "neushoorn",
@@ -70280,6 +70065,14 @@
     "genre": "overig",
     "venue": "TivoliVredenburg, Utrecht",
     "url": "https://www.tivolivredenburg.nl/agenda/13411676/lunchconcert-klassiek-14-05-2027"
+  },
+  {
+    "title": "Morad",
+    "date": "2027-05-14",
+    "source": "afaslive",
+    "genre": "overig",
+    "venue": "AFAS Live, Amsterdam",
+    "url": "https://www.afaslive.nl/agenda/morad"
   },
   {
     "title": "Nienke Leone",
@@ -70566,6 +70359,16 @@
     "genre": "overig",
     "venue": "TivoliVredenburg, Utrecht",
     "url": "https://www.tivolivredenburg.nl/agenda/63279955/bezin-met-bach-alicja-gescinska-15-05-2027"
+  },
+  {
+    "title": "Bløf",
+    "date": "2027-05-15",
+    "source": "visitgroningen",
+    "genre": "Muziek",
+    "city": "Groningen",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/3171141536/blof-9",
+    "category": "Muziek overig"
   },
   {
     "title": "Canondagen: Help mee op de prehistorische boerderij",
@@ -71510,7 +71313,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/dragged-into-sunlight/"
+    "url": "https://www.doornroosje.nl/event/dragged-into-sunlight/"
   },
   {
     "title": "Jamie Fine",
@@ -71629,7 +71432,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/de-jukebox-23/"
+    "url": "https://www.doornroosje.nl/event/de-jukebox-23/"
   },
   {
     "title": "Elias De Bruyne - One night with Elias",
@@ -72081,6 +71884,15 @@
     ]
   },
   {
+    "title": "Bell X1",
+    "date": "2027-05-21",
+    "source": "paradiso",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Tolhuistuin, Amsterdam",
+    "url": "https://www.paradiso.nl/programma/bell-x1/2961619"
+  },
+  {
     "title": "Carmina Burana",
     "date": "2027-05-21",
     "source": "rotterdamsphilharmonisch",
@@ -72122,6 +71934,15 @@
     "category": "Theater overig"
   },
   {
+    "title": "Dire Straits Tribute",
+    "date": "2027-05-21",
+    "source": "drenthe.nl",
+    "genre": "Muziek",
+    "city": "Hoogeveen",
+    "province": "Drenthe",
+    "url": "https://www.drenthe.nl/evenementen-activiteiten/2549758308/dire-straits-tribute"
+  },
+  {
     "title": "Evergreen Top 1000 Live!, Joep Onderdelinden - Evergreen top 1000 live! - Golden Songs",
     "date": "2027-05-21",
     "source": "lawei",
@@ -72146,7 +71967,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/gang-of-four/"
+    "url": "https://www.doornroosje.nl/event/gang-of-four/"
   },
   {
     "title": "Gimme! Gimme! Gimme! Abba Tribute",
@@ -72347,7 +72168,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/bdrmm-2/"
+    "url": "https://www.doornroosje.nl/event/bdrmm-2/"
   },
   {
     "title": "ABBA The Music",
@@ -72624,7 +72445,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/sunn-o-2/"
+    "url": "https://www.doornroosje.nl/event/sunn-o-2/"
   },
   {
     "title": "Schuurfeest KPJ De Marne",
@@ -73359,6 +73180,16 @@
     "url": "https://denieuwekolk.nl/theater/agenda/jay-francis"
   },
   {
+    "title": "John Bramwell",
+    "date": "2027-05-27",
+    "source": "visitgroningen",
+    "genre": "Muziek",
+    "city": "Groningen",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/3389323062/john-bramwell",
+    "category": "Muziek overig"
+  },
+  {
     "title": "Kermis Lemmer tijdens Lemmer AHOY",
     "date": "2027-05-27",
     "source": "friesland.nl",
@@ -73764,6 +73595,15 @@
     "url": "https://www.debontewever.nl/nl/events/assen-card-convention-2027"
   },
   {
+    "title": "BLØF",
+    "date": "2027-05-29",
+    "source": "013",
+    "genre": "overig",
+    "time": "20:00",
+    "venue": "013, Tilburg",
+    "url": "https://www.013.nl/programma/164734/bløf"
+  },
+  {
     "title": "BRONKA RUINING PARADISO",
     "date": "2027-05-29",
     "source": "paradiso",
@@ -73778,7 +73618,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/bassolino-2/"
+    "url": "https://www.doornroosje.nl/event/bassolino-2/"
   },
   {
     "title": "Brahms' Derde en Elgars Vioolconcert met Nikolaj Szeps-Znaider",
@@ -74514,6 +74354,15 @@
     "url": "https://www.paradiso.nl/programma/kaya-maartje/2955146"
   },
   {
+    "title": "billy woods + Kenny Segal",
+    "date": "2027-06-02",
+    "source": "paradiso",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Paradiso, Amsterdam",
+    "url": "https://www.paradiso.nl/programma/billy-woods-kenny-segal/2960943"
+  },
+  {
     "title": "20 jaar 3JS",
     "date": "2027-06-03",
     "source": "lawei",
@@ -75210,7 +75059,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/cake/"
+    "url": "https://www.doornroosje.nl/event/cake/"
   },
   {
     "title": "Fall Out Boy: Twilight of the Punks",
@@ -75445,6 +75294,14 @@
     ]
   },
   {
+    "title": "Marc Scibilia",
+    "date": "2027-06-10",
+    "source": "melkweg",
+    "genre": "overig",
+    "venue": "Melkweg, Amsterdam",
+    "url": "https://www.melkweg.nl/nl/agenda/marc-scibilia-10-06-2027/"
+  },
+  {
     "title": "Route du Soleil",
     "date": "2027-06-10",
     "source": "visitgroningen",
@@ -75596,7 +75453,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Merleyn, Nijmegen",
-    "url": "https://doornroosje.nl/event/the-grogans/"
+    "url": "https://www.doornroosje.nl/event/the-grogans/"
   },
   {
     "title": "VB NEXT filmavond",
@@ -75719,7 +75576,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/smells-like-80s-7/"
+    "url": "https://www.doornroosje.nl/event/smells-like-80s-7/"
   },
   {
     "title": "Speciaalbierfestival Hardenberg (vooraankondiging)",
@@ -75797,6 +75654,16 @@
     "cats": [
       "klassiek"
     ]
+  },
+  {
+    "title": "Dweezil Zappa - 20 Years Live - Like Father Like Son",
+    "date": "2027-06-13",
+    "source": "visitgroningen",
+    "genre": "Muziek",
+    "city": "Groningen",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/1393403532/dweezil-zappa-20-years-live-like-father-like-son",
+    "category": "Muziek overig"
   },
   {
     "title": "Feestweek Sinoan Harkema",
@@ -75939,7 +75806,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/de-jukebox-24/"
+    "url": "https://www.doornroosje.nl/event/de-jukebox-24/"
   },
   {
     "title": "Hardenberger Vierdaagse en Klepperstadtocht (vooraankondiging)",
@@ -75977,8 +75844,17 @@
     "genre": "Muziek",
     "city": "Groningen",
     "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/996266446/man-in-the-mirror-a-tribute-to-michael-jackson-1",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/1765137938/man-in-the-mirror-a-tribute-to-michael-jackson",
     "category": "Muziektheater"
+  },
+  {
+    "title": "Mei-inoar lêze (samenlezen) Akkrum-Nes",
+    "date": "2027-06-16",
+    "source": "friesland.nl",
+    "genre": "overig",
+    "city": "Akkrum",
+    "province": "Friesland",
+    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/719009853/mei-inoar-leze-samenlezen-akkrum-nes"
   },
   {
     "title": "Orgelwoensdag Concert: Simon Woord",
@@ -76605,6 +76481,15 @@
     ]
   },
   {
+    "title": "Handwerkcafé",
+    "date": "2027-06-24",
+    "source": "friesland.nl",
+    "genre": "overig",
+    "city": "Drachten",
+    "province": "Friesland",
+    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3970776751/handwerkcafe-1"
+  },
+  {
     "title": "Het Hooge Woord",
     "date": "2027-06-24",
     "source": "drenthe.nl",
@@ -76643,6 +76528,15 @@
     "city": "Leeuwarden",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2679642165/anton-de-kom-mijn-vader"
+  },
+  {
+    "title": "Daughtry",
+    "date": "2027-06-25",
+    "source": "hedon",
+    "genre": "overig",
+    "time": "18:30",
+    "venue": "Hedon - Grote Zaal, Zwolle",
+    "url": "https://shop.tickets.cm.com/?productid=dc39f7ed-dd25-e465-cd41-de4a328ad42f"
   },
   {
     "title": "Harry Potter and the Philosopher's Stone in Concert",
@@ -76813,6 +76707,14 @@
     "cats": [
       "evenement"
     ]
+  },
+  {
+    "title": "Daughtry",
+    "date": "2027-06-27",
+    "source": "melkweg",
+    "genre": "overig",
+    "venue": "Melkweg, Amsterdam",
+    "url": "https://www.melkweg.nl/nl/agenda/daughtry-27-06-2027/"
   },
   {
     "title": "Dorpsfeest Anjum 🥳",
@@ -77012,6 +76914,15 @@
     "cats": [
       "evenement"
     ]
+  },
+  {
+    "title": "Zelf asperges steken",
+    "date": "2027-06-30",
+    "source": "drenthe.nl",
+    "genre": "overig",
+    "city": "Nieuw-Amsterdam",
+    "province": "Drenthe",
+    "url": "https://www.drenthe.nl/evenementen-activiteiten/1095844238/steek-uw-eigen-asperges"
   },
   {
     "title": "Bedrijvenvoetbal Bedum",
@@ -77419,6 +77330,14 @@
     ]
   },
   {
+    "title": "Chuwi",
+    "date": "2027-07-10",
+    "source": "melkweg",
+    "genre": "overig",
+    "venue": "Melkweg, Amsterdam",
+    "url": "https://www.melkweg.nl/nl/agenda/chuwi-10-07-2027/"
+  },
+  {
     "title": "Marktconcert Jacobikerk Uithuizen",
     "date": "2027-07-10",
     "source": "visitgroningen",
@@ -77532,6 +77451,14 @@
     "province": "Drenthe",
     "url": "https://www.hunebedcentrum.eu/events/stappen-langs-stenen-een-geologische-audiowandeling/",
     "subtitle": "Stappen langs stenen - een geologische audiowandeling Een geologische wandeling met audio waarbij Gerrit Eggink, vrijwilliger bij het Hunebedcentrum, je meeneemt langs diverse…"
+  },
+  {
+    "title": "Frieren - Beyond Journey's End",
+    "date": "2027-07-13",
+    "source": "afaslive",
+    "genre": "overig",
+    "venue": "AFAS Live, Amsterdam",
+    "url": "https://www.afaslive.nl/agenda/frieren-beyond-journeys-end"
   },
   {
     "title": "Boerenmarkt Woudsend",
@@ -78121,7 +78048,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/neurosis-2/"
+    "url": "https://www.doornroosje.nl/event/neurosis-2/"
   },
   {
     "title": "Gondelvaart Aldeboarn",
@@ -78794,7 +78721,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/dotan-7/"
+    "url": "https://www.doornroosje.nl/event/dotan-7/"
   },
   {
     "title": "Edwin Spieard",
@@ -79241,7 +79168,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/karnivool/"
+    "url": "https://www.doornroosje.nl/event/karnivool/"
   },
   {
     "title": "Lebanon Hanover",
@@ -79913,7 +79840,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/septicflesh-old-mans-child/"
+    "url": "https://www.doornroosje.nl/event/septicflesh-old-mans-child/"
   },
   {
     "title": "ABBA Gold",
@@ -80053,6 +79980,15 @@
     "cats": [
       "klassiek"
     ]
+  },
+  {
+    "title": "Jp Den Tex & Tineke Schoemaker",
+    "date": "2027-10-29",
+    "source": "hedon",
+    "genre": "overig",
+    "time": "18:30",
+    "venue": "Hedon - Kleine Zaal, Zwolle",
+    "url": "https://shop.tickets.cm.com/405f8da3-2b5b-c027-6c8f-3394cc6a42f1"
   },
   {
     "title": "Tröckener Kecks",
@@ -80259,6 +80195,14 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/2600143333/grenzeloos-lunchplank"
   },
   {
+    "title": "HAEVN",
+    "date": "2027-11-07",
+    "source": "afaslive",
+    "genre": "overig",
+    "venue": "AFAS Live, Amsterdam",
+    "url": "https://www.afaslive.nl/agenda/haevn"
+  },
+  {
     "title": "Trio Troika met muziek- verteltheater “uit de dagboeken van Sofia Tolstoi”",
     "date": "2027-11-07",
     "source": "drenthe.nl",
@@ -80273,7 +80217,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/level-42-5/"
+    "url": "https://www.doornroosje.nl/event/level-42-5/"
   },
   {
     "title": "Live op zondag",
@@ -80299,7 +80243,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/10cc-2/"
+    "url": "https://www.doornroosje.nl/event/10cc-2/"
   },
   {
     "title": "Le Guess Who? 2027 | Passe-partout",
@@ -80353,7 +80297,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/bettie-serveert-4/"
+    "url": "https://www.doornroosje.nl/event/bettie-serveert-4/"
   },
   {
     "title": "Intocht Sinterklaas",
@@ -81088,7 +81032,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/kovacs-4/"
+    "url": "https://www.doornroosje.nl/event/kovacs-4/"
   },
   {
     "title": "Roger Waters Presents LEGACY",
@@ -81264,7 +81208,7 @@
     "source": "doornroosje",
     "genre": "overig",
     "venue": "Doornroosje, Nijmegen",
-    "url": "https://doornroosje.nl/event/trockener-kecks/"
+    "url": "https://www.doornroosje.nl/event/trockener-kecks/"
   },
   {
     "title": "Zing mee met het maandelijkse Projectkoor VocalUp Friesland, Koor zang!",
