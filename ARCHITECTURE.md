@@ -862,6 +862,16 @@ Alles na de scrapers is in een `try/except` gezet: een fout daar laat de run noo
 geen actieve bot-controle passeren): `decisions.md` 2026-11-29 'Beleid'.
 
 
+**Aparte dagtaak voor Tivoli (sinds 2026-12-11, besluit Michiel, overleg 41)**: Windows Taakplanner-taak "uitjes-agenda-tivoli" draait
+elke **dag om 14:00** `tivoli_refresh.ps1`: alleen `scrape_tivolivredenburg.py` → `events_db.py export` → `gen_uitjes.py`, daarna
+commit+push van ALLEEN `events_categorized.json` en `index.html` (bericht 'tivoli refresh <datum>'). Reden: Tivoli geeft 's nachts om 03:00 een
+Cloudflare-challenge (`cf-mitigated: challenge`) en overdag met dezelfde gewone aanvraag `200`; we omzeilen niets. Veiligheid: staan er andere
+ongecommitte wijzigingen aan gevolgde bestanden in de werkmap (werk onderweg), dan wordt niet gecommit en niet gepusht (de run logt dat).
+Let op: een `git push` neemt ook alle andere lokale, nog niet gepushte commits mee. Zelfde instellingen als de nachttaak (Interactive,
+Limited, `StartWhenAvailable`, 1 uur tijdslimiet); log in `refresh_log.txt` (blok '=== Start tivoli-refresh'). De nachtrun blijft Tivoli ook
+proberen (geblokkeerd = bestaande rijen blijven staan). Terugdraaien: `Unregister-ScheduledTask -TaskName "uitjes-agenda-tivoli" -Confirm:$false`
+(het script kan blijven staan); er is geen bestaande waarde overschreven, het is een nieuwe taak.
+
 **Zonder AI**: de taak is puur `schtasks`/Taakplanner + een PowerShell-script,
 geen Cowork-sessie of Claude bij betrokken — sluit aan bij het einddoel
 "wekelijkse refresh volledig no-ai-needed" (zie `decisions.md`).
