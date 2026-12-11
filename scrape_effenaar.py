@@ -49,7 +49,10 @@ def parse_hits(page: str) -> list[dict]:
     if not m:
         raise RuntimeError('geen __NEXT_DATA__ in de pagina (bot-controle of gewijzigde site); gestopt, niet omzeild')
     queries = json.loads(m.group(1))['props']['pageProps']['dehydrated']['queries']
-    collection = next(q for q in queries if q['queryKey'] == 'events-collection-nl')
+    # De sleutel was een string en is op 2026-12-10 een lijst geworden (['events-collection-nl']): beide vormen accepteren.
+    collection = next((q for q in queries if 'events-collection-nl' in (q['queryKey'] if isinstance(q['queryKey'], list) else [q['queryKey']])), None)
+    if collection is None:
+        raise RuntimeError(f"query 'events-collection-nl' niet gevonden; aanwezig: {[q['queryKey'] for q in queries]}")
     result = collection['state']['data']['pageData']['algolia']['serverState']['initialResults']['production_events']['results'][0]
     hits = result['hits']
     if result['nbPages'] != 1 or result['nbHits'] != len(hits):

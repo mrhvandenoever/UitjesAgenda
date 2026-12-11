@@ -30,6 +30,12 @@ De modus Bioscopen haalt het programma elke nacht bij BiosAgenda.nl (17 paginave
 2. **Eigen scrapers per bioscoop** (Pathé, Kinepolis, Vue, Luxor, enz.) als je niet van BiosAgenda wilt afhangen: 25 sites, meer onderhoud.
 3. **Ontbrekende zalen:** Cine Sneek is gesloten (31 mei 2026). Wel mogelijk: Filmhuis Sneek (elke dinsdag, eigen site) en Filmhuis Stiens (tweewekelijks). Wil je die erbij? Dan komen ze via een eigen scraper in de bioscopenmodus (ontwerp: twee bronnen in `bioscopen.json`). Franeker, Buinen en Schiermonnikoog: geen bioscoop of filmhuis gevonden.
 
+### 41. TivoliVredenburg: 's nachts een Cloudflare-challenge (nieuw 2026-12-11)
+Sinds 2026-11-30 haalt de nachtelijke run 0 events uit Tivoli: om 03:02 antwoordt Cloudflare met `cf-mitigated: challenge` ('Just a moment...'). Overdag geeft dezelfde aanvraag (eerlijke UA, geen trucs) gewoon `200`; met de hand gedraaid gaf dat 733 events. Ik omzeil niets en probeer niets anders dan een gewone aanvraag.
+1. **Eigen starttijd voor alleen Tivoli** (mijn voorstel): een aparte taak in de taakplanner overdag, bijvoorbeeld 14:00, die `scrape_tivolivredenburg.py` draait en de uitkomst commit. Dat is een systeemwijziging, dus alleen op jouw uitdrukkelijke verzoek.
+2. **Af en toe met de hand draaien** (zoals nu): Tivoli blijft dan tot de volgende keer op de laatste stand staan.
+3. **Laten vallen** en alleen de bestaande rijen laten verlopen.
+
 ## Status
 
-Laatste sessie: 2026-12-07. Samenvatting en de actuele open lijst: `plan.md`. Sessie-voor-sessie-geschiedenis: `decisions.md` (op datum) en git.
+Laatste sessie: 2026-12-11. Samenvatting en de actuele open lijst: `plan.md`. Sessie-voor-sessie-geschiedenis: `decisions.md` (op datum) en git.

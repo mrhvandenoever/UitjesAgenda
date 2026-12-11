@@ -99,7 +99,11 @@ def parse_activities(page: str) -> list[dict]:
     """Regels uit het blok tussen 'Activiteiten' en 'Exposities' op /actueel."""
     block = re.search(r'<strong>Activiteiten</strong>(.*?)<strong>Exposities</strong>', page, re.S)
     if not block:
-        raise RuntimeError("geen blok 'Activiteiten' op /actueel (structuur gewijzigd?)")
+        # Het museum haalt het blok weg zodra er geen activiteiten zijn (2026-12-10, na het Sinterklaashuis): dat is geen
+        # structuurwijziging. De kop 'Wisselexposities' op dezelfde pagina bewijst dat de pagina zelf nog klopt.
+        if 'Wisselexposities' in page:
+            return []
+        raise RuntimeError("geen blok 'Activiteiten' en geen kop 'Wisselexposities' op /actueel (structuur gewijzigd?)")
     items = []
     for para in re.findall(r'<p>(.*?)</p>', block.group(1), re.S):
         m = ACTIVITY_RE.fullmatch(toText(para))
