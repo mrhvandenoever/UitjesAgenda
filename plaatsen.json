@@ -309,6 +309,20 @@
    "provincie": "Friesland"
   }
  ],
+ "Broekhuizen": [
+  {
+   "gemeente": "Meppel",
+   "lat": 52.69752,
+   "lon": 6.26211,
+   "provincie": "Drenthe"
+  },
+  {
+   "gemeente": "Horst aan de Maas",
+   "lat": 51.47892,
+   "lon": 6.14534,
+   "provincie": "Limburg"
+  }
+ ],
  "Buinen": [
   {
    "gemeente": "Borger-Odoorn",
@@ -411,6 +425,14 @@
    "lat": 52.67044,
    "lon": 6.31508,
    "provincie": "Drenthe"
+  }
+ ],
+ "De Wilp": [
+  {
+   "gemeente": "Westerkwartier",
+   "lat": 53.11812,
+   "lon": 6.27075,
+   "provincie": "Groningen"
   }
  ],
  "Delfstrahuizen": [
@@ -735,6 +757,14 @@
    "lat": 52.84647,
    "lon": 6.18458,
    "provincie": "Drenthe"
+  }
+ ],
+ "Friens": [
+  {
+   "gemeente": "Leeuwarden",
+   "lat": 53.09826,
+   "lon": 5.8,
+   "provincie": "Friesland"
   }
  ],
  "Frieschepalen": [
@@ -1668,6 +1698,14 @@
    "gemeente": "Ooststellingwerf",
    "lat": 52.95883,
    "lon": 6.18112,
+   "provincie": "Friesland"
+  }
+ ],
+ "Nijega": [
+  {
+   "gemeente": "Smallingerland",
+   "lat": 53.1279,
+   "lon": 6.02759,
    "provincie": "Friesland"
   }
  ],
