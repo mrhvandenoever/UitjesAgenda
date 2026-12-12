@@ -1,7 +1,7 @@
 ﻿# tivoli_refresh.ps1 -- aparte dagtaak "uitjes-agenda-tivoli" (14:00), alleen TivoliVredenburg.
 #
-# Waarom: Tivoli zit 's nachts (03:00) achter een Cloudflare-challenge (cf-mitigated: challenge), overdag
-# geeft dezelfde gewone aanvraag met onze eerlijke UA 200 (decisions.md 2026-12-11, overleg 41). We omzeilen niets:
+# Waarom: Tivoli geeft in de geplande taak een Cloudflare-challenge (cf-mitigated: challenge), 's nachts EN overdag (2026-12-12), terwijl
+# dezelfde scraper vanuit een interactieve shell 200 geeft (decisions.md 2026-12-12). We omzeilen niets:
 # dit is dezelfde scraper op een ander tijdstip. Geen AI.
 #
 # Draait scrape_tivolivredenburg.py, exporteert, bouwt index.html en commit+pusht ALLEEN events_categorized.json en
@@ -33,6 +33,8 @@ function Invoke-Step($label, [scriptblock]$cmd) {
 }
 
 Log "=== Start tivoli-refresh (dagtaak) ==="
+# Diagnose (2026-12-12): in de taak wordt Tivoli geblokkeerd, vanuit een interactieve shell niet. Leg vast waarin ze verschillen.
+Log ("diagnose: python={0}; gebruiker={1}; SSLKEYLOGFILE=[{2}]; HTTPS_PROXY=[{3}]; sessie={4}" -f (Get-Command python).Source, $env:USERNAME, $env:SSLKEYLOGFILE, $env:HTTPS_PROXY, $env:SESSIONNAME)
 Invoke-Step 'scrape_tivolivredenburg.py' { python scrape_tivolivredenburg.py }
 Invoke-Step 'events_db.py export' { python events_db.py export }
 Invoke-Step 'gen_uitjes.py' { python gen_uitjes.py }
