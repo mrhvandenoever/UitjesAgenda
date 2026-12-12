@@ -43,6 +43,12 @@ from ssl_fix import create_context
 from parallel_fetch import fetch_batches
 
 SSL_CTX = create_context()
+# Een eigen context mist twee TLS-extensies die http.client zelf zet als je GEEN context meegeeft: ALPN ('http/1.1') en
+# post_handshake_auth. In de geplande taak gaf Cloudflare daardoor een challenge (403, `cf-mitigated: challenge`), terwijl de
+# standaardcontext 200 kreeg; gemeten 2026-12-12: alleen post_handshake_auth was nodig (decisions.md). Dit herstelt het
+# standaardgedrag van urllib; er wordt geen browser nagebootst en niets omzeild. Blijft er een challenge, dan stoppen we zoals voorheen.
+SSL_CTX.set_alpn_protocols(['http/1.1'])
+SSL_CTX.post_handshake_auth = True
 
 SOURCE   = 'tivolivredenburg'
 BASE_URL = 'https://www.tivolivredenburg.nl/agenda/'

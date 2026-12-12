@@ -865,7 +865,7 @@ geen actieve bot-controle passeren): `decisions.md` 2026-11-29 'Beleid'.
 **Aparte dagtaak voor Tivoli (sinds 2026-12-11, besluit Michiel, overleg 41)**: Windows Taakplanner-taak "uitjes-agenda-tivoli" draait
 elke **dag om 14:00** `tivoli_refresh.ps1`: alleen `scrape_tivolivredenburg.py` → `events_db.py export` → `gen_uitjes.py`, daarna
 commit+push van ALLEEN `events_categorized.json` en `index.html` (bericht 'tivoli refresh <datum>'). Reden: Tivoli geeft 's nachts om 03:00 een
-Cloudflare-challenge (`cf-mitigated: challenge`). LET OP (2026-12-12): ook deze dagtaak wordt geblokkeerd, terwijl dezelfde scraper vanuit een interactieve shell werkt; het ligt aan de taakomgeving, niet aan het tijdstip (decisions.md 2026-12-12). We omzeilen niets. Veiligheid: staan er andere
+Cloudflare-challenge (`cf-mitigated: challenge`). LET OP (2026-12-12): de oorzaak bleek niet het tijdstip maar een ontbrekende TLS-extensie in de eigen SSL-context van de scraper (opgelost, decisions.md 2026-12-12); de dagtaak is daarmee waarschijnlijk overbodig (plan.md). Veiligheid: staan er andere
 ongecommitte wijzigingen aan gevolgde bestanden in de werkmap (werk onderweg), dan wordt niet gecommit en niet gepusht (de run logt dat).
 Let op: een `git push` neemt ook alle andere lokale, nog niet gepushte commits mee. Zelfde instellingen als de nachttaak (Interactive,
 Limited, `StartWhenAvailable`, 1 uur tijdslimiet); log in `refresh_log.txt` (blok '=== Start tivoli-refresh'). De nachtrun blijft Tivoli ook
