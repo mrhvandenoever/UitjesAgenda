@@ -1638,16 +1638,6 @@
     ]
   },
   {
-    "title": "De Landbouwbeurs",
-    "date": "2026-12-09",
-    "source": "friesland.nl",
-    "genre": "overig",
-    "date_end": "2026-12-11",
-    "city": "Leeuwarden",
-    "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1837511192/de-landbouwbeurs-2"
-  },
-  {
     "title": "EVITA",
     "date": "2026-12-09",
     "source": "visitgroningen",
@@ -1751,403 +1741,6 @@
     ]
   },
   {
-    "title": "10 jaar Kerst met Stippenlift",
-    "date": "2026-12-11",
-    "source": "simplon",
-    "genre": "overig",
-    "time": "20:30",
-    "venue": "Simplon, Groningen",
-    "url": "https://simplon.nl/events/stippenlift-2026/",
-    "category": "concert",
-    "cats": [
-      "concert"
-    ]
-  },
-  {
-    "title": "40UP",
-    "date": "2026-12-11",
-    "source": "iduna",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "Iduna, Drachten",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://iduna.nl/agenda/40up-6/",
-    "price": "€ 19 vvk",
-    "subtitle": "Let's dance again!"
-  },
-  {
-    "title": "Abel Ghekiere",
-    "date": "2026-12-11",
-    "source": "doornroosje",
-    "genre": "overig",
-    "time": "22:00",
-    "venue": "Merleyn, Nijmegen",
-    "url": "https://www.doornroosje.nl/event/abel-ghekiere/"
-  },
-  {
-    "title": "Al het blauw van de hemel Buddy Vedder & Shelley Bos",
-    "date": "2026-12-11",
-    "source": "detamboer",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "De Tamboer, Hoogeveen",
-    "url": "https://www.detamboer.nl/programma"
-  },
-  {
-    "title": "Amarins Woltring, Arezoo en gast-musici in de serie 'Vrijdagmiddag-concerten’",
-    "date": "2026-12-11",
-    "source": "friesland.nl",
-    "genre": "Muziek",
-    "time": "17:00",
-    "city": "Leeuwarden",
-    "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/581988270/amarins-woltring-arezoo-en-gast-musici-in-de-serie-vrijdagmiddag-concerten-niet-publiceren-beeldmateriaal-gemaild"
-  },
-  {
-    "title": "Ares",
-    "date": "2026-12-11",
-    "source": "neushoorn",
-    "genre": "overig",
-    "time": "21:00",
-    "venue": "Neushoorn, Leeuwarden",
-    "url": "https://neushoorn.nl/events/ares",
-    "category": "pop",
-    "cats": []
-  },
-  {
-    "title": "Bachs Magnificat",
-    "date": "2026-12-11",
-    "source": "tivolivredenburg",
-    "genre": "overig",
-    "time": "19:15",
-    "venue": "TivoliVredenburg, Utrecht",
-    "url": "https://www.tivolivredenburg.nl/agenda/16666794/bachs-magnificat-11-12-2026"
-  },
-  {
-    "title": "Beethoven met Martha Argerich",
-    "date": "2026-12-11",
-    "source": "rotterdamsphilharmonisch",
-    "genre": "overig",
-    "time": "20:15",
-    "venue": "Grote Zaal, de Doelen",
-    "url": "https://www.rotterdamsphilharmonisch.nl/agenda/beethoven-met-martha-argerich",
-    "cats": [
-      "klassiek"
-    ]
-  },
-  {
-    "title": "Beleef het Boomkroonpad",
-    "date": "2026-12-11",
-    "source": "staatsbosbeheer",
-    "genre": "overig",
-    "time": "10:00",
-    "venue": "Hondsrug",
-    "province": "Drenthe",
-    "url": "https://www.staatsbosbeheer.nl/activiteiten/hondsrug/beleef-het-boomkroonpad",
-    "subtitle": "Beleef het bos eens vanuit een ander perspectief en maak een wandeling over het Boomkroonpad. Dit wandelpad leidt je hoog langs de toppen van de bomen.",
-    "lat": 52.949836,
-    "lon": 6.745159,
-    "cats": [
-      "actief"
-    ]
-  },
-  {
-    "title": "Big Fun in the Big Town (1986)",
-    "date": "2026-12-11",
-    "source": "melkweg",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "Melkweg, Amsterdam",
-    "url": "https://www.melkweg.nl/nl/agenda/big-fun-in-the-big-town-1986-11-12-2026/"
-  },
-  {
-    "title": "Bitcoin Friesland meetup",
-    "date": "2026-12-11",
-    "source": "friesland.nl",
-    "genre": "overig",
-    "time": "19:30",
-    "city": "Heerenveen",
-    "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3428431535/bitcoin-friesland-meetup"
-  },
-  {
-    "title": "Cabaret Café",
-    "date": "2026-12-11",
-    "source": "friesland.nl",
-    "genre": "Theater",
-    "time": "20:30",
-    "city": "Leeuwarden",
-    "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/808216556/cabaret-cafe-12"
-  },
-  {
-    "title": "Candlelight: Coldplay & Imagine Dragons",
-    "date": "2026-12-11",
-    "source": "natuurmuseumfryslan",
-    "genre": "overig",
-    "venue": "Natuurmuseum Fryslân, Leeuwarden",
-    "city": "Leeuwarden",
-    "province": "Friesland",
-    "url": "https://natuurmuseumfryslan.nl/programma/candlelightconcerten/"
-  },
-  {
-    "title": "Candlelight: Tribute aan ABBA & More",
-    "date": "2026-12-11",
-    "source": "natuurmuseumfryslan",
-    "genre": "overig",
-    "venue": "Natuurmuseum Fryslân, Leeuwarden",
-    "city": "Leeuwarden",
-    "province": "Friesland",
-    "url": "https://natuurmuseumfryslan.nl/programma/candlelightconcerten/"
-  },
-  {
-    "title": "Ciao Lucifer",
-    "date": "2026-12-11",
-    "source": "rotown",
-    "genre": "overig",
-    "time": "21:30",
-    "venue": "Rotown, Rotterdam",
-    "url": "https://www.rotown.nl/agenda/ciao-lucifer-1/"
-  },
-  {
-    "title": "Classical Christmas - bij Kaarslicht | Assen",
-    "date": "2026-12-11",
-    "source": "drenthe.nl",
-    "genre": "overig",
-    "time": "19:00",
-    "city": "Assen",
-    "province": "Drenthe",
-    "url": "https://www.drenthe.nl/evenementen-activiteiten/955093589/classical-christmas-bij-kaarslicht-assen"
-  },
-  {
-    "title": "Code S.T.O.R.M. - Hondsrug",
-    "date": "2026-12-11",
-    "source": "staatsbosbeheer",
-    "genre": "overig",
-    "time": "10:30",
-    "venue": "Hondsrug",
-    "province": "Drenthe",
-    "url": "https://www.staatsbosbeheer.nl/activiteiten/hondsrug/code-storm-hondsrug",
-    "subtitle": "De natuur is in gevaar! Een grote storm zal alles verwoesten en jij kan helpen deze te stoppen. Voltooi alle opdrachten in het bos en kom zo achter de code om de weermachine te activeren die de storm tegenhoudt.",
-    "lat": 52.949836,
-    "lon": 6.745159,
-    "cats": [
-      "actief"
-    ]
-  },
-  {
-    "title": "Code S.T.O.R.M. - Sallandse Heuvelrug",
-    "date": "2026-12-11",
-    "source": "staatsbosbeheer",
-    "genre": "overig",
-    "time": "10:30",
-    "venue": "Salland",
-    "province": "Overijssel",
-    "url": "https://www.staatsbosbeheer.nl/activiteiten/salland/code-storm-sallandse-heuvelrug",
-    "subtitle": "De natuur is in gevaar! Een grote storm zal alles verwoesten en jij kan helpen deze te stoppen. Voltooi alle opdrachten in het bos en kom zo achter de code om de weermachine te activeren die de storm tegenhoudt.",
-    "lat": 52.365946,
-    "lon": 6.443639,
-    "cats": [
-      "actief"
-    ]
-  },
-  {
-    "title": "Concert door Amarins Woltring en Arezoo in de serie ‘Vrijdagmiddag-concerten'",
-    "date": "2026-12-11",
-    "source": "friesland.nl",
-    "genre": "Muziek",
-    "city": "Leeuwarden",
-    "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3635536096/concert-door-amarins-woltring-en-arezoo-in-de-serie-vrijdagmiddagconcerten"
-  },
-  {
-    "title": "Curling Cup Langweer",
-    "date": "2026-12-11",
-    "source": "friesland.nl",
-    "genre": "overig",
-    "time": "12:00",
-    "city": "Langweer",
-    "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/597015988/curling-cup-langweer"
-  },
-  {
-    "title": "Customs",
-    "date": "2026-12-11",
-    "source": "paradiso",
-    "genre": "overig",
-    "time": "19:30",
-    "venue": "Paradiso, Amsterdam",
-    "url": "https://www.paradiso.nl/programma/customs/2889452"
-  },
-  {
-    "title": "Daddy Cool Turns 50",
-    "date": "2026-12-11",
-    "source": "drenthe.nl",
-    "genre": "overig",
-    "venue": "Theater De Tamboer",
-    "url": "https://www.drenthe.nl/evenementen-activiteiten/2664227507/daddy-cool-turns-50",
-    "category": "uitje",
-    "cats": [
-      "uitje"
-    ]
-  },
-  {
-    "title": "Dag van de Vrijwilliger",
-    "date": "2026-12-11",
-    "source": "denieuwekolk.nl",
-    "genre": "overig",
-    "time": "15:00",
-    "venue": "De Nieuwe Kolk, Assen",
-    "url": "https://denieuwekolk.nl/bieb/agenda/dag-van-de-vrijwilliger"
-  },
-  {
-    "title": "Davina Michelle",
-    "date": "2026-12-11",
-    "source": "paard",
-    "genre": "overig",
-    "time": "21:00",
-    "location": "Den Haag",
-    "venue": "Het Paard, Den Haag",
-    "province": "Zuid-Holland",
-    "url": "https://denhaag.com/nl/agenda/davina-michelle"
-  },
-  {
-    "title": "De Landbouwbeurs",
-    "date": "2026-12-11",
-    "source": "friesland.nl",
-    "genre": "overig",
-    "city": "Leeuwarden",
-    "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1837511192/de-landbouwbeurs-2"
-  },
-  {
-    "title": "De Niemanders - Café Habibi",
-    "date": "2026-12-11",
-    "source": "dedoelen",
-    "genre": "overig",
-    "time": "20:15",
-    "venue": "Jurriaanse Zaal, Rotterdam",
-    "url": "https://www.dedoelen.nl/nl/agenda/de-niemanders-j2t4"
-  },
-  {
-    "title": "De Warme Winkel - Britt for President",
-    "date": "2026-12-11",
-    "source": "grandtheatregroningen",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "Grand Theatre, Groningen",
-    "url": "https://www.grandtheatregroningen.nl/nl/programma/archief/de-warme-winkel-britt-for-president"
-  },
-  {
-    "title": "De Wichtersesjes",
-    "date": "2026-12-11",
-    "source": "posthuistheater",
-    "genre": "overig",
-    "time": "18:00",
-    "venue": "Posthuis Theater, Heerenveen",
-    "url": "https://www.posthuistheater.nl/agenda/"
-  },
-  {
-    "title": "Diva's in de kerststal",
-    "date": "2026-12-11",
-    "source": "friesland.nl",
-    "genre": "overig",
-    "time": "20:15",
-    "city": "Gorredijk",
-    "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3340324804/diva-s-in-de-kerststal-in-de-skans-gorredijk"
-  },
-  {
-    "title": "Docs You Can See Everything",
-    "date": "2026-12-11",
-    "source": "forum.nl",
-    "genre": "overig",
-    "time": "20:30",
-    "venue": "Forum Groningen",
-    "url": "https://forum.nl/nl/agenda/docs-you-can-see-everything?date=11-12-2026"
-  },
-  {
-    "title": "Dorpsavond (klaverjassen)",
-    "date": "2026-12-11",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "MFC It Trefpunt",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/dorpsavond-klaverjassen-3/",
-    "subtitle": "Uit Drachten"
-  },
-  {
-    "title": "Een Groter Verhaal",
-    "date": "2026-12-11",
-    "source": "friesland.nl",
-    "genre": "overig",
-    "time": "20:30",
-    "city": "Leeuwarden",
-    "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2852390531/een-groter-verhaal"
-  },
-  {
-    "title": "Eindhoven Metal Meeting 2026 - Day 1",
-    "date": "2026-12-11",
-    "source": "effenaar",
-    "genre": "overig",
-    "time": "15:00",
-    "venue": "Effenaar, Eindhoven",
-    "url": "https://www.effenaar.nl/agenda/eindhoven-metal-meeting-2026-day-1"
-  },
-  {
-    "title": "Emma Kok - Holiday on Ice - Cinema of Dreams",
-    "date": "2026-12-11",
-    "source": "martiniplaza",
-    "genre": "overig",
-    "time": "19:30",
-    "venue": "Martiniplaza, Groningen",
-    "url": "https://www.theater.nl/holiday-on-ice-2026?voorstelling=11-12-2026&editie=193418"
-  },
-  {
-    "title": "Erik de Boer - Stofkruimels en Brooddeeltjes",
-    "date": "2026-12-11",
-    "source": "theaterroden",
-    "genre": "overig",
-    "time": "20:15",
-    "venue": "Winsinghhof, Roden",
-    "url": "https://theaterroden.nl/stofkruimels-brooddeeltjes"
-  },
-  {
-    "title": "Escape route in het bos: Raadsels van Raaf",
-    "date": "2026-12-11",
-    "source": "staatsbosbeheer",
-    "genre": "overig",
-    "time": "10:00",
-    "venue": "Drents-Friese Wold",
-    "province": "Drenthe",
-    "url": "https://www.staatsbosbeheer.nl/activiteiten/drents-friese-wold/escape-route-raadsels-van-raaf",
-    "subtitle": "Ontdek de escape route Raadsels van Raaf. Een spannende game waarbij je codes kraakt in het bos en zo het mysterie van Victor Raaf oplost. Een unieke buitenactiviteit van Staatsbosbeheer in het Drents Friese Wold voor kinderen en volwassenen.",
-    "lat": 52.953193,
-    "lon": 6.310575,
-    "cats": [
-      "actief"
-    ]
-  },
-  {
-    "title": "Expositie OERbotanie – Wat Vroeger GeWas",
-    "date": "2026-12-11",
-    "source": "hunebedcentrum",
-    "genre": "overig",
-    "date_end": "2026-12-27",
-    "venue": "Hunebedcentrum, Borger",
-    "city": "Borger",
-    "province": "Drenthe",
-    "url": "https://www.hunebedcentrum.eu/events/expositie-oerbotanie-botanische-kunst/",
-    "subtitle": "[vc_row type=\"in_container\" full_screen_row_position=\"middle\" column_margin=\"default\" column_direction=\"default\" column_direction_tablet=\"default\" column_direction_phone=\"default\"…",
-    "cats": [
-      "expositie"
-    ]
-  },
-  {
     "title": "Expositie/Wes Anderson The Archives",
     "date": "2026-12-11",
     "source": "forum.nl",
@@ -2155,58 +1748,6 @@
     "date_end": "2026-12-13",
     "venue": "Forum Groningen",
     "url": "https://forum.nl/nl/agenda/expositie/wes-anderson-the-archives"
-  },
-  {
-    "title": "FC Emmen - Jong PSV",
-    "date": "2026-12-11",
-    "source": "fcemmen",
-    "genre": "sport",
-    "time": "20:00",
-    "venue": "De Oude Meerdijk, Emmen",
-    "province": "Drenthe",
-    "url": "https://fcemmen.nl/wedstrijdschema/",
-    "gender": "heren",
-    "sport": "voetbal",
-    "type": "Keuken Kampioen Divisie",
-    "lat": 52.7693,
-    "lon": 6.8891
-  },
-  {
-    "title": "Fabio Luisi en het Concertgebouworkest met Brahms' Symfonie nr. 2",
-    "date": "2026-12-11",
-    "source": "concertgebouw",
-    "genre": "overig",
-    "time": "20:15",
-    "location": "Amsterdam",
-    "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/45889149-fabio-luisi-en-het-concertgebouworkest-met-brahms-symfonie-nr.-2",
-    "cats": [
-      "klassiek"
-    ]
-  },
-  {
-    "title": "Fakkeltocht",
-    "date": "2026-12-11",
-    "source": "friesland.nl",
-    "genre": "overig",
-    "time": "19:00",
-    "city": "Joure",
-    "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/4010619905/fakkeltocht"
-  },
-  {
-    "title": "Film: George Michael, the Faith Tour",
-    "date": "2026-12-11",
-    "source": "visitgroningen",
-    "genre": "overig",
-    "time": "20:00",
-    "city": "Winschoten",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/213988708/film-george-michael-the-faith-tour",
-    "category": "Film",
-    "cats": [
-      "film"
-    ]
   },
   {
     "title": "Firelight diner",
@@ -2217,286 +1758,6 @@
     "city": "Leeuwarden",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2492699769/firelight-diner"
-  },
-  {
-    "title": "Flow Unplugged - Musical Talent Stage",
-    "date": "2026-12-11",
-    "source": "dedoelen",
-    "genre": "overig",
-    "time": "20:15",
-    "venue": "Eduard Flipse Zaal (zitplaatsen met vrije stoelkeuze), Rotterdam",
-    "url": "https://www.dedoelen.nl/nl/agenda/flow-unplugged-qf5b"
-  },
-  {
-    "title": "Froukje + Jaïr Faria",
-    "date": "2026-12-11",
-    "source": "paradiso",
-    "genre": "overig",
-    "time": "18:30",
-    "venue": "Paradiso, Amsterdam",
-    "url": "https://www.paradiso.nl/programma/froukje/2896664",
-    "status": "uitverkocht"
-  },
-  {
-    "title": "GAATJE! IN ONNEN",
-    "date": "2026-12-11",
-    "source": "visitgroningen",
-    "genre": "Theater",
-    "time": "20:00",
-    "city": "Onnen",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/3305047873/gaatje-in-onnen",
-    "category": "Cabaret"
-  },
-  {
-    "title": "Girl, so confusing",
-    "date": "2026-12-11",
-    "source": "rotown",
-    "genre": "overig",
-    "time": "23:00",
-    "venue": "Rotown, Rotterdam",
-    "url": "https://www.rotown.nl/agenda/girl-so-confusing-1/"
-  },
-  {
-    "title": "Girls Night: Juf Braaksel en het Meesterbrein",
-    "date": "2026-12-11",
-    "source": "denieuwekolk.nl",
-    "genre": "overig",
-    "time": "19:00",
-    "venue": "De Nieuwe Kolk, Assen",
-    "url": "https://denieuwekolk.nl/bios/agenda/girls-night-juf-braaksel-en-het-meesterbrein",
-    "cats": [
-      "film"
-    ]
-  },
-  {
-    "title": "Goede Doelen Kerstmart",
-    "date": "2026-12-11",
-    "source": "drenthe.nl",
-    "genre": "overig",
-    "time": "16:00",
-    "city": "Rolde",
-    "province": "Drenthe",
-    "url": "https://www.drenthe.nl/evenementen-activiteiten/3151938171/goede-doelen-kerstmart"
-  },
-  {
-    "title": "Gotu Jim",
-    "date": "2026-12-11",
-    "source": "013",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "013, Tilburg",
-    "url": "https://www.013.nl/programma/132489/gotu-jim"
-  },
-  {
-    "title": "Groenewoud / Buij",
-    "date": "2026-12-11",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Museum Dr8888",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/groenewoud-buij/",
-    "subtitle": "Uit Drachten"
-  },
-  {
-    "title": "Grootkoor Drenthe",
-    "date": "2026-12-11",
-    "source": "denieuwekolk.nl",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "De Nieuwe Kolk, Assen",
-    "url": "https://denieuwekolk.nl/theater/agenda/grootkoor-drenthe",
-    "category": "uitje",
-    "cats": [
-      "uitje"
-    ]
-  },
-  {
-    "title": "HRMNY presents: Rose Ringed - All Night",
-    "date": "2026-12-11",
-    "source": "tivolivredenburg",
-    "genre": "overig",
-    "time": "22:00",
-    "venue": "TivoliVredenburg, Utrecht",
-    "url": "https://www.tivolivredenburg.nl/agenda/11632085/hrmny-presents-rose-ringed-all-night-11-12-2026"
-  },
-  {
-    "title": "Her Majesty",
-    "date": "2026-12-11",
-    "source": "kielzog",
-    "genre": "overig",
-    "time": "20:15",
-    "venue": "Kielzog, Winschoten",
-    "url": "https://www.kielzog.nl/evenementen/her-majesty-3",
-    "subtitle": "Neil Young & Crazy Horse",
-    "category": "concert",
-    "cats": [
-      "concert"
-    ]
-  },
-  {
-    "title": "Holiday on Ice 2026/2027 - CINEMA OF DREAMS",
-    "date": "2026-12-11",
-    "source": "martiniplaza",
-    "genre": "overig",
-    "time": "19:30",
-    "venue": "Martiniplaza, Groningen",
-    "url": "https://www.theater.nl/holiday-on-ice-2026#2026-12-11T19-30"
-  },
-  {
-    "title": "Holland Baroque & Les Itinérantes",
-    "date": "2026-12-11",
-    "source": "friesland.nl",
-    "genre": "overig",
-    "time": "20:15",
-    "city": "Leeuwarden",
-    "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3596972336/holland-baroque-les-itinerantes"
-  },
-  {
-    "title": "Holland Baroque & Les Itinérantes – ‘Noël Nomade’",
-    "date": "2026-12-11",
-    "source": "friesland.nl",
-    "genre": "overig",
-    "time": "20:15",
-    "city": "Leeuwarden",
-    "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/288332833/holland-baroque-les-itinerantes-noel-nomade"
-  },
-  {
-    "title": "Indiesleaze",
-    "date": "2026-12-11",
-    "source": "paradiso",
-    "genre": "overig",
-    "time": "23:00",
-    "venue": "Paradiso, Amsterdam",
-    "url": "https://www.paradiso.nl/programma/indiesleaze/2955177"
-  },
-  {
-    "title": "Isabel van Gelder",
-    "date": "2026-12-11",
-    "source": "paradiso",
-    "genre": "overig",
-    "time": "20:30",
-    "venue": "Tolhuistuin, Amsterdam",
-    "url": "https://www.paradiso.nl/programma/isabel-van-gelder/2914943"
-  },
-  {
-    "title": "Isabel van Gelder + Orange Oak",
-    "date": "2026-12-11",
-    "source": "paradiso",
-    "genre": "overig",
-    "time": "18:30",
-    "venue": "Tolhuistuin, Amsterdam",
-    "url": "https://www.paradiso.nl/programma/isabel-van-gelder/2914943",
-    "status": "uitverkocht"
-  },
-  {
-    "title": "Isabèl Usher",
-    "date": "2026-12-11",
-    "source": "hedon",
-    "genre": "overig",
-    "time": "19:30",
-    "venue": "Hedon - Kleine Zaal, Zwolle",
-    "city": "Zwolle",
-    "url": "https://shop.tickets.cm.com/5ca427e1-abdf-73eb-8cba-9626ce9d26be",
-    "image": "https://hedon-zwolle.nl/media/PRESS HORIZONTAAL.jpg",
-    "price": "19.5",
-    "genres": [
-      "Hiphop",
-      "Pop"
-    ]
-  },
-  {
-    "title": "J. Bernardt - + Noonzy",
-    "date": "2026-12-11",
-    "source": "doornroosje",
-    "genre": "overig",
-    "time": "20:15",
-    "venue": "Doornroosje, Nijmegen",
-    "url": "https://www.doornroosje.nl/event/j-bernardt-4/"
-  },
-  {
-    "title": "Jack and the Weatherman - + Neon Dreams",
-    "date": "2026-12-11",
-    "source": "doornroosje",
-    "genre": "overig",
-    "time": "20:30",
-    "venue": "Doornroosje, Nijmegen",
-    "url": "https://www.doornroosje.nl/event/jack-and-the-weatherman-2/"
-  },
-  {
-    "title": "Jasper Hoibys 3elements",
-    "date": "2026-12-11",
-    "source": "paard",
-    "genre": "Pop / Rock",
-    "time": "20:00",
-    "location": "Den Haag",
-    "province": "Zuid-Holland",
-    "url": "https://www.paard.nl/en/event/jasper-hoibys-3elements-2/"
-  },
-  {
-    "title": "Jörgen Raymann BIG YARI: Welkom thuis, waar niemand op je zit te wachten",
-    "date": "2026-12-11",
-    "source": "spotgroningen.nl",
-    "genre": "overig",
-    "time": "20:15",
-    "venue": "Oosterpoort, Groningen",
-    "province": "Groningen",
-    "url": "https://www.spotgroningen.nl/programma/jorgen-raymann-3/",
-    "subtitle": "Raymann is terug!",
-    "cats": [
-      "cabaret"
-    ]
-  },
-  {
-    "title": "Kelapa Muda",
-    "date": "2026-12-11",
-    "source": "visitgroningen",
-    "genre": "Theater",
-    "time": "20:15",
-    "city": "Winschoten",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/2427863865/kelapa-muda",
-    "category": "Toneel"
-  },
-  {
-    "title": "Kerst in alle talen...",
-    "date": "2026-12-11",
-    "source": "drenthe.nl",
-    "genre": "overig",
-    "time": "19:30",
-    "city": "Anloo",
-    "province": "Drenthe",
-    "url": "https://www.drenthe.nl/evenementen-activiteiten/1494206890/kerst-in-alle-talen"
-  },
-  {
-    "title": "Kerst op het plein",
-    "date": "2026-12-11",
-    "source": "rtvnoord_kerstmarkten",
-    "genre": "overig",
-    "time": "17:00",
-    "venue": "Marktplein",
-    "city": "Grootegast",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/1466465265/kerst-op-het-plein",
-    "subtitle": "17:00–21:00 uur",
-    "lat": 53.21443,
-    "lon": 6.276896,
-    "cats": [
-      "kerstmarkt"
-    ]
-  },
-  {
-    "title": "Kerstconcert | Brassband Hosannah Leeuwarden",
-    "date": "2026-12-11",
-    "source": "friesland.nl",
-    "genre": "Muziek",
-    "time": "19:30",
-    "city": "Leeuwarden",
-    "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1446218582/kerstconcert-brassband-hosannah-leeuwarden-1"
   },
   {
     "title": "Kerstfair",
@@ -2514,16 +1775,6 @@
     ]
   },
   {
-    "title": "Kerstfair Dokkum",
-    "date": "2026-12-11",
-    "source": "friesland.nl",
-    "genre": "overig",
-    "time": "13:30",
-    "city": "Dokkum",
-    "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2563020043/kerstfair-dokkum"
-  },
-  {
     "title": "Kerstfair Vosseparkwijk",
     "date": "2026-12-11",
     "source": "friesland.nl",
@@ -2532,30 +1783,6 @@
     "city": "Leeuwarden",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/523459174/kerstfair-vosseparkwijk-1"
-  },
-  {
-    "title": "Kerstfilm The Holdovers Valthermond, Buinen en Borger",
-    "date": "2026-12-11",
-    "source": "drenthe.nl",
-    "genre": "overig",
-    "time": "18:30",
-    "city": "Buinen",
-    "province": "Drenthe",
-    "url": "https://www.drenthe.nl/evenementen-activiteiten/2778828838/filmhuis-in-theater-geliekvloers"
-  },
-  {
-    "title": "Kerstmarkt Augustinusga",
-    "date": "2026-12-11",
-    "source": "gem_achtkarspelen",
-    "genre": "overig",
-    "time": "09:00",
-    "venue": "Abrahamsplein en Sylgong, Augustinusga",
-    "province": "Friesland",
-    "url": "https://www.achtkarspelen.nl/evenementenkalender",
-    "subtitle": "Evenementenkalender gemeente Achtkarspelen",
-    "cats": [
-      "evenement"
-    ]
   },
   {
     "title": "Kerstmarkt Bellingwolde",
@@ -2576,115 +1803,6 @@
     ]
   },
   {
-    "title": "Kerstmarkt Bergentheim",
-    "date": "2026-12-11",
-    "source": "gem_hardenberg",
-    "genre": "overig",
-    "venue": "Bergentheim",
-    "province": "Overijssel",
-    "url": "https://www.hardenberg.nl/evenementen/vergunning/overzicht-evenementen",
-    "subtitle": "Evenementenkalender gemeente Hardenberg",
-    "cats": [
-      "evenement"
-    ]
-  },
-  {
-    "title": "Kerstmarkt De Gasthorn",
-    "date": "2026-12-11",
-    "source": "rtvnoord_kerstmarkten",
-    "genre": "overig",
-    "time": "13:00",
-    "venue": "De Gast 58a",
-    "city": "Zuidhorn",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/1084801666/kerstmarkt-in-de-gasthorn",
-    "subtitle": "13:00–17:00 uur",
-    "lat": 53.252509,
-    "lon": 6.400432,
-    "cats": [
-      "kerstmarkt"
-    ]
-  },
-  {
-    "title": "Kerstmarkt Emmen",
-    "date": "2026-12-11",
-    "source": "rtvdrenthe_kerstmarkten",
-    "genre": "overig",
-    "time": "14:00",
-    "city": "Emmen",
-    "province": "Drenthe",
-    "url": "https://www.rtvdrenthe.nl/nieuws/19006575/deze-kerstmarkten-en-winterfairs-zijn-er-dit-jaar-in-drenthe",
-    "subtitle": "Rensenpark en Sociaal Werk Sedna organiseren een winterfeest met 20 kraampjes van lokale makers, organisaties en dagbestedingsinitiatieven. · 14.00-18.00 uur",
-    "lat": 52.7853771,
-    "lon": 6.894822,
-    "cats": [
-      "kerstmarkt"
-    ]
-  },
-  {
-    "title": "Kerstmarkt Exloo",
-    "date": "2026-12-11",
-    "source": "rtvdrenthe_kerstmarkten",
-    "genre": "overig",
-    "time": "17:00",
-    "city": "Exloo",
-    "province": "Drenthe",
-    "url": "https://www.rtvdrenthe.nl/nieuws/19006575/deze-kerstmarkten-en-winterfairs-zijn-er-dit-jaar-in-drenthe",
-    "subtitle": "Het centrum van Exloo wordt volledig ondergedompeld in kerstsfeer met een knipoog naar Dickens! · 17.00 - 21.00 uur",
-    "lat": 52.8823849,
-    "lon": 6.8614457,
-    "cats": [
-      "kerstmarkt"
-    ]
-  },
-  {
-    "title": "Kerstmarkt Farmsum",
-    "date": "2026-12-11",
-    "source": "rtvnoord_kerstmarkten",
-    "genre": "overig",
-    "time": "16:00",
-    "venue": "Pijpplein",
-    "city": "Farmsum",
-    "province": "Groningen",
-    "url": "https://marktenmeer.nl/markt/kerstmarkt-farmsum-11-december-2026/",
-    "subtitle": "16:00–21:00 uur",
-    "lat": 53.32281364,
-    "lon": 6.92849533,
-    "cats": [
-      "kerstmarkt"
-    ]
-  },
-  {
-    "title": "Kerstmarkt Gereformeerde Kerk Onstwedde",
-    "date": "2026-12-11",
-    "source": "rtvnoord_kerstmarkten",
-    "genre": "overig",
-    "time": "15:30",
-    "venue": "Dorpstraat 5",
-    "city": "Onstwedde",
-    "province": "Groningen",
-    "url": "https://kaarten.rtvnoord.nl/kerstmarkten",
-    "subtitle": "Kerststukken, decoraties, rad van avontuur, eten en drinken, kinderclown · 15:30–20:00 uur",
-    "lat": 53.05814405570909,
-    "lon": 6.979064881379587,
-    "cats": [
-      "kerstmarkt"
-    ]
-  },
-  {
-    "title": "Kerstmarkt Hoofdvaart-West",
-    "date": "2026-12-11",
-    "source": "gem_hardenberg",
-    "genre": "overig",
-    "venue": "Dedemsvaart",
-    "province": "Overijssel",
-    "url": "https://www.hardenberg.nl/evenementen/vergunning/overzicht-evenementen",
-    "subtitle": "Evenementenkalender gemeente Hardenberg",
-    "cats": [
-      "evenement"
-    ]
-  },
-  {
     "title": "Kerstmarkt Hoogeveen",
     "date": "2026-12-11",
     "source": "rtvdrenthe_kerstmarkten",
@@ -2702,39 +1820,6 @@
     ]
   },
   {
-    "title": "Kerstmarkt Hooghalen",
-    "date": "2026-12-11",
-    "source": "rtvdrenthe_kerstmarkten",
-    "genre": "overig",
-    "time": "16:00",
-    "city": "Hooghalen",
-    "province": "Drenthe",
-    "url": "https://www.rtvdrenthe.nl/nieuws/19006575/deze-kerstmarkten-en-winterfairs-zijn-er-dit-jaar-in-drenthe",
-    "subtitle": "Kraampjes, warme drankjes en hapjes, gezellige muziek, kerstsfeer voor jong en oud. · 16.00 - 21.00 uur",
-    "lat": 52.9208797,
-    "lon": 6.5367564,
-    "cats": [
-      "kerstmarkt"
-    ]
-  },
-  {
-    "title": "Kerstmarkt Leek",
-    "date": "2026-12-11",
-    "source": "rtvnoord_kerstmarkten",
-    "genre": "overig",
-    "time": "16:00",
-    "venue": "Oldenoert 32",
-    "city": "Leek",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/2802904965/kerstmarkt-leek-1",
-    "subtitle": "16:00–21:00 uur",
-    "lat": 53.160454,
-    "lon": 6.374737,
-    "cats": [
-      "kerstmarkt"
-    ]
-  },
-  {
     "title": "Kerstmarkt Loppersum",
     "date": "2026-12-11",
     "source": "rtvnoord_kerstmarkten",
@@ -2746,68 +1831,6 @@
     "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/1605378587/de",
     "lat": 53.334112,
     "lon": 6.740831,
-    "cats": [
-      "kerstmarkt"
-    ]
-  },
-  {
-    "title": "Kerstmarkt Meeden",
-    "date": "2026-12-11",
-    "source": "rtvnoord_kerstmarkten",
-    "genre": "overig",
-    "time": "17:00",
-    "venue": "Hereweg",
-    "city": "Meeden",
-    "province": "Groningen",
-    "url": "https://kaarten.rtvnoord.nl/kerstmarkten",
-    "subtitle": "17:00–20:00 uur",
-    "lat": 53.138731435352696,
-    "lon": 6.929837465286269,
-    "cats": [
-      "kerstmarkt"
-    ]
-  },
-  {
-    "title": "Kerstmarkt Mussel",
-    "date": "2026-12-11",
-    "source": "rtvnoord_kerstmarkten",
-    "genre": "overig",
-    "time": "16:00",
-    "venue": "Laakstraat",
-    "city": "Mussel",
-    "province": "Groningen",
-    "url": "https://www.facebook.com/story.php?story_fbid=1429884452554727&id=bruisendmussel",
-    "subtitle": "Kom op 11 december 2026 naar Mussel met het hele gezin. Hier wordt een gezellige kerstmarkt georganiseerd voor jong en oud! De omgeving wordt prachtig en… · 16:00–21:00 uur",
-    "lat": 52.955134802172104,
-    "lon": 7.039023763492605,
-    "cats": [
-      "kerstmarkt"
-    ]
-  },
-  {
-    "title": "Kerstmarkt OlmenEs 2026",
-    "date": "2026-12-11",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "time": "16:00",
-    "venue": "Beatrixoord 1",
-    "city": "Appelscha",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/kerstmarkt-olmenes-2026/",
-    "subtitle": "Uit Drachten"
-  },
-  {
-    "title": "Kerstmarkt Rolde",
-    "date": "2026-12-11",
-    "source": "rtvdrenthe_kerstmarkten",
-    "genre": "overig",
-    "time": "16:00",
-    "city": "Rolde",
-    "province": "Drenthe",
-    "url": "https://www.rtvdrenthe.nl/nieuws/19006575/deze-kerstmarkten-en-winterfairs-zijn-er-dit-jaar-in-drenthe",
-    "subtitle": "Op vrijdag 11 december is het weer tijd voor de jaarlijkse Goede Doelen Kerstmarkt bij de Jacobuskerk in Rolde. Van 16.00 tot 20.30 uur kunnen bezoekers zowel… · 16.00 - 20.30 uur",
-    "lat": 52.9888936,
-    "lon": 6.6408193,
     "cats": [
       "kerstmarkt"
     ]
@@ -2830,43 +1853,6 @@
     ]
   },
   {
-    "title": "Kerstmarkt in De Gasthorn",
-    "date": "2026-12-11",
-    "source": "rtvnoord_kerstmarkten",
-    "genre": "overig",
-    "time": "13:00",
-    "venue": "De Gast 58a",
-    "city": "Zuidhorn",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/1084801666/kerstmarkt-in-de-gasthorn",
-    "subtitle": "13:00–17:00 uur",
-    "lat": 53.252509,
-    "lon": 6.400432,
-    "cats": [
-      "kerstmarkt"
-    ]
-  },
-  {
-    "title": "Kerstmarkt | Beilen",
-    "date": "2026-12-11",
-    "source": "drenthe.nl",
-    "genre": "overig",
-    "time": "13:00",
-    "city": "Beilen",
-    "province": "Drenthe",
-    "url": "https://www.drenthe.nl/evenementen-activiteiten/1934262730/kerstmarkt-beilen"
-  },
-  {
-    "title": "Kerstmarkt | Nieuwlande",
-    "date": "2026-12-11",
-    "source": "drenthe.nl",
-    "genre": "overig",
-    "time": "17:00",
-    "city": "Nieuwlande",
-    "province": "Drenthe",
-    "url": "https://www.drenthe.nl/evenementen-activiteiten/4186068086/kerstmarkt-3"
-  },
-  {
     "title": "Kerstmarkt | Wezup",
     "date": "2026-12-11",
     "source": "drenthe.nl",
@@ -2875,71 +1861,6 @@
     "city": "Wezup",
     "province": "Drenthe",
     "url": "https://www.drenthe.nl/evenementen-activiteiten/3268842270/kerstmarkt-wezup"
-  },
-  {
-    "title": "Kerstmarkten in Friesland",
-    "date": "2026-12-11",
-    "source": "friesland.nl",
-    "genre": "overig",
-    "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1011505148/kerstmarkten-in-friesland"
-  },
-  {
-    "title": "Kerstshow Sparkle & Sing",
-    "date": "2026-12-11",
-    "source": "podiumzuidhaege",
-    "genre": "overig",
-    "venue": "Podium Zuidhaege, Assen",
-    "url": "https://podiumzuidhaege.nl/a/kerstshow-sparkle-sing/"
-  },
-  {
-    "title": "Kiss All Hipsters",
-    "date": "2026-12-11",
-    "source": "melkweg",
-    "genre": "overig",
-    "time": "23:00",
-    "venue": "Melkweg, Amsterdam",
-    "url": "https://www.melkweg.nl/nl/agenda/kiss-all-hipsters-11-12-2026/"
-  },
-  {
-    "title": "Klaverjasavond Kaartclub Mooie Nel",
-    "date": "2026-12-11",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "MFC It Trefpunt",
-    "city": "Drachtstercompagnie",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/klaverjasavond-kaartclub-mooie-nel/",
-    "subtitle": "Uit Drachten"
-  },
-  {
-    "title": "Kleintje Koffie",
-    "date": "2026-12-11",
-    "source": "forum.nl",
-    "genre": "overig",
-    "time": "10:00",
-    "venue": "Forum Groningen",
-    "url": "https://forum.nl/nl/agenda/kleintje-koffie?date=11-12-2026"
-  },
-  {
-    "title": "Kookworkshops bij Mama Mascha",
-    "date": "2026-12-11",
-    "source": "frieslandbouwmuseum",
-    "genre": "overig",
-    "venue": "Fries Landbouwmuseum, Leeuwarden",
-    "city": "Leeuwarden",
-    "province": "Friesland",
-    "url": "https://landbouwmuseumfriesland.nl/kookworkshops-winter-2026-2027"
-  },
-  {
-    "title": "Kreukelzone: De Zingende Dokters",
-    "date": "2026-12-11",
-    "source": "tivolivredenburg",
-    "genre": "overig",
-    "time": "15:00",
-    "venue": "TivoliVredenburg, Utrecht",
-    "url": "https://www.tivolivredenburg.nl/agenda/23895383/kreukelzone-de-zingende-dokters-11-12-2026"
   },
   {
     "title": "Kryst yn Frjentsjer",
@@ -2955,15 +1876,6 @@
     ]
   },
   {
-    "title": "Kryst yn Wâldsein",
-    "date": "2026-12-11",
-    "source": "friesland.nl",
-    "genre": "overig",
-    "city": "Woudsend",
-    "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/508274021/kryst-yn-waldsein"
-  },
-  {
     "title": "Lichttentoonstelling BeingHere",
     "date": "2026-12-11",
     "source": "gem_tytsjerksteradiel",
@@ -2977,96 +1889,6 @@
     "subtitle": "Evenementenkalender gemeente Tytsjerksteradiel",
     "cats": [
       "evenement"
-    ]
-  },
-  {
-    "title": "Lucinda Wessels | Timo Tembuyser | Nicole Beutler Projects FUTURE VOICES - Fluid Figures & Isle of Eros",
-    "date": "2026-12-11",
-    "source": "spotgroningen.nl",
-    "genre": "overig",
-    "time": "20:15",
-    "venue": "Machinefabriek, Groningen",
-    "province": "Groningen",
-    "url": "https://www.spotgroningen.nl/programma/lucinda-wessels-timo-tembuyser-nicole-beutler-projects/",
-    "subtitle": "Nicole Beutler Projects presenteert twee makers van de toekomst",
-    "cats": [
-      "dans"
-    ]
-  },
-  {
-    "title": "Lunchconcert klassiek",
-    "date": "2026-12-11",
-    "source": "tivolivredenburg",
-    "genre": "overig",
-    "time": "12:30",
-    "venue": "TivoliVredenburg, Utrecht",
-    "url": "https://www.tivolivredenburg.nl/agenda/21437016/lunchconcert-klassiek-11-12-2026"
-  },
-  {
-    "title": "MOONLIGHT SHOPPPING Stadskanaal",
-    "date": "2026-12-11",
-    "source": "rtvnoord_kerstmarkten",
-    "genre": "overig",
-    "time": "18:00",
-    "city": "Stadskanaal",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/1251389620/moonlight-shoppping-stadskanaal",
-    "subtitle": "18:00–23:00 uur",
-    "lat": 52.985194,
-    "lon": 6.959016,
-    "cats": [
-      "kerstmarkt"
-    ]
-  },
-  {
-    "title": "Maak je eigen portemonnee",
-    "date": "2026-12-11",
-    "source": "denieuwekolk.nl",
-    "genre": "overig",
-    "time": "15:30",
-    "venue": "De Nieuwe Kolk, Assen",
-    "url": "https://denieuwekolk.nl/bieb/agenda/maak-je-eigen-portemonnee"
-  },
-  {
-    "title": "Maakplaats: Leer programmeren in Bibliotheek Heerenveen",
-    "date": "2026-12-11",
-    "source": "friesland.nl",
-    "genre": "overig",
-    "time": "15:00",
-    "city": "Heerenveen",
-    "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/529212177/leer-programmeren-voor-kinderen"
-  },
-  {
-    "title": "Mama Africa - 9 Year Anniversary",
-    "date": "2026-12-11",
-    "source": "tivolivredenburg",
-    "genre": "overig",
-    "time": "23:55",
-    "venue": "TivoliVredenburg, Utrecht",
-    "url": "https://www.tivolivredenburg.nl/agenda/49405161/mama-africa-9-year-anniversary-11-12-2026"
-  },
-  {
-    "title": "Margaretha Consort - Kerst Anno 1640",
-    "date": "2026-12-11",
-    "source": "drenthe.nl",
-    "genre": "overig",
-    "time": "20:00",
-    "city": "Meppel",
-    "province": "Drenthe",
-    "url": "https://www.drenthe.nl/evenementen-activiteiten/1439736663/margaretha-consort-kerst-anno-1640-2"
-  },
-  {
-    "title": "Masterpieces Unboxed: Beethovens Waldstein-sonate",
-    "date": "2026-12-11",
-    "source": "concertgebouw",
-    "genre": "overig",
-    "time": "20:30",
-    "location": "Amsterdam",
-    "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/37473498-masterpieces-unboxed-beethovens-waldstein-sonate",
-    "cats": [
-      "klassiek"
     ]
   },
   {
@@ -3088,18 +1910,6 @@
     ]
   },
   {
-    "title": "Mike Boddé - Muziekles zonder lijfstraffen",
-    "date": "2026-12-11",
-    "source": "drenthe.nl",
-    "genre": "overig",
-    "venue": "Theater De Tamboer",
-    "url": "https://www.drenthe.nl/evenementen-activiteiten/354957356/mike-bodde-muziekles-zonder-lijfstraffen",
-    "category": "uitje",
-    "cats": [
-      "uitje"
-    ]
-  },
-  {
     "title": "Mirakel",
     "date": "2026-12-11",
     "source": "fraeylemaborg",
@@ -3111,22 +1921,6 @@
     "province": "Groningen",
     "url": "https://fraeylemaborg.nl/agenda/mirakel/",
     "subtitle": "Lichtkunstfestival over het landgoed en door het historische park"
-  },
-  {
-    "title": "Moonlight Shopping Stadskanaal",
-    "date": "2026-12-11",
-    "source": "rtvnoord_kerstmarkten",
-    "genre": "overig",
-    "time": "18:00",
-    "city": "Stadskanaal",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/1251389620/moonlight-shoppping-stadskanaal",
-    "subtitle": "18:00–23:00 uur",
-    "lat": 52.985194,
-    "lon": 6.959016,
-    "cats": [
-      "kerstmarkt"
-    ]
   },
   {
     "title": "Moonlight Shopping en X-MAS SHOPPING",
@@ -3147,101 +1941,6 @@
     ]
   },
   {
-    "title": "Move",
-    "date": "2026-12-11",
-    "source": "uitdrachten",
-    "genre": "overig",
-    "venue": "Museum Dr8888",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://uitdrachten.com/event/move/",
-    "subtitle": "Uit Drachten"
-  },
-  {
-    "title": "Muziekfeest van het Jaar",
-    "date": "2026-12-11",
-    "source": "ziggodome",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "Ziggo Dome, Amsterdam",
-    "url": "https://www.ticketmaster.nl/event/muziekfeest-van-het-jaar-tickets/1135546440?language=en-us"
-  },
-  {
-    "title": "Muziekfeest van het Jaar | Arrangement",
-    "date": "2026-12-11",
-    "source": "ziggodome",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "Ziggo Dome, Amsterdam",
-    "url": "https://www.ticketmaster.nl/event/muziekfeest-van-het-jaar-%7C-arrangement-tickets/512488130?language=en-us"
-  },
-  {
-    "title": "NITE Oersoep",
-    "date": "2026-12-11",
-    "source": "spotgroningen.nl",
-    "genre": "overig",
-    "time": "20:15",
-    "venue": "Stadsschouwburg, Groningen",
-    "province": "Groningen",
-    "url": "https://www.spotgroningen.nl/programma/nite-47/",
-    "subtitle": "Een passie voor de 21e eeuw",
-    "cats": [
-      "theater"
-    ]
-  },
-  {
-    "title": "Noord Nederlands Orkest",
-    "date": "2026-12-11",
-    "source": "posthuistheater",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "Posthuis Theater, Heerenveen",
-    "url": "https://www.posthuistheater.nl/agenda/"
-  },
-  {
-    "title": "Noord Nederlands Orkest - Griegs Pianoconcert & Prokofjev 5",
-    "date": "2026-12-11",
-    "source": "lawei",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "De Lawei, Drachten",
-    "city": "Drachten",
-    "province": "Friesland",
-    "url": "https://www.theater.nl/noord-nederlands-orkest-griegs-prokofjev-5?voorstelling=11-12-2026&editie=199875",
-    "category": "uitje",
-    "cats": [
-      "uitje"
-    ]
-  },
-  {
-    "title": "OP JE MANNIE",
-    "date": "2026-12-11",
-    "source": "melkweg",
-    "genre": "overig",
-    "time": "23:59",
-    "venue": "Melkweg, Amsterdam",
-    "url": "https://www.melkweg.nl/nl/agenda/op-je-mannie-11-12-2026/"
-  },
-  {
-    "title": "Olga Zuiderhoek - Maar wat er ook gebeurt er klinkt muziek",
-    "date": "2026-12-11",
-    "source": "drenthe.nl",
-    "genre": "Muziek",
-    "time": "20:15",
-    "city": "Meppel",
-    "province": "Drenthe",
-    "url": "https://www.drenthe.nl/evenementen-activiteiten/1921152464/olga-zuiderhoek-maar-wat-er-ook-gebeurt-er-klinkt-muziek"
-  },
-  {
-    "title": "Oliver (8+)",
-    "date": "2026-12-11",
-    "source": "geertteis",
-    "genre": "overig",
-    "time": "19:00",
-    "venue": "Geert Teis, Stadskanaal",
-    "url": "https://www.theatergeertteis.nl/voorstellingen/oliver-8"
-  },
-  {
     "title": "Overdekte Kerstmarkt De Balloohoeve",
     "date": "2026-12-11",
     "source": "drenthe.nl",
@@ -3250,135 +1949,6 @@
     "city": "Balloo",
     "province": "Drenthe",
     "url": "https://www.drenthe.nl/evenementen-activiteiten/414177095/overdekte-kerstmarkt-de-balloohoeve"
-  },
-  {
-    "title": "Ozzy Lives On!",
-    "date": "2026-12-11",
-    "source": "ontdekpoort",
-    "genre": "overig",
-    "time": "20:30",
-    "venue": "Bolwerk - Kerkgracht 8, Sneek",
-    "city": "Sneek",
-    "province": "Friesland",
-    "url": "https://ontdekpoort.nl/programma/2999/ozzy-lives-on/"
-  },
-  {
-    "title": "Paceshifters play Nirvana",
-    "date": "2026-12-11",
-    "source": "neushoorn",
-    "genre": "overig",
-    "time": "21:00",
-    "venue": "Neushoorn, Leeuwarden",
-    "url": "https://neushoorn.nl/events/paceshifters",
-    "category": "pop",
-    "status": "uitverkocht",
-    "cats": []
-  },
-  {
-    "title": "Paul de Leeuw, Annick Boer e.a. - We zijn toch Familie",
-    "date": "2026-12-11",
-    "source": "atlastheater",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "Grote Zaal, Emmen",
-    "url": "https://www.atlastheater.nl/voorstellingen/paul-de-leeuw-annick-boer-ea-we-zijn-toch-familie-11-dec/"
-  },
-  {
-    "title": "Pornceptual",
-    "date": "2026-12-11",
-    "source": "paradiso",
-    "genre": "overig",
-    "time": "23:00",
-    "venue": "Parallel, Amsterdam",
-    "url": "https://www.paradiso.nl/programma/pornceptual/2933947"
-  },
-  {
-    "title": "Pub Heroes Dungeons Dragons Drinks",
-    "date": "2026-12-11",
-    "source": "forum.nl",
-    "genre": "overig",
-    "time": "19:00",
-    "venue": "Forum Groningen",
-    "url": "https://forum.nl/nl/agenda/pub-heroes-dungeons-dragons-drinks?date=11-12-2026"
-  },
-  {
-    "title": "Quiz en Dine",
-    "date": "2026-12-11",
-    "source": "drenthe.nl",
-    "genre": "overig",
-    "time": "18:00",
-    "city": "Norg",
-    "province": "Drenthe",
-    "url": "https://www.drenthe.nl/evenementen-activiteiten/365595395/quiz-en-dine"
-  },
-  {
-    "title": "R.C. Sullivan + Nagusame + Beyond Cruelty",
-    "date": "2026-12-11",
-    "source": "neushoorn",
-    "genre": "overig",
-    "time": "21:00",
-    "venue": "Neushoorn, Leeuwarden",
-    "url": "https://neushoorn.nl/events/r-c-sullivan-nagusame-beyond-cruelty"
-  },
-  {
-    "title": "Rabo open Stage: Sophie Josephine",
-    "date": "2026-12-11",
-    "source": "tivolivredenburg",
-    "genre": "overig",
-    "time": "22:30",
-    "venue": "TivoliVredenburg, Utrecht",
-    "url": "https://www.tivolivredenburg.nl/agenda/19602950/rabo-open-stage-sophie-josephine-11-12-2026"
-  },
-  {
-    "title": "Sfeervolle kerstmarkt Gereformeerde kerk Onstwedde",
-    "date": "2026-12-11",
-    "source": "rtvnoord_kerstmarkten",
-    "genre": "overig",
-    "time": "15:30",
-    "city": "Onstwedde",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/2439674315/sfeervolle-kerstmarkt-gereformeerde-kerk",
-    "subtitle": "15:30–20:00 uur",
-    "lat": 53.034162,
-    "lon": 7.041293,
-    "cats": [
-      "kerstmarkt"
-    ]
-  },
-  {
-    "title": "Sons of the Culture Clash",
-    "date": "2026-12-11",
-    "source": "melkweg",
-    "genre": "overig",
-    "time": "19:30",
-    "venue": "Melkweg, Amsterdam",
-    "url": "https://www.melkweg.nl/nl/agenda/sons-of-the-culture-clash-11-12-2026/"
-  },
-  {
-    "title": "Sophie Straat",
-    "date": "2026-12-11",
-    "source": "tivolivredenburg",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "TivoliVredenburg, Utrecht",
-    "url": "https://www.tivolivredenburg.nl/agenda/51200789/sophie-straat-11-12-2026"
-  },
-  {
-    "title": "Soraya de Bakker",
-    "date": "2026-12-11",
-    "source": "vanberesteyn",
-    "genre": "overig",
-    "time": "20:15",
-    "venue": "Theater vanBeresteyn",
-    "city": "Veendam",
-    "province": "Groningen",
-    "url": "https://www.vanberesteyn.nl/programma/soraya-de-bakker/",
-    "subtitle": "Een interactieve theateravond vol verhalen, tips, do’s en don’ts over het huwelijk.",
-    "category": "uitje",
-    "cats": [
-      "cabaret",
-      "vip-kaart vriendenloterij"
-    ]
   },
   {
     "title": "Sound Bath | Klank Ligconcert",
@@ -3391,25 +1961,6 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2044864320/sound-bath-klank-ligconcert"
   },
   {
-    "title": "Spanish Heat",
-    "date": "2026-12-11",
-    "source": "013",
-    "genre": "overig",
-    "time": "23:30",
-    "venue": "013, Tilburg",
-    "url": "https://www.013.nl/programma/162121/spanish-heat"
-  },
-  {
-    "title": "Spruijt en Opperman - Altijdloos",
-    "date": "2026-12-11",
-    "source": "drenthe.nl",
-    "genre": "overig",
-    "time": "20:15",
-    "city": "Zuidwolde",
-    "province": "Drenthe",
-    "url": "https://www.drenthe.nl/evenementen-activiteiten/23284947/spruijt-en-opperman-altijdloos"
-  },
-  {
     "title": "Stadslichtfestival",
     "date": "2026-12-11",
     "source": "drenthe.nl",
@@ -3418,27 +1969,6 @@
     "city": "Hoogeveen",
     "province": "Drenthe",
     "url": "https://www.drenthe.nl/evenementen-activiteiten/919708234/stadslichtfestival"
-  },
-  {
-    "title": "Stadspark Nightrun",
-    "date": "2026-12-11",
-    "source": "visitgroningen",
-    "genre": "Sport",
-    "time": "19:30",
-    "city": "Groningen",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/457867637/stadspark-nightrun-4",
-    "category": "Sportevenement"
-  },
-  {
-    "title": "Stadspark Nightrun 2026",
-    "date": "2026-12-11",
-    "source": "visitgroningen",
-    "genre": "Sport",
-    "city": "Groningen",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/1495737882/stadspark-nightrun-2026",
-    "category": "Sportevenement"
   },
   {
     "title": "Storyworld",
@@ -3450,219 +1980,15 @@
     "url": "https://forum.nl/nl/agenda/storyworld"
   },
   {
-    "title": "Studio 100 Singalong in Symphony",
+    "title": "WinterWelVaart",
     "date": "2026-12-11",
-    "source": "ahoy",
-    "genre": "overig"
-  },
-  {
-    "title": "Studio Pandora - IRMA invites",
-    "date": "2026-12-11",
-    "source": "tivolivredenburg",
-    "genre": "overig",
-    "venue": "TivoliVredenburg, Utrecht",
-    "url": "https://www.tivolivredenburg.nl/agenda/87558370/studio-pandora-irma-invites-11-12-2026"
-  },
-  {
-    "title": "Talks Events/Newsnight Jaaroverzicht 2026",
-    "date": "2026-12-11",
-    "source": "forum.nl",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "Forum Groningen",
-    "url": "https://forum.nl/nl/agenda/talks-events/newsnight-jaaroverzicht-2026?date=11-12-2026"
-  },
-  {
-    "title": "The Academy & Hiske Oosterwijk - THE CHRISTMAS SHOW",
-    "date": "2026-12-11",
-    "source": "koornbeurs",
-    "genre": "overig",
-    "time": "20:15",
-    "venue": "Koornbeurs, Franeker",
-    "url": "https://www.theaterdekoornbeurs.nl/voorstelling/10047602/the-christmas-show/10362791"
-  },
-  {
-    "title": "The Pianoman Live",
-    "date": "2026-12-11",
-    "source": "ahoy",
-    "genre": "overig"
-  },
-  {
-    "title": "The Scene",
-    "date": "2026-12-11",
-    "source": "hedon",
-    "genre": "overig",
-    "time": "19:30",
-    "venue": "Hedon - Grote Zaal, Zwolle",
-    "city": "Zwolle",
-    "url": "https://shop.tickets.cm.com/9ffde49b-4fc8-19df-e8c3-eb2cd8a63aa8",
-    "image": "https://hedon-zwolle.nl/media/thescene_0_123.jpg",
-    "price": "30.0",
-    "subtitle": "THE SCENE IS TERUG",
-    "genres": [
-      "Nederlands",
-      "Pop"
-    ]
-  },
-  {
-    "title": "The Scratch",
-    "date": "2026-12-11",
-    "source": "vera",
-    "genre": "overig",
-    "time": "20:30",
-    "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=151522&lang=nl"
-  },
-  {
-    "title": "Theatervoorstelling \"De Veilingmeester\"",
-    "date": "2026-12-11",
-    "source": "friesland.nl",
-    "genre": "Theater",
-    "time": "20:00",
-    "city": "Ijlst",
-    "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/4208716099/theatervoorstelling-de-veilingmeester"
-  },
-  {
-    "title": "Thijs Boontjes",
-    "date": "2026-12-11",
-    "source": "spotgroningen.nl",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "Oosterpoort, Groningen",
+    "source": "visitgroningen",
+    "genre": "Festival",
+    "date_end": "2026-12-13",
+    "city": "Groningen",
     "province": "Groningen",
-    "url": "https://www.spotgroningen.nl/programma/thijs-boontjes-4/",
-    "subtitle": "Charmante volkszanger en charismatisch rockidool",
-    "cats": [
-      "pop"
-    ]
-  },
-  {
-    "title": "Tonique & Man",
-    "date": "2026-12-11",
-    "source": "paradiso",
-    "genre": "overig",
-    "time": "22:00",
-    "venue": "Paradiso, Amsterdam",
-    "url": "https://www.paradiso.nl/programma/tonique-man/2912968"
-  },
-  {
-    "title": "Tramhaus - Vrijdag 11 december 2026 - Maassilo, Rotterdam",
-    "date": "2026-12-11",
-    "source": "rotown",
-    "genre": "Muziek",
-    "time": "19:30",
-    "location": "Rotterdam",
-    "url": "https://www.rotown.nl/agenda/tramhaus-1/",
-    "image": "https://www.rotown.nl/wp-content/uploads/2026/06/Tramhaus-kleiner.jpg"
-  },
-  {
-    "title": "Uilen van het Springendal - Twente",
-    "date": "2026-12-11",
-    "source": "staatsbosbeheer",
-    "genre": "overig",
-    "time": "19:00",
-    "venue": "Twente",
-    "province": "Overijssel",
-    "url": "https://www.staatsbosbeheer.nl/activiteiten/twente/uilen-van-het-springendal",
-    "subtitle": "Ga mee met de boswachter op de uilenexcursie in het Springendal. Dit is het leefgebied van vele soorten uilen. Open al je zintuigen, kijk naar de sterren en wie weet hoor je de mystieke roep van de bosuil.",
-    "lat": 52.441892,
-    "lon": 6.894669,
-    "cats": [
-      "actief"
-    ]
-  },
-  {
-    "title": "Vajèn van den Bosch, Milan van Waardenburg - Evita",
-    "date": "2026-12-11",
-    "source": "martiniplaza",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "Martiniplaza, Groningen",
-    "url": "https://www.theater.nl/evita?voorstelling=11-12-2026&editie=191064"
-  },
-  {
-    "title": "Van Dik Hout",
-    "date": "2026-12-11",
-    "source": "spotgroningen.nl",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "Oosterpoort, Groningen",
-    "province": "Groningen",
-    "url": "https://www.spotgroningen.nl/programma/van-dik-hout-8/",
-    "subtitle": "Nederpopinstituut dendert door!",
-    "cats": [
-      "pop"
-    ]
-  },
-  {
-    "title": "Vitesse - Helmond Sport",
-    "date": "2026-12-11",
-    "source": "gelredome",
-    "genre": "overig",
-    "time": "20:00",
-    "venue": "GelreDome, Arnhem",
-    "url": "https://www.gelredome.nl/evenement/vitesse-helmond-sport-26-27"
-  },
-  {
-    "title": "Voorlezen In Het Spaans La Hora Del Cuenta Cuentos",
-    "date": "2026-12-11",
-    "source": "forum.nl",
-    "genre": "overig",
-    "time": "15:30",
-    "venue": "Forum Groningen",
-    "url": "https://forum.nl/nl/agenda/voorlezen-in-het-spaans-la-hora-del-cuenta-cuentos?date=11-12-2026"
-  },
-  {
-    "title": "Voorstelling The Diamond Baritones",
-    "date": "2026-12-11",
-    "source": "friesland.nl",
-    "genre": "Theater",
-    "time": "20:15",
-    "city": "Workum",
-    "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3842132765/the-diamond-baritones"
-  },
-  {
-    "title": "VroegZat",
-    "date": "2026-12-11",
-    "source": "melkweg",
-    "genre": "overig",
-    "time": "19:00",
-    "venue": "Melkweg, Amsterdam",
-    "url": "https://www.melkweg.nl/nl/agenda/vroegzat-11-12-2026/"
-  },
-  {
-    "title": "Vrouwejaars 2026",
-    "date": "2026-12-11",
-    "source": "ontdekpoort",
-    "genre": "overig",
-    "time": "20:15",
-    "venue": "Theater - Westersingel 28, Sneek",
-    "city": "Sneek",
-    "province": "Friesland",
-    "url": "https://ontdekpoort.nl/programma/2997/vrouwejaars-2026/",
-    "cats": [
-      "cabaret"
-    ]
-  },
-  {
-    "title": "Wandelende kerstbomen",
-    "date": "2026-12-11",
-    "source": "friesland.nl",
-    "genre": "overig",
-    "city": "Leeuwarden",
-    "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/990374816/inzamelingsactie-kerstboom-wandelende-kerstbomen-wachten-op-de-check"
-  },
-  {
-    "title": "We Love 00s",
-    "date": "2026-12-11",
-    "source": "paradiso",
-    "genre": "overig",
-    "time": "23:00",
-    "venue": "Paradiso, Amsterdam",
-    "url": "https://www.paradiso.nl/programma/we-love-00s/2955165"
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/515108785/winterwelvaart-groningen",
+    "category": "Cultureel festival"
   },
   {
     "title": "Winterevent Joure",
@@ -3691,22 +2017,6 @@
     ]
   },
   {
-    "title": "Winterfair Zuidhorn",
-    "date": "2026-12-11",
-    "source": "rtvnoord_kerstmarkten",
-    "genre": "overig",
-    "time": "15:00",
-    "city": "Zuidhorn",
-    "province": "Groningen",
-    "url": "https://zakenkringzuidhorn.nl/",
-    "subtitle": "15:00–21:00 uur",
-    "lat": 53.24358814,
-    "lon": 6.40545709,
-    "cats": [
-      "kerstmarkt"
-    ]
-  },
-  {
     "title": "Winterfair en Streekmarkt",
     "date": "2026-12-11",
     "source": "friesland.nl",
@@ -3715,16 +2025,6 @@
     "city": "Harkema",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/985736978/winter-op-de-heide-beleef-de-winter-zoals-vroeger"
-  },
-  {
-    "title": "Winterfeest Rensenpark",
-    "date": "2026-12-11",
-    "source": "drenthe.nl",
-    "genre": "Festival",
-    "time": "14:00",
-    "city": "Emmen",
-    "province": "Drenthe",
-    "url": "https://www.drenthe.nl/evenementen-activiteiten/3603997333/winterfeest-rensenpark-1"
   },
   {
     "title": "Winterstad Groningen",
@@ -3743,25 +2043,6 @@
     "cats": [
       "kerstmarkt"
     ]
-  },
-  {
-    "title": "Winterwelvaart with Usva",
-    "date": "2026-12-11",
-    "source": "usva",
-    "genre": "overig",
-    "time": "14:00",
-    "venue": "USVA, Groningen",
-    "url": "https://www.usva.nl/winterwelvaart-with-usva/"
-  },
-  {
-    "title": "Woudsend in Kerstsfeer / Kryst yn Wâldsein",
-    "date": "2026-12-11",
-    "source": "friesland.nl",
-    "genre": "overig",
-    "time": "16:00",
-    "city": "Woudsend",
-    "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1142245715/woudsend-in-kerstsfeer-kryst-yn-waldsein"
   },
   {
     "title": "Zendmarathon Stichting De Vrolijke Strijders",
@@ -3992,6 +2273,22 @@
     ]
   },
   {
+    "title": "Beleef het Boomkroonpad",
+    "date": "2026-12-12",
+    "source": "staatsbosbeheer",
+    "genre": "overig",
+    "time": "10:00",
+    "venue": "Hondsrug",
+    "province": "Drenthe",
+    "url": "https://www.staatsbosbeheer.nl/activiteiten/hondsrug/beleef-het-boomkroonpad",
+    "subtitle": "Beleef het bos eens vanuit een ander perspectief en maak een wandeling over het Boomkroonpad. Dit wandelpad leidt je hoog langs de toppen van de bomen.",
+    "lat": 52.949836,
+    "lon": 6.745159,
+    "cats": [
+      "actief"
+    ]
+  },
+  {
     "title": "Beleefdag, Burgum Pakt Uit",
     "date": "2026-12-12",
     "source": "friesland.nl",
@@ -4143,6 +2440,38 @@
     "subtitle": "Over-the-top kerstshow met een bijzondere mix van kerstklassiekers",
     "cats": [
       "pop"
+    ]
+  },
+  {
+    "title": "Code S.T.O.R.M. - Hondsrug",
+    "date": "2026-12-12",
+    "source": "staatsbosbeheer",
+    "genre": "overig",
+    "time": "10:30",
+    "venue": "Hondsrug",
+    "province": "Drenthe",
+    "url": "https://www.staatsbosbeheer.nl/activiteiten/hondsrug/code-storm-hondsrug",
+    "subtitle": "De natuur is in gevaar! Een grote storm zal alles verwoesten en jij kan helpen deze te stoppen. Voltooi alle opdrachten in het bos en kom zo achter de code om de weermachine te activeren die de storm tegenhoudt.",
+    "lat": 52.949836,
+    "lon": 6.745159,
+    "cats": [
+      "actief"
+    ]
+  },
+  {
+    "title": "Code S.T.O.R.M. - Sallandse Heuvelrug",
+    "date": "2026-12-12",
+    "source": "staatsbosbeheer",
+    "genre": "overig",
+    "time": "10:30",
+    "venue": "Salland",
+    "province": "Overijssel",
+    "url": "https://www.staatsbosbeheer.nl/activiteiten/salland/code-storm-sallandse-heuvelrug",
+    "subtitle": "De natuur is in gevaar! Een grote storm zal alles verwoesten en jij kan helpen deze te stoppen. Voltooi alle opdrachten in het bos en kom zo achter de code om de weermachine te activeren die de storm tegenhoudt.",
+    "lat": 52.365946,
+    "lon": 6.443639,
+    "cats": [
+      "actief"
     ]
   },
   {
@@ -4336,6 +2665,46 @@
     "url": "https://www.theater.nl/muiters-vieren-een-muiterse-kerst?voorstelling=12-12-2026&editie=197103"
   },
   {
+    "title": "Escape route in het bos: Raadsels van Raaf",
+    "date": "2026-12-12",
+    "source": "staatsbosbeheer",
+    "genre": "overig",
+    "time": "10:00",
+    "venue": "Drents-Friese Wold",
+    "province": "Drenthe",
+    "url": "https://www.staatsbosbeheer.nl/activiteiten/drents-friese-wold/escape-route-raadsels-van-raaf",
+    "subtitle": "Ontdek de escape route Raadsels van Raaf. Een spannende game waarbij je codes kraakt in het bos en zo het mysterie van Victor Raaf oplost. Een unieke buitenactiviteit van Staatsbosbeheer in het Drents Friese Wold voor kinderen en volwassenen.",
+    "lat": 52.953193,
+    "lon": 6.310575,
+    "cats": [
+      "actief"
+    ]
+  },
+  {
+    "title": "Expositie OERbotanie – Wat Vroeger GeWas",
+    "date": "2026-12-12",
+    "source": "hunebedcentrum",
+    "genre": "overig",
+    "date_end": "2026-12-27",
+    "venue": "Hunebedcentrum, Borger",
+    "city": "Borger",
+    "province": "Drenthe",
+    "url": "https://www.hunebedcentrum.eu/events/expositie-oerbotanie-botanische-kunst/",
+    "subtitle": "[vc_row type=\"in_container\" full_screen_row_position=\"middle\" column_margin=\"default\" column_direction=\"default\" column_direction_tablet=\"default\" column_direction_phone=\"default\"…",
+    "cats": [
+      "expositie"
+    ]
+  },
+  {
+    "title": "Expositie/Wes Anderson The Archives",
+    "date": "2026-12-12",
+    "source": "forum.nl",
+    "genre": "overig",
+    "date_end": "2026-12-13",
+    "venue": "Forum Groningen",
+    "url": "https://forum.nl/nl/agenda/expositie/wes-anderson-the-archives"
+  },
+  {
     "title": "FC Groningen - Feyenoord",
     "date": "2026-12-12",
     "source": "fcgroningen",
@@ -4365,20 +2734,6 @@
     "province": "Groningen",
     "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/2208480737/festival-of-lessons-and-carols-7",
     "category": "Muziek overig"
-  },
-  {
-    "title": "Film: Laatbloeier",
-    "date": "2026-12-12",
-    "source": "visitgroningen",
-    "genre": "overig",
-    "time": "20:00",
-    "city": "Winschoten",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/2076575218/film-laatbloeier",
-    "category": "Film",
-    "cats": [
-      "film"
-    ]
   },
   {
     "title": "Fireking in Tante Sientje",
@@ -4832,6 +3187,23 @@
     ]
   },
   {
+    "title": "Kerstmarkt Bellingwolde",
+    "date": "2026-12-12",
+    "source": "rtvnoord_kerstmarkten",
+    "genre": "overig",
+    "time": "10:00",
+    "venue": "Dorpsplein 6",
+    "city": "Bellingwolde",
+    "province": "Groningen",
+    "url": "https://kaarten.rtvnoord.nl/kerstmarkten",
+    "subtitle": "Leuke indoor kerstmarkt met aanbod van diverse (kerst) artikelen · 10:00–17:00 uur",
+    "lat": 53.10715657837645,
+    "lon": 7.150847911834704,
+    "cats": [
+      "kerstmarkt"
+    ]
+  },
+  {
     "title": "Kerstmarkt Berghuizen",
     "date": "2026-12-12",
     "source": "drenthe.nl",
@@ -4977,6 +3349,21 @@
     "subtitle": "10:00–17:00 uur",
     "lat": 52.936845,
     "lon": 7.093871,
+    "cats": [
+      "kerstmarkt"
+    ]
+  },
+  {
+    "title": "Kerstmarkt Loppersum",
+    "date": "2026-12-12",
+    "source": "rtvnoord_kerstmarkten",
+    "genre": "overig",
+    "venue": "Badweg 20",
+    "city": "Loppersum",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/1605378587/de",
+    "lat": 53.334112,
+    "lon": 6.740831,
     "cats": [
       "kerstmarkt"
     ]
@@ -5391,6 +3778,14 @@
     ]
   },
   {
+    "title": "Kerstmarkten in Friesland",
+    "date": "2026-12-12",
+    "source": "friesland.nl",
+    "genre": "overig",
+    "province": "Friesland",
+    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1011505148/kerstmarkten-in-friesland"
+  },
+  {
     "title": "Kerstroute",
     "date": "2026-12-12",
     "source": "rtvnoord_kerstmarkten",
@@ -5451,6 +3846,18 @@
     "time": "20:30",
     "venue": "De Harmonie, Leeuwarden",
     "url": "https://neushoorn.nl/events/lakshmi-de-harmonie"
+  },
+  {
+    "title": "Laatbloeier",
+    "date": "2026-12-12",
+    "source": "denieuwekolk.nl",
+    "genre": "overig",
+    "time": "15:35",
+    "venue": "De Nieuwe Kolk, Assen",
+    "url": "https://denieuwekolk.nl/bios/agenda/laatbloeier2",
+    "cats": [
+      "film"
+    ]
   },
   {
     "title": "Latin District",
@@ -5706,6 +4113,23 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1157831627/midnightwalk-franeker-1"
   },
   {
+    "title": "Midwintertied Middelstum",
+    "date": "2026-12-12",
+    "source": "rtvnoord_kerstmarkten",
+    "genre": "overig",
+    "time": "10:00",
+    "venue": "Op Ewsum en verschillende plekken in het dorp",
+    "city": "Middelstum",
+    "province": "Groningen",
+    "url": "https://www.opewsum.nl/events/kerstmarkt-midwintertied/",
+    "subtitle": "Tweedaagse markt met streekproducten, ambachtelijke producten en cadeaus. Verder historische theater rondwandeling en fototentoonstelling · 10:00–16:00 uur",
+    "lat": 53.34681158503245,
+    "lon": 6.641968424301012,
+    "cats": [
+      "kerstmarkt"
+    ]
+  },
+  {
     "title": "Mirakel bustour",
     "date": "2026-12-12",
     "source": "fraeylemaborg",
@@ -5729,6 +4153,23 @@
     "url": "https://handbal.nl/competitie-vereniging/?club=ZQ052JF",
     "gender": "dames",
     "sport": "handbal"
+  },
+  {
+    "title": "Moonlight Shopping en X-MAS SHOPPING",
+    "date": "2026-12-12",
+    "source": "rtvnoord_kerstmarkten",
+    "genre": "overig",
+    "time": "10:00",
+    "venue": "Oude Markt",
+    "city": "Stadskanaal",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/3066859085/moonlight-shopping-stadskanaal-1",
+    "subtitle": "10:00–17:00 uur",
+    "lat": 52.987814,
+    "lon": 6.954035,
+    "cats": [
+      "kerstmarkt"
+    ]
   },
   {
     "title": "Moving Pictures - Rush Tribute",
@@ -6080,6 +4521,15 @@
     ]
   },
   {
+    "title": "Sound Bath | Klank Ligconcert",
+    "date": "2026-12-12",
+    "source": "friesland.nl",
+    "genre": "Muziek",
+    "city": "Tersoal",
+    "province": "Friesland",
+    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2044864320/sound-bath-klank-ligconcert"
+  },
+  {
     "title": "Stadsomroepers concours",
     "date": "2026-12-12",
     "source": "friesland.nl",
@@ -6088,6 +4538,15 @@
     "city": "Sneek",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3065181059/stadsomroepersconcours"
+  },
+  {
+    "title": "Storyworld",
+    "date": "2026-12-12",
+    "source": "forum.nl",
+    "genre": "overig",
+    "date_end": "2026-12-13",
+    "venue": "Forum Groningen",
+    "url": "https://forum.nl/nl/agenda/storyworld"
   },
   {
     "title": "Studio 100 Singalong in Symphony",
@@ -6196,6 +4655,16 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/87661236/the-scratch"
   },
   {
+    "title": "Theatervoorstelling \"De Veilingmeester\"",
+    "date": "2026-12-12",
+    "source": "friesland.nl",
+    "genre": "Theater",
+    "time": "20:00",
+    "city": "Ijlst",
+    "province": "Friesland",
+    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/4208716099/theatervoorstelling-de-veilingmeester"
+  },
+  {
     "title": "Timebox",
     "date": "2026-12-12",
     "source": "tivolivredenburg",
@@ -6242,6 +4711,22 @@
     ]
   },
   {
+    "title": "Uilen van het Springendal - Twente",
+    "date": "2026-12-12",
+    "source": "staatsbosbeheer",
+    "genre": "overig",
+    "time": "19:00",
+    "venue": "Twente",
+    "province": "Overijssel",
+    "url": "https://www.staatsbosbeheer.nl/activiteiten/twente/uilen-van-het-springendal",
+    "subtitle": "Ga mee met de boswachter op de uilenexcursie in het Springendal. Dit is het leefgebied van vele soorten uilen. Open al je zintuigen, kijk naar de sterren en wie weet hoor je de mystieke roep van de bosuil.",
+    "lat": 52.441892,
+    "lon": 6.894669,
+    "cats": [
+      "actief"
+    ]
+  },
+  {
     "title": "Uitwaaien in de vogelrijke Warkumerwaard aan de IJsselmeerkust",
     "date": "2026-12-12",
     "source": "friesland.nl",
@@ -6249,7 +4734,7 @@
     "time": "09:30",
     "city": "Workum",
     "province": "Friesland",
-    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3129771107/uitwaaien-in-de-vogelrijke-warkumerwaard-aan-de-ijsselmeerkust-8"
+    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1153966088/uitwaaien-in-de-vogelrijke-warkumerwaard-aan-de-ijsselmeerkust-9"
   },
   {
     "title": "Utrechtse Meezingerij | met Dickens Kerstkoor Mizzelto",
@@ -6534,6 +5019,24 @@
     "city": "Joure",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2896052042/wintershow-theater-en-musicalschool-los-en-dansschool"
+  },
+  {
+    "title": "Winterstad Groningen",
+    "date": "2026-12-12",
+    "source": "rtvnoord_kerstmarkten",
+    "genre": "overig",
+    "date_end": "2026-12-29",
+    "time": "11:00",
+    "venue": "Grote Markt 1",
+    "city": "Groningen",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/1725469147/winterstad-groningen-1",
+    "subtitle": "11:00–00:00 uur",
+    "lat": 53.21857,
+    "lon": 6.567197,
+    "cats": [
+      "kerstmarkt"
+    ]
   },
   {
     "title": "Winterwarm Appingedam",
@@ -6849,7 +5352,7 @@
     ]
   },
   {
-    "title": "De Rode Loper presenteert - TINA IN SEXBIERUM - Incl. Q&A met Tina",
+    "title": "De Rode Loper presenteert - TINA IN SEXBIERUM",
     "date": "2026-12-13",
     "source": "koornbeurs",
     "genre": "overig",
@@ -7394,6 +5897,16 @@
     "city": "Bovensmilde",
     "province": "Drenthe",
     "url": "https://www.drenthe.nl/evenementen-activiteiten/3774679538/kerstconcert-moderato-cantabile"
+  },
+  {
+    "title": "Kerstconcert Popkoor en Gospelkoor | 15 uur",
+    "date": "2026-12-13",
+    "source": "drenthe.nl",
+    "genre": "Muziek",
+    "time": "16:00",
+    "city": "Dwingeloo",
+    "province": "Drenthe",
+    "url": "https://www.drenthe.nl/evenementen-activiteiten/1838548230/kerstconcert-popkoor-en-gospelkoor"
   },
   {
     "title": "Kerstconcert Popkoor en Gospelkoor | 16 uur",
@@ -7995,8 +6508,7 @@
     "genre": "overig",
     "time": "15:00",
     "venue": "Grand Theatre, Groningen",
-    "url": "https://www.grandtheatregroningen.nl/nl/programma/archief/onder-de-vulkaan-dec-26",
-    "status": "uitverkocht"
+    "url": "https://www.grandtheatregroningen.nl/nl/programma/archief/onder-de-vulkaan-dec-26"
   },
   {
     "title": "Ontdek de natuur van de Diakonievene",
@@ -8402,6 +6914,18 @@
     "city": "Zurich",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3572209918/wei-fan-dreamen-ode-aan-dolly-parton"
+  },
+  {
+    "title": "Wen Er Maar Aan",
+    "date": "2026-12-13",
+    "source": "denieuwekolk.nl",
+    "genre": "overig",
+    "time": "21:05",
+    "venue": "De Nieuwe Kolk, Assen",
+    "url": "https://denieuwekolk.nl/bios/agenda/wen-er-maar-aan",
+    "cats": [
+      "film"
+    ]
   },
   {
     "title": "Wereld Lichtjes Dag - herinnering overleden kinderen in SWICHUM",
@@ -9053,7 +7577,7 @@
     "date": "2026-12-15",
     "source": "forum.nl",
     "genre": "overig",
-    "date_end": "2026-12-26",
+    "date_end": "2026-12-29",
     "time": "10:00",
     "venue": "Forum Groningen",
     "url": "https://forum.nl/nl/agenda/expositie/wes-anderson-the-archives"
@@ -10465,6 +8989,16 @@
     ]
   },
   {
+    "title": "Klassiek Kerstconcert",
+    "date": "2026-12-17",
+    "source": "visitgroningen",
+    "genre": "Theater",
+    "city": "Winschoten",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/4109238089/klassiek-kerstconcert",
+    "category": "Theater overig"
+  },
+  {
     "title": "Krystkuier",
     "date": "2026-12-17",
     "source": "gem_tytsjerksteradiel",
@@ -10650,6 +9184,16 @@
     "city": "Gorredijk",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/227744298/optreden-leerlingen-eijerproducties"
+  },
+  {
+    "title": "Paint, Tea & Christmas Magic",
+    "date": "2026-12-17",
+    "source": "drenthe.nl",
+    "genre": "overig",
+    "time": "16:00",
+    "city": "Meppel",
+    "province": "Drenthe",
+    "url": "https://www.drenthe.nl/evenementen-activiteiten/277192070/paint-tea-christmas-magic"
   },
   {
     "title": "Podcast: Dutch Jazz",
@@ -11063,6 +9607,15 @@
     "time": "20:55",
     "venue": "Forum Groningen",
     "url": "https://forum.nl/nl/agenda/classics-eyes-wide-shut?date=18-12-2026"
+  },
+  {
+    "title": "Classics Love Actually",
+    "date": "2026-12-18",
+    "source": "forum.nl",
+    "genre": "overig",
+    "time": "21:10",
+    "venue": "Forum Groningen",
+    "url": "https://forum.nl/nl/agenda/classics-love-actually?date=18-12-2026"
   },
   {
     "title": "Classics The Muppet Christmas Carol",
@@ -12432,6 +10985,7 @@
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
     "url": "https://www.concertgebouw.nl/concerten/43497501-celebrate-christmas-wishful-singing-voces8-scholars-ensemble",
+    "status": "uitverkocht",
     "cats": [
       "niet-klassiek"
     ]
@@ -12526,7 +11080,6 @@
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
     "url": "https://www.concertgebouw.nl/concerten/45892414-concertgebouworkest-kinderconcert-kleine-sheku-en-het-dierenorkest-4",
-    "status": "uitverkocht",
     "cats": [
       "niet-klassiek"
     ]
@@ -14103,6 +12656,16 @@
     "url": "https://www.effenaar.nl/agenda/abba-gold-christmas-special-show-2026"
   },
   {
+    "title": "Adventsconcert ADVENDO en Perspectief",
+    "date": "2026-12-20",
+    "source": "friesland.nl",
+    "genre": "Muziek",
+    "time": "14:30",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3189672286/adventsconcert-advendo-en-perspectief"
+  },
+  {
     "title": "Amilia",
     "date": "2026-12-20",
     "source": "drenthe.nl",
@@ -14585,6 +13148,23 @@
     "city": "Drachten",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/3022786843/kerst-sing-in-1"
+  },
+  {
+    "title": "Kerst in ’t Dok: Lezing en kerstmuziek",
+    "date": "2026-12-20",
+    "source": "rtvnoord_kerstmarkten",
+    "genre": "overig",
+    "time": "14:00",
+    "venue": "Continentenlaan 2",
+    "city": "Stadskanaal",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/1242994637/kerst-in-t-dok-lezing-en-kerstmuziek",
+    "subtitle": "14:00 uur",
+    "lat": 52.988965,
+    "lon": 6.956678,
+    "cats": [
+      "kerstmarkt"
+    ]
   },
   {
     "title": "Kerst met Syb, Steven & Family",
@@ -15720,6 +14300,15 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/1530356587/scrooge-1"
   },
   {
+    "title": "Scrooge Premiere Een productie van MMT Producties Hoogeveen (première)",
+    "date": "2026-12-21",
+    "source": "detamboer",
+    "genre": "overig",
+    "time": "19:30",
+    "venue": "De Tamboer, Hoogeveen",
+    "url": "https://www.detamboer.nl/programma"
+  },
+  {
     "title": "Shaun het Schaap - Het Beest van de Boerderij",
     "date": "2026-12-21",
     "source": "koornbeurs",
@@ -16222,6 +14811,16 @@
     ]
   },
   {
+    "title": "Lichtkunst in Park Vijversburg: BeingHere",
+    "date": "2026-12-22",
+    "source": "friesland.nl",
+    "genre": "overig",
+    "time": "16:30",
+    "city": "Tytsjerk",
+    "province": "Friesland",
+    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2251951068/lichtkunsttentoonstelling-beinghere"
+  },
+  {
     "title": "MY BABY + Graeme James",
     "date": "2026-12-22",
     "source": "paradiso",
@@ -16348,6 +14947,15 @@
     "cats": [
       "uitje"
     ]
+  },
+  {
+    "title": "Scrooge",
+    "date": "2026-12-22",
+    "source": "detamboer",
+    "genre": "overig",
+    "time": "19:30",
+    "venue": "De Tamboer, Hoogeveen",
+    "url": "https://www.detamboer.nl/programma"
   },
   {
     "title": "Sinfonia Rotterdam - Kerst met PerPoc Reuzenpoppen",
@@ -16950,6 +15558,15 @@
     "url": "https://www.rotown.nl/agenda/rotowns-kinderdisco-1/"
   },
   {
+    "title": "Scrooge",
+    "date": "2026-12-23",
+    "source": "detamboer",
+    "genre": "overig",
+    "time": "19:30",
+    "venue": "De Tamboer, Hoogeveen",
+    "url": "https://www.detamboer.nl/programma"
+  },
+  {
     "title": "Silent disco bij de kerstboom",
     "date": "2026-12-23",
     "source": "friesland.nl",
@@ -17503,6 +16120,15 @@
     "city": "Sneek",
     "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/11172/primavera/"
+  },
+  {
+    "title": "Scrooge",
+    "date": "2026-12-24",
+    "source": "detamboer",
+    "genre": "overig",
+    "time": "14:00",
+    "venue": "De Tamboer, Hoogeveen",
+    "url": "https://www.detamboer.nl/programma"
   },
   {
     "title": "Spelletjesavond",
@@ -18152,13 +16778,23 @@
     ]
   },
   {
+    "title": "Snertkuiertocht",
+    "date": "2026-12-26",
+    "source": "friesland.nl",
+    "genre": "overig",
+    "time": "10:00",
+    "city": "Harkema",
+    "province": "Friesland",
+    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/4220047714/snertkuiertocht"
+  },
+  {
     "title": "Storyworld",
     "date": "2026-12-26",
     "source": "forum.nl",
     "genre": "overig",
-    "date_end": "2026-12-27",
+    "date_end": "2026-12-29",
     "venue": "Forum Groningen",
-    "url": "https://forum.nl/nl/agenda/storyworld?date=26-12-2026"
+    "url": "https://forum.nl/nl/agenda/storyworld"
   },
   {
     "title": "Susan Teepen en artquiltgroep van Dineke Ugen",
@@ -18231,7 +16867,7 @@
     "genre": "overig",
     "date_end": "2026-12-27",
     "venue": "Forum Groningen",
-    "url": "https://forum.nl/nl/agenda/walk-in-smartlab?date=26-12-2026"
+    "url": "https://forum.nl/nl/agenda/walk-in-smartlab"
   },
   {
     "title": "Wijck Live: Kerst Nootgeval Pianoshow",
@@ -18852,6 +17488,16 @@
     "url": "https://www.princessehof.nl/te-zien-en-te-doen/activiteiten/rondleiding-koffie"
   },
   {
+    "title": "Rouwen en Vieren kas",
+    "date": "2026-12-27",
+    "source": "drenthe.nl",
+    "genre": "overig",
+    "time": "14:00",
+    "city": "Assen",
+    "province": "Drenthe",
+    "url": "https://www.drenthe.nl/evenementen-activiteiten/891583326/rouwen-en-vieren-kas"
+  },
+  {
     "title": "Samar en de bange koning (8+) GEORGE TOBAL PRODUCTIES & DE KRAKELING",
     "date": "2026-12-27",
     "source": "spotgroningen.nl",
@@ -19066,13 +17712,13 @@
     "url": "https://www.tivolivredenburg.nl/agenda/60776568/de-gelaarsde-kat-5-28-12-2026"
   },
   {
-    "title": "Dikkie Dik krijgt bezoek",
+    "title": "Dikkie Dik krijgt bezoek - Zingen, roepen, dansen en knutselen tijdens de film!",
     "date": "2026-12-28",
     "source": "koornbeurs",
     "genre": "overig",
     "time": "11:00",
     "venue": "Koornbeurs, Franeker",
-    "url": "https://www.theaterdekoornbeurs.nl/voorstelling/10051034/Titel/10391034"
+    "url": "https://www.theaterdekoornbeurs.nl/voorstelling/10051034/zingen-roepen-dansen-en-knutselen-tijdens-de-film/10391034"
   },
   {
     "title": "Domkerk: Nationaal Gemengd Jeugdkoor",
@@ -19118,6 +17764,15 @@
     "status": "uitverkocht"
   },
   {
+    "title": "Het Clubhuis 2026 6",
+    "date": "2026-12-28",
+    "source": "forum.nl",
+    "genre": "overig",
+    "date_end": "2026-12-29",
+    "venue": "Forum Groningen",
+    "url": "https://forum.nl/nl/agenda/het-clubhuis-2026-6"
+  },
+  {
     "title": "How to rob a bank",
     "date": "2026-12-28",
     "source": "koornbeurs",
@@ -19152,6 +17807,15 @@
     "time": "20:00",
     "venue": "TivoliVredenburg, Utrecht",
     "url": "https://www.tivolivredenburg.nl/agenda/82510117/kerkenmarathon-start-2000-uur-28-12-2026"
+  },
+  {
+    "title": "Kids/Dahlplein",
+    "date": "2026-12-28",
+    "source": "forum.nl",
+    "genre": "overig",
+    "date_end": "2026-12-29",
+    "venue": "Forum Groningen",
+    "url": "https://forum.nl/nl/agenda/kids/dahlplein"
   },
   {
     "title": "Kim van Zeben, Corrie van Gorp - De nachtegaal van Drachten",
@@ -21609,6 +20273,7 @@
     "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
     "url": "https://www.concertgebouw.nl/concerten/37899489-een-weens-nieuwjaarsconcert",
+    "status": "uitverkocht",
     "cats": [
       "klassiek"
     ]
@@ -21658,6 +20323,16 @@
     "time": "13:15",
     "venue": "TivoliVredenburg, Utrecht",
     "url": "https://www.tivolivredenburg.nl/agenda/91618504/licht-2-03-01-2027"
+  },
+  {
+    "title": "MET VRIENDEN (3+) | Vos & Haas",
+    "date": "2027-01-03",
+    "source": "friesland.nl",
+    "genre": "overig",
+    "time": "16:00",
+    "city": "Franeker",
+    "province": "Friesland",
+    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1456747387/met-vrienden-3-vos-haas-1"
   },
   {
     "title": "Nieuwjaarsconcert Rotterdams Operakoor presenteert een middag vol opera - o.l.v. Annelies Prins met aan de piano Mark van Nispen",
@@ -21780,13 +20455,13 @@
     "url": "https://denieuwekolk.nl/theater/agenda/vlieg-met-me-mee"
   },
   {
-    "title": "Vos & Haas - MET VRIENDEN (3+)",
+    "title": "Vos & Haas - Samen in het bos (3+)",
     "date": "2027-01-03",
     "source": "koornbeurs",
     "genre": "overig",
     "time": "16:00",
     "venue": "Koornbeurs, Franeker",
-    "url": "https://www.theaterdekoornbeurs.nl/voorstelling/10047610/met-vrienden-3/10362799"
+    "url": "https://www.theaterdekoornbeurs.nl/voorstelling/10047610/samen-in-het-bos-3/10362799"
   },
   {
     "title": "Wijsneuzen",
@@ -22855,6 +21530,16 @@
     "url": "https://www.vera-groningen.nl/?post_type=events&p=156015&lang=nl"
   },
   {
+    "title": "Spreekuur Autisme Informatie Centrum",
+    "date": "2027-01-08",
+    "source": "friesland.nl",
+    "genre": "overig",
+    "time": "10:30",
+    "city": "Drachten",
+    "province": "Friesland",
+    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1973710613/spreekuur-autisme-informatie-centrum"
+  },
+  {
     "title": "The 70's Unplugged",
     "date": "2027-01-08",
     "source": "kielzog",
@@ -23673,6 +22358,15 @@
     "city": "Emmen",
     "province": "Drenthe",
     "url": "https://www.drenthe.nl/evenementen-activiteiten/4022524836/de-maakplaats-speel-zelf-met-licht"
+  },
+  {
+    "title": "De nog grotere slijmmusical 2 (6+)",
+    "date": "2027-01-10",
+    "source": "geertteis",
+    "genre": "overig",
+    "time": "13:30",
+    "venue": "Geert Teis, Stadskanaal",
+    "url": "https://www.theatergeertteis.nl/voorstellingen/de-nog-grotere-slijmmusical-2-6"
   },
   {
     "title": "Draisma Dynamo H1 – Orion Stars H1",
@@ -24516,6 +23210,15 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1947770791/boeing-boeing"
   },
   {
+    "title": "DIP - CLUB KIDS Presents: LUXTURA",
+    "date": "2027-01-14",
+    "source": "paradiso",
+    "genre": "overig",
+    "time": "23:59",
+    "venue": "Paradiso, Amsterdam",
+    "url": "https://www.paradiso.nl/programma/dip-club-kids-presentsluxtura/2962834"
+  },
+  {
     "title": "De Vrienden van Amstel LIVE",
     "date": "2027-01-14",
     "source": "ahoy",
@@ -24800,6 +23503,15 @@
     ]
   },
   {
+    "title": "These Go To Eleven",
+    "date": "2027-01-14",
+    "source": "hedon",
+    "genre": "overig",
+    "time": "19:00",
+    "venue": "Hedon - Kleine Zaal, Zwolle",
+    "url": "https://www.hedon-zwolle.nl/programma"
+  },
+  {
     "title": "Workshop Sketch & Paint Hindelooper huis",
     "date": "2027-01-14",
     "source": "museumhindeloopen",
@@ -25025,6 +23737,15 @@
     ]
   },
   {
+    "title": "EPEX",
+    "date": "2027-01-15",
+    "source": "vera",
+    "genre": "overig",
+    "time": "13:00",
+    "venue": "Vera, Groningen",
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=156166&lang=nl"
+  },
+  {
     "title": "EPEX 2027",
     "date": "2027-01-15",
     "source": "simplon",
@@ -25032,26 +23753,6 @@
     "time": "15:00",
     "venue": "Simplon, Groningen",
     "url": "https://simplon.nl/events/epex-2027-vrijdag/"
-  },
-  {
-    "title": "Eurosonic",
-    "date": "2027-01-15",
-    "source": "vera",
-    "genre": "overig",
-    "time": "20:10",
-    "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=156177&lang=en"
-  },
-  {
-    "title": "Eurosonic 2027",
-    "date": "2027-01-15",
-    "source": "visitgroningen",
-    "genre": "Muziek",
-    "time": "20:10",
-    "city": "Groningen",
-    "province": "Groningen",
-    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/1768921687/eurosonic-2027-2",
-    "category": "Concert"
   },
   {
     "title": "Eurosonic vrijdag 2027",
@@ -26688,6 +25389,16 @@
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1181753317/muzikale-middag-vol-hits-van-bruce-springsteen"
   },
   {
+    "title": "Nieuwjaarsconcert",
+    "date": "2027-01-17",
+    "source": "friesland.nl",
+    "genre": "Muziek",
+    "time": "15:00",
+    "city": "Workum",
+    "province": "Friesland",
+    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/510962863/nieuwjaarsconcert-2"
+  },
+  {
     "title": "Paradiso Korendagen 2027 – Zondag",
     "date": "2027-01-17",
     "source": "paradiso",
@@ -26953,6 +25664,15 @@
     "venue": "Kielzog, Winschoten",
     "url": "https://www.kielzog.nl/evenementen/open-lessen-2027",
     "subtitle": "Ontdek welke cursus bij jou past"
+  },
+  {
+    "title": "Open Mic (NL)",
+    "date": "2027-01-18",
+    "source": "usva",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "USVA, Groningen",
+    "url": "https://www.usva.nl/open-mic-nl-2/"
   },
   {
     "title": "Rock Sympho Show – Time Machine 2027",
@@ -36874,6 +35594,7 @@
     "date": "2027-02-10",
     "source": "melkweg",
     "genre": "overig",
+    "time": "19:30",
     "venue": "Melkweg, Amsterdam",
     "url": "https://www.melkweg.nl/nl/agenda/kaylee-rose-10-02-2027/"
   },
@@ -37368,6 +36089,15 @@
     "cats": [
       "niet-klassiek"
     ]
+  },
+  {
+    "title": "These Go To Eleven",
+    "date": "2027-02-11",
+    "source": "hedon",
+    "genre": "overig",
+    "time": "19:00",
+    "venue": "Hedon - Kleine Zaal, Zwolle",
+    "url": "https://www.hedon-zwolle.nl/programma"
   },
   {
     "title": "Uit de streek op je bord",
@@ -38307,6 +37037,17 @@
     "genre": "overig",
     "venue": "TivoliVredenburg, Utrecht",
     "url": "https://www.tivolivredenburg.nl/agenda/94719780/my-funny-valentine-13-02-2027"
+  },
+  {
+    "title": "NGT-rondleiding Angkor",
+    "date": "2027-02-13",
+    "source": "drentsmuseum",
+    "genre": "overig",
+    "time": "10:30",
+    "venue": "Drents Museum, Assen",
+    "city": "Assen",
+    "province": "Drenthe",
+    "url": "https://drentsmuseum.nl/activiteiten/ngt-rondleiding-angkor"
   },
   {
     "title": "Nederland/België - Marijn Brouwers en Vera Mann",
@@ -39365,6 +38106,15 @@
     "time": "22:00",
     "venue": "Paradiso, Amsterdam",
     "url": "https://www.paradiso.nl/programma/slow-fiction/2940840"
+  },
+  {
+    "title": "Stem op een Vrouw presenteert: Feministische Politiek",
+    "date": "2027-02-15",
+    "source": "paradiso",
+    "genre": "overig",
+    "time": "20:00",
+    "venue": "Paradiso, Amsterdam",
+    "url": "https://www.paradiso.nl/programma/stem-op-een-vrouw-presenteert-feministische-politiek/2963023"
   },
   {
     "title": "Tarja Frisson Live 2027",
@@ -40710,6 +39460,15 @@
     "genre": "overig",
     "venue": "TivoliVredenburg, Utrecht",
     "url": "https://www.tivolivredenburg.nl/agenda/90876264/micky-overman-19-02-2027"
+  },
+  {
+    "title": "Mourn + Deadspeak + Damnation",
+    "date": "2027-02-19",
+    "source": "neushoorn",
+    "genre": "overig",
+    "time": "21:00",
+    "venue": "Neushoorn, Leeuwarden",
+    "url": "https://neushoorn.nl/events/mourn-deadspeak-damnation"
   },
   {
     "title": "Night Lovell",
@@ -48858,7 +47617,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155287&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155287&lang=en"
   },
   {
     "title": "Basht. (IRE) + support",
@@ -49167,6 +47926,15 @@
     "province": "Groningen",
     "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/631368068/piet-van-eeghen-de-lieve-vrede",
     "category": "Cabaret"
+  },
+  {
+    "title": "These Go To Eleven",
+    "date": "2027-03-11",
+    "source": "hedon",
+    "genre": "overig",
+    "time": "19:00",
+    "venue": "Hedon - Kleine Zaal, Zwolle",
+    "url": "https://www.hedon-zwolle.nl/programma"
   },
   {
     "title": "Tineke Schouten",
@@ -49852,6 +48620,15 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/1880764584/bombus"
   },
   {
+    "title": "C'est qui?",
+    "date": "2027-03-13",
+    "source": "vera",
+    "genre": "overig",
+    "time": "23:00",
+    "venue": "Vera, Groningen",
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=156299&lang=en"
+  },
+  {
     "title": "C'est qui? (NL)",
     "date": "2027-03-13",
     "source": "visitgroningen",
@@ -50048,7 +48825,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=153081&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=153081&lang=en"
   },
   {
     "title": "In the dark: Grote Kerk",
@@ -53029,7 +51806,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155382&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155382&lang=en"
   },
   {
     "title": "The Skatalites",
@@ -53395,6 +52172,15 @@
     "city": "Wier",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/1307431078/kars-van-nus"
+  },
+  {
+    "title": "Kelly Willis, Jolie Holland en Grey DeLisle",
+    "date": "2027-03-21",
+    "source": "drenthe.nl",
+    "genre": "overig",
+    "city": "Hoogeveen",
+    "province": "Drenthe",
+    "url": "https://www.drenthe.nl/evenementen-activiteiten/4270587050/kelly-willis-jolie-holland-en-grey-delisle"
   },
   {
     "title": "Koka Kola Rivier (9+) De Toneelmakerij",
@@ -54313,7 +53099,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155308&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155308&lang=en"
   },
   {
     "title": "Jungle By Night",
@@ -55173,7 +53959,7 @@
     "genre": "overig",
     "time": "21:00",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=153947&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=153947&lang=en"
   },
   {
     "title": "Hannah Mae",
@@ -56149,7 +54935,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155777&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155777&lang=en"
   },
   {
     "title": "Bad Nerves (UK) + support",
@@ -56676,7 +55462,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154766&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154766&lang=en"
   },
   {
     "title": "Zeke (USA) + support",
@@ -56919,7 +55705,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155791&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155791&lang=en"
   },
   {
     "title": "Janine Jansen en Concertgebouworkest in Beethovens Vioolconcert",
@@ -57378,6 +56164,15 @@
     "subtitle": "Ontdek de kunst van het pottenbakken in één dag."
   },
   {
+    "title": "Draugveil",
+    "date": "2027-04-03",
+    "source": "013",
+    "genre": "overig",
+    "time": "20:00",
+    "venue": "013, Tilburg",
+    "url": "https://www.013.nl/programma/164306/draugveil"
+  },
+  {
     "title": "EAST",
     "date": "2027-04-03",
     "source": "melkweg",
@@ -57561,6 +56356,7 @@
     "time": "16:00",
     "venue": "Concertgebouw, Amsterdam",
     "url": "https://www.concertgebouw.nl/concerten/46165272-kinderen-voor-kinderen-zangworkshop-6",
+    "status": "uitverkocht",
     "cats": [
       "niet-klassiek"
     ]
@@ -57833,6 +56629,15 @@
     "time": "20:15",
     "venue": "Posthuis Theater, Heerenveen",
     "url": "https://www.theater.nl/the-sound-of-ireland-the-dutch-dubliners?voorstelling=03-04-2027&editie=197171"
+  },
+  {
+    "title": "Tmaro",
+    "date": "2027-04-03",
+    "source": "paradiso",
+    "genre": "overig",
+    "time": "19:30",
+    "venue": "Paradiso, Amsterdam",
+    "url": "https://www.paradiso.nl/programma/tmaro/2947675"
   },
   {
     "title": "Voltage",
@@ -59269,6 +58074,22 @@
     "category": "Muziek overig"
   },
   {
+    "title": "Soraya de Bakker",
+    "date": "2027-04-08",
+    "source": "vanberesteyn",
+    "genre": "overig",
+    "time": "20:15",
+    "venue": "Theater vanBeresteyn",
+    "city": "Veendam",
+    "province": "Groningen",
+    "url": "https://www.vanberesteyn.nl/programma/soraya-de-bakker/",
+    "subtitle": "Een interactieve theateravond vol verhalen, tips, do’s en don’ts over het huwelijk.",
+    "cats": [
+      "cabaret",
+      "vip-kaart vriendenloterij"
+    ]
+  },
+  {
     "title": "Spitters",
     "date": "2027-04-08",
     "source": "denieuwekolk.nl",
@@ -59330,6 +58151,15 @@
     "city": "Sneek",
     "province": "Friesland",
     "url": "https://ontdekpoort.nl/programma/9750/the-toy-dolls-support/"
+  },
+  {
+    "title": "These Go To Eleven",
+    "date": "2027-04-08",
+    "source": "hedon",
+    "genre": "overig",
+    "time": "18:00",
+    "venue": "Hedon - Kleine Zaal, Zwolle",
+    "url": "https://www.hedon-zwolle.nl/programma"
   },
   {
     "title": "Trefpunt Apneuvereniging",
@@ -59905,7 +58735,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154962&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154962&lang=en"
   },
   {
     "title": "Bonte Markt Vlootdag",
@@ -61584,7 +60414,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=153826&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=153826&lang=en"
   },
   {
     "title": "Clean Pete Klassieke Revue met Thomas Beijer",
@@ -62338,13 +61168,21 @@
     ]
   },
   {
+    "title": "Shovel Dance Collective",
+    "date": "2027-04-16",
+    "source": "doornroosje",
+    "genre": "overig",
+    "venue": "Merleyn, Nijmegen",
+    "url": "https://www.doornroosje.nl/event/shovel-dance-collective/"
+  },
+  {
     "title": "Skroetbalg",
     "date": "2027-04-16",
     "source": "vera",
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155798&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155798&lang=en"
   },
   {
     "title": "Steeds lichter",
@@ -62619,7 +61457,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=156029&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=156029&lang=en"
   },
   {
     "title": "Fomies (CH) + support",
@@ -62847,6 +61685,15 @@
   },
   {
     "title": "Moss",
+    "date": "2027-04-17",
+    "source": "paradiso",
+    "genre": "overig",
+    "time": "19:30",
+    "venue": "Tolhuistuin, Amsterdam",
+    "url": "https://www.paradiso.nl/programma/moss/2927385"
+  },
+  {
+    "title": "Moss + Laurens Radstake",
     "date": "2027-04-17",
     "source": "paradiso",
     "genre": "overig",
@@ -64154,6 +63001,15 @@
     "url": "https://www.tivolivredenburg.nl/agenda/71035013/tindersticks-21-04-2027"
   },
   {
+    "title": "BLØF",
+    "date": "2027-04-22",
+    "source": "paradiso",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Paradiso, Amsterdam",
+    "url": "https://www.paradiso.nl/programma/blof/2951450"
+  },
+  {
     "title": "Berre",
     "date": "2027-04-22",
     "source": "paradiso",
@@ -64615,7 +63471,8 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Paradiso, Amsterdam",
-    "url": "https://www.paradiso.nl/programma/blof/2951446"
+    "url": "https://www.paradiso.nl/programma/blof/2951446",
+    "status": "uitverkocht"
   },
   {
     "title": "Bob Color's Sixties Soul Show",
@@ -65404,7 +64261,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=154037&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=154037&lang=en"
   },
   {
     "title": "Moss (NL) + Danny van der Wielen (NL)",
@@ -67001,6 +65858,15 @@
     "time": "20:00",
     "venue": "013, Tilburg",
     "url": "https://www.013.nl/programma/153896/zoë-livay"
+  },
+  {
+    "title": "10 jaar Spang!",
+    "date": "2027-05-01",
+    "source": "drenthe.nl",
+    "genre": "overig",
+    "city": "Emmen",
+    "province": "Drenthe",
+    "url": "https://www.drenthe.nl/evenementen-activiteiten/2781633510/10-jaar-spang"
   },
   {
     "title": "100 jaar Scouting Veendam",
@@ -68902,7 +67768,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=156010&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=156010&lang=en"
   },
   {
     "title": "The Coronas",
@@ -69043,14 +67909,12 @@
     "url": "https://www.tivolivredenburg.nl/agenda/34018953/de-hoornisten-van-de-berliner-philharmoniker-09-05-2027"
   },
   {
-    "title": "Grote Pianisten: Arcadi Volodos",
+    "title": "Grote Pianisten: Arcadi Volodos met Liszt en Schubert",
     "date": "2027-05-09",
     "source": "concertgebouw",
     "genre": "overig",
-    "time": "20:15",
-    "location": "Amsterdam",
     "venue": "Concertgebouw, Amsterdam",
-    "url": "https://www.concertgebouw.nl/concerten/41271750-grote-pianisten-arcadi-volodos",
+    "url": "https://www.concertgebouw.nl/concerten/41271750-grote-pianisten-arcadi-volodos-met-liszt-en-schubert",
     "cats": [
       "klassiek"
     ]
@@ -70132,6 +68996,15 @@
     "url": "https://www.theater.nl/theaterlezing-maarten-van-rossem?voorstelling=13-05-2027&editie=197186"
   },
   {
+    "title": "These Go To Eleven",
+    "date": "2027-05-13",
+    "source": "hedon",
+    "genre": "overig",
+    "time": "18:00",
+    "venue": "Hedon - Kleine Zaal, Zwolle",
+    "url": "https://www.hedon-zwolle.nl/programma"
+  },
+  {
     "title": "Valerie June",
     "date": "2027-05-13",
     "source": "doornroosje",
@@ -70207,7 +69080,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155052&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155052&lang=en"
   },
   {
     "title": "Codeine (USA) + support",
@@ -71111,7 +69984,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155796&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155796&lang=en"
   },
   {
     "title": "Windhand (USA) + support",
@@ -71146,6 +70019,16 @@
     "cats": [
       "klassiek"
     ]
+  },
+  {
+    "title": "Bløf",
+    "date": "2027-05-16",
+    "source": "visitgroningen",
+    "genre": "Muziek",
+    "city": "Groningen",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/2470949557/blof-10",
+    "category": "Muziek overig"
   },
   {
     "title": "Culturele bijeenkomst Oudeschoot",
@@ -71912,7 +70795,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155766&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155766&lang=en"
   },
   {
     "title": "bdrmm (UK) + support",
@@ -72233,6 +71116,15 @@
     "category": "Pop en Rock"
   },
   {
+    "title": "Dale Watson",
+    "date": "2027-05-21",
+    "source": "vera",
+    "genre": "overig",
+    "time": "20:30",
+    "venue": "Vera, Groningen",
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=156359&lang=en"
+  },
+  {
     "title": "De Verbinders!",
     "date": "2027-05-21",
     "source": "visitgroningen",
@@ -72391,6 +71283,15 @@
     ]
   },
   {
+    "title": "Sing With Me - Live in concert",
+    "date": "2027-05-21",
+    "source": "ahoy",
+    "genre": "overig",
+    "time": "20:00",
+    "venue": "Rotterdam Ahoy, Rotterdam",
+    "url": "https://www.ticketmaster.nl/event/sing-with-me-live-in-concert-tickets/395640527?language=en-us"
+  },
+  {
     "title": "Sniester",
     "date": "2027-05-21",
     "source": "paard",
@@ -72530,7 +71431,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=156225&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=156225&lang=en"
   },
   {
     "title": "De Grote Dino Show (2+)",
@@ -73689,7 +72590,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=155239&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=155239&lang=en"
   },
   {
     "title": "Frans Kalf (BEL) + support",
@@ -75686,6 +74587,15 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/1854170175/the-next-streetboys"
   },
   {
+    "title": "These Go To Eleven",
+    "date": "2027-06-10",
+    "source": "hedon",
+    "genre": "overig",
+    "time": "18:00",
+    "venue": "Hedon - Kleine Zaal, Zwolle",
+    "url": "https://www.hedon-zwolle.nl/programma"
+  },
+  {
     "title": "Twee halve finales UEFA Nations League",
     "date": "2027-06-10",
     "source": "gem_heerenveen",
@@ -76537,6 +75447,14 @@
     "genre": "overig",
     "venue": "GelreDome, Arnhem",
     "url": "https://www.gelredome.nl/evenement/qmusic-foute-party-the-big-one"
+  },
+  {
+    "title": "Raving Charlie",
+    "date": "2027-06-19",
+    "source": "melkweg",
+    "genre": "overig",
+    "venue": "Melkweg, Amsterdam",
+    "url": "https://www.melkweg.nl/nl/agenda/raving-charlie-19-06-2027/"
   },
   {
     "title": "Roffa Sounds",
@@ -77738,6 +76656,16 @@
     "url": "https://www.melkweg.nl/nl/agenda/chuwi-10-07-2027/"
   },
   {
+    "title": "Marktconcert Annemiek Zeldenrust",
+    "date": "2027-07-10",
+    "source": "visitgroningen",
+    "genre": "Muziek",
+    "city": "Uithuizen",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/2954807146/marktconcert-jacobikerk-uithuizen-11",
+    "category": "Muziek overig"
+  },
+  {
     "title": "Marktconcert Jacobikerk Uithuizen",
     "date": "2027-07-10",
     "source": "visitgroningen",
@@ -77878,6 +76806,16 @@
     "url": "https://www.afaslive.nl/agenda/frsh"
   },
   {
+    "title": "Marktconcert Frits Okken",
+    "date": "2027-07-17",
+    "source": "visitgroningen",
+    "genre": "Muziek",
+    "city": "Uithuizen",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/3340367868/marktconcert-jacobikerk-uithuizen-10",
+    "category": "Muziek overig"
+  },
+  {
     "title": "Marktconcert Jacobikerk Uithuizen",
     "date": "2027-07-17",
     "source": "visitgroningen",
@@ -77946,6 +76884,16 @@
     ]
   },
   {
+    "title": "Marktconcert Benjamin Krause",
+    "date": "2027-07-24",
+    "source": "visitgroningen",
+    "genre": "Muziek",
+    "city": "Uithuizen",
+    "province": "Groningen",
+    "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/1501389407/marktconcert-jacobikerk-uithuizen-9",
+    "category": "Muziek overig"
+  },
+  {
     "title": "Marktconcert Jacobikerk Uithuizen",
     "date": "2027-07-24",
     "source": "visitgroningen",
@@ -77954,6 +76902,14 @@
     "province": "Groningen",
     "url": "https://www.visitgroningen.nl/nl/doen/uitgaan/1501389407/marktconcert-jacobikerk-uithuizen-9",
     "category": "Muziek overig"
+  },
+  {
+    "title": "Raving Charlie",
+    "date": "2027-07-24",
+    "source": "melkweg",
+    "genre": "overig",
+    "venue": "Melkweg, Amsterdam",
+    "url": "https://www.melkweg.nl/nl/agenda/raving-charlie-24-07-2027/"
   },
   {
     "title": "Vaar mee en ervaar skûtsjesilen bij Grou (SKS)",
@@ -78305,6 +77261,21 @@
     "subtitle": "Stappen langs stenen - een geologische audiowandeling Een geologische wandeling met audio waarbij Gerrit Eggink, vrijwilliger bij het Hunebedcentrum, je meeneemt langs diverse…"
   },
   {
+    "title": "Oldtimershow (vrachtwagens)",
+    "date": "2027-08-14",
+    "source": "gem_hethogeland",
+    "genre": "overig",
+    "time": "10:00",
+    "venue": "Zoutkamp, Nabij Reitdiepkade",
+    "city": "Zoutkamp",
+    "province": "Groningen",
+    "url": "https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender",
+    "subtitle": "Evenementenkalender gemeente Het Hogeland",
+    "cats": [
+      "evenement"
+    ]
+  },
+  {
     "title": "Theun de Vries-kuier",
     "date": "2027-08-14",
     "source": "schierstins",
@@ -78602,6 +77573,14 @@
     "cats": [
       "evenement"
     ]
+  },
+  {
+    "title": "Raving Charlie",
+    "date": "2027-08-28",
+    "source": "melkweg",
+    "genre": "overig",
+    "venue": "Melkweg, Amsterdam",
+    "url": "https://www.melkweg.nl/nl/agenda/raving-charlie-28-08-2027/"
   },
   {
     "title": "Reestdal Funrun (vooraankondiging)",
@@ -79529,6 +78508,15 @@
     "url": "https://www.drenthe.nl/evenementen-activiteiten/1469455630/british-superbikes"
   },
   {
+    "title": "Brûs: Dancing in the Park",
+    "date": "2027-09-27",
+    "source": "friesland.nl",
+    "genre": "overig",
+    "city": "Joure",
+    "province": "Friesland",
+    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2802169887/brus-dancing-in-the-park"
+  },
+  {
     "title": "Agnes Obel",
     "date": "2027-09-29",
     "source": "tivolivredenburg",
@@ -79695,6 +78683,15 @@
     "genre": "overig",
     "province": "Friesland",
     "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2566908714/weekend-van-de-wetenschap"
+  },
+  {
+    "title": "Cannibal Corpse",
+    "date": "2027-10-03",
+    "source": "013",
+    "genre": "overig",
+    "time": "19:00",
+    "venue": "013, Tilburg",
+    "url": "https://www.013.nl/programma/164777/cannibal-corpse"
   },
   {
     "title": "Feanrun",
@@ -80559,7 +79556,7 @@
     "genre": "overig",
     "time": "20:30",
     "venue": "Vera, Groningen",
-    "url": "https://www.vera-groningen.nl/?post_type=events&p=151209&lang=nl"
+    "url": "https://www.vera-groningen.nl/?post_type=events&p=151209&lang=en"
   },
   {
     "title": "HAEVN",
@@ -81502,6 +80499,15 @@
     "url": "https://www.ticketmaster.nl/event/muziekfeest-van-het-jaar-tickets/1568640630?language=en-us"
   },
   {
+    "title": "Muziekfeest van het Jaar | Arrangement",
+    "date": "2027-12-10",
+    "source": "ziggodome",
+    "genre": "overig",
+    "time": "20:00",
+    "venue": "Ziggo Dome, Amsterdam",
+    "url": "https://www.ticketmaster.nl/event/muziekfeest-van-het-jaar-%7C-arrangement-tickets/824545703?language=en-us"
+  },
+  {
     "title": "Roger Waters Presents LEGACY",
     "date": "2027-12-10",
     "source": "afaslive",
@@ -81553,6 +80559,15 @@
     "time": "20:00",
     "venue": "Ziggo Dome, Amsterdam",
     "url": "https://www.ticketmaster.nl/event/muziekfeest-van-het-jaar-tickets/940101565?language=en-us"
+  },
+  {
+    "title": "Muziekfeest van het Jaar | Arrangement",
+    "date": "2027-12-11",
+    "source": "ziggodome",
+    "genre": "overig",
+    "time": "20:00",
+    "venue": "Ziggo Dome, Amsterdam",
+    "url": "https://www.ticketmaster.nl/event/muziekfeest-van-het-jaar-%7C-arrangement-tickets/1949420656?language=en-us"
   },
   {
     "title": "Nieuws en event-updates elke (twee) week in je mail?  Meld je dan aan voor onze nieuwsbrief!",
@@ -81760,6 +80775,15 @@
     "city": "Hoogeveen",
     "province": "Drenthe",
     "url": "https://www.drenthe.nl/evenementen-activiteiten/1183142247/koopzondag-hoogeveen-1"
+  },
+  {
+    "title": "Maakplaats: Leer programmeren in Bibliotheek Heerenveen",
+    "date": "2027-12-19",
+    "source": "friesland.nl",
+    "genre": "overig",
+    "city": "Heerenveen",
+    "province": "Friesland",
+    "url": "https://www.friesland.nl/nl/plannen/evenementen/agenda/529212177/leer-programmeren-voor-kinderen"
   },
   {
     "title": "Maandelijks voorlezen en knutselen",
