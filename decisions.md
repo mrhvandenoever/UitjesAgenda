@@ -3360,3 +3360,9 @@ De werkhypothese over Avast hierboven is weerlegd: in de taak zijn dezelfde Avas
 - **Paard en De Doelen: NIET dezelfde oorzaak, niets gewijzigd.** Paard (`denhaag.com`) gebruikt urllib mét de standaardcontext (dus al ALPN en `post_handshake_auth`) en krijgt een Akamai-403-pagina op elke URL, ook `robots.txt` en de homepage, ook met `curl` in een interactieve shell. De Doelen draait in Playwright en `dedoelen.nl/nl/agenda` toont een BunnyCDN Shield-JavaScriptcontrole ('Establishing a secure connection…'). Beide zijn actieve bot-controles; ze blijven in `alarm_ignore.txt` en in de maandelijkse hertest (zie overleg 27).
 - **Open, niet nodig voor nu:** de standaardcontext van urllib heeft ALPN en `post_handshake_auth`, onze `ssl_fix.create_context()` niet. Alle andere scrapers die een eigen `context=` meegeven hebben dat dus ook niet; ze werken nu allemaal, maar bij een toekomstige 403 in de nachtrun (die vanuit een interactieve shell wel werkt) is dit het eerste om te controleren. Overweeg dan één plek: `ssl_fix.create_context()` zelf aanpassen.
 
+
+### 2026-12-13 — Nachtrun na de Tivoli-fix en de alarmen van 12/13 december
+- **Tivoli werkt in de nachtrun:** 03:04 haalde `scrape_tivolivredenburg.py` 731 events op, geen blokkade (de 741 van de handmatige run in de taak plus de natuurlijke afname). Status: **ran** (echte nachtrun).
+- **Alarmen onderzocht, geen scraperfout:** `gem_eemsdelta` (de vergunningenkalender toont na 11-12-2026 niets meer), `museumjanning` (enige datum, 12-12, voorbij), `frieslandbouwmuseum` (events zijn voorbij; 10 -> 5 -> 4, de bron levert precies die 4). De eerste twee staan nu in `alarm_ignore.txt`.
+- **`museumdrachten` NUL:** MOVE heeft geen einddatum op de site en valt dus een dag na de start af (ontwerpbesluit 2026-11-30). Vraag voor Michiel: `overleg.md` punt 41.
+- Paard en De Doelen blijven 403/challenge (bewust, `alarm_ignore.txt`). De Posthuis-site geeft nog 403, de terugval op theater.nl werkt (91 events).
