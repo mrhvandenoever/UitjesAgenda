@@ -30,12 +30,6 @@ De modus Bioscopen haalt het programma elke nacht bij BiosAgenda.nl (17 paginave
 2. **Eigen scrapers per bioscoop** (Pathé, Kinepolis, Vue, Luxor, enz.) als je niet van BiosAgenda wilt afhangen: 25 sites, meer onderhoud.
 3. **Ontbrekende zalen:** Cine Sneek is gesloten (31 mei 2026). Wel mogelijk: Filmhuis Sneek (elke dinsdag, eigen site) en Filmhuis Stiens (tweewekelijks). Wil je die erbij? Dan komen ze via een eigen scraper in de bioscopenmodus (ontwerp: twee bronnen in `bioscopen.json`). Franeker, Buinen en Schiermonnikoog: geen bioscoop of filmhuis gevonden.
 
-### 41. Museum Dr8888: tentoonstelling zonder einddatum verdwijnt een dag na de start (nieuw 2026-12-13)
-De site noemt voor MOVE (Groenewoud/Buij, Goddelijke Verlosserkerk) alleen 'te zien vanaf 12 december', geen einddatum. Het script behandelt dat als eendaags event (besluit 2026-11-30), dus vanaf 13 december staat MOVE niet meer in de agenda terwijl de tentoonstelling loopt (alarm NUL museumdrachten, 2026-12-13). Wat wil je?
-1. **Zo laten** (geen einddatum bekend, dus niets verzinnen).
-2. **Einddatum zoeken** in de detailpagina of bij het museum; nu staat er niets.
-3. **Een lopende tentoonstelling zonder einddatum tonen** tot de bron hem weghaalt, maar zonder `cats ['expositie']`.
-
 ## Status
 
 Laatste sessie: 2026-12-11. Samenvatting en de actuele open lijst: `plan.md`. Sessie-voor-sessie-geschiedenis: `decisions.md` (op datum) en git.
