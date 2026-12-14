@@ -769,6 +769,16 @@ Praktisch gevolg: fix #1 werkt alleen met terugwerkende kracht zodra een bron
 **opnieuw** gescraped wordt — bestaande data van een bron die nooit opnieuw
 gedraaid is, kan nog steeds een niet-opgemerkte aggregator-dubbel bevatten.
 
+### Lopende reeks met verschuivend begin (2026-12-14)
+
+Een bron die verstreken dagen weglaat meldt een lopende reeks elke nacht met 'vandaag' als begin; `UNIQUE(title_norm, date)` ziet dat als een
+nieuw event (Winterstad Groningen stond er 17 keer in). `insert_event()` controleert daarom vóór de insert `_find_running_row()`: dezelfde bron,
+titel en plaats, beide met een einddatum, de dagen **overlappen**, het nieuwe begin is vandaag of eerder, en de begintijden botsen niet → het
+event is de voortzetting van een bestaande rij; die wordt tot de nieuwe einddatum verlengd (`_extend_running_row()`), er komt geen rij bij.
+Bewust niet: aansluitende reeksen (wekelijkse reeksen), rijen zonder einddatum, een begin in de toekomst (de bron wijzigt een datum) en
+verschillende tijden (Kerstmarkt Haren, za 11:00 en vr 16:00). Bestaande rijen opschonen: `python events_db.py merge-runs` (dry-run) of
+`merge-runs --apply`. Test: `test_insert_runs.py`.
+
 ### Same-source herscrape: veld-voor-veld merge (2026-08-17)
 
 Tot 2026-08-17 deed `insert_event()` bij een `(title_norm, date)`-botsing

@@ -198,28 +198,6 @@ def find_known_elsewhere(ev: dict) -> str | None:
     return None
 
 
-def continue_own_run(ev: dict) -> bool:
-    """True als dit event de voortzetting is van een eigen rij die al loopt (en dan is die rij bijgewerkt).
-
-    De bron laat verstreken dagen weg, dus een lopende markt (Winterstad: 27 nov t/m 3 jan) begint in elke
-    nachtelijke run op 'vandaag'. Zonder deze stap werd dat elke nacht een nieuwe rij (UNIQUE(title_norm, date))
-    en stonden er 17 overlappende Winterstad-vermeldingen.
-    """
-    day_before = (date.fromisoformat(ev['date']) - timedelta(days=1)).isoformat()
-    conn = get_conn()
-    row = conn.execute(
-        """SELECT id, COALESCE(date_end, date) AS last FROM events
-           WHERE source = ? AND lower(title) = lower(?) AND lower(city) = lower(?)
-             AND date < ? AND COALESCE(date_end, date) >= ?
-           ORDER BY date LIMIT 1""",
-        (SOURCE, ev['title'], ev['city'] or '', ev['date'], day_before)).fetchone()
-    if row and (ev.get('date_end') or ev['date']) > row['last']:
-        conn.execute('UPDATE events SET date_end = ? WHERE id = ?', (ev.get('date_end') or ev['date'], row['id']))
-        conn.commit()
-    conn.close()
-    return row is not None
-
-
 def scrape(dry_run: bool = False) -> tuple[int, int]:
     init_db()
     # Faalt hard bij netwerk-/structuurfout: bewust niet afgevangen (zie docstring).
@@ -247,8 +225,6 @@ def scrape(dry_run: bool = False) -> tuple[int, int]:
     for ev in all_events:
         if find_known_elsewhere(ev):
             skipped += 1
-            continue
-        if continue_own_run(ev):
             continue
         if insert_event(ev):
             added += 1

@@ -195,6 +195,85 @@ def _merge_values(existing_row, new_values: dict) -> tuple[dict, bool]:
     return merged, changed
 
 
+def _find_running_row(conn, source: str, title_norm: str, city: str | None, date: str, date_end: str | None, time: str | None):
+    """De eigen rij waarvan dit event de voortzetting is, of None.
+
+    Een bron die verstreken dagen weglaat (RTV Noord, uitzinnig, friesland.nl) meldt een lopende reeks elke nacht met
+    'vandaag' als begin. UNIQUE(title_norm, date) ziet dat als een nieuw event: Winterstad Groningen (27 nov t/m 3 jan)
+    stond er 17 keer in (decisions.md 2026-12-14). Dezelfde bron, titel en plaats, beide met een einddatum en de dagen
+    overlappend en het nieuwe begin is vandaag of eerder = dezelfde reeks, tenzij beide een begintijd hebben en die verschilt (Kerstmarkt Haren: za 11:00, vr 16:00).
+    Bewust alleen OVERLAP (geen aansluiting): wekelijkse reeksen met dezelfde titel
+    ('ma 2 t/m zo 8', 'ma 9 t/m zo 15') blijven aparte events, en rijen zonder einddatum (losse dagen) blijven ongemoeid."""
+    if not date_end or date_end < date or date > datetime.now().strftime('%Y-%m-%d'):
+        return None  # een begin in de toekomst is geen 'vandaag' van een bron die verstreken dagen weglaat
+    return conn.execute(
+        """SELECT id, date_end FROM events
+           WHERE source = ? AND title_norm = ? AND lower(coalesce(city, '')) = lower(?)
+             AND date < ? AND date_end IS NOT NULL AND date_end >= ?
+             AND (coalesce(time, '') = '' OR coalesce(?, '') = '' OR time = ?)
+           ORDER BY date LIMIT 1""",
+        (source, title_norm, city or '', date, date, time, time)).fetchone()
+
+
+def _extend_running_row(conn, running, date_end: str) -> bool:
+    """Verleng de lopende rij tot de laatste einddatum die de bron noemt. True als de rij is veranderd."""
+    if date_end <= running['date_end']:
+        return False
+    conn.execute('UPDATE events SET date_end = ? WHERE id = ?', (date_end, running['id']))
+    conn.commit()
+    return True
+
+
+def find_overlapping_runs(conn=None, today: str | None = None) -> list[tuple]:
+    """Bestaande rijen die door _find_running_row() niet meer zouden ontstaan: [(behouden, [vervallen rijen], nieuwe einddatum)].
+    Alleen reeksen die nog lopen of komen; rijen zonder einddatum doen niet mee."""
+    today = today or datetime.now().strftime('%Y-%m-%d')
+    own = conn is None
+    conn = conn or get_conn()
+    rows = conn.execute(
+        """SELECT id, source, title, title_norm, lower(coalesce(city, '')) AS city_key, city, date, date_end, time, created_at
+           FROM events WHERE date_end IS NOT NULL ORDER BY source, title_norm, city_key, date""").fetchall()
+    if own:
+        conn.close()
+    groups = collections.defaultdict(list)
+    for r in rows:
+        groups[(r['source'], r['title_norm'], r['city_key'])].append(r)
+    result = []
+    for group in groups.values():
+        keepers = []  # [rij, vervallen rijen, einddatum]
+        for r in group:
+            # een rij die al bestond voor zijn begin is een door de bron zelf genoemde dag, geen verschuivend 'vandaag'
+            is_rolling = r['date'] <= r['created_at'][:10]
+            home = next((k for k in keepers if is_rolling and k[0]['date'] < r['date'] <= k[2]
+                         and not (k[0]['time'] and r['time'] and k[0]['time'] != r['time'])), None)
+            if home:
+                home[1].append(r)
+                home[2] = max(home[2], r['date_end'])
+            else:
+                keepers.append([r, [], r['date_end']])
+        result.extend((k, dropped, end) for k, dropped, end in keepers if dropped and end >= today)
+    return result
+
+
+def merge_overlapping_runs(apply: bool = False) -> int:
+    """Toon (en met apply=True: voer uit) het samenvoegen van overlappende eigen reeksen. Geeft het aantal vervallen rijen."""
+    conn = get_conn()
+    merges = find_overlapping_runs(conn)
+    for keep, dropped, end in merges:
+        print(f"{keep['source']}: {keep['title']} ({keep['city'] or '-'})  behoud {keep['date']} t/m {keep['date_end']}  -> t/m {end}")
+        for r in dropped:
+            print(f"      vervalt: {r['date']} t/m {r['date_end']}  (id {r['id']})")
+        if apply:
+            conn.execute('UPDATE events SET date_end = ? WHERE id = ?', (end, keep['id']))
+            conn.executemany('DELETE FROM events WHERE id = ?', [(r['id'],) for r in dropped])
+    if apply:
+        conn.commit()
+    conn.close()
+    total = sum(len(d) for _, d, _ in merges)
+    print(f"{len(merges)} reeksen, {total} rijen {'samengevoegd' if apply else 'zouden vervallen (dry-run; --apply om uit te voeren)'}")
+    return total
+
+
 def insert_event(event: dict) -> bool:
     """
     Voeg event in. Retourneert True als nieuw (of bijgewerkt), False als
@@ -216,6 +295,9 @@ def insert_event(event: dict) -> bool:
     3. Overig (bv. aggregator na directe bron, of twee verschillende directe
        bronnen) -- genegeerd zoals voorheen, bestaande rij is al even goed of
        beter.
+    Daarnaast, vóór de insert: een event met een einddatum waarvan de dagen overlappen met een eigen,
+    al lopende reeks (zelfde bron, titel en plaats) is de voortzetting daarvan, geen nieuw event; zie
+    _find_running_row().
     """
     # HTML-entities ('&#8211;', '&amp;') uit de titel halen VOOR het normaliseren
     # (2026-11-28): meerdere scrapers (omnisport, neushoorn, effenaar, rotown,
@@ -240,6 +322,9 @@ def insert_event(event: dict) -> bool:
 
     conn = get_conn()
     try:
+        running = _find_running_row(conn, new_source, title_norm, event.get('city'), date, values['date_end'], values['time'])
+        if running is not None:
+            return _extend_running_row(conn, running, values['date_end'])
         conn.execute("""
             INSERT INTO events
                 (title, title_norm, date, date_end, time, location, venue, city, province,
@@ -833,5 +918,7 @@ if __name__ == '__main__':
         dupes()
     elif cmd == 'cross-dupes':
         cross_dupes()
+    elif cmd == 'merge-runs':
+        merge_overlapping_runs(apply='--apply' in sys.argv)
     else:
         print(__doc__)
