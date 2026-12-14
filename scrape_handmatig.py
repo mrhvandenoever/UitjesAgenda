@@ -135,11 +135,14 @@ def build_events(year: int) -> list[dict]:
     events.append({
         'title':    'WinterStad Groningen',
         'date':     date(year, 11, 27).isoformat(),
+        # Eén dagelijks evenement, geen reeks: de organisator noemt 27 nov 2026 t/m 3 jan 2027 (openingstijden-pagina, 2026-12-14).
+        # Zonder einddatum telde de RTV Noord-bron hem niet als gedekt en maakte die elke nacht een nieuwe rij (decisions.md 2026-12-14).
+        'date_end': date(year + 1, 1, 3).isoformat(),
         'city':     'Groningen',
         'province': 'Groningen',
         'genre':    'festival',
         'source':   'visitgroningen',
-        'url':      'https://www.visitgroningen.nl',
+        'url':      'https://www.winterstadgroningen.nl/openingstijden/',
         'note':     'Wintergoud: schaatsbaan, reuzenrad en kerstmarkt op de Grote Markt. Data jaarlijks bijwerken.',
     })
 
