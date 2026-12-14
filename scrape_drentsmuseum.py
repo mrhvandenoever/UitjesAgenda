@@ -29,7 +29,7 @@ import time
 import urllib.request
 from datetime import date, timedelta
 
-from events_db import insert_event, log_scrape, init_db
+from events_db import delete_stale, insert_event, log_scrape, init_db
 from page_cache import unchanged
 from ssl_fix import create_context
 
@@ -225,6 +225,9 @@ def scrape(dry_run: bool = False) -> tuple[int, int]:
         return found, 0
 
     init_db()
+    # Complete lijst of een harde fout hierboven: rijen die de bron niet meer noemt vervallen, o.a. de oude rij na een gewijzigde
+    # startdatum (Hoera, het is vakantie!: 17 -> 24 april 2027, 2026-12-14).
+    delete_stale(SOURCE, all_events)
     if unchanged(SOURCE, all_events):
         log_scrape(SOURCE, found, 0, notes='ongewijzigd sinds vorige run, geskipt')
         print(f"✓ Klaar: {found} gevonden, geen wijzigingen sinds vorige run (geskipt)")
