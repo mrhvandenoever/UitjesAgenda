@@ -14,20 +14,6 @@
     "subtitle": "Wandelroute door het Steenwijkerwold, vlakbij Steenwijk. Hier verandert het vlakke Overijsselse land in een glooiend landschap met bossen, eeuwenoude lanen, graslandjes en een hoogveenvennetje."
   },
   {
-    "title": "Wandelroute Natuurpad - Weerribben",
-    "url": "https://www.staatsbosbeheer.nl/routes/weerribben/wandelroute-natuurpad-weerribben",
-    "venue": "Weerribben",
-    "province": "Overijssel",
-    "lat": 52.806841,
-    "lon": 5.927587,
-    "route_type": "Wandelen",
-    "length_km": 3.2,
-    "dogs": "toegestaan",
-    "kids": false,
-    "accessible": false,
-    "subtitle": "Een wandeling door de 'Weerribben in het klein', panelen langs het pad geven informatie over wat je onderweg tegenkomt."
-  },
-  {
     "title": "Wandelroute Laarzenpad - Weerribben",
     "url": "https://www.staatsbosbeheer.nl/routes/weerribben/wandelroute-laarzenpad-weerribben",
     "venue": "Weerribben",
@@ -40,6 +26,20 @@
     "kids": false,
     "accessible": false,
     "subtitle": "Deze wandeling in de Weerribben gaat dwars door het veld, puur natuur. Tip: laarzen mee om je voeten droog te houden. De route is gesloten tijdens het broedseizoen, van 15 maart tot 15 juli."
+  },
+  {
+    "title": "Wandelroute Natuurpad - Weerribben",
+    "url": "https://www.staatsbosbeheer.nl/routes/weerribben/wandelroute-natuurpad-weerribben",
+    "venue": "Weerribben",
+    "province": "Overijssel",
+    "lat": 52.806841,
+    "lon": 5.927587,
+    "route_type": "Wandelen",
+    "length_km": 3.2,
+    "dogs": "toegestaan",
+    "kids": false,
+    "accessible": false,
+    "subtitle": "Een wandeling door de 'Weerribben in het klein', panelen langs het pad geven informatie over wat je onderweg tegenkomt."
   },
   {
     "title": "Wandelroute Rolstoelpad - Lauwersmeer",
@@ -112,20 +112,6 @@
     "subtitle": "Beleef de nacht en bekijk de sterren op deze nog écht donkere plek. Maar ook overdag is het een leuke route om te lopen dankzij QR-codes met meer informatie over het Dark Sky Park."
   },
   {
-    "title": "Boswachterspad Kollumeroord - Lauwersmeer",
-    "url": "https://www.staatsbosbeheer.nl/routes/lauwersmeer/boswachterspad-kollumeroord",
-    "venue": "Lauwersmeer",
-    "province": "Groningen",
-    "lat": 53.321406,
-    "lon": 6.229599,
-    "route_type": "Wandelen",
-    "length_km": 10.0,
-    "dogs": "niet-toegestaan",
-    "kids": false,
-    "accessible": false,
-    "subtitle": "Wandel 10 km rond het Lauwersmeer en geniet van honderden vogels, uitgestrekte rietvelden en ruige natuur in een van de mooiste vogelgebieden van Nederland. In de zomer is het pad het best begaanbaar."
-  },
-  {
     "title": "Wandelroute Natuurpad - Lauwersmeer",
     "url": "https://www.staatsbosbeheer.nl/routes/lauwersmeer/wandelroute-natuurpad",
     "venue": "Lauwersmeer",
@@ -138,6 +124,20 @@
     "kids": false,
     "accessible": false,
     "subtitle": "Leuke route door het Lauwersmeergebied voor de hele familie."
+  },
+  {
+    "title": "Boswachterspad Kollumeroord - Lauwersmeer",
+    "url": "https://www.staatsbosbeheer.nl/routes/lauwersmeer/boswachterspad-kollumeroord",
+    "venue": "Lauwersmeer",
+    "province": "Groningen",
+    "lat": 53.321406,
+    "lon": 6.229599,
+    "route_type": "Wandelen",
+    "length_km": 10.0,
+    "dogs": "niet-toegestaan",
+    "kids": false,
+    "accessible": false,
+    "subtitle": "Wandel 10 km rond het Lauwersmeer en geniet van honderden vogels, uitgestrekte rietvelden en ruige natuur in een van de mooiste vogelgebieden van Nederland. In de zomer is het pad het best begaanbaar."
   },
   {
     "title": "Wandelroute Diepsterbos - Lauwersmeer",
@@ -168,20 +168,6 @@
     "subtitle": "Dit slingerpad in natuurgebied Lauwersmeer voert je langs water naar bos, richting Robbenoort. Dichte begroeiing wisselt open veldjes af. Tip: combineren met Orchideeënpad."
   },
   {
-    "title": "Wandelroute Observatietoren - Lauwersmeer",
-    "url": "https://www.staatsbosbeheer.nl/routes/lauwersmeer/wandelroute-observatietoren",
-    "venue": "Lauwersmeer",
-    "province": "Groningen",
-    "lat": 53.385056,
-    "lon": 6.235943,
-    "route_type": "Wandelen",
-    "length_km": 5.2,
-    "dogs": "toegestaan",
-    "kids": true,
-    "accessible": false,
-    "subtitle": "Wandel door het Ballastplaatbos in het Lauwersmeergebied. Onderweg kom je onder andere langs een oeverzwaluwwand en geniet je van het uitzicht vanaf de uitkijktoren."
-  },
-  {
     "title": "Wandelroute Planetenpad - Lauwersmeer",
     "url": "https://www.staatsbosbeheer.nl/routes/lauwersmeer/wandelroute-planetenpad",
     "venue": "Lauwersmeer",
@@ -194,6 +180,20 @@
     "kids": false,
     "accessible": false,
     "subtitle": "Wandelroute in het Lauwersmeer waarbij je van alles te weten komt over ons zonnestelsel."
+  },
+  {
+    "title": "Wandelroute Observatietoren - Lauwersmeer",
+    "url": "https://www.staatsbosbeheer.nl/routes/lauwersmeer/wandelroute-observatietoren",
+    "venue": "Lauwersmeer",
+    "province": "Groningen",
+    "lat": 53.385056,
+    "lon": 6.235943,
+    "route_type": "Wandelen",
+    "length_km": 5.2,
+    "dogs": "toegestaan",
+    "kids": true,
+    "accessible": false,
+    "subtitle": "Wandel door het Ballastplaatbos in het Lauwersmeergebied. Onderweg kom je onder andere langs een oeverzwaluwwand en geniet je van het uitzicht vanaf de uitkijktoren."
   },
   {
     "title": "Mountainbikeroute Lauwersmeer",
@@ -308,6 +308,20 @@
     "subtitle": "Wandeling over houten vlonders, dwars door het moeras en over legakkers en schraallanden in De Deelen. Een gebied ontstaan door veenwinning voor de productie van turf."
   },
   {
+    "title": "Wandelroute Telescoop - Dwingelderveld",
+    "url": "https://www.staatsbosbeheer.nl/routes/dwingelderveld/wandelroute-telescoop",
+    "venue": "Dwingelderveld",
+    "province": "Drenthe",
+    "lat": 52.817574,
+    "lon": 6.395128,
+    "route_type": "Wandelen",
+    "length_km": 4.0,
+    "dogs": "toegestaan",
+    "kids": false,
+    "accessible": false,
+    "subtitle": "Deze wandeling gaat langs de telescoop van Dwingeloo en langs het Smitsveen. Onderweg ook prachtig uitzicht over de weidse heide van het Dwingelderveld."
+  },
+  {
     "title": "Wandelroute Boom tot bos Oranjewoud",
     "url": "https://www.staatsbosbeheer.nl/routes/sudeast-fryslan/wandelroute-boom-tot-bos-oranjewoud",
     "venue": "Súdeast-Fryslân",
@@ -336,18 +350,18 @@
     "subtitle": "Wandeling door een bos dat vanaf 1925 is aangeplant in Dwingelderveld, in de richting van het Witteveen. Hier is vroeger nog turf gestoken."
   },
   {
-    "title": "Wandelroute Telescoop - Dwingelderveld",
-    "url": "https://www.staatsbosbeheer.nl/routes/dwingelderveld/wandelroute-telescoop",
+    "title": "Wandelroute Lheederzand geel - Dwingelderveld",
+    "url": "https://www.staatsbosbeheer.nl/routes/dwingelderveld/wandelroute-lheederzand-geel",
     "venue": "Dwingelderveld",
     "province": "Drenthe",
-    "lat": 52.817574,
-    "lon": 6.395128,
+    "lat": 52.824021,
+    "lon": 6.417634,
     "route_type": "Wandelen",
-    "length_km": 4.0,
+    "length_km": 5.0,
     "dogs": "toegestaan",
     "kids": false,
     "accessible": false,
-    "subtitle": "Deze wandeling gaat langs de telescoop van Dwingeloo en langs het Smitsveen. Onderweg ook prachtig uitzicht over de weidse heide van het Dwingelderveld."
+    "subtitle": "Wandeling door het Lheederzand in Dwingelderveld, een voormalig stuifzand dat vanaf 1907 is beplant."
   },
   {
     "title": "Wandelroute Kibbelhoek - Dwingelderveld",
@@ -364,20 +378,6 @@
     "subtitle": "Deze wandeling gaat via fraaie vennen naar het Holtveen. Hier krijgt het hoogveen in Dwingelderveld weer een kans."
   },
   {
-    "title": "Wandelroute Lheederzand geel - Dwingelderveld",
-    "url": "https://www.staatsbosbeheer.nl/routes/dwingelderveld/wandelroute-lheederzand-geel",
-    "venue": "Dwingelderveld",
-    "province": "Drenthe",
-    "lat": 52.824021,
-    "lon": 6.417634,
-    "route_type": "Wandelen",
-    "length_km": 5.0,
-    "dogs": "toegestaan",
-    "kids": false,
-    "accessible": false,
-    "subtitle": "Wandeling door het Lheederzand in Dwingelderveld, een voormalig stuifzand dat vanaf 1907 is beplant."
-  },
-  {
     "title": "Wandelroute familiepad-  Dwingelderveld",
     "url": "https://www.staatsbosbeheer.nl/routes/dwingelderveld/wandelroute-familiepad-dwingelderveld",
     "venue": "Dwingelderveld",
@@ -390,20 +390,6 @@
     "kids": false,
     "accessible": true,
     "subtitle": "Het familiepad in het Dwingelderveld is goed toegankelijk voor rolstoelen. Dat geldt ook voor de picknickbanken onderweg."
-  },
-  {
-    "title": "Wandelroute Witteveen - Dwingelderveld",
-    "url": "https://www.staatsbosbeheer.nl/routes/dwingelderveld/wandelroute-witteveen",
-    "venue": "Dwingelderveld",
-    "province": "Drenthe",
-    "lat": 52.838359,
-    "lon": 6.468168,
-    "route_type": "Wandelen",
-    "length_km": 6.0,
-    "dogs": "toegestaan",
-    "kids": false,
-    "accessible": false,
-    "subtitle": "Wandeling om het Witteveen en langs het Lheebroekerzand met zijn jeneverbesstruwelen en langs het Witteveen in het Dwingelderveld."
   },
   {
     "title": "Wandelroute Lheederzand rood - Dwingelderveld",
@@ -420,6 +406,20 @@
     "subtitle": "Wandeling door het Lheederzand in Dwingelderveld, een voormalig stuifzand dat vanaf 1907 is beplant."
   },
   {
+    "title": "Wandelroute Witteveen - Dwingelderveld",
+    "url": "https://www.staatsbosbeheer.nl/routes/dwingelderveld/wandelroute-witteveen",
+    "venue": "Dwingelderveld",
+    "province": "Drenthe",
+    "lat": 52.838359,
+    "lon": 6.468168,
+    "route_type": "Wandelen",
+    "length_km": 6.0,
+    "dogs": "toegestaan",
+    "kids": false,
+    "accessible": false,
+    "subtitle": "Wandeling om het Witteveen en langs het Lheebroekerzand met zijn jeneverbesstruwelen en langs het Witteveen in het Dwingelderveld."
+  },
+  {
     "title": "Wandelroute Koelevaartsveen - Dwingelderveld",
     "url": "https://www.staatsbosbeheer.nl/routes/dwingelderveld/wandelroute-koelevaartsveen",
     "venue": "Dwingelderveld",
@@ -432,20 +432,6 @@
     "kids": false,
     "accessible": false,
     "subtitle": "Een wandeling langs vennetjes en het Koelevaartsveen, een voormalig veengebied in Dwingelderveld. Hier krijgt hoogveen weer een kans."
-  },
-  {
-    "title": "Wandelroute Anlooërdiep - Drentsche Aa",
-    "url": "https://www.staatsbosbeheer.nl/routes/drentsche-aa/wandelroute-anlooer-diep",
-    "venue": "Drentsche Aa",
-    "province": "Drenthe",
-    "lat": 53.043008,
-    "lon": 6.700964,
-    "route_type": "Wandelen",
-    "length_km": 11.0,
-    "dogs": "toegestaan",
-    "kids": false,
-    "accessible": false,
-    "subtitle": "Waan je in de middeleeuwen, de tijd dat dit cultuurlandschap ontstond. Gevarieerde wandelroute in de Drentsche Aa langs beek en houtwallen. Deze wandeling is in te korten tot 7 km."
   },
   {
     "title": "Wandelroute De Acht van Amen - Drentsche Aa",
@@ -462,6 +448,20 @@
     "subtitle": "Wandelroute De Acht van Amen leidt je door bos en beemd, in 2 lussen van elk ongeveer drie kwartier tot een uur wandelen."
   },
   {
+    "title": "Wandelroute Anlooërdiep - Drentsche Aa",
+    "url": "https://www.staatsbosbeheer.nl/routes/drentsche-aa/wandelroute-anlooer-diep",
+    "venue": "Drentsche Aa",
+    "province": "Drenthe",
+    "lat": 53.043008,
+    "lon": 6.700964,
+    "route_type": "Wandelen",
+    "length_km": 11.0,
+    "dogs": "toegestaan",
+    "kids": false,
+    "accessible": false,
+    "subtitle": "Waan je in de middeleeuwen, de tijd dat dit cultuurlandschap ontstond. Gevarieerde wandelroute in de Drentsche Aa langs beek en houtwallen. Deze wandeling is in te korten tot 7 km."
+  },
+  {
     "title": "Wandelroute Evertsbos - Drentsche Aa",
     "url": "https://www.staatsbosbeheer.nl/routes/drentsche-aa/wandelroute-evertsbos",
     "venue": "Drentsche Aa",
@@ -476,18 +476,18 @@
     "subtitle": "Een gevarieerde wandeling in de Drentsche Aa door een bos met een rijke historie. Je komt onder andere langs een pinetum (naaldbomentuin)."
   },
   {
-    "title": "Boswachterspad Deurzerdiep - Drentsche Aa",
-    "url": "https://www.staatsbosbeheer.nl/routes/drentsche-aa/boswachterspad-deurzerdiep",
+    "title": "Wandelroute Appelbergen - Drentsche Aa",
+    "url": "https://www.staatsbosbeheer.nl/routes/drentsche-aa/wandelroute-appelbergen",
     "venue": "Drentsche Aa",
     "province": "Drenthe",
-    "lat": 52.988845,
-    "lon": 6.607881,
+    "lat": 53.136739,
+    "lon": 6.639559,
     "route_type": "Wandelen",
-    "length_km": 8.0,
-    "dogs": "toegestaan",
+    "length_km": 3.5,
+    "dogs": "los",
     "kids": false,
     "accessible": false,
-    "subtitle": "Wandelroute van 8 kilometer langs het Deurzerdiep bij Assen, met slingerende beekjes, natte hooilanden en bijzondere bloemen."
+    "subtitle": "Deze mooie wandeling in de Drentsche Aa voert door het bos en langs de vennen."
   },
   {
     "title": "Boswachterspad Ballooërveld - Drentsche Aa",
@@ -504,18 +504,18 @@
     "subtitle": "Wandelroute van 9 kilometer over het Ballooërveld in de Drentsche Aa, langs paarse heide, de historische Galgenberg en eeuwenoude karrensporen."
   },
   {
-    "title": "Wandelroute Appelbergen - Drentsche Aa",
-    "url": "https://www.staatsbosbeheer.nl/routes/drentsche-aa/wandelroute-appelbergen",
+    "title": "Boswachterspad Deurzerdiep - Drentsche Aa",
+    "url": "https://www.staatsbosbeheer.nl/routes/drentsche-aa/boswachterspad-deurzerdiep",
     "venue": "Drentsche Aa",
     "province": "Drenthe",
-    "lat": 53.136739,
-    "lon": 6.639559,
+    "lat": 52.988845,
+    "lon": 6.607881,
     "route_type": "Wandelen",
-    "length_km": 3.5,
-    "dogs": "los",
+    "length_km": 8.0,
+    "dogs": "toegestaan",
     "kids": false,
     "accessible": false,
-    "subtitle": "Deze mooie wandeling in de Drentsche Aa voert door het bos en langs de vennen."
+    "subtitle": "Wandelroute van 8 kilometer langs het Deurzerdiep bij Assen, met slingerende beekjes, natte hooilanden en bijzondere bloemen."
   },
   {
     "title": "Boswachterspad Rolderrug - Drentsche Aa",
@@ -546,20 +546,6 @@
     "subtitle": "Wandelroute Ballooërveld voert je door een van de oudste en meest karakteristieke heidelandschappen van Drenthe. Al wandelend ontdek je wat dit gebied zo bijzonder maakt."
   },
   {
-    "title": "Boswachterspad Oudemolense Diep - Drentsche Aa",
-    "url": "https://www.staatsbosbeheer.nl/routes/drentsche-aa/boswachterspad-oudemolense-diep",
-    "venue": "Drentsche Aa",
-    "province": "Drenthe",
-    "lat": 53.05083,
-    "lon": 6.643843,
-    "route_type": "Wandelen",
-    "length_km": 7.0,
-    "dogs": "toegestaan",
-    "kids": false,
-    "accessible": false,
-    "subtitle": "Wandelroute van 7 kilometer langs het Oudemolense Diep bij Tynaarlo, met slingerende beekjes, heide, bos en de kleurrijke weidebeekjuffer."
-  },
-  {
     "title": "Wandelroute Geelbroek - Drentsche Aa",
     "url": "https://www.staatsbosbeheer.nl/routes/drentsche-aa/wandelroute-geelbroek",
     "venue": "Drentsche Aa",
@@ -572,6 +558,20 @@
     "kids": false,
     "accessible": false,
     "subtitle": "Wandelroute door open velden en langs weidse uitzichten. Door het gevoel van ruimte zorgt deze wandeling door de Drentse Aa voor een bijzondere natuurbeleving."
+  },
+  {
+    "title": "Boswachterspad Oudemolense Diep - Drentsche Aa",
+    "url": "https://www.staatsbosbeheer.nl/routes/drentsche-aa/boswachterspad-oudemolense-diep",
+    "venue": "Drentsche Aa",
+    "province": "Drenthe",
+    "lat": 53.05083,
+    "lon": 6.643843,
+    "route_type": "Wandelen",
+    "length_km": 7.0,
+    "dogs": "toegestaan",
+    "kids": false,
+    "accessible": false,
+    "subtitle": "Wandelroute van 7 kilometer langs het Oudemolense Diep bij Tynaarlo, met slingerende beekjes, heide, bos en de kleurrijke weidebeekjuffer."
   },
   {
     "title": "Wandelroute Eexterveld - Drentsche Aa",
@@ -630,20 +630,6 @@
     "subtitle": "Ruige wandeling door de woeste gebieden van Vlieland. Vanaf de route heb je uitzicht op de Waddenzee, met bij laag water de oesterbank."
   },
   {
-    "title": "Wandelroute Oude Kooi - Vlieland",
-    "url": "https://www.staatsbosbeheer.nl/routes/vlieland/wandelroute-oude-kooi",
-    "venue": "Vlieland",
-    "province": "Friesland",
-    "lat": 53.274702,
-    "lon": 5.001257,
-    "route_type": "Wandelen",
-    "length_km": 1.3,
-    "dogs": "toegestaan",
-    "kids": false,
-    "accessible": false,
-    "subtitle": "Deze wandeling leidt je langs de voormalige eendenkooi Oude Kooi op Vlieland. Hij is niet meer in gebruik als eendenkooi, maar wel deels gerestaureerd en in gebruik als boswachterswoning."
-  },
-  {
     "title": "Wandelroute Bomenland - Dodemansbol - Vlieland",
     "url": "https://www.staatsbosbeheer.nl/routes/vlieland/wandelroute-bomenland-dodemansbol",
     "venue": "Vlieland",
@@ -656,6 +642,20 @@
     "kids": false,
     "accessible": false,
     "subtitle": "Wandeling door het Westerbos, het eerste dennenbos van Vlieland. Toen de boompjes groter werden, ontstond de naam Bomenland."
+  },
+  {
+    "title": "Wandelroute Oude Kooi - Vlieland",
+    "url": "https://www.staatsbosbeheer.nl/routes/vlieland/wandelroute-oude-kooi",
+    "venue": "Vlieland",
+    "province": "Friesland",
+    "lat": 53.274702,
+    "lon": 5.001257,
+    "route_type": "Wandelen",
+    "length_km": 1.3,
+    "dogs": "toegestaan",
+    "kids": false,
+    "accessible": false,
+    "subtitle": "Deze wandeling leidt je langs de voormalige eendenkooi Oude Kooi op Vlieland. Hij is niet meer in gebruik als eendenkooi, maar wel deels gerestaureerd en in gebruik als boswachterswoning."
   },
   {
     "title": "Boswachterspad Kroon's Polders - Vlieland",
@@ -714,20 +714,6 @@
     "subtitle": "Wandeling in boswachterij Ruinen, over uitgestrekte heidevelden en 'woeste gronden'."
   },
   {
-    "title": "Familiepad Ruinen",
-    "url": "https://www.staatsbosbeheer.nl/routes/ruinen/wandelroute-familiepad-ruinen",
-    "venue": "Ruinen",
-    "province": "Drenthe",
-    "lat": 52.730342,
-    "lon": 6.388876,
-    "route_type": "Wandelen",
-    "length_km": 2.1,
-    "dogs": "toegestaan",
-    "kids": false,
-    "accessible": true,
-    "subtitle": "Korte wandeling door boswachterij Ruinen, over uitgestrekte heidevelden en 'woeste gronden'."
-  },
-  {
     "title": "Wandelroute Gijsselterplassen - Ruinen",
     "url": "https://www.staatsbosbeheer.nl/routes/ruinen/wandelroute-gijsselterplassen",
     "venue": "Ruinen",
@@ -740,6 +726,20 @@
     "kids": false,
     "accessible": false,
     "subtitle": "Wandeling langs het Echtenerzand, de Gijsselterkoelen en het Bovenveen in de boswachterij Ruinen."
+  },
+  {
+    "title": "Familiepad Ruinen",
+    "url": "https://www.staatsbosbeheer.nl/routes/ruinen/wandelroute-familiepad-ruinen",
+    "venue": "Ruinen",
+    "province": "Drenthe",
+    "lat": 52.730342,
+    "lon": 6.388876,
+    "route_type": "Wandelen",
+    "length_km": 2.1,
+    "dogs": "toegestaan",
+    "kids": false,
+    "accessible": true,
+    "subtitle": "Korte wandeling door boswachterij Ruinen, over uitgestrekte heidevelden en 'woeste gronden'."
   },
   {
     "title": "Wandelroute Ruinen groen",
@@ -770,20 +770,6 @@
     "subtitle": "Wandeling in boswachterij Ruinen, over uitgestrekte heidevelden en 'woeste gronden'."
   },
   {
-    "title": "Wandelroute Ruinen wit",
-    "url": "https://www.staatsbosbeheer.nl/routes/ruinen/wandelroute-ruinen-wit",
-    "venue": "Ruinen",
-    "province": "Drenthe",
-    "lat": 52.728829,
-    "lon": 6.38965,
-    "route_type": "Wandelen",
-    "length_km": 3.0,
-    "dogs": "toegestaan",
-    "kids": false,
-    "accessible": false,
-    "subtitle": "Wandeling in boswachterij Ruinen, over uitgestrekte heidevelden en 'woeste gronden'."
-  },
-  {
     "title": "Wandelroute Ruinen oranje",
     "url": "https://www.staatsbosbeheer.nl/routes/ruinen/wandelroute-ruinen-oranje",
     "venue": "Ruinen",
@@ -792,6 +778,20 @@
     "lon": 6.360063,
     "route_type": "Wandelen",
     "length_km": 4.3,
+    "dogs": "toegestaan",
+    "kids": false,
+    "accessible": false,
+    "subtitle": "Wandeling in boswachterij Ruinen, over uitgestrekte heidevelden en 'woeste gronden'."
+  },
+  {
+    "title": "Wandelroute Ruinen wit",
+    "url": "https://www.staatsbosbeheer.nl/routes/ruinen/wandelroute-ruinen-wit",
+    "venue": "Ruinen",
+    "province": "Drenthe",
+    "lat": 52.728829,
+    "lon": 6.38965,
+    "route_type": "Wandelen",
+    "length_km": 3.0,
     "dogs": "toegestaan",
     "kids": false,
     "accessible": false,
@@ -924,20 +924,6 @@
     "subtitle": "Wandel 6,1 kilometer over het boswachterspad op Terschelling en geniet van zangvogels, bloemrijke duinvalleien en de weidsheid van de Landerumheide en de Waterplak."
   },
   {
-    "title": "Wandelroute Formerumerbos en Wilhelminapolder - Terschelling",
-    "url": "https://www.staatsbosbeheer.nl/routes/terschelling/wandelroute-formerumerbos-en-wilhelminapolder",
-    "venue": "Terschelling",
-    "province": "Friesland",
-    "lat": 53.395184,
-    "lon": 5.319945,
-    "route_type": "Wandelen",
-    "length_km": 4.5,
-    "dogs": "niet-toegestaan",
-    "kids": false,
-    "accessible": false,
-    "subtitle": "Wandeling door het Formerumerbos en de Wilhelminapolder ten noorden van Lies en Formerum op Terschelling."
-  },
-  {
     "title": "Wandelroute Tiger en Van Hunenplak - Terschelling",
     "url": "https://www.staatsbosbeheer.nl/routes/terschelling/wandelroute-tiger-en-van-hunenplak",
     "venue": "Terschelling",
@@ -950,6 +936,20 @@
     "kids": false,
     "accessible": false,
     "subtitle": "Boswandeling langs het bunkercomplex ‘Tiger’ op Terschelling. Eventueel uit te breiden met route door de polder en langs het wad."
+  },
+  {
+    "title": "Wandelroute Formerumerbos en Wilhelminapolder - Terschelling",
+    "url": "https://www.staatsbosbeheer.nl/routes/terschelling/wandelroute-formerumerbos-en-wilhelminapolder",
+    "venue": "Terschelling",
+    "province": "Friesland",
+    "lat": 53.395184,
+    "lon": 5.319945,
+    "route_type": "Wandelen",
+    "length_km": 4.5,
+    "dogs": "niet-toegestaan",
+    "kids": false,
+    "accessible": false,
+    "subtitle": "Wandeling door het Formerumerbos en de Wilhelminapolder ten noorden van Lies en Formerum op Terschelling."
   },
   {
     "title": "Wandelroute Hoornerbos en 't Pakhuis - Terschelling",
@@ -994,20 +994,6 @@
     "subtitle": "Wandeling over Groene Strand, door Doodemanskisten en Seinpaalduin op Terschelling."
   },
   {
-    "title": "Beleefroute Slag bij Heiligerlee De Hoogte - Groningse Stuwwallen",
-    "url": "https://www.staatsbosbeheer.nl/routes/groningse-stuwwallen/beleefroute-slag-bij-heiligerlee-de-hoogte",
-    "venue": "Groningse Stuwwallen",
-    "province": "Groningen",
-    "lat": 53.156228,
-    "lon": 7.001418,
-    "route_type": "Wandelen",
-    "length_km": 4.0,
-    "dogs": "toegestaan",
-    "kids": true,
-    "accessible": false,
-    "subtitle": "Historische wandelroute door De Hoogte, op de Groningse Stuwwallen. Hier vond in 1568 de Slag bij Heiligerlee plaats. Deze interactieve wandelroute is leuk voor het hele gezin."
-  },
-  {
     "title": "Beleefroute Slag bij Heiligerlee De Garst - Groningse Stuwwallen",
     "url": "https://www.staatsbosbeheer.nl/routes/groningse-stuwwallen/beleefroute-slag-bij-heiligerlee-de-garst",
     "venue": "Groningse Stuwwallen",
@@ -1020,6 +1006,20 @@
     "kids": true,
     "accessible": false,
     "subtitle": "Historische wandelroute door De Garst, op de Groningse Stuwwallen, waar in 1568 de Slag bij Heiligerlee plaatsvond. Deze interactieve wandelroute is leuk voor het hele gezin."
+  },
+  {
+    "title": "Beleefroute Slag bij Heiligerlee De Hoogte - Groningse Stuwwallen",
+    "url": "https://www.staatsbosbeheer.nl/routes/groningse-stuwwallen/beleefroute-slag-bij-heiligerlee-de-hoogte",
+    "venue": "Groningse Stuwwallen",
+    "province": "Groningen",
+    "lat": 53.156228,
+    "lon": 7.001418,
+    "route_type": "Wandelen",
+    "length_km": 4.0,
+    "dogs": "toegestaan",
+    "kids": true,
+    "accessible": false,
+    "subtitle": "Historische wandelroute door De Hoogte, op de Groningse Stuwwallen. Hier vond in 1568 de Slag bij Heiligerlee plaats. Deze interactieve wandelroute is leuk voor het hele gezin."
   },
   {
     "title": "Wandelroute Haansvaart - 't Roegwold",
@@ -1078,20 +1078,6 @@
     "subtitle": "Wandelroute Ae's Woudbloem Scald Ae voert je door een relatief jong natuurgebied met een rijke historie en vormt een gevarieerd landschap van graslanden, struwelen, plassen, moeras en drogere zandkoppen."
   },
   {
-    "title": "Fietsroute 't Roegwold",
-    "url": "https://www.staatsbosbeheer.nl/routes/roegwold/fietsroute-roegwold",
-    "venue": "'t Roegwold",
-    "province": "Groningen",
-    "lat": 53.24135,
-    "lon": 6.785933,
-    "route_type": "Fietsen",
-    "length_km": 30.0,
-    "dogs": "niet-toegestaan",
-    "kids": false,
-    "accessible": false,
-    "subtitle": "Via fietsknooppunten kun je zelf een fietsroute kiezen door 't Roegwold. En op het te downloaden kaartje hebben we ook de punten vanuit de stad Groningen toegevoegd."
-  },
-  {
     "title": "Wandelroute Tetjehorn - 't Roegwold",
     "url": "https://www.staatsbosbeheer.nl/routes/roegwold/wandelroute-tetjehorn",
     "venue": "'t Roegwold",
@@ -1120,18 +1106,18 @@
     "subtitle": "Een houten pad door het moeras van ‘t Roegwold.  In ieder seizoen is het uitzicht anders, voor de mooiste foto’s. Ook leuk voor kinderen!"
   },
   {
-    "title": "Wandelroute Mensinge - Kop van Drenthe",
-    "url": "https://www.staatsbosbeheer.nl/routes/kop-van-drenthe/wandelroute-mensinge",
-    "venue": "Kop van Drenthe",
-    "province": "Drenthe",
-    "lat": 53.135773,
-    "lon": 6.433476,
-    "route_type": "Wandelen",
-    "length_km": 7.0,
-    "dogs": "toegestaan",
+    "title": "Fietsroute 't Roegwold",
+    "url": "https://www.staatsbosbeheer.nl/routes/roegwold/fietsroute-roegwold",
+    "venue": "'t Roegwold",
+    "province": "Groningen",
+    "lat": 53.24135,
+    "lon": 6.785933,
+    "route_type": "Fietsen",
+    "length_km": 30.0,
+    "dogs": "niet-toegestaan",
     "kids": false,
     "accessible": false,
-    "subtitle": "Mensinge is Drenthe in een notendop. Je vindt hier alle elementen van het klassieke Drentse landschap bij elkaar."
+    "subtitle": "Via fietsknooppunten kun je zelf een fietsroute kiezen door 't Roegwold. En op het te downloaden kaartje hebben we ook de punten vanuit de stad Groningen toegevoegd."
   },
   {
     "title": "Wandelroute Laarzenpad Norg - Kop van Drenthe",
@@ -1146,6 +1132,20 @@
     "kids": true,
     "accessible": false,
     "subtitle": "Ontmoet Kobus de Kikker en zijn dierenvriendjes en ga met de zoekkaart zelf op zoek naar waterdiertjes langs het Oostervoortsche Diepje."
+  },
+  {
+    "title": "Wandelroute Mensinge - Kop van Drenthe",
+    "url": "https://www.staatsbosbeheer.nl/routes/kop-van-drenthe/wandelroute-mensinge",
+    "venue": "Kop van Drenthe",
+    "province": "Drenthe",
+    "lat": 53.135773,
+    "lon": 6.433476,
+    "route_type": "Wandelen",
+    "length_km": 7.0,
+    "dogs": "toegestaan",
+    "kids": false,
+    "accessible": false,
+    "subtitle": "Mensinge is Drenthe in een notendop. Je vindt hier alle elementen van het klassieke Drentse landschap bij elkaar."
   },
   {
     "title": "Wandelroute Veentjesroute - Kop van Drenthe",
@@ -1414,20 +1414,6 @@
     "subtitle": "Het paddenpad op Ameland is een leuke route voor de kleintjes, met weetjes uit de natuur, een spannend pad over het water en een klimtoren."
   },
   {
-    "title": "Boswachterspad Arriër-Esch - Vechtdal",
-    "url": "https://www.staatsbosbeheer.nl/routes/vechtdal/boswachterspad-arrier-esch",
-    "venue": "Vechtdal",
-    "province": "Overijssel",
-    "lat": 52.542104,
-    "lon": 6.482598,
-    "route_type": "Wandelen",
-    "length_km": 9.4,
-    "dogs": "niet-toegestaan",
-    "kids": false,
-    "accessible": false,
-    "subtitle": "Wandelroute van 9,4 km in Arriër-Esch, langs zandverstuivingen, een oude schapenboet, weidevogels en sporen uit het verleden."
-  },
-  {
     "title": "Wandelroute Oldemeijer Landschappenroute - Vechtdal",
     "url": "https://www.staatsbosbeheer.nl/routes/vechtdal/wandelroute-oldemeijer-landschappenroute",
     "venue": "Vechtdal",
@@ -1440,6 +1426,20 @@
     "kids": false,
     "accessible": false,
     "subtitle": "Wandeling door het Vechtdal waarbij het typische landschap centraal staat."
+  },
+  {
+    "title": "Boswachterspad Arriër-Esch - Vechtdal",
+    "url": "https://www.staatsbosbeheer.nl/routes/vechtdal/boswachterspad-arrier-esch",
+    "venue": "Vechtdal",
+    "province": "Overijssel",
+    "lat": 52.542104,
+    "lon": 6.482598,
+    "route_type": "Wandelen",
+    "length_km": 9.4,
+    "dogs": "niet-toegestaan",
+    "kids": false,
+    "accessible": false,
+    "subtitle": "Wandelroute van 9,4 km in Arriër-Esch, langs zandverstuivingen, een oude schapenboet, weidevogels en sporen uit het verleden."
   },
   {
     "title": "Mountainbikeroute Hardenberg - Vechtdal",
@@ -1484,20 +1484,6 @@
     "subtitle": "Wandeling door boswachterij Hardenberg in het Vechtdal door afwisselend bos met loof- en naaldbomen en middenin het bos de Haarplas."
   },
   {
-    "title": "Wandelroute Oldemeijer groen - Vechtdal",
-    "url": "https://www.staatsbosbeheer.nl/routes/vechtdal/wandelroute-oldemeijer-groen",
-    "venue": "Vechtdal",
-    "province": "Overijssel",
-    "lat": 52.54788,
-    "lon": 6.556611,
-    "route_type": "Wandelen",
-    "length_km": 6.0,
-    "dogs": "toegestaan",
-    "kids": false,
-    "accessible": false,
-    "subtitle": "Wandeling door de boswachterij Hardenberg in het Vechtdal."
-  },
-  {
     "title": "Wandelroute Eerderveld - Vechtdal",
     "url": "https://www.staatsbosbeheer.nl/routes/vechtdal/wandelroute-eerderveld",
     "venue": "Vechtdal",
@@ -1510,6 +1496,20 @@
     "kids": false,
     "accessible": false,
     "subtitle": "Wandeling in boswachterij Ommen in het Vechtdal. Door bos en langs weilanden met verspreid staande knotbeuken. Een eenzame jeneverbes herinnert aan de heide die hier ooit was."
+  },
+  {
+    "title": "Wandelroute Oldemeijer groen - Vechtdal",
+    "url": "https://www.staatsbosbeheer.nl/routes/vechtdal/wandelroute-oldemeijer-groen",
+    "venue": "Vechtdal",
+    "province": "Overijssel",
+    "lat": 52.54788,
+    "lon": 6.556611,
+    "route_type": "Wandelen",
+    "length_km": 6.0,
+    "dogs": "toegestaan",
+    "kids": false,
+    "accessible": false,
+    "subtitle": "Wandeling door de boswachterij Hardenberg in het Vechtdal."
   },
   {
     "title": "Wandelroute Meertjes - Vechtdal",
@@ -1526,20 +1526,6 @@
     "subtitle": "Deze wandeling in boswachterij Ommen in het Vechtdal gaat door een landgoedbos, over de 32m hoge Besthmenerberg en langs het Besthmenerven."
   },
   {
-    "title": "Wandelroute Bevervallei blauw - Westerkwartier",
-    "url": "https://www.staatsbosbeheer.nl/routes/westerkwartier/wandelroute-bevervallei-blauw",
-    "venue": "Westerkwartier",
-    "province": "Groningen",
-    "lat": 53.200279,
-    "lon": 6.335218,
-    "route_type": "Wandelen",
-    "length_km": 2.6,
-    "dogs": "toegestaan",
-    "kids": false,
-    "accessible": false,
-    "subtitle": "Wandelroute door natuurgebied Polder de Dijken - Bakkerom in het Westerkwartier. Dit gebied is ingericht als natuur- en waterbergingsgebied. Je loopt over een half verhard wandelpad, langs een petgat en richting de uitkijktoren."
-  },
-  {
     "title": "Wandelroute De Drie Polders - Westerkwartier",
     "url": "https://www.staatsbosbeheer.nl/routes/westerkwartier/wandelroute-de-drie-polders",
     "venue": "Westerkwartier",
@@ -1552,6 +1538,20 @@
     "kids": false,
     "accessible": false,
     "subtitle": "Wandelroute door natuurgebied De drie polders in het Westerkwartier. Dit gebied is ingericht als natuur- en waterbergingsgebied en heeft een afwisselend karakter."
+  },
+  {
+    "title": "Wandelroute Bevervallei blauw - Westerkwartier",
+    "url": "https://www.staatsbosbeheer.nl/routes/westerkwartier/wandelroute-bevervallei-blauw",
+    "venue": "Westerkwartier",
+    "province": "Groningen",
+    "lat": 53.200279,
+    "lon": 6.335218,
+    "route_type": "Wandelen",
+    "length_km": 2.6,
+    "dogs": "toegestaan",
+    "kids": false,
+    "accessible": false,
+    "subtitle": "Wandelroute door natuurgebied Polder de Dijken - Bakkerom in het Westerkwartier. Dit gebied is ingericht als natuur- en waterbergingsgebied. Je loopt over een half verhard wandelpad, langs een petgat en richting de uitkijktoren."
   },
   {
     "title": "Wandelroute Bevervallei rood - Westerkwartier",
@@ -1568,20 +1568,6 @@
     "subtitle": "Wandelroute door natuurgebied Polder de Dijken - Bakkerom in het Westerkwartier. Dit gebied is ingericht als natuur- en waterbergingsgebied."
   },
   {
-    "title": "Wandelroute Leedaanzeggerspad - Westerkwartier",
-    "url": "https://www.staatsbosbeheer.nl/routes/westerkwartier/wandelroute-leedaanzeggerspad",
-    "venue": "Westerkwartier",
-    "province": "Groningen",
-    "lat": 53.170266,
-    "lon": 6.257222,
-    "route_type": "Wandelen",
-    "length_km": 10.0,
-    "dogs": "niet-toegestaan",
-    "kids": false,
-    "accessible": false,
-    "subtitle": "Het Leedaanzeggerspad in Westerkwartier brengt de geschiedenis tot leven. Een 19e-eeuwse gids leidt je door het landschap van toen. Route i.s.m. St. Oude Groninger Kerken."
-  },
-  {
     "title": "Wandelroute Haarsterbos - Westerkwartier",
     "url": "https://www.staatsbosbeheer.nl/routes/westerkwartier/wandelroute-haarsterbos",
     "venue": "Westerkwartier",
@@ -1594,6 +1580,20 @@
     "kids": false,
     "accessible": false,
     "subtitle": "Wandeling door het oudste bos van het Westerkwartier, het Haarsterbos. De hond mag hier aangelijnd mee."
+  },
+  {
+    "title": "Wandelroute Leedaanzeggerspad - Westerkwartier",
+    "url": "https://www.staatsbosbeheer.nl/routes/westerkwartier/wandelroute-leedaanzeggerspad",
+    "venue": "Westerkwartier",
+    "province": "Groningen",
+    "lat": 53.170266,
+    "lon": 6.257222,
+    "route_type": "Wandelen",
+    "length_km": 10.0,
+    "dogs": "niet-toegestaan",
+    "kids": false,
+    "accessible": false,
+    "subtitle": "Het Leedaanzeggerspad in Westerkwartier brengt de geschiedenis tot leven. Een 19e-eeuwse gids leidt je door het landschap van toen. Route i.s.m. St. Oude Groninger Kerken."
   },
   {
     "title": "Wandelroute familiepad Trimunt - Westerkwartier",
@@ -1764,20 +1764,6 @@
     "subtitle": "Wandelroute van 9,3 km door het Westerkwartier in Groningen, langs petgaten, vroegere legakkers en moerasbos."
   },
   {
-    "title": "Wandelroute Melle's Pad - Westerkwartier",
-    "url": "https://www.staatsbosbeheer.nl/routes/westerkwartier/wandelroute-melles-pad",
-    "venue": "Westerkwartier",
-    "province": "Groningen",
-    "lat": 53.211139,
-    "lon": 6.236766,
-    "route_type": "Wandelen",
-    "length_km": 3.0,
-    "dogs": "toegestaan",
-    "kids": false,
-    "accessible": false,
-    "subtitle": "Wandeling over Melle's Pad in Westerkwartier. Struin langs appelboomgaard en grasland, in het voorjaar een groot bloementapijt. Tip: laarzen aan!"
-  },
-  {
     "title": "Wandelroute Witte Nonnenpad - Westerkwartier",
     "url": "https://www.staatsbosbeheer.nl/routes/westerkwartier/wandelroute-witte-nonnenpad",
     "venue": "Westerkwartier",
@@ -1804,6 +1790,20 @@
     "kids": true,
     "accessible": false,
     "subtitle": "Wandeling over het Pettenpad in het Westerkwartier, door oud veenlandschap waar vroeger naar turf werd gegraven. In het voorjaar zorgen bloemen voor een bont kleurenpallet."
+  },
+  {
+    "title": "Wandelroute Melle's Pad - Westerkwartier",
+    "url": "https://www.staatsbosbeheer.nl/routes/westerkwartier/wandelroute-melles-pad",
+    "venue": "Westerkwartier",
+    "province": "Groningen",
+    "lat": 53.211139,
+    "lon": 6.236766,
+    "route_type": "Wandelen",
+    "length_km": 3.0,
+    "dogs": "toegestaan",
+    "kids": false,
+    "accessible": false,
+    "subtitle": "Wandeling over Melle's Pad in Westerkwartier. Struin langs appelboomgaard en grasland, in het voorjaar een groot bloementapijt. Tip: laarzen aan!"
   },
   {
     "title": "Mountainbikeroute Boswachterij Staphorst",
@@ -1862,20 +1862,6 @@
     "subtitle": "Deze wandelroute in Drents-Friese Wold gaat afwisselend door bos en open veld. Op een deel van de route mogen honden los."
   },
   {
-    "title": "Wandelroute Lange Poel Drents-Friese Wold",
-    "url": "https://www.staatsbosbeheer.nl/routes/drents-friese-wold/wandelroute-lange-poel",
-    "venue": "Drents-Friese Wold",
-    "province": "Drenthe",
-    "lat": 52.923313,
-    "lon": 6.254558,
-    "route_type": "Wandelen",
-    "length_km": 7.0,
-    "dogs": "toegestaan",
-    "kids": false,
-    "accessible": false,
-    "subtitle": "Een gevarieerde wandeling in het Drents-Friese Wold die loopt door jong bos en langs de Lange poel."
-  },
-  {
     "title": "Wandelroute Bosberg Drents-Friese Wold",
     "url": "https://www.staatsbosbeheer.nl/routes/drents-friese-wold/wandelroute-bosberg",
     "venue": "Drents-Friese Wold",
@@ -1888,6 +1874,20 @@
     "kids": false,
     "accessible": false,
     "subtitle": "Gevarieerde vogelrijke wandelroute door het Drents-Friese Wold, met heuvels en dalen. Honden mogen hier los."
+  },
+  {
+    "title": "Wandelroute Lange Poel Drents-Friese Wold",
+    "url": "https://www.staatsbosbeheer.nl/routes/drents-friese-wold/wandelroute-lange-poel",
+    "venue": "Drents-Friese Wold",
+    "province": "Drenthe",
+    "lat": 52.923313,
+    "lon": 6.254558,
+    "route_type": "Wandelen",
+    "length_km": 7.0,
+    "dogs": "toegestaan",
+    "kids": false,
+    "accessible": false,
+    "subtitle": "Een gevarieerde wandeling in het Drents-Friese Wold die loopt door jong bos en langs de Lange poel."
   },
   {
     "title": "Wandelroute Bosbergpad Drents-Friese Wold",
@@ -2030,20 +2030,6 @@
     "subtitle": "Wandelroute in het Drents-Friese Wold langs Apemeer, over heide en door naaldbos."
   },
   {
-    "title": "Wandelroute Natte neuzenroute Drents-Friese Wold",
-    "url": "https://www.staatsbosbeheer.nl/routes/drents-friese-wold/wandelroute-natte-neuzenroute",
-    "venue": "Drents-Friese Wold",
-    "province": "Drenthe",
-    "lat": 52.953193,
-    "lon": 6.310575,
-    "route_type": "Wandelen",
-    "length_km": 7.3,
-    "dogs": "los",
-    "kids": false,
-    "accessible": false,
-    "subtitle": "Een wandelroute in het Drents-Friese Wold speciaal voor honden en hun baasjes. Op een groot deel van deze route mogen honden los."
-  },
-  {
     "title": "Wandelroute Aekingerpad - Drents-Friese Wold",
     "url": "https://www.staatsbosbeheer.nl/routes/drents-friese-wold/wandelroute-aekingerpad",
     "venue": "Drents-Friese Wold",
@@ -2056,6 +2042,20 @@
     "kids": false,
     "accessible": false,
     "subtitle": "Korte wandelroute door jong bos in het Drents-Friese Wold, langs een ven en spartelvijver waar honden los mogen zwemmen. Op een groot deel van de route mogen honden los."
+  },
+  {
+    "title": "Wandelroute Natte neuzenroute Drents-Friese Wold",
+    "url": "https://www.staatsbosbeheer.nl/routes/drents-friese-wold/wandelroute-natte-neuzenroute",
+    "venue": "Drents-Friese Wold",
+    "province": "Drenthe",
+    "lat": 52.953193,
+    "lon": 6.310575,
+    "route_type": "Wandelen",
+    "length_km": 7.3,
+    "dogs": "los",
+    "kids": false,
+    "accessible": false,
+    "subtitle": "Een wandelroute in het Drents-Friese Wold speciaal voor honden en hun baasjes. Op een groot deel van deze route mogen honden los."
   },
   {
     "title": "Mountainbikeroute Diever Hoogersmilde - Drents-Friese Wold",
@@ -2072,20 +2072,6 @@
     "subtitle": "Deze mountainbikeroute door Drent-Friese Wold gaat vooral over singletracks, met verrassend veel hoogteverschillen. Tip: te combineren met MTB-route Appelscha."
   },
   {
-    "title": "Wandelroute Terwisscha - Drents-Friese Wold",
-    "url": "https://www.staatsbosbeheer.nl/routes/drents-friese-wold/wandelroute-terwisscha",
-    "venue": "Drents-Friese Wold",
-    "province": "Drenthe",
-    "lat": 52.953193,
-    "lon": 6.310575,
-    "route_type": "Wandelen",
-    "length_km": 5.0,
-    "dogs": "toegestaan",
-    "kids": false,
-    "accessible": false,
-    "subtitle": "Deze wandelroute leidt door heidebos en droge heide van het Drents-Friese Wold. Let op: van 1 maart tot 1 september niet toegankelijk voor honden. Dit staat aangegeven op de borden."
-  },
-  {
     "title": "Wandelroute Belevingspad Drents-Friese Wold",
     "url": "https://www.staatsbosbeheer.nl/routes/drents-friese-wold/wandelroute-belevingspad",
     "venue": "Drents-Friese Wold",
@@ -2098,6 +2084,20 @@
     "kids": false,
     "accessible": false,
     "subtitle": "Een route met 10 leuke doedingen door het Drents-Friese Wold. Tip: erg leuk voor kinderen!"
+  },
+  {
+    "title": "Wandelroute Terwisscha - Drents-Friese Wold",
+    "url": "https://www.staatsbosbeheer.nl/routes/drents-friese-wold/wandelroute-terwisscha",
+    "venue": "Drents-Friese Wold",
+    "province": "Drenthe",
+    "lat": 52.953193,
+    "lon": 6.310575,
+    "route_type": "Wandelen",
+    "length_km": 5.0,
+    "dogs": "toegestaan",
+    "kids": false,
+    "accessible": false,
+    "subtitle": "Deze wandelroute leidt door heidebos en droge heide van het Drents-Friese Wold. Let op: van 1 maart tot 1 september niet toegankelijk voor honden. Dit staat aangegeven op de borden."
   },
   {
     "title": "Wandelroute Kale Duinen Drents-Friese Wold",
@@ -2128,6 +2128,20 @@
     "subtitle": "Deze route is 15,5 kilometer lang. Je wandelt door het Drents-Friese Wold en geniet van de rust, uitgestrekte natuur en in augustus van bloeiende heidevelden."
   },
   {
+    "title": "Mountainbikeroute Appelscha - Drents-Friese Wold",
+    "url": "https://www.staatsbosbeheer.nl/routes/drents-friese-wold/mountainbikeroute-appelscha",
+    "venue": "Drents-Friese Wold",
+    "province": "Drenthe",
+    "lat": 52.946518,
+    "lon": 6.31497,
+    "route_type": "Mountainbiken",
+    "length_km": 17.3,
+    "dogs": "niet-toegestaan",
+    "kids": false,
+    "accessible": false,
+    "subtitle": "Afwisselende mountainbikeroute in Drents-Friese Wold over zowel brede paden als singletracks. Tip: te combineren met route Appelscha-Bosberg of Diever-Hoogersmilde."
+  },
+  {
     "title": "Wandelroute Grote bos- en duinroute Drents-Friese Wold",
     "url": "https://www.staatsbosbeheer.nl/routes/drents-friese-wold/wandelroute-grote-bos-en-duinroute",
     "venue": "Drents-Friese Wold",
@@ -2142,18 +2156,18 @@
     "subtitle": "In het Drents-Friese Wold vind je alle soorten natuur: bos, heide en stuifzand en ook nog een paar schitterende vennen. Let op: van 1 mrt-1 sept niet toegankelijk voor honden (zie borden)."
   },
   {
-    "title": "Mountainbikeroute Appelscha - Drents-Friese Wold",
-    "url": "https://www.staatsbosbeheer.nl/routes/drents-friese-wold/mountainbikeroute-appelscha",
+    "title": "Wandelroute familiepad Drents-Friese Wold",
+    "url": "https://www.staatsbosbeheer.nl/routes/drents-friese-wold/wandelroute-familiepad-drents-friese-wold",
     "venue": "Drents-Friese Wold",
     "province": "Drenthe",
-    "lat": 52.946518,
-    "lon": 6.31497,
-    "route_type": "Mountainbiken",
-    "length_km": 17.3,
-    "dogs": "niet-toegestaan",
+    "lat": 52.953193,
+    "lon": 6.310575,
+    "route_type": "Wandelen",
+    "length_km": 2.0,
+    "dogs": "toegestaan",
     "kids": false,
-    "accessible": false,
-    "subtitle": "Afwisselende mountainbikeroute in Drents-Friese Wold over zowel brede paden als singletracks. Tip: te combineren met route Appelscha-Bosberg of Diever-Hoogersmilde."
+    "accessible": true,
+    "subtitle": "Een kort ommetje vanaf het Buitencentrum in het Drents-Friese Wold. Deze wandelroute is geschikt voor rolstoelgebruikers, doven en slechtzienden."
   },
   {
     "title": "Wandelroute Bultingerveld Drents-Friese Wold",
@@ -2182,20 +2196,6 @@
     "kids": false,
     "accessible": false,
     "subtitle": "Afwisselende mountainbikeroute door het Drents-Friese Wold. Het is een korte maar uitdagende route waarvoor een goede warming-up een vereiste is."
-  },
-  {
-    "title": "Wandelroute familiepad Drents-Friese Wold",
-    "url": "https://www.staatsbosbeheer.nl/routes/drents-friese-wold/wandelroute-familiepad-drents-friese-wold",
-    "venue": "Drents-Friese Wold",
-    "province": "Drenthe",
-    "lat": 52.953193,
-    "lon": 6.310575,
-    "route_type": "Wandelen",
-    "length_km": 2.0,
-    "dogs": "toegestaan",
-    "kids": false,
-    "accessible": true,
-    "subtitle": "Een kort ommetje vanaf het Buitencentrum in het Drents-Friese Wold. Deze wandelroute is geschikt voor rolstoelgebruikers, doven en slechtzienden."
   },
   {
     "title": "Wandelroute Holleveen - Drents-Friese Wold",
@@ -2534,20 +2534,6 @@
     "subtitle": "Besloten naald- en loofbos, open heide en stuifzanden wisselen elkaar af in boswachterij Exloo op de Hondsrug."
   },
   {
-    "title": "Wandelroute Heide en Vennen - Hondsrug",
-    "url": "https://www.staatsbosbeheer.nl/routes/hondsrug/wandelroute-heide-en-vennen",
-    "venue": "Hondsrug",
-    "province": "Drenthe",
-    "lat": 52.949836,
-    "lon": 6.745159,
-    "route_type": "Wandelen",
-    "length_km": 4.0,
-    "dogs": "toegestaan",
-    "kids": false,
-    "accessible": false,
-    "subtitle": "Stel je voor hoe het landschap op de Hondsrug er zo'n 60 jaar geleden uitzag. Eindeloze heidevelden, hier en daar wat bomen en heel veel vennetjes."
-  },
-  {
     "title": "Wandelroute Odoornerdennen - Hondsrug",
     "url": "https://www.staatsbosbeheer.nl/routes/hondsrug/wandelroute-odoornerdennen",
     "venue": "Hondsrug",
@@ -2560,6 +2546,20 @@
     "kids": false,
     "accessible": false,
     "subtitle": "Wandeling langs de mooiste plekjes van de Odoornerdennen op de Hondsrug."
+  },
+  {
+    "title": "Wandelroute Heide en Vennen - Hondsrug",
+    "url": "https://www.staatsbosbeheer.nl/routes/hondsrug/wandelroute-heide-en-vennen",
+    "venue": "Hondsrug",
+    "province": "Drenthe",
+    "lat": 52.949836,
+    "lon": 6.745159,
+    "route_type": "Wandelen",
+    "length_km": 4.0,
+    "dogs": "toegestaan",
+    "kids": false,
+    "accessible": false,
+    "subtitle": "Stel je voor hoe het landschap op de Hondsrug er zo'n 60 jaar geleden uitzag. Eindeloze heidevelden, hier en daar wat bomen en heel veel vennetjes."
   },
   {
     "title": "Wandelroute Schapenpark - Hondsrug",
@@ -2814,20 +2814,6 @@
     "subtitle": "Wandeling door de bossen rond Sellingen en langs Ter Borg, het grootste heideterrein van Groningen, in Westerwolde. Misschien kom je een schotse hooglander tegen!"
   },
   {
-    "title": "Wandelroute Essenpad - Westerwolde",
-    "url": "https://www.staatsbosbeheer.nl/routes/westerwolde/wandelroute-essenpad",
-    "venue": "Westerwolde",
-    "province": "Groningen",
-    "lat": 53.045778,
-    "lon": 7.074972,
-    "route_type": "Wandelen",
-    "length_km": 2.7,
-    "dogs": "toegestaan",
-    "kids": false,
-    "accessible": false,
-    "subtitle": "Informatieve route over de Westeresch bij Veele. Het kunstwerk en de informatiepalen, die ook een insectenhotel zijn, vertellen het verhaal van de es en het natuurinclusieve landbouwproject ESsentie. Volg de paaltjes met de QR-code."
-  },
-  {
     "title": "Wandelroute Kanunnikenpad - Westerwolde",
     "url": "https://www.staatsbosbeheer.nl/routes/westerwolde/wandelroute-kanunnikenpad",
     "venue": "Westerwolde",
@@ -2840,6 +2826,20 @@
     "kids": false,
     "accessible": false,
     "subtitle": "Wandeling door de bossen rond het klooster Ter Apel in Westerwolde. De route is genoemd naar de voormalige bewoners van het klooster: de kanunniken. De hond mag aangelijnd mee."
+  },
+  {
+    "title": "Wandelroute Essenpad - Westerwolde",
+    "url": "https://www.staatsbosbeheer.nl/routes/westerwolde/wandelroute-essenpad",
+    "venue": "Westerwolde",
+    "province": "Groningen",
+    "lat": 53.045778,
+    "lon": 7.074972,
+    "route_type": "Wandelen",
+    "length_km": 2.7,
+    "dogs": "toegestaan",
+    "kids": false,
+    "accessible": false,
+    "subtitle": "Informatieve route over de Westeresch bij Veele. Het kunstwerk en de informatiepalen, die ook een insectenhotel zijn, vertellen het verhaal van de es en het natuurinclusieve landbouwproject ESsentie. Volg de paaltjes met de QR-code."
   },
   {
     "title": "Boswachterspad Ter Apelerbossen - Westerwolde",
@@ -2996,20 +2996,6 @@
     "subtitle": "De Armenveenroute is een korte wandeling door het Haaksbergerveen in Twente, afwisselend door veenbos en over dammen door het hoogveen met uitzicht op de vele veenplassen."
   },
   {
-    "title": "Wandelroute IVN Natuurroute - Twente",
-    "url": "https://www.staatsbosbeheer.nl/routes/twente/wandelroute-haaksbergerveen-ivn-natuurroute",
-    "venue": "Twente",
-    "province": "Overijssel",
-    "lat": 52.125025,
-    "lon": 6.76204,
-    "route_type": "Wandelen",
-    "length_km": 4.5,
-    "dogs": "toegestaan",
-    "kids": false,
-    "accessible": false,
-    "subtitle": "Ontdek met de IVN Natuurroute de natuurparels van het Haaksbergerveen in Twente. Spot libellen, boomvalken en adders of misschien hoor je de Wielewaal met zijn typische \"dudeljo\"."
-  },
-  {
     "title": "Wandelroute Haaksbergerveen - Twente",
     "url": "https://www.staatsbosbeheer.nl/routes/twente/wandelroute-haaksbergerveen",
     "venue": "Twente",
@@ -3022,6 +3008,20 @@
     "kids": false,
     "accessible": false,
     "subtitle": "Wandelroute door het Haaksbergerveen in Twente, een hoogveengebied van ruim 600 hectare. Onderweg wandel je door drassig hoogveen en weidse heidevelden, afgewisseld door bosjes en graslanden."
+  },
+  {
+    "title": "Wandelroute IVN Natuurroute - Twente",
+    "url": "https://www.staatsbosbeheer.nl/routes/twente/wandelroute-haaksbergerveen-ivn-natuurroute",
+    "venue": "Twente",
+    "province": "Overijssel",
+    "lat": 52.125025,
+    "lon": 6.76204,
+    "route_type": "Wandelen",
+    "length_km": 4.5,
+    "dogs": "toegestaan",
+    "kids": false,
+    "accessible": false,
+    "subtitle": "Ontdek met de IVN Natuurroute de natuurparels van het Haaksbergerveen in Twente. Spot libellen, boomvalken en adders of misschien hoor je de Wielewaal met zijn typische \"dudeljo\"."
   },
   {
     "title": "Wandelroute Streujenroute - Twente",
@@ -3038,20 +3038,6 @@
     "subtitle": "De Streujenroute is een korte route door de zuidpunt van de Engbertsdijksvenen in Twente. De route leidt door veenbos, heide, langs veenputten met Slangenwortel een typische moerasplant. Het gebied kan erg nat zijn."
   },
   {
-    "title": "Wandelroute Freek van 'n Ekkelpad - Twente",
-    "url": "https://www.staatsbosbeheer.nl/routes/twente/wandelroute-engbertsdijksvenen-freek-van-n-ekkelpad",
-    "venue": "Twente",
-    "province": "Overijssel",
-    "lat": 52.493489,
-    "lon": 6.665676,
-    "route_type": "Wandelen",
-    "length_km": 1.3,
-    "dogs": "toegestaan",
-    "kids": false,
-    "accessible": false,
-    "subtitle": "Freek van ’n Ekkelpad is een klein ommetje door de noordpunt van de Engbertsdijksvenen in Twente. Met uitzicht op de Friese Koelen, een mooie waterplas met vele watervogels."
-  },
-  {
     "title": "Wandelroute Heideroute Springendal - Twente",
     "url": "https://www.staatsbosbeheer.nl/routes/twente/wandelroute-springendal-heideroute",
     "venue": "Twente",
@@ -3064,6 +3050,20 @@
     "kids": false,
     "accessible": false,
     "subtitle": "De Heideroute leidt langs een prachtig heideveld, de Paardenslenkte, op het Springendal. Dit heideveld is een restant van het ‘onland’ wat ooit grote delen van Twente besloeg."
+  },
+  {
+    "title": "Wandelroute Freek van 'n Ekkelpad - Twente",
+    "url": "https://www.staatsbosbeheer.nl/routes/twente/wandelroute-engbertsdijksvenen-freek-van-n-ekkelpad",
+    "venue": "Twente",
+    "province": "Overijssel",
+    "lat": 52.493489,
+    "lon": 6.665676,
+    "route_type": "Wandelen",
+    "length_km": 1.3,
+    "dogs": "toegestaan",
+    "kids": false,
+    "accessible": false,
+    "subtitle": "Freek van ’n Ekkelpad is een klein ommetje door de noordpunt van de Engbertsdijksvenen in Twente. Met uitzicht op de Friese Koelen, een mooie waterplas met vele watervogels."
   },
   {
     "title": "Wandelroute Dinkelroute - Twente",
