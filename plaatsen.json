@@ -363,6 +363,14 @@
    "provincie": "Drenthe"
   }
  ],
+ "Cornwerd": [
+  {
+   "gemeente": "Súdwest-Fryslân",
+   "lat": 53.08441,
+   "lon": 5.3962,
+   "provincie": "Friesland"
+  }
+ ],
  "Dalen": [
   {
    "gemeente": "Coevorden",
@@ -1049,6 +1057,14 @@
    "lat": 53.32986,
    "lon": 5.85733,
    "provincie": "Friesland"
+  }
+ ],
+ "Heiligerlee": [
+  {
+   "gemeente": "Oldambt",
+   "lat": 53.15752,
+   "lon": 7.00779,
+   "provincie": "Groningen"
   }
  ],
  "Hellum": [
@@ -1841,6 +1857,14 @@
    "lat": 53.39136,
    "lon": 6.72056,
    "provincie": "Groningen"
+  }
+ ],
+ "Oldetrijne": [
+  {
+   "gemeente": "Weststellingwerf",
+   "lat": 52.85267,
+   "lon": 5.94639,
+   "provincie": "Friesland"
   }
  ],
  "Olterterp": [
@@ -3130,6 +3154,7 @@
   "7811 Ed Emmen": true,
   "Akerk": true,
   "Anjum": true,
+  "Boerestreekplein": true,
   "Borger-Odoorn": true,
   "Bornwird": true,
   "Cornjum": true,
@@ -3141,6 +3166,7 @@
   "Emmer Compascuum": true,
   "Engelbert": true,
   "Engwierum": true,
+  "Finkum": true,
   "Friesland": true,
   "Fryslân": true,
   "Gemeente Súdwest-Fryslân": true,
@@ -3173,6 +3199,7 @@
   "Orvelte, Midden-Drenthe, Drenthe": true,
   "Oudega (Small.)": true,
   "Reahus": true,
+  "Sibrandhus": true,
   "Sint Annaparochie": true,
   "Sint-Jacobiparochie": true,
   "Smallingerland": true,
