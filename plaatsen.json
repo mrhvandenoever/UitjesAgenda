@@ -1347,6 +1347,14 @@
    "provincie": "Friesland"
   }
  ],
+ "Kortehemmen": [
+  {
+   "gemeente": "Smallingerland",
+   "lat": 53.07883,
+   "lon": 6.07604,
+   "provincie": "Friesland"
+  }
+ ],
  "Koudum": [
   {
    "gemeente": "Súdwest-Fryslân",
@@ -2185,6 +2193,14 @@
    "provincie": "Groningen"
   }
  ],
+ "Scharsterbrug": [
+  {
+   "gemeente": "De Fryske Marren",
+   "lat": 52.94251,
+   "lon": 5.78078,
+   "provincie": "Friesland"
+  }
+ ],
  "Scheemda": [
   {
    "gemeente": "Oldambt",
@@ -2419,6 +2435,14 @@
    "provincie": "Friesland"
   }
  ],
+ "Surhuizum": [
+  {
+   "gemeente": "Achtkarspelen",
+   "lat": 53.20637,
+   "lon": 6.18995,
+   "provincie": "Friesland"
+  }
+ ],
  "Swichum": [
   {
    "gemeente": "Leeuwarden",
@@ -2544,6 +2568,14 @@
    "gemeente": "Waadhoeke",
    "lat": 53.14997,
    "lon": 5.56446,
+   "provincie": "Friesland"
+  }
+ ],
+ "Tzummarum": [
+  {
+   "gemeente": "Waadhoeke",
+   "lat": 53.23945,
+   "lon": 5.54528,
    "provincie": "Friesland"
   }
  ],
