@@ -237,6 +237,14 @@
    "provincie": "Groningen"
   }
  ],
+ "Bitgummole": [
+  {
+   "gemeente": "Waadhoeke",
+   "lat": 53.23822,
+   "lon": 5.71578,
+   "provincie": "Friesland"
+  }
+ ],
  "Blauwhuis": [
   {
    "gemeente": "Súdwest-Fryslân",
@@ -2608,6 +2616,14 @@
    "gemeente": "Súdwest-Fryslân",
    "lat": 53.00119,
    "lon": 5.71583,
+   "provincie": "Friesland"
+  }
+ ],
+ "Ureterp": [
+  {
+   "gemeente": "Opsterland",
+   "lat": 53.09186,
+   "lon": 6.16148,
    "provincie": "Friesland"
   }
  ],
