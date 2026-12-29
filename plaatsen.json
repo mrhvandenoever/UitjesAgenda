@@ -1139,6 +1139,14 @@
    "provincie": "Friesland"
   }
  ],
+ "Hollandscheveld": [
+  {
+   "gemeente": "Hoogeveen",
+   "lat": 52.69672,
+   "lon": 6.54238,
+   "provincie": "Drenthe"
+  }
+ ],
  "Hollum": [
   {
    "gemeente": "Ameland",
@@ -3252,6 +3260,7 @@
   "Noardeast-Fryslân": true,
   "Noord Friesland": true,
   "Noordwolde Gn": true,
+  "Onstwedde, Groningen": true,
   "Orvelte, Midden-Drenthe, Drenthe": true,
   "Oudega (Small.)": true,
   "Reahus": true,
