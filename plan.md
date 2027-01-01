@@ -5,11 +5,13 @@ Levend document, **alleen wat nog open staat** (aangescherpt 2026-11-29, Michiel
 De volledige oude tekst (sessiesecties 2026-08 t/m 2026-11-28, ~170 afgevinkte punten) staat in git: `git show bf885a3:plan.md`.
 
 ## Laatste sessie: 2026-12-01 t/m 2026-12-13
+2026-12-31 en 2027-01-01: Gmail-alarmen nagelopen (Effenaar, Het Hogeland en De Fryske Marren herbouwd op gewijzigde sites, RTV Noord-kaart leeg na het seizoen, 013 was een uitschieter), theaterfestival.info als nieuwe bron (Festivalderaa e.a., Overijssel erbij) en Hongerige Wolf rechtgezet; zie decisions.md 2026-12-31 en 2027-01-01. Daarvoor:
 Alarmen 11-13 dec nagelopen (Grand Café Zuidlaren herbouwd op nieuwe markup, Effenaar queryKey-lijst, Fries Scheepvaartmuseum zonder activiteitenblok), Tivoli-nachtblokkade opgelost (ontbrekende TLS-extensie in de eigen SSL-context; een losse dagtaak bleek na de fix overbodig en is weer verwijderd), museumdrachten (MOVE) op de alarm-negeerlijst (besluit Michiel 2026-12-13, was overleg 41). Daarvoor (2026-12-01 t/m 07): modus Musea (60 musea met beschrijving, afstand, sorteren en Nu open; `musea.py`, `test_musea.py`) en modus Bioscopen (25 bioscopen, programma per dag uit BiosAgenda.nl; `bioscopen.py`, `scrape_biosagenda.py`, `test_bioscopen.py`), beide in decisions.md 2026-12-07, quarantaine pas na twee nachten achter elkaar (`quarantine.py`, overleg 38 besloten), Kamp Westerbork en Machinefabriek teruggezet. Nog eerder (2026-11-29/30): spookrijen opgelost, alarmen SPOOK/DIP, `delete_stale`, 17+ scrapers zonder Playwright, Paradiso 404 events, Expo Hal Assen, De Bonte Wever, 33 museumscrapers, Rotterdams Philharmonisch Orkest als alternatief voor De Doelen. Details: `decisions.md`.
 
 ## Open
 
 **Wacht op Michiel**
+- [ ] `git rm -f fix_effenaar.py fix_gem_hethogeland.py fix_gem_defryskemarren.py fix_rtvnoord_kerstmarkten.py` (de sandbox kan ze niet verwijderen; de gerepareerde `scrape_*.py` staan ernaast) en daarna committen. Nachtelijke run van 2 jan nakijken op `effenaar`, `gem_hethogeland`, `gem_defryskemarren` en `theaterfestival` in `refresh_log.txt`
 - [ ] Telling bekijken: Cloudflare-dashboard -> Workers & Pages -> uitjesagenda -> Metrics -> Web Analytics (aan sinds 2026-11-29; data na de eerstvolgende deployment). Je eigen bezoeken tellen mee
 - [ ] Eigen logboek van vier weken (n=1): per weekend noteren wat je koos en deed, en of het via de agenda kwam (visie.md §6)
 

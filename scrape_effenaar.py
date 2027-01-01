@@ -5,7 +5,7 @@ Gebruik:
     python scrape_effenaar.py              # scrape, sla op in DB
     python scrape_effenaar.py --dry-run    # toon events zonder op te slaan
 
-HERBOUWD 2026-11-30 na het derde blind-experiment. `https://www.effenaar.nl/agenda` is een Next.js-pagina: de server-gerenderde HTML bevat in
+GEREPAREERD 2026-12-31 (sleutel agenda-collection-nl, index "agenda"). HERBOUWD 2026-11-30 na het derde blind-experiment. `https://www.effenaar.nl/agenda` is een Next.js-pagina: de server-gerenderde HTML bevat in
 `<script id="__NEXT_DATA__">` de volledige lijst (Algolia-serverState, `hitsPerPage` 1000, dus geen paginering) met datum-timestamp (12:00 UTC op
 de dag zelf: het jaar komt dus uit de bron), titel, zaal, slug en status ('sold_out', 'cancelled'). Eén verzoek per run, eerlijke UA, geen
 API-sleutel. Playwright was niet nodig.
@@ -49,11 +49,16 @@ def parse_hits(page: str) -> list[dict]:
     if not m:
         raise RuntimeError('geen __NEXT_DATA__ in de pagina (bot-controle of gewijzigde site); gestopt, niet omzeild')
     queries = json.loads(m.group(1))['props']['pageProps']['dehydrated']['queries']
-    # De sleutel was een string en is op 2026-12-10 een lijst geworden (['events-collection-nl']): beide vormen accepteren.
-    collection = next((q for q in queries if 'events-collection-nl' in (q['queryKey'] if isinstance(q['queryKey'], list) else [q['queryKey']])), None)
+    # De sleutel was een string, werd op 2026-12-10 een lijst (['events-collection-nl']) en heet sinds ~2026-12-22 'agenda-collection-nl'
+    # (en 'production_events' is 'agenda' geworden, onder pageData.serverState i.p.v. pageData.algolia.serverState): alle vormen accepteren.
+    names = ('events-collection-nl', 'agenda-collection-nl')
+    collection = next((q for q in queries if any(n in (q['queryKey'] if isinstance(q['queryKey'], list) else [q['queryKey']]) for n in names)), None)
     if collection is None:
-        raise RuntimeError(f"query 'events-collection-nl' niet gevonden; aanwezig: {[q['queryKey'] for q in queries]}")
-    result = collection['state']['data']['pageData']['algolia']['serverState']['initialResults']['production_events']['results'][0]
+        raise RuntimeError(f"query {names} niet gevonden; aanwezig: {[q['queryKey'] for q in queries]}")
+    page_data = collection['state']['data']['pageData']
+    server_state = (page_data.get('algolia') or page_data)['serverState']
+    index_results = next(iter(server_state['initialResults'].values()))  # indexnaam (production_events / agenda) wisselt
+    result = index_results['results'][0]
     hits = result['hits']
     if result['nbPages'] != 1 or result['nbHits'] != len(hits):
         raise RuntimeError(f"lijst onvolledig: nbHits={result['nbHits']} hits={len(hits)} nbPages={result['nbPages']}")

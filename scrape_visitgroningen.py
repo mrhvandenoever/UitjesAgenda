@@ -16,7 +16,7 @@ import ssl
 import re
 import argparse
 from datetime import datetime, date, timedelta
-from events_db import insert_event, log_scrape, init_db
+from events_db import get_conn, insert_event, log_scrape, init_db, normalize_title
 from page_cache import unchanged
 from ssl_fix import create_context
 from parallel_fetch import fetch_batches
@@ -27,6 +27,14 @@ SOURCE   = 'visitgroningen'
 BASE_URL = 'https://www.visitgroningen.nl/nl/doen/uitgaan'
 PROVINCE = 'Groningen'
 TODAY    = date.today().isoformat()
+
+# Bekende onjuiste datums in de bron: (titel in kleine letters, datum) -> reden. Zo'n rij wordt overgeslagen en elke nacht uit de
+# database gehaald (ook als de bron hem inmiddels niet meer meldt: visitgroningen heeft geen delete_stale, dus een oude rij blijft
+# anders staan). Verloopt vanzelf: na de datum is er niets meer te verwijderen; de regel mag dan weg.
+KNOWN_WRONG = {
+    ('festival hongerige wolf', '2027-07-27'):
+        'festivalsite en theaterfestival.info: 9 t/m 11 juli 2027 (besluit Michiel 2027-01-01); de goede rij komt via scrape_theaterfestival.py',
+}
 
 # Tags die we meenemen (case-insensitive, substring-match)
 WANTED_TAGS = {
@@ -256,6 +264,26 @@ def fetch_regio_events(known_urls: set) -> list[dict]:
     return out
 
 
+def drop_known_wrong(events: list[dict]) -> tuple[list[dict], list[dict]]:
+    """Splits in (te bewaren, bekend onjuist) volgens KNOWN_WRONG."""
+    kept, dropped = [], []
+    for e in events:
+        (dropped if (e['title'].strip().lower(), e['date']) in KNOWN_WRONG else kept).append(e)
+    return kept, dropped
+
+
+def remove_known_wrong_from_db() -> int:
+    """Haal eerder opgeslagen rijen met een bekend onjuiste datum (KNOWN_WRONG) uit de database (idempotent)."""
+    conn = get_conn()
+    n = 0
+    for title, day in KNOWN_WRONG:
+        n += conn.execute('DELETE FROM events WHERE source=? AND title_norm=? AND date=?',
+                          (SOURCE, normalize_title(title), day)).rowcount
+    conn.commit()
+    conn.close()
+    return n
+
+
 def scrape(max_pages: int = 0, dry_run: bool = False) -> tuple[int, int]:
     init_db()
     found = added = 0
@@ -310,6 +338,12 @@ def scrape(max_pages: int = 0, dry_run: bool = False) -> tuple[int, int]:
             all_events.append(e)
         else:
             print(f"    [{e['date']}] {e['genre']:10s} {e['title'][:50]} ({e.get('city','')})  [regio]")
+
+    all_events, dropped = drop_known_wrong(all_events)
+    if not dry_run:
+        removed = remove_known_wrong_from_db()
+        if dropped or removed:
+            print(f"  Bekend onjuiste datum: {len(dropped)} rij(en) uit de bron overgeslagen, {removed} uit de database gehaald")
 
     if not dry_run:
         if unchanged(SOURCE, all_events):

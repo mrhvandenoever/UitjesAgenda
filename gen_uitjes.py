@@ -163,6 +163,7 @@ SRC = {
     'debuitenplaats':      ('De Buitenplaats', '🖼️', '#6d4c41'),
     'rtvnoord_kerstmarkten': ('Kerstmarkten (RTV Noord)', '🎄', '#c62828'),
     'rtvdrenthe_kerstmarkten': ('Kerstmarkten (RTV Drenthe)', '🎄', '#c62828'),
+    'theaterfestival':     ('Theaterfestivals', '🎭', '#8e24aa'),   # theaterfestival.info, 2026-12-31
     'grandtheatregroningen': ('Grand Theatre', '🎭', '#6a1b9a'),
     'groningen_jaarplanning': ('Grote evenementen Groningen (gemeente)', '🏙️', '#455a64'),
     'summerstage':         ('Summerstage (SPOT)', '🎪', '#ef6c00'),   # ontbrak (bron had events maar geen label), 2026-11-28

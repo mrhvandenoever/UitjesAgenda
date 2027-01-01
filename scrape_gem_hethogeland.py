@@ -1,9 +1,9 @@
 """
-scrape_gem_defryskemarren.py — evenementenkalender gemeente De Fryske Marren (Friesland)
+scrape_gem_hethogeland.py — evenementenkalender gemeente Het Hogeland (Groningen)
 
 Gebruik:
-    python scrape_gem_defryskemarren.py              # scrape, sla op in DB
-    python scrape_gem_defryskemarren.py --dry-run    # toon events zonder op te slaan
+    python scrape_gem_hethogeland.py              # scrape, sla op in DB
+    python scrape_gem_hethogeland.py --dry-run    # toon events zonder op te slaan
 
 Toegevoegd 2026-11-28 op verzoek van Michiel: gemeenten in Friesland, Groningen, Drenthe en
 Overijssel als BRON van evenementen (niet als filter of locatie-aanduiding). Gemeenten
@@ -11,8 +11,8 @@ publiceren een evenementenkalender met alle evenementen waarvoor een vergunning 
 is binnengekomen: ook kleine lokale events (Sint Maarten, dorpsfeesten, markten) die
 aggregators vaak missen.
 
-Bron: https://www.defryskemarren.nl/direct-regelen/vergunningen-toestemming/evenementenkalender/
-Opmaak: HTML-tabel in een uitklapblok: Evenement | Plaats | Locatie | Start datum | Eind datum
+Bron: https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender
+Opmaak: Lijst: datum[, tijd] met een geneste regel "Titel, Plaats, adres"
 Plain urllib, geen browser. Aandachtspunten:
   - Het is een vergunningenkalender: er staan ook besloten events en niet-publieke zaken
     tussen ('Besloten Sint Maarten optocht', 'Collecte ...', verjaardagen). Die worden
@@ -37,10 +37,10 @@ from ssl_fix import create_context
 
 SSL_CTX = create_context()
 
-SOURCE    = 'gem_defryskemarren'
-GEMEENTE  = 'De Fryske Marren'
-PROVINCE  = 'Friesland'
-URL       = 'https://www.defryskemarren.nl/direct-regelen/vergunningen-toestemming/evenementenkalender/'
+SOURCE    = 'gem_hethogeland'
+GEMEENTE  = 'Het Hogeland'
+PROVINCE  = 'Groningen'
+URL       = 'https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender'
 UA        = 'uitjesagenda/1.0 (hobbyproject regionale uitjes-agenda)'
 TODAY     = date.today()
 PLAATSEN  = load_cache()
@@ -137,13 +137,22 @@ def split_places(text: str):
 
 
 def parse(html_: str):
-    """Tabel (in een uitklapblok): Evenement | Plaats | Locatie | Start datum | Eind datum (d-m-jjjj)."""
+    """Lijst: <li>'7 november 2026, 19.30 - 23.30 uur:' <ul><li>'Titel, Plaats[, adres]'</li></ul></li> (oud) of met <br> (nieuw)."""
     rows = []
-    for row in re.findall(r'<tr[^>]*>(.*?)</tr>', html_, re.S):
-        cells = [clean(c) for c in re.findall(r'<td[^>]*>(.*?)</td>', row, re.S)]
-        if len(cells) < 5:
+    # Opmaak tot ~2026-12-22: <li>datum:<ul><li>Titel, Plaats</li></ul></li>. Sinds de sitewijziging van 2026-12 plat:
+    # <li>datum:<br>Titel, Plaats, adres<br>&nbsp;</li>. Beide vormen worden gelezen.
+    pairs = [(m.group(1), m.group(2)) for m in re.finditer(
+        r'<li[^>]*>\s*([^<]*?\d{4}[^<]*?):?\s*(?:&nbsp;)?\s*<ul>\s*<li[^>]*>(.*?)</li>', html_, re.S)]
+    pairs += [(m.group(1), m.group(2)) for m in re.finditer(
+        r'<li[^>]*>\s*([^<]*?\d{4}[^<]*?):?\s*<br\s*/?>\s*([^<]+?)\s*(?:<br\s*/?>|</li>)', html_, re.S)]
+    for raw_when, raw_text in pairs:
+        when, text = clean(raw_when).rstrip(':').strip(), clean(raw_text)
+        if not text:
             continue
-        rows.append({'title': cells[0], 'when': f'{cells[3]} t/m {cells[4]}', 'venue': cells[2], 'places': [cells[1]]})
+        parts = [p.strip() for p in text.split(', ')]
+        title = parts[0]
+        rest = parts[1:]
+        rows.append({'title': title, 'when': when, 'venue': ', '.join(rest) or None, 'places': list(reversed(rest))})
     return rows
 
 

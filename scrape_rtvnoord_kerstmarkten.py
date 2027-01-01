@@ -72,8 +72,10 @@ def parse_markten(html: str) -> list[dict]:
     if start < 0:
         raise ValueError('"markten" niet in payload (site-structuur gewijzigd?)')
     markten, _ = json.JSONDecoder().raw_decode(payload[start + len('"markten":'):])
-    if not isinstance(markten, list) or not markten:
-        raise ValueError('lege "markten"-lijst')
+    if not isinstance(markten, list):
+        raise ValueError('"markten" is geen lijst (site-structuur gewijzigd?)')
+    # Een lege lijst is geen structuurfout: de redactie haalt de kaart na het seizoen leeg (gezien 2026-12-31:
+    # `"markten":[]`). scrape() meldt dat als 'seizoen voorbij' i.p.v. hard te falen (en dus in quarantaine te gaan).
     return markten
 
 
@@ -202,6 +204,12 @@ def scrape(dry_run: bool = False) -> tuple[int, int]:
     init_db()
     # Faalt hard bij netwerk-/structuurfout: bewust niet afgevangen (zie docstring).
     markten = parse_markten(fetch(PAGE_URL))
+    if not markten:
+        print("  Kaart is leeg (seizoen voorbij; de redactie vult hem volgend jaar opnieuw)")
+        if not dry_run:
+            log_scrape(SOURCE, 0, 0, notes='kaart leeg, seizoen voorbij')
+        print("✓ Klaar: 0 gevonden (kaart leeg, seizoen voorbij)")
+        return 0, 0
     all_events = merge_same_city_day(build_events(markten))
     found = len(all_events)
 

@@ -1,9 +1,9 @@
 """
-scrape_gem_hethogeland.py — evenementenkalender gemeente Het Hogeland (Groningen)
+scrape_gem_defryskemarren.py — evenementenkalender gemeente De Fryske Marren (Friesland)
 
 Gebruik:
-    python scrape_gem_hethogeland.py              # scrape, sla op in DB
-    python scrape_gem_hethogeland.py --dry-run    # toon events zonder op te slaan
+    python scrape_gem_defryskemarren.py              # scrape, sla op in DB
+    python scrape_gem_defryskemarren.py --dry-run    # toon events zonder op te slaan
 
 Toegevoegd 2026-11-28 op verzoek van Michiel: gemeenten in Friesland, Groningen, Drenthe en
 Overijssel als BRON van evenementen (niet als filter of locatie-aanduiding). Gemeenten
@@ -11,8 +11,9 @@ publiceren een evenementenkalender met alle evenementen waarvoor een vergunning 
 is binnengekomen: ook kleine lokale events (Sint Maarten, dorpsfeesten, markten) die
 aggregators vaak missen.
 
-Bron: https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender
-Opmaak: Lijst: datum[, tijd] met een geneste regel "Titel, Plaats, adres"
+Bron: https://www.defryskemarren.nl/direct-regelen/vergunningen-toestemming/evenementenkalender/
+Opmaak: HTML-tabellen in uitklapblokken. Oud: Evenement | Plaats | Locatie | Start datum | Eind datum. Sinds 2026-12-31: Datum | Evenement | Locatie,
+  jaar uit de blokkop (zie parse()); de site-opmaak wisselt met de kalender van elk nieuw jaar
 Plain urllib, geen browser. Aandachtspunten:
   - Het is een vergunningenkalender: er staan ook besloten events en niet-publieke zaken
     tussen ('Besloten Sint Maarten optocht', 'Collecte ...', verjaardagen). Die worden
@@ -37,10 +38,10 @@ from ssl_fix import create_context
 
 SSL_CTX = create_context()
 
-SOURCE    = 'gem_hethogeland'
-GEMEENTE  = 'Het Hogeland'
-PROVINCE  = 'Groningen'
-URL       = 'https://hethogeland.nl/vergunningen-en-toestemming/evenementen/evenementenkalender'
+SOURCE    = 'gem_defryskemarren'
+GEMEENTE  = 'De Fryske Marren'
+PROVINCE  = 'Friesland'
+URL       = 'https://www.defryskemarren.nl/direct-regelen/vergunningen-toestemming/evenementenkalender/'
 UA        = 'uitjesagenda/1.0 (hobbyproject regionale uitjes-agenda)'
 TODAY     = date.today()
 PLAATSEN  = load_cache()
@@ -137,14 +138,32 @@ def split_places(text: str):
 
 
 def parse(html_: str):
-    """Lijst: <li>'7 november 2026, 19.30 - 23.30 uur:' <ul><li>'Titel, Plaats[, adres]'</li></ul></li>."""
+    """Oude opmaak: tabel Evenement | Plaats | Locatie | Start datum | Eind datum (d-m-jjjj).
+    Nieuwe opmaak (gezien 2026-12-31, kalender 2027 in uitklapblokken per maand): Datum | Evenement | Locatie, de datum als vrije
+    tekst zonder jaartal ('24 t/m 27 juni'). Het jaar komt dan uit de kop van het blok ('December 2026', daarna 'Februari', 'Maart'
+    ...: het jaar telt op zodra de maand terugspringt)."""
     rows = []
-    for m in re.finditer(r'<li[^>]*>\s*([^<]*?\d{4}[^<]*?):?\s*(?:&nbsp;)?\s*<ul>\s*<li[^>]*>(.*?)</li>', html_, re.S):
-        when, text = clean(m.group(1)).rstrip(':').strip(), clean(m.group(2))
-        parts = [p.strip() for p in text.split(', ')]
-        title = parts[0]
-        rest = parts[1:]
-        rows.append({'title': title, 'when': when, 'venue': ', '.join(rest) or None, 'places': list(reversed(rest))})
+    year, last_month = None, None
+    for block in re.split(r'<div class="yard-blocks-collapse-item">', html_)[1:] or [html_]:
+        head = re.search(r'yard-blocks-collapse-item__button[^>]*>(.*?)</button>', block, re.S)
+        block_year = None
+        if head:
+            m = re.match(rf'\s*({MON})(?:\s+(20\d\d))?\s*$', clean(head.group(1)).lower())
+            if m:
+                month = MONTHS[m.group(1)]
+                if m.group(2):
+                    year = int(m.group(2))
+                elif year is not None and last_month is not None and month < last_month:
+                    year += 1
+                last_month, block_year = month, year
+        for row in re.findall(r'<tr[^>]*>(.*?)</tr>', block, re.S):
+            cells = [clean(c) for c in re.findall(r'<td[^>]*>(.*?)</td>', row, re.S)]
+            if len(cells) >= 5:
+                rows.append({'title': cells[0], 'when': f'{cells[3]} t/m {cells[4]}', 'venue': cells[2], 'places': [cells[1]]})
+            elif len(cells) == 3 and cells[1]:
+                when = cells[0] if re.search(r'20\d\d', cells[0]) or not block_year else f'{cells[0]} {block_year}'
+                place = [p.strip() for p in re.split(r',| te ', cells[2]) if p.strip()]
+                rows.append({'title': cells[1], 'when': when, 'venue': cells[2], 'places': list(reversed(place))})
     return rows
 
 
