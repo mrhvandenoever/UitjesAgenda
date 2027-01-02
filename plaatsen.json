@@ -467,6 +467,14 @@
    "provincie": "Groningen"
   }
  ],
+ "Deventer": [
+  {
+   "gemeente": "Deventer",
+   "lat": 52.25011,
+   "lon": 6.19272,
+   "provincie": "Overijssel"
+  }
+ ],
  "Diever": [
   {
    "gemeente": "Westerveld",
@@ -1867,6 +1875,14 @@
    "provincie": "Friesland"
   }
  ],
+ "Okkenbroek": [
+  {
+   "gemeente": "Deventer",
+   "lat": 52.28735,
+   "lon": 6.31535,
+   "provincie": "Overijssel"
+  }
+ ],
  "Oldeholtpade": [
   {
    "gemeente": "Weststellingwerf",
@@ -2449,6 +2465,14 @@
    "lat": 53.27762,
    "lon": 6.84645,
    "provincie": "Groningen"
+  }
+ ],
+ "Steenwijk": [
+  {
+   "gemeente": "Steenwijkerland",
+   "lat": 52.78904,
+   "lon": 6.12632,
+   "provincie": "Overijssel"
   }
  ],
  "Stiens": [
@@ -3225,6 +3249,7 @@
   ".Groningen": true,
   "7811 Ed Emmen": true,
   "Akerk": true,
+  "Ameland": true,
   "Anjum": true,
   "Boerestreekplein": true,
   "Borger-Odoorn": true,
@@ -3279,6 +3304,7 @@
   "Smallingerland": true,
   "Steenwijksmoer": true,
   "T Zandt Gn": true,
+  "Terschelling": true,
   "Tietjerk": true,
   "Veenoord/Nieuw Amsterdam": true,
   "Waaxens (Bij Dokkum)": true,
